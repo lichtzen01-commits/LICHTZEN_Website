@@ -54,6 +54,7 @@ MENU = [
         ("사양·카탈로그", "/resources/", "카탈로그 PDF와 제품 사양"),
         ("램프 A/S 접수", "/support/lamp-as/", "사용 중인 램프 점검·수리 신청"),
         ("자주 묻는 질문", "/support/#faq", "자주 받는 질문과 답변"),
+        ("리트젠 소식", "/news/", "전시회·신제품·제품 자료 소식"),
         ("도면·자료 요청", "/contact/?product=자료요청", "도면·사양서 요청하기"),
     ], ("/support/", "/resources/", "/news/", "/privacy/")),
     ("회사소개", "/company/", [
@@ -76,6 +77,7 @@ IMAGES = {
  "/uvc-disinfection/": "/assets/media/uvc/lineup.webp",
  "/products/?category=components": "/assets/optimized/26a8372c9a06.webp",
  "/conveyors/": "/assets/optimized/be08f86da32c.webp",
+ "/news/": "/assets/optimized/news-exhibition-2026.webp",
  "/engineering/": "/assets/media/eng/hero-640.webp",
  "/engineering/#design": "/assets/media/eng/design-640.webp",
  "/engineering/#analysis": "/assets/media/eng/led-system-640.webp",

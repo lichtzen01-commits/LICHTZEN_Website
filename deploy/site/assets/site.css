@@ -1960,3 +1960,10 @@ html:not([lang="ko"]) .news-en{display:none}
 @media(max-width:380px){.prj-photos{grid-template-columns:minmax(0,1fr)}.eng-flow li:before{display:none}}
 .eng-page .eng-flow small{overflow-wrap:normal;word-break:keep-all;white-space:nowrap}
 @media(max-width:600px){.eng-flow small{font-size:9.5px;letter-spacing:.6px}.prj-chips a{padding:7px 12px;font-size:13px}}
+.flow-more{margin-top:28px;text-align:center}
+.home-prj-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.home-prj-grid .prj-card{color:inherit;transition:transform .2s,box-shadow .2s}
+.home-prj-grid .prj-card:hover{transform:translateY(-3px);box-shadow:0 10px 26px #1a283314}
+.home-prj-grid .inline-link{margin-top:auto}
+.news-list-sec .news-gallery{margin-top:0}
+@media(max-width:900px){.home-prj-grid{grid-template-columns:minmax(0,1fr)}}

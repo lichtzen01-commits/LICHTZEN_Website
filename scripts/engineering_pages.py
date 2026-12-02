@@ -166,6 +166,44 @@ def projects():
             + cta("비슷한 공정을 준비하고 계신가요?", "공정과 목표 사양을 알려 주시면 수행 사례를 바탕으로 구성을 제안합니다.", "프로젝트 상담"))
 
 
+# ---------------------------------------------------------------- news list (cards are the ones on /resources/)
+def news_list(site):
+    r = open(os.path.join(site, "resources/index.html"), encoding="utf-8").read()
+    m = re.search(r'<div class="news-gallery">.*?</div>(?=</section>)', r, re.S)
+    gallery = m.group(0) if m else ""
+    return (top("NEWS", "리트젠 소식", "전시회 참가, 신제품, 제품 자료 등 리트젠의 새 소식을 전합니다.", "소식")
+            + section(gallery, "news-list-sec"))
+
+
+# ---------------------------------------------------------------- home page: links into the new sections
+HOME_FLOW_LINK = ('<!--home-eng:start--><p class="flow-more">' + link("/engineering/", "엔지니어링 4단계 자세히 보기", "button outline")
+                  + "</p><!--home-eng:end-->")
+
+
+def home_projects():
+    cards = "".join(
+        f'<a class="prj-card mv" href="/projects/#{cid}"><div class="prj-top"><span class="eng-tag">{tag}</span><span class="prj-light">{light}</span></div>'
+        f'<h3>{title}</h3><ul>{"".join(f"<li>{x}</li>" for x in specs[:3])}</ul><span class="inline-link">사례 보기{ARROW}</span></a>'
+        for cid, tag, title, specs, grp, light in (CASES[0], CASES[2], CASES[5]))
+    return ('<!--home-prj:start--><section class="b2b-section home-projects"><div class="container">'
+            + head("PROJECTS", "공정에 맞춰 만든 장비", "디스플레이·반도체·배터리 공정에 맞춰 수행한 장비 사례입니다. 고객사 이름은 밝히지 않습니다.")
+            + f'<div class="prj-grid home-prj-grid">{cards}</div><p class="eng-more">{link("/projects/", "프로젝트 전체 보기")}</p></div></section><!--home-prj:end-->')
+
+
+def update_home(site):
+    p = os.path.join(site, "index.html")
+    s = open(p, encoding="utf-8").read()
+    s = re.sub(r"<!--home-eng:start-->.*?<!--home-eng:end-->", "", s, flags=re.S)
+    s = re.sub(r"<!--home-prj:start-->.*?<!--home-prj:end-->", "", s, flags=re.S)
+    a = s.index('<section class="project-flow">')
+    b = s.index("</ol>", a) + len("</ol>")
+    s = s[:b] + HOME_FLOW_LINK + s[b:]
+    a = s.index('<section class="b2b-section apps-section">')
+    b = s.index("</section>", a) + len("</section>")
+    s = s[:b] + home_projects() + s[b:]
+    open(p, "w", encoding="utf-8").write(s)
+
+
 PAGES = {
     "/engineering/": ("엔지니어링 · 설계·해석·제작·검증 | 리트젠 LICHTZEN",
                       "리트젠 엔지니어링: 소재와 공정 조건에 맞춰 UV·IR 광원과 경화·건조 장비를 설계·해석·제작·검증합니다. 광측정 장비 22대, 15m 조립 라인, 램프 길이 최대 2,500mm.",
@@ -173,6 +211,8 @@ PAGES = {
     "/projects/": ("프로젝트 · 장비 수행 사례 | 리트젠 LICHTZEN",
                    "디스플레이 UTG UV LED 경화, 반도체 다이싱 테이프 UV 경화, PCB 양면 PSR, EV 배터리 NIR 오븐, 자동차 IR 건조, 필름 어닐링 등 리트젠 장비 수행 사례와 핵심 사양.",
                    projects),
+    "/news/": ("리트젠 소식 · 전시회·신제품·제품 자료 | 리트젠 LICHTZEN",
+               "리트젠의 전시회 참가, 신제품 출시, 제품 자료 등 새 소식을 모아 봅니다.", None),
 }
 
 
@@ -194,8 +234,10 @@ def main(site):
         h = re.sub(r'<meta content="[^"]*" name="description"\s*/?>', f'<meta content="{e(desc)}" name="description"/>', h, count=1)
         path = os.path.join(site, url.strip("/"), "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        open(path, "w", encoding="utf-8").write(h + '<main id="main" class="eng-page">' + fn() + "</main>" + rest)
-    print("engineering pages:", len(PAGES))
+        body = fn() if fn else news_list(site)
+        open(path, "w", encoding="utf-8").write(h + '<main id="main" class="eng-page">' + body + "</main>" + rest)
+    update_home(site)
+    print("engineering pages:", len(PAGES), "+ home sections")
 
 
 if __name__ == "__main__":

@@ -1,3 +1,11 @@
+/* Short looping clips (engineering pages): play only on screen, stay on the poster for reduced motion */
+(function () {
+  const clips = document.querySelectorAll('video.eng-loop');
+  if (!clips.length) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) { clips.forEach(v => { v.removeAttribute('autoplay'); v.pause(); }); return; }
+  const io = new IntersectionObserver(es => es.forEach(en => { const v = en.target; if (en.isIntersecting) v.play().catch(() => {}); else v.pause(); }), {threshold: 0.2});
+  clips.forEach(v => io.observe(v));
+})();
 /* UV-C pages: scroll reveal, count-up figures, growing bars, step cycling */
 (function () {
   const page = document.querySelector('.uvc-page');

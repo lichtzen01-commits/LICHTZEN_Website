@@ -424,7 +424,7 @@ def main(site):
         h = re.sub(r'<meta content="[^"]*" name="description"\s*/?>', f'<meta content="{e(desc)}" name="description"/>', h, count=1)
         path = os.path.join(site, url.strip("/"), "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        tail = rest.replace("</body>", '<script defer="" src="/assets/uvc-motion.js?v=20261126b"></script></body>', 1)
+        tail = rest.replace("</body>", '<script defer="" src="/assets/uvc-motion.js?v=20261202a"></script></body>', 1)
         open(path, "w", encoding="utf-8").write(h + '<main id="main" class="uvc-page">' + fn() + "</main>" + tail)
     # product catalog: two cards in the UV-C family (read by selection_guide.py too)
     p = os.path.join(site, "products/index.html")

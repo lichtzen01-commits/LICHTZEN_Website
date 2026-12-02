@@ -24,6 +24,12 @@ def img(name, alt, w, h, eager=False, cls=""):
             f'src="{M}{name}.webp" srcset="{M}{name}-640.webp 640w, {M}{name}.webp 1200w" width="{w}"/>')
 
 
+def loop(name, label, w, h):
+    """Short muted clip that plays like a GIF (cut from LICHTZEN's own videos); the poster shows first."""
+    return (f'<video aria-label="{e(label)}" autoplay="" class="eng-loop" height="{h}" loop="" muted="" playsinline="" '
+            f'poster="{M}{name}.webp" preload="none" width="{w}"><source src="{M}{name}.mp4" type="video/mp4"/></video>')
+
+
 def link(href, text, cls="inline-link"):
     return f'<a class="{cls}" href="{href}">{text}{ARROW}</a>'
 
@@ -82,11 +88,11 @@ STEPS = [
     ("manufacturing", "03", "MANUFACTURING", "제작", "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.",
      ["장비 조립: 15m 조립 라인, 2.8톤 호이스트", "판금 가공: 밀링기 14대", "램프 제조: 진공 배기 시스템 11대",
       "컨베이어: 관계사 오성유니콘, 40m 생산 라인 조립 가능"],
-     img("manufacture", "UV 램프를 직접 가공하는 제조 현장", 860, 573), ("/company/organization/", "제조시설 보기")),
+     loop("manufacture-loop", "석영관 램프를 지그에서 가공하는 모습", 960, 640), ("/company/organization/", "제조시설 보기")),
     ("verification", "04", "VERIFICATION", "검증", "광량과 경화 상태를 측정해 조건이 맞는지 확인합니다.",
      ["광측정 장비 22대로 조도·광량 측정", "무료 샘플 테스트로 경화·건조 조건 확인",
       "ISO 9001 품질경영·ISO 14001 환경경영", "ERP로 부품 단위 이력 추적"],
-     img("verify", "광량계로 UV LED 경화기의 광량을 측정하는 모습", 840, 430), ("/contact/?need=test&amp;product=%EC%83%98%ED%94%8C+%ED%85%8C%EC%8A%A4%ED%8A%B8", "샘플 테스트 문의")),
+     loop("verify-loop", "LED 가열 헤드로 시료를 시험하는 모습", 720, 480), ("/contact/?need=test&amp;product=%EC%83%98%ED%94%8C+%ED%85%8C%EC%8A%A4%ED%8A%B8", "샘플 테스트 문의")),
 ]
 
 
@@ -228,7 +234,7 @@ def shell(site):
 def main(site):
     a, rest = shell(site)
     if "uvc-motion.js" not in rest:
-        rest = rest.replace("</body>", '<script defer="" src="/assets/uvc-motion.js?v=20261126b"></script></body>', 1)
+        rest = rest.replace("</body>", '<script defer="" src="/assets/uvc-motion.js?v=20261202a"></script></body>', 1)
     for url, (title, desc, fn) in PAGES.items():
         h = re.sub(r"<title>.*?</title>", f"<title>{e(title)}</title>", a, count=1, flags=re.S)
         h = re.sub(r'<meta content="[^"]*" name="description"\s*/?>', f'<meta content="{e(desc)}" name="description"/>', h, count=1)

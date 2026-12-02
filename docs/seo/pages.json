@@ -200,5 +200,13 @@
  },
  "/technology/": {
   "description": "UV 램프·UV LED·IR(MIR·NIR) 광원을 고를 때 확인할 파장·조사 형태·냉각·공정 조건을 비교하고, 조건에 맞는 리트젠 제품으로 이동하세요."
+ },
+ "/engineering/": {
+  "title": "엔지니어링 · 설계·해석·제작·검증 | 리트젠 LICHTZEN",
+  "description": "리트젠 엔지니어링: 소재와 공정 조건에 맞춰 UV·IR 광원과 경화·건조 장비를 설계·해석·제작·검증합니다. 광측정 장비 22대, 15m 조립 라인, 램프 길이 최대 2,500mm."
+ },
+ "/projects/": {
+  "title": "프로젝트 · 장비 수행 사례 | 리트젠 LICHTZEN",
+  "description": "디스플레이 UTG UV LED 경화, 반도체 다이싱 테이프 UV 경화, PCB 양면 PSR, EV 배터리 NIR 오븐, 자동차 IR 건조, 필름 어닐링 등 리트젠 장비 수행 사례와 핵심 사양."
  }
 }

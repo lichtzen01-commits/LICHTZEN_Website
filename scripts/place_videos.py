@@ -74,6 +74,8 @@ PAGES = {  # page: (heading, [video ids], [shorts ids], channel)
     "solutions/film/index.html": ("영상으로 보기", ["QYc2a20WjYQ"], ["cWXZpnVgUD8"], "ltz"),
     "support/index.html": ("측정·시연 영상", ["ZOhE1TvRvak", "1SqHTXdxlBg"], [], "ltz"),
     "technology/index.html": ("측정과 시연 영상", ["ZOhE1TvRvak", "1SqHTXdxlBg", "-GxOH3cY0eI"], [], "ltz"),
+    "engineering/index.html": ("엔지니어링 현장 영상", ["5-M4M0e4zOo", "QYc2a20WjYQ"], ["aXH8LYqsWuo"], "ltz"),
+    "projects/index.html": ("수행 장비 영상", ["_c77coPgg1g", "-GxOH3cY0eI"], ["KVBBP9EqYlw", "cWXZpnVgUD8", "hra2egguWuA", "lH2my7VAdwE", "cAnGuVd0UJ4", "OBMfR0mZuF0"], "ltz"),
     "company/organization/index.html": ("생산 현장 영상", ["5-M4M0e4zOo"], ["aXH8LYqsWuo"], "ltz"),
     "uvc-disinfection/index.html": ("영상으로 보기", [], ["XP6SaMh467k", "VInr9EpVvTQ", "a7gt0lDqChA", "TWGsnTVhUL8"], "ltz"),
     "products/wonder-ray-254nm/index.html": ("영상으로 보기", [], ["XP6SaMh467k", "VInr9EpVvTQ", "a7gt0lDqChA"], "ltz"),

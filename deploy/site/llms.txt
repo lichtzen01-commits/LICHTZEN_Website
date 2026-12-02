@@ -6,6 +6,8 @@
 
 - [제품 찾기](https://www.lichtzen.com/products/): UV 경화 장비, UV LED, IR·MIR 건조, 램프·광원, UV-C 살균, 부품
 - [UV-C 소독 솔루션](https://www.lichtzen.com/uvc-disinfection/): Wonder-Ray® 254nm UV-C 소독기(S8W4·S8), 222nm Far-UVC 모듈, 시험·인증, 적용 공간
+- [엔지니어링](https://www.lichtzen.com/engineering/): 설계·해석(광학·방열·기류)·제작·검증(광측정 장비 22대)
+- [프로젝트](https://www.lichtzen.com/projects/): 디스플레이·반도체·PCB·배터리·자동차·필름 장비 수행 사례와 핵심 사양
 - [적용 분야](https://www.lichtzen.com/solutions/): 필름·인쇄·코팅, PCB, 정밀 본딩, IR 가열·건조
 - [기술](https://www.lichtzen.com/technology/): 광원 선택과 공정 검토
 - [회사소개](https://www.lichtzen.com/company/): 연혁, 조직, 특허·인증
@@ -25,6 +27,7 @@ LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and 
 - [Divisions & Organization | LICHTZEN](https://www.lichtzen.com/en/company/organization/): LICHTZEN's divisions and responsibilities: equipment, LED and lamp divisions, R&D, quality and sales, and the affiliate Ohsung Unicon (conveyors).
 - [Contact | LICHTZEN](https://www.lichtzen.com/en/contact/): Ask about UV curing equipment, custom systems, conveyors, replacement UV lamps and parts. Only company, email and message are required.
 - [Conveyors | LICHTZEN](https://www.lichtzen.com/en/conveyors/): Ohsung Unicon conveyors: standard belt, center drive, inclined, curved, right-angle, chain, mesh and roller types. Discuss the right setup for your line.
+- [Engineering · design, analysis, manufacturing, verification | LICHTZEN](https://www.lichtzen.com/en/engineering/): LICHTZEN engineering: we design, analyse, build and verify UV/IR light sources and curing and drying equipment for your materials and process. 22 light-measuring instruments, a 15 m assembly line and lamps up to 2,500 mm.
 - [UV Lamp 3D Configurator | LICHTZEN](https://www.lichtzen.com/en/lamp/): 3D UV lamp design tool: choose lamp size, base type, overall and arc length, then download a reference drawing (SVG/DXF) for a quote or sample request.
 - [KOSHIC Conference Exhibition (May 2026) | LICHTZEN](https://www.lichtzen.com/en/news/medical-infection-control-exhibition-2026/): LICHTZEN showed UV-C disinfection solutions at the 31st KOSHIC annual conference exhibition, 28–29 May 2026.
 - [UV-C 222 nm & 254 nm Disinfection Product Brochures | LICHTZEN](https://www.lichtzen.com/en/news/uvc-product-brochures/): Brochures for LICHTZEN UV-C 222 nm and 254 nm disinfection devices: wavelength characteristics, disinfection principles and human safety.
@@ -72,6 +75,7 @@ LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and 
 - [WAFER TAPE REMOVER UV System | LICHTZEN](https://www.lichtzen.com/en/products/wafer-tape-remover/): WAFER TAPE REMOVER UV system. A UV curing unit for stable removal of wafer tape, built per wafer size with optional nitrogen (N₂) purging.
 - [Water & Seawater Treatment Lamps | LICHTZEN](https://www.lichtzen.com/en/products/water-treatment-lamps/): Low-pressure 253.7 nm germicidal UV lamps for wastewater, industrial and drinking water, ballast water (BWTS) and HVAC air purification.
 - [Wonder-Ray® 254 nm UV-C Disinfection Device (S8W4, S8) | LICHTZEN](https://www.lichtzen.com/en/products/wonder-ray-254nm/): Mobile 254 nm UV-C disinfector for patient rooms, ICUs and isolation rooms: 12 lamps, 99.999%+ (5 log) efficacy, 360° motion detection, 0.007 ppm ozone, KC registered.
+- [Projects · equipment we have built | LICHTZEN](https://www.lichtzen.com/en/projects/): LICHTZEN equipment projects and key specifications: UTG UV LED curing for displays, dicing tape UV curing for semiconductors, double-sided PCB PSR, NIR ovens for EV batteries, automotive IR drying and film annealing.
 - [Technical Resources | LICHTZEN](https://www.lichtzen.com/en/resources/): LICHTZEN product specifications, the 2026 company profile (PDF) and UV-C disinfection materials. Request drawings and technical data by inquiry.
 - [Product Selection Guide | LICHTZEN](https://www.lichtzen.com/en/selection-guide/): Pick a product family, wavelength (365–405 nm) and cooling method to see matching LICHTZEN products. Material and irradiation width speed up a consultation.
 - [Applications | LICHTZEN](https://www.lichtzen.com/en/solutions/): Process conditions for film, printing and coating, PCB and electronics, precision bonding, and IR heating and drying, with LICHTZEN UV curing and MIR systems.

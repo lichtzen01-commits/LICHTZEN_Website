@@ -48,27 +48,44 @@ COUNTRIES = sorted({s[2] for s in SHOWS})
 ROLE = {"참가": '<span class="expo-role is-exhibit">참가</span>', "참관": '<span class="expo-role">참관</span>', "": ""}
 
 
+# Venue photos: public-domain / CC0 pictures of the halls where the show is held (not of the show itself)
+VENUE = {
+    "Labelexpo Europe 2025": ("venue-barcelona", "바르셀로나 전시장"),
+    "drupa 2024": ("venue-dusseldorf", "뒤셀도르프 전시장"),
+    "Labelexpo Europe 2023": ("venue-brussels", "브뤼셀 전시장"),
+    "IGAS 2022": ("venue-tokyo", "도쿄 전시장"),
+}
+VENUE = {k: v for k, v in VENUE.items() if os.path.exists(os.path.join(os.path.dirname(__file__), "..", "deploy", "site", "assets", "media", "expo", v[0] + ".webp"))}
+
+
 def show_card(s):
     year, name, country, city, role, note = s
     place = f"{country} · {city}" if city else country
-    return (f'<li class="expo-card mv"><div class="expo-card-top"><span class="expo-year">{year or "&nbsp;"}</span>{ROLE[role]}</div>'
+    v = VENUE.get(name)
+    pic = f'<div class="expo-card-img">{img(v[0], v[1], 1200, 800)}</div>' if v else ""
+    return (f'<li class="expo-card mv{" has-img" if v else ""}">{pic}<div class="expo-card-top"><span class="expo-year">{year or "&nbsp;"}</span>{ROLE[role]}</div>'
             f'<h3>{e(name)}</h3><p class="expo-place">{e(place)}</p><p class="expo-note">{e(note)}</p></li>')
 
 
 FEATURES = [
     ("labelexpo-europe-2025", "Labelexpo Europe 2025 로고", 1200, 674, "2025 · 스페인", "Labelexpo Europe 2025",
      "스페인 바르셀로나에서 열린 라벨·패키지 인쇄 전시회에서 라벨 인쇄 업계 고객을 만났습니다.", None),
-    ("drupa-uv-led-unit", "UV LED 경화 유닛이 필름 위를 비추는 모습", 1050, 787, "2024 · 독일 참가", "drupa 2024",
+    ("venue-dusseldorf", "뒤셀도르프 전시장", 1200, 800, "2024 · 독일 참가", "drupa 2024",
      "독일 뒤셀도르프 인쇄 전시회 drupa에 참가해 인쇄·코팅 라인용 UV LED 경화 장비를 선보였습니다.", None),
     ("icck-award", "ICCK 비즈니스 어워즈 2026 반도체·첨단제조 부문 시상", 1200, 592, "2026 · 수상", "ICCK 비즈니스 어워즈 2026",
      "주한인도상공회의소 주관 어워즈에서 반도체·첨단제조 부문을 수상했습니다.", "/news/icck-business-awards-2026/"),
 ]
 
 
+def has(name):
+    return os.path.exists(os.path.join(os.path.dirname(__file__), "..", "deploy", "site", "assets", "media", "expo", name + ".webp"))
+
+
 def feature(f):
     name, alt, w, h, tag, title, text, href = f
     more = link(href, "기사 보기") if href else ""
-    return (f'<article class="expo-feature mv"><div class="expo-feature-img">{img(name, alt, w, h)}</div>'
+    pic = f'<div class="expo-feature-img">{img(name, alt, w, h)}</div>' if has(name) else ""
+    return (f'<article class="expo-feature mv">{pic}'
             f'<div class="expo-feature-body"><span class="eng-tag">{tag}</span><h3>{title}</h3><p>{text}</p>{more}</div></article>')
 
 
@@ -84,10 +101,12 @@ def exhibitions():
              f'<li><strong>{sum(1 for s in SHOWS if s[4] == "참가")}</strong><span>회 부스 참가</span></li></ul>')
     return (top("EXHIBITIONS", "세계 전시회에서 만나는 리트젠",
                 "라벨·인쇄, 전자·디스플레이, 접착·코팅 분야 전시회에 참가하고 참관하며 각 나라 고객의 공정을 직접 만나고 있습니다.",
-                "전시회", img("drupa-uv-led-module", "UV LED 경화 모듈", 1200, 485, eager=True))
+                "전시회", (img("venue-hall", "전시회 전시장", 1200, 800, eager=True) if has("venue-hall")
+                 else img("icck-group", "ICCK 비즈니스 어워즈 2026 수상 기업 단체 사진", 960, 720, eager=True)))
             + section(stats + '<div class="expo-features">' + "".join(feature(f) for f in FEATURES) + "</div>", "expo-feature-sec")
             + section(head("SHOWS", "참가·참관 전시회", "참가는 부스를 열고 장비를 전시한 전시회, 참관은 시장 조사와 고객 미팅으로 방문한 전시회입니다.")
-                      + "".join(years), "expo-list-sec")
+                      + "".join(years)
+                      + ('<p class="expo-photo-note">전시장 사진은 각 전시회가 열리는 전시장의 모습으로, 퍼블릭 도메인(CC0) 사진입니다.</p>' if VENUE else ""), "expo-list-sec")
             + section('<div class="eng-cta"><div><h2>전시회에서 보신 장비가 궁금하신가요?</h2>'
                       '<p>전시 장비와 같은 사양 또는 공정에 맞춘 사양으로 검토해 드립니다.</p></div>'
                       + link("/contact/?product=%EC%A0%84%EC%8B%9C%ED%9A%8C%20%EB%AC%B8%EC%9D%98", "상담 요청", "button")

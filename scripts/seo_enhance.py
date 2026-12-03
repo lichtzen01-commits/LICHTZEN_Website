@@ -74,7 +74,7 @@ def breadcrumb(url, h1, h):
     labels = {"products": "제품", "solutions": "적용 분야", "company": "회사소개", "support": "고객지원",
               "news": "소식", "resources": "자료실", "technology": "기술", "contact": "상담·견적",
               "selection-guide": "제품 선정 가이드", "conveyors": "컨베이어", "lamp": "램프 사양 설계", "privacy": "개인정보처리방침",
-              "uvc-disinfection": "UV-C 소독 솔루션", "engineering": "엔지니어링", "projects": "프로젝트"}
+              "uvc-disinfection": "UV-C 소독 솔루션", "engineering": "엔지니어링", "projects": "프로젝트", "exhibitions": "전시회"}
     for i, part in enumerate(parts):
         last = i == len(parts) - 1
         items.append({"name": h1 if last else labels.get(part, part), "url": SITE + "/" + "/".join(parts[: i + 1]) + "/"})
@@ -186,6 +186,7 @@ def main(root, config):
                 f"- [UV-C 소독 솔루션]({SITE}/uvc-disinfection/): Wonder-Ray® 254nm UV-C 소독기(S8W4·S8), 222nm Far-UVC 모듈, 시험·인증, 적용 공간\n"
                 f"- [엔지니어링]({SITE}/engineering/): 설계·해석(광학·방열·기류)·제작·검증(광측정 장비 22대)\n"
                 f"- [프로젝트]({SITE}/projects/): 디스플레이·반도체·PCB·배터리·자동차·필름 장비 수행 사례와 핵심 사양\n"
+                f"- [전시회]({SITE}/exhibitions/): drupa·Labelexpo·NEPCON·C-Touch 등 참가·참관한 세계 전시회\n"
                 f"- [적용 분야]({SITE}/solutions/): 필름·인쇄·코팅, PCB, 정밀 본딩, IR 가열·건조\n"
                 f"- [기술]({SITE}/technology/): 광원 선택과 공정 검토\n"
                 f"- [회사소개]({SITE}/company/): 연혁, 조직, 특허·인증\n"

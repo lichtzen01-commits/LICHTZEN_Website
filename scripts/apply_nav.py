@@ -62,8 +62,9 @@ MENU = [
         ("R&D·제조시설", "/company/organization/", "연구소·사업부와 생산 시설"),
         ("연혁", "/company/history/", "설립부터 지금까지의 발자취"),
         ("품질·인증", "/company/certifications/", "ISO 인증과 등록 특허"),
+        ("전시회", "/exhibitions/", "참가·참관한 세계 전시회"),
         ("오시는 길", "/company/location/", "군포 본사 위치와 교통"),
-    ], ("/company/",)),
+    ], ("/company/", "/exhibitions/")),
 ]
 CHEVRON = "⌄"
 # picture shown on the right of the dropdown for each submenu link
@@ -78,6 +79,7 @@ IMAGES = {
  "/products/?category=components": "/assets/optimized/26a8372c9a06.webp",
  "/conveyors/": "/assets/optimized/be08f86da32c.webp",
  "/news/": "/assets/optimized/news-exhibition-2026.webp",
+ "/exhibitions/": "/assets/media/expo/drupa-uv-led-unit-640.webp",
  "/engineering/": "/assets/media/eng/hero-640.webp",
  "/engineering/#design": "/assets/media/eng/design-640.webp",
  "/engineering/#analysis": "/assets/media/eng/led-system-640.webp",

@@ -8,6 +8,7 @@
 - [UV-C 소독 솔루션](https://www.lichtzen.com/uvc-disinfection/): Wonder-Ray® 254nm UV-C 소독기(S8W4·S8), 222nm Far-UVC 모듈, 시험·인증, 적용 공간
 - [엔지니어링](https://www.lichtzen.com/engineering/): 설계·해석(광학·방열·기류)·제작·검증(광측정 장비 22대)
 - [프로젝트](https://www.lichtzen.com/projects/): 디스플레이·반도체·PCB·배터리·자동차·필름 장비 수행 사례와 핵심 사양
+- [전시회](https://www.lichtzen.com/exhibitions/): drupa·Labelexpo·NEPCON·C-Touch 등 참가·참관한 세계 전시회
 - [적용 분야](https://www.lichtzen.com/solutions/): 필름·인쇄·코팅, PCB, 정밀 본딩, IR 가열·건조
 - [기술](https://www.lichtzen.com/technology/): 광원 선택과 공정 검토
 - [회사소개](https://www.lichtzen.com/company/): 연혁, 조직, 특허·인증
@@ -28,8 +29,10 @@ LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and 
 - [Contact | LICHTZEN](https://www.lichtzen.com/en/contact/): Ask about UV curing equipment, custom systems, conveyors, replacement UV lamps and parts. Only company, email and message are required.
 - [Conveyors | LICHTZEN](https://www.lichtzen.com/en/conveyors/): Ohsung Unicon conveyors: standard belt, center drive, inclined, curved, right-angle, chain, mesh and roller types. Discuss the right setup for your line.
 - [Engineering · design, analysis, manufacturing, verification | LICHTZEN](https://www.lichtzen.com/en/engineering/): LICHTZEN engineering: we design, analyse, build and verify UV/IR light sources and curing and drying equipment for your materials and process. 22 light-measuring instruments, a 15 m assembly line and lamps up to 2,500 mm.
+- [Trade Shows · Exhibited & Visited | LICHTZEN](https://www.lichtzen.com/en/exhibitions/): Trade shows LICHTZEN has exhibited at or visited: drupa 2024, Labelexpo Europe, India and Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, Adhesion & Joining Expo, ATEM FAIR, K-Print and IGAS.
 - [UV Lamp 3D Configurator | LICHTZEN](https://www.lichtzen.com/en/lamp/): 3D UV lamp design tool: choose lamp size, base type, overall and arc length, then download a reference drawing (SVG/DXF) for a quote or sample request.
 - [News · exhibitions, new products, product materials | LICHTZEN](https://www.lichtzen.com/en/news/): LICHTZEN news in one place: exhibitions, new products and product materials.
+- [LICHTZEN wins Semiconductor & Advanced Manufacturing award at ICCK Business Awards 2026 | LICHTZEN](https://www.lichtzen.com/en/news/icck-business-awards-2026/): LICHTZEN won the Semiconductor & Advanced Manufacturing award at the ICCK Business Awards 2026, organised by the Indian Chamber of Commerce in Korea, and is setting up the Indian joint venture LTZ Methods.
 - [KOSHIC Conference Exhibition (May 2026) | LICHTZEN](https://www.lichtzen.com/en/news/medical-infection-control-exhibition-2026/): LICHTZEN showed UV-C disinfection solutions at the 31st KOSHIC annual conference exhibition, 28–29 May 2026.
 - [UV-C 222 nm & 254 nm Disinfection Product Brochures | LICHTZEN](https://www.lichtzen.com/en/news/uvc-product-brochures/): Brochures for LICHTZEN UV-C 222 nm and 254 nm disinfection devices: wavelength characteristics, disinfection principles and human safety.
 - [Privacy Policy | LICHTZEN](https://www.lichtzen.com/en/privacy/): LICHTZEN privacy policy: data collected for inquiries and quotes, retention, outsourcing, overseas transfer, destruction, your rights and the privacy officer.

@@ -10,6 +10,25 @@
   const T = k => ((window.LTZ_I18N_EXTRA || {})[k] || (window.LTZ_I18N_PLACEHOLDER || {})[k] || {})[lang] || k;
 
   const fab = root.querySelector('.ltz-chat-fab');
+
+  // WhatsApp button above the chat button. Not connected yet: put the number (country code, digits only,
+  // e.g. '821012345678') in WA_NUMBER or in data-wa="" on .ltz-chat, and the button opens wa.me.
+  const WA_NUMBER = (root.dataset.wa || '').replace(/\D/g, '');
+  const WA_TXT = {
+    ko: ['WhatsApp 상담', 'WhatsApp 상담 (준비 중)'], en: ['Chat on WhatsApp', 'WhatsApp (coming soon)'],
+    zh: ['WhatsApp 咨询', 'WhatsApp 咨询(即将开通)'], ja: ['WhatsAppで相談', 'WhatsApp相談(準備中)'],
+    hi: ['WhatsApp पर बात करें', 'WhatsApp (जल्द उपलब्ध)'], es: ['Escríbenos por WhatsApp', 'WhatsApp (próximamente)']
+  }[lang] || ['Chat on WhatsApp', 'WhatsApp (coming soon)'];
+  const wa = document.createElement(WA_NUMBER ? 'a' : 'button');
+  wa.className = 'ltz-wa';
+  if (WA_NUMBER) { wa.href = 'https://wa.me/' + WA_NUMBER; wa.target = '_blank'; wa.rel = 'noopener noreferrer'; }
+  else { wa.type = 'button'; wa.setAttribute('aria-disabled', 'true'); wa.classList.add('is-soon'); }
+  wa.setAttribute('aria-label', WA_NUMBER ? WA_TXT[0] : WA_TXT[1]);
+  wa.innerHTML = '<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.5L3.3 28.8l6.5-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2a10.5 10.5 0 0 1-5.4-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg>'
+    + '<span aria-hidden="true" class="ltz-wa-tip"></span>';
+  wa.querySelector('.ltz-wa-tip').textContent = WA_NUMBER ? WA_TXT[0] : WA_TXT[1];
+  if (!WA_NUMBER) wa.addEventListener('click', () => { wa.classList.add('show-tip'); setTimeout(() => wa.classList.remove('show-tip'), 1800); });
+  root.insertBefore(wa, fab);
   const panel = root.querySelector('.ltz-chat-panel');
   const log = root.querySelector('.ltz-chat-log');
   const chips = root.querySelector('.ltz-chat-chips');
@@ -34,7 +53,7 @@
   } else if (lang !== 'ko') localize();
 
   const open = on => {
-    panel.hidden = !on; fab.hidden = on;
+    panel.hidden = !on; fab.hidden = on; wa.hidden = on;
     root.classList.toggle('is-open', on);
     fab.setAttribute('aria-expanded', String(on));
     if (on) input.focus(); else fab.focus();

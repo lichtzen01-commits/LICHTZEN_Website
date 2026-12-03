@@ -212,5 +212,14 @@
  "/news/": {
   "title": "리트젠 소식 · 전시회·신제품·제품 자료 | 리트젠 LICHTZEN",
   "description": "리트젠의 전시회 참가, 신제품 출시, 제품 자료 등 새 소식을 모아 봅니다."
+ },
+ "/exhibitions/": {
+  "title": "전시회 · 참가·참관 이력 | 리트젠 LICHTZEN",
+  "description": "리트젠이 참가·참관한 세계 전시회: drupa 2024, Labelexpo Europe·India·Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, 접착·접합 EXPO, ATEM FAIR, K-Print, IGAS."
+ },
+ "/news/icck-business-awards-2026/": {
+  "title": "리트젠, ICCK 비즈니스 어워즈 2026 반도체·첨단제조 부문 수상 | 리트젠 LICHTZEN",
+  "description": "리트젠이 주한인도상공회의소 주관 ICCK 비즈니스 어워즈 2026에서 반도체·첨단제조 부문을 수상했습니다. 인도 합작법인 LTZ Methods 설립 추진.",
+  "datePublished": "2026-12-02"
  }
 }

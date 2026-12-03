@@ -79,7 +79,7 @@ IMAGES = {
  "/products/?category=components": "/assets/optimized/26a8372c9a06.webp",
  "/conveyors/": "/assets/optimized/be08f86da32c.webp",
  "/news/": "/assets/optimized/news-exhibition-2026.webp",
- "/exhibitions/": "/assets/media/expo/venue-hall-640.webp",
+ "/exhibitions/": "/assets/media/expo/icck-group-640.webp",
  "/engineering/": "/assets/media/eng/hero-640.webp",
  "/engineering/#design": "/assets/media/eng/design-640.webp",
  "/engineering/#analysis": "/assets/media/eng/led-system-640.webp",

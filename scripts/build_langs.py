@@ -53,6 +53,18 @@ def page_path(rel):
     return "/" + (rel[: -len("index.html")] if rel.endswith("index.html") else rel)
 
 
+CATALOG_ROOT = [None]  # set in main(): catalogs translated by scripts/catalog_i18n.py live in assets/catalogs/
+
+
+def local_catalog(href, lang):
+    """/assets/legacy/<name>.pdf -> /assets/catalogs/<name>-<lang>.pdf when that translation exists."""
+    m = re.match(r"^/assets/[^\"?#]*?/([^/]+)\.pdf$", href)
+    if not m or not CATALOG_ROOT[0]:
+        return href
+    alt = f"/assets/catalogs/{m.group(1)}-{lang}.pdf"
+    return alt if os.path.exists(os.path.join(CATALOG_ROOT[0], alt.lstrip("/"))) else href
+
+
 def internal(href):
     return href.startswith("/") and not href.startswith("//") and not href.startswith(tuple("/" + t for t in SKIP_TOP))
 
@@ -170,7 +182,9 @@ def translate_page(D, html, path, missing, lang):
             for a in ("href", "action"):
                 v = el.get(a)
                 if isinstance(v, str):
-                    if internal(v) and not el.has_attr("data-language-code"):
+                    if a == "href" and v.endswith(".pdf"):
+                        el[a] = local_catalog(v, lang)
+                    elif internal(v) and not el.has_attr("data-language-code"):
                         el[a] = "/" + lang + tr_query(D, v, missing)
                     elif v.startswith("mailto:ltz@") and not el.find_parent(attrs={"data-mail-keep": True}):
                         el[a] = v.replace("mailto:ltz@", "mailto:itl@")
@@ -235,6 +249,7 @@ def llms(site, pages):
 
 
 def main(site):
+    CATALOG_ROOT[0] = site
     paths, listing, total = [], [], {}
     sources = []
     for fn in sorted(glob.glob(os.path.join(site, "**", "*.html"), recursive=True)):

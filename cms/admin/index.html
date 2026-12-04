@@ -5,38 +5,90 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="same-origin">
-  <title>리트젠 홈페이지 관리</title>
-  <link href="config.yml" type="text/yaml" rel="cms-config-url">
-  <style>
-    :root { color-scheme: light; }
-    body { margin: 0; background: #eff0f4; }
-  </style>
+  <title>리트젠 홈페이지 편집</title>
+  <link rel="stylesheet" href="editor.css">
 </head>
 <body>
-  <!-- Decap CMS, pinned version with an integrity check. Its other files load from the same folder on jsDelivr. -->
-  <script src="https://cdn.jsdelivr.net/npm/decap-cms@3.17.3/dist/decap-cms.js"
-          integrity="sha384-RWRzuHfiZSWCt3nEvG7B0v3cMgM1C2UuJmgBSL92GQh4uXmNSkbcthql/mNBqvjr"
-          crossorigin="anonymous"></script>
-  <script>
-    // Until the login relay (cms/oauth-worker) is set up, config.yml still has the placeholder address:
-    // explain that instead of sending people to a page that does not exist.
-    fetch('config.yml', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
-      if (t.indexOf('CHANGE-ME') === -1) return;
-      var d = document.createElement('div');
-      d.setAttribute('role', 'alert');
-      d.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99999;padding:14px 16px;background:#fff4d6;color:#4a3800;font:15px/1.5 system-ui,sans-serif;text-align:center;border-bottom:1px solid #e8c766';
-      d.textContent = '로그인 준비 중입니다. 관리자가 로그인 서버(Cloudflare Worker) 설정을 마치면 로그인할 수 있습니다. 안내: 저장소의 cms/README.md';
-      document.body.appendChild(d);
-    }).catch(function () {});
-  </script>
-  <script>
-    // Site photos are stored as /assets/... (the site root). The editor lives one folder down (/admin/),
-    // so show their previews from ../assets/... — this only changes the preview, never the saved value.
-    new MutationObserver(function () {
-      document.querySelectorAll('img[src^="/assets/"]').forEach(function (img) {
-        img.setAttribute('src', '..' + img.getAttribute('src'));
-      });
-    }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['src'] });
-  </script>
+  <!-- 로그인 -->
+  <section id="login" class="login" hidden>
+    <div class="login-card">
+      <div class="brand-mark" aria-hidden="true">LTZ</div>
+      <h1>리트젠 홈페이지 편집</h1>
+      <p>홈페이지를 보면서, 고치고 싶은 글이나 사진을 <b>눌러서</b> 바로 고칩니다.</p>
+      <button id="login-btn" class="btn btn-primary btn-lg" type="button">GitHub 계정으로 로그인</button>
+      <p id="login-msg" class="login-msg" role="alert"></p>
+      <p class="login-note">저장소에 편집 권한이 있는 계정만 고칠 수 있습니다.</p>
+    </div>
+  </section>
+
+  <!-- 편집 화면 -->
+  <section id="app" class="app" hidden>
+    <header class="bar">
+      <div class="bar-left">
+        <span class="brand-mark sm" aria-hidden="true">LTZ</span>
+        <label class="page-pick">
+          <span class="sr">편집할 페이지</span>
+          <select id="page-select" aria-label="편집할 페이지"></select>
+        </label>
+        <div class="mode" role="group" aria-label="모드">
+          <button id="mode-edit" type="button" class="seg on" aria-pressed="true">✏️ 고치기</button>
+          <button id="mode-browse" type="button" class="seg" aria-pressed="false">👆 둘러보기</button>
+        </div>
+        <label class="check"><input id="show-all" type="checkbox"> 고칠 수 있는 곳 모두 표시</label>
+        <button id="seo-btn" type="button" class="btn btn-ghost">🔎 검색 결과 문구</button>
+      </div>
+      <div class="bar-right">
+        <span id="status" class="status" aria-live="polite"></span>
+        <button id="publish-btn" type="button" class="btn btn-primary" disabled>게시하기</button>
+        <div class="who">
+          <img id="who-img" alt="" width="28" height="28">
+          <div class="who-menu">
+            <span id="who-name"></span>
+            <a href="cms/" target="_blank" rel="noopener">소식·전시회 편집 ↗</a>
+            <a href="https://github.com/lichtzen01-commits/LICHTZEN_Website/commits/main/content" target="_blank" rel="noopener">고친 기록 ↗</a>
+            <button id="logout-btn" type="button">로그아웃</button>
+          </div>
+        </div>
+      </div>
+    </header>
+    <div id="notice" class="notice" hidden></div>
+    <main class="stage">
+      <iframe id="frame" title="홈페이지 미리보기"></iframe>
+      <div id="hint" class="hint" hidden>
+        <b>파란 점선</b>이 생기는 곳을 누르면 고칠 수 있어요. 다른 페이지로 가려면 위쪽에서 페이지를 고르거나 <b>👆 둘러보기</b>로 바꿔 링크를 누르세요.
+        <button id="hint-close" type="button" aria-label="안내 닫기">✕</button>
+      </div>
+    </main>
+
+    <!-- 고치기 창 -->
+    <aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawer-title">
+      <div class="drawer-head">
+        <h2 id="drawer-title">고치기</h2>
+        <button id="drawer-x" type="button" class="icon-btn" aria-label="닫기">✕</button>
+      </div>
+      <div id="drawer-body" class="drawer-body"></div>
+      <div class="drawer-foot">
+        <button id="drawer-cancel" type="button" class="btn btn-ghost">취소</button>
+        <button id="drawer-apply" type="button" class="btn btn-primary">적용</button>
+      </div>
+    </aside>
+
+    <!-- 게시 확인 -->
+    <dialog id="publish-dlg" class="dlg">
+      <form method="dialog">
+        <h2>게시할 내용</h2>
+        <div id="publish-list" class="publish-list"></div>
+        <p id="publish-warn" class="warn" hidden></p>
+        <p class="muted">게시하면 3~5분 뒤 홈페이지에 반영됩니다. 고친 기록은 모두 남아서 언제든 되돌릴 수 있습니다.</p>
+        <div class="dlg-foot">
+          <button value="cancel" class="btn btn-ghost">더 고치기</button>
+          <button value="ok" class="btn btn-primary">게시하기</button>
+        </div>
+      </form>
+    </dialog>
+  </section>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+  <script src="editor.js"></script>
 </body>
 </html>

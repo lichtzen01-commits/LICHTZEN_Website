@@ -105,6 +105,13 @@ def main(site):
                     print("  page gone but has edits, kept:", f)
                     continue
                 os.remove(os.path.join(d, f))
+    # Page list for the click-to-edit screen (/admin): which file holds which page.
+    index = []
+    for f in sorted(os.listdir(C.PAGES_DIR)):
+        if f.endswith(".json"):
+            d = C.load_json(os.path.join(C.PAGES_DIR, f), {})
+            index.append({"name": f[:-5], "url": d.get("url", ""), "title": d.get("title", "")})
+    C.dump_json(os.path.join(C.ROOT, "cms", "admin", "pages.json"), index)
     print(f"cms_sync: {len(keep)} files, {total} editable items")
     for u, b in lost:
         print("  edited text no longer on page (kept under orphans):", u, b)

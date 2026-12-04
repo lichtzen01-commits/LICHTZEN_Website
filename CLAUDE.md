@@ -11,6 +11,6 @@
 
 ## 직원 편집 (관리 화면 /admin)
 
-- Decap CMS로 직원이 글·사진·번역을 고칩니다. 안내는 `cms/README.md`.
+- 직원은 /admin(실제 홈페이지를 눌러서 고치기, `cms/admin/editor.js`)과 /admin/cms(Decap: 소식·전시회)에서 글·사진·번역을 고칩니다. 안내는 `cms/README.md`.
 - 직원 수정은 `content/`(pages·news·exhibitions.json)에 저장되고, 배포 때 `scripts/build_deploy.sh`가 `deploy/site` 복사본에 적용합니다.
 - `deploy/site`를 고친 뒤에는 `scripts/build_all.sh`로 다시 만들고(마지막에 `cms_sync.py`) `content/pages`도 함께 커밋합니다. 소식·전시회는 `content/`의 JSON을 고칩니다(`deploy/site`를 직접 고치지 않음).

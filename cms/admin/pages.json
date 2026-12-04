@@ -1,0 +1,392 @@
+[
+  {
+    "name": "404",
+    "url": "/404.html",
+    "title": "페이지를 찾을 수 없습니다.  (/404.html)"
+  },
+  {
+    "name": "_common",
+    "url": "*",
+    "title": "★ 모든 페이지 공통: 메뉴 · 바닥글 · 상담 채팅"
+  },
+  {
+    "name": "company",
+    "url": "/company/",
+    "title": "광원을 이해하고, 생산 공정을 연결합니다.  (/company/)"
+  },
+  {
+    "name": "company__careers",
+    "url": "/company/careers/",
+    "title": "빛의 기술을 함께 만들어 갈 동료.  (/company/careers/)"
+  },
+  {
+    "name": "company__certifications",
+    "url": "/company/certifications/",
+    "title": "기술과 품질의 기록.  (/company/certifications/)"
+  },
+  {
+    "name": "company__greeting",
+    "url": "/company/greeting/",
+    "title": "생산 현장의 더 나은 공정을 위해.  (/company/greeting/)"
+  },
+  {
+    "name": "company__history",
+    "url": "/company/history/",
+    "title": "기술의 변화, 공정의 확장.  (/company/history/)"
+  },
+  {
+    "name": "company__location",
+    "url": "/company/location/",
+    "title": "설계와 제조가 만나는 곳.  (/company/location/)"
+  },
+  {
+    "name": "company__organization",
+    "url": "/company/organization/",
+    "title": "공정을 함께 검토하는 전문 조직.  (/company/organization/)"
+  },
+  {
+    "name": "contact",
+    "url": "/contact/",
+    "title": "무엇이든 편하게 물어보세요  (/contact/)"
+  },
+  {
+    "name": "conveyors",
+    "url": "/conveyors/",
+    "title": "공정 사이를 연결하는 이송 시스템.  (/conveyors/)"
+  },
+  {
+    "name": "engineering",
+    "url": "/engineering/",
+    "title": "설계부터 검증까지, 공정에 맞춘 광원 엔지니어링  (/engineering/)"
+  },
+  {
+    "name": "exhibitions",
+    "url": "/exhibitions/",
+    "title": "세계 전시회에서 만나는 리트젠  (/exhibitions/)"
+  },
+  {
+    "name": "home",
+    "url": "/",
+    "title": "UV 램프부터\n생산 라인 전체까지  (/)"
+  },
+  {
+    "name": "lamp",
+    "url": "/lamp/",
+    "title": "UV Lamp 3D Configurator — 램프 사양 설계  (/lamp/)"
+  },
+  {
+    "name": "news",
+    "url": "/news/",
+    "title": "리트젠 소식  (/news/)"
+  },
+  {
+    "name": "news__medical-infection-control-exhibition-2026",
+    "url": "/news/medical-infection-control-exhibition-2026/",
+    "title": "대한의료관련감염관리학회 제31차 학술대회와 연수교육 ( 2026. 05.  (/news/medical-infection-control-exhibition-2026/)"
+  },
+  {
+    "name": "news__uvc-product-brochures",
+    "url": "/news/uvc-product-brochures/",
+    "title": "UV-C 222nm 및 254nm 파장을 적용한 ㈜리트젠 소독기 제품 자  (/news/uvc-product-brochures/)"
+  },
+  {
+    "name": "privacy",
+    "url": "/privacy/",
+    "title": "개인정보처리방침  (/privacy/)"
+  },
+  {
+    "name": "products",
+    "url": "/products/",
+    "title": "제품 찾기  (/products/)"
+  },
+  {
+    "name": "products__area-uv-led",
+    "url": "/products/area-uv-led/",
+    "title": "Area Type UV LED  (/products/area-uv-led/)"
+  },
+  {
+    "name": "products__bonding-uv-system",
+    "url": "/products/bonding-uv-system/",
+    "title": "접착용 UV 시스템  (/products/bonding-uv-system/)"
+  },
+  {
+    "name": "products__camera-module-bonding",
+    "url": "/products/camera-module-bonding/",
+    "title": "카메라 모듈·LCD 본딩 UV 시스템  (/products/camera-module-bonding/)"
+  },
+  {
+    "name": "products__capillary-gl-lamps",
+    "url": "/products/capillary-gl-lamps/",
+    "title": "초고압 모세관·GL 램프  (/products/capillary-gl-lamps/)"
+  },
+  {
+    "name": "products__compact-uv-system",
+    "url": "/products/compact-uv-system/",
+    "title": "소형 다목적 UV 시스템  (/products/compact-uv-system/)"
+  },
+  {
+    "name": "products__conveyor",
+    "url": "/products/conveyor/",
+    "title": "컨베이어  (/products/conveyor/)"
+  },
+  {
+    "name": "products__display-printing-uv",
+    "url": "/products/display-printing-uv/",
+    "title": "LCD·디스플레이 인쇄 UV 시스템  (/products/display-printing-uv/)"
+  },
+  {
+    "name": "products__double-sided-pcb-uv",
+    "url": "/products/double-sided-pcb-uv/",
+    "title": "양면 PCB 경화 UV 시스템  (/products/double-sided-pcb-uv/)"
+  },
+  {
+    "name": "products__exposure-lamps",
+    "url": "/products/exposure-lamps/",
+    "title": "노광용 LMX·LGX 램프  (/products/exposure-lamps/)"
+  },
+  {
+    "name": "products__far-uvc-222nm",
+    "url": "/products/far-uvc-222nm/",
+    "title": "Wonder-Ray® Far-UVC 222nm 자외선 소독기  (/products/far-uvc-222nm/)"
+  },
+  {
+    "name": "products__far-uvc-lamps",
+    "url": "/products/far-uvc-lamps/",
+    "title": "FAR-UVC 램프  (/products/far-uvc-lamps/)"
+  },
+  {
+    "name": "products__film-print-coating",
+    "url": "/products/film-print-coating/",
+    "title": "필름·PMMA·PC·PET 인쇄·코팅 UV 시스템  (/products/film-print-coating/)"
+  },
+  {
+    "name": "products__gallium-uv-lamp",
+    "url": "/products/gallium-uv-lamp/",
+    "title": "갈륨(Ga) 램프  (/products/gallium-uv-lamp/)"
+  },
+  {
+    "name": "products__handheld-uv-curing",
+    "url": "/products/handheld-uv-curing/",
+    "title": "핸드형 UV 경화기  (/products/handheld-uv-curing/)"
+  },
+  {
+    "name": "products__laboratory-uv-system",
+    "url": "/products/laboratory-uv-system/",
+    "title": "초소형·실험실용 UV 시스템  (/products/laboratory-uv-system/)"
+  },
+  {
+    "name": "products__lamp-accessories",
+    "url": "/products/lamp-accessories/",
+    "title": "램프 액세서리  (/products/lamp-accessories/)"
+  },
+  {
+    "name": "products__linear-uv-led",
+    "url": "/products/linear-uv-led/",
+    "title": "Linear Type UV LED  (/products/linear-uv-led/)"
+  },
+  {
+    "name": "products__low-temperature-uv-system",
+    "url": "/products/low-temperature-uv-system/",
+    "title": "초저온 UV 시스템  (/products/low-temperature-uv-system/)"
+  },
+  {
+    "name": "products__mercury-uv-lamp",
+    "url": "/products/mercury-uv-lamp/",
+    "title": "수은(Hg) 램프  (/products/mercury-uv-lamp/)"
+  },
+  {
+    "name": "products__metal-halide-uv-lamp",
+    "url": "/products/metal-halide-uv-lamp/",
+    "title": "메탈(Fe) 램프  (/products/metal-halide-uv-lamp/)"
+  },
+  {
+    "name": "products__mir-drying-systems",
+    "url": "/products/mir-drying-systems/",
+    "title": "MIR 건조 시스템  (/products/mir-drying-systems/)"
+  },
+  {
+    "name": "products__mir-lamps",
+    "url": "/products/mir-lamps/",
+    "title": "MIR 램프  (/products/mir-lamps/)"
+  },
+  {
+    "name": "products__nir-lamps",
+    "url": "/products/nir-lamps/",
+    "title": "NIR 램프  (/products/nir-lamps/)"
+  },
+  {
+    "name": "products__oled-amoled-uv-system",
+    "url": "/products/oled-amoled-uv-system/",
+    "title": "OLED·AMOLED 패널 UV 시스템  (/products/oled-amoled-uv-system/)"
+  },
+  {
+    "name": "products__pcb-print-coating",
+    "url": "/products/pcb-print-coating/",
+    "title": "PCB 인쇄·코팅 UV 시스템  (/products/pcb-print-coating/)"
+  },
+  {
+    "name": "products__roll-coater-uv-system",
+    "url": "/products/roll-coater-uv-system/",
+    "title": "롤 코터식 UV 시스템  (/products/roll-coater-uv-system/)"
+  },
+  {
+    "name": "products__roll-surface-treatment",
+    "url": "/products/roll-surface-treatment/",
+    "title": "롤 표면처리 UV 시스템  (/products/roll-surface-treatment/)"
+  },
+  {
+    "name": "products__roll-to-roll-uv-system",
+    "url": "/products/roll-to-roll-uv-system/",
+    "title": "ROLL-TO-ROLL UV 시스템  (/products/roll-to-roll-uv-system/)"
+  },
+  {
+    "name": "products__solar-cell-uv-system",
+    "url": "/products/solar-cell-uv-system/",
+    "title": "서랍식 SOLAR CELL UV 시스템  (/products/solar-cell-uv-system/)"
+  },
+  {
+    "name": "products__spot-led-applications",
+    "url": "/products/spot-led-applications/",
+    "title": "Spot Type LED 응용 제품  (/products/spot-led-applications/)"
+  },
+  {
+    "name": "products__spot-uv-curing",
+    "url": "/products/spot-uv-curing/",
+    "title": "SPOT UV 경화기  (/products/spot-uv-curing/)"
+  },
+  {
+    "name": "products__spot-uv-led",
+    "url": "/products/spot-uv-led/",
+    "title": "SPOT UV LED  (/products/spot-uv-led/)"
+  },
+  {
+    "name": "products__three-dimensional-uv",
+    "url": "/products/three-dimensional-uv/",
+    "title": "특수 곡면(3D) UV 시스템  (/products/three-dimensional-uv/)"
+  },
+  {
+    "name": "products__uv-cleaning-lamps",
+    "url": "/products/uv-cleaning-lamps/",
+    "title": "UV 세정 램프  (/products/uv-cleaning-lamps/)"
+  },
+  {
+    "name": "products__uv-filters",
+    "url": "/products/uv-filters/",
+    "title": "UV 필터  (/products/uv-filters/)"
+  },
+  {
+    "name": "products__uv-lamp-applications",
+    "url": "/products/uv-lamp-applications/",
+    "title": "UV 램프 적용 분야  (/products/uv-lamp-applications/)"
+  },
+  {
+    "name": "products__uv-module-system",
+    "url": "/products/uv-module-system/",
+    "title": "UV 모듈 시스템  (/products/uv-module-system/)"
+  },
+  {
+    "name": "products__uv-power-supplies",
+    "url": "/products/uv-power-supplies/",
+    "title": "UV 전원공급장치  (/products/uv-power-supplies/)"
+  },
+  {
+    "name": "products__uv-reflectors",
+    "url": "/products/uv-reflectors/",
+    "title": "UV 반사갓  (/products/uv-reflectors/)"
+  },
+  {
+    "name": "products__wafer-tape-remover",
+    "url": "/products/wafer-tape-remover/",
+    "title": "WAFER TAPE REMOVER UV 시스템  (/products/wafer-tape-remover/)"
+  },
+  {
+    "name": "products__water-treatment-lamps",
+    "url": "/products/water-treatment-lamps/",
+    "title": "수처리·해수처리 램프  (/products/water-treatment-lamps/)"
+  },
+  {
+    "name": "products__wonder-ray-254nm",
+    "url": "/products/wonder-ray-254nm/",
+    "title": "Wonder-Ray® 254nm UV-C 자외선 소독기  (/products/wonder-ray-254nm/)"
+  },
+  {
+    "name": "projects",
+    "url": "/projects/",
+    "title": "공정에 맞춰 만든 장비 수행 사례  (/projects/)"
+  },
+  {
+    "name": "resources",
+    "url": "/resources/",
+    "title": "기술자료  (/resources/)"
+  },
+  {
+    "name": "selection-guide",
+    "url": "/selection-guide/",
+    "title": "공정에 맞는 조건부터 선택하세요.  (/selection-guide/)"
+  },
+  {
+    "name": "solutions",
+    "url": "/solutions/",
+    "title": "공정에 맞춘 광원 솔루션  (/solutions/)"
+  },
+  {
+    "name": "solutions__bonding",
+    "url": "/solutions/bonding/",
+    "title": "정밀 본딩·조립  (/solutions/bonding/)"
+  },
+  {
+    "name": "solutions__film",
+    "url": "/solutions/film/",
+    "title": "필름·연속 생산 공정  (/solutions/film/)"
+  },
+  {
+    "name": "solutions__ir-drying",
+    "url": "/solutions/ir-drying/",
+    "title": "IR 가열·건조  (/solutions/ir-drying/)"
+  },
+  {
+    "name": "solutions__pcb-printing",
+    "url": "/solutions/pcb-printing/",
+    "title": "PCB·인쇄·코팅  (/solutions/pcb-printing/)"
+  },
+  {
+    "name": "support",
+    "url": "/support/",
+    "title": "도입 전 검토부터, 사용 중 지원까지.  (/support/)"
+  },
+  {
+    "name": "support__lamp-as",
+    "url": "/support/lamp-as/",
+    "title": "램프 A/S 접수  (/support/lamp-as/)"
+  },
+  {
+    "name": "technology",
+    "url": "/technology/",
+    "title": "광원 선택은 공정 조건에서 시작합니다.  (/technology/)"
+  },
+  {
+    "name": "tools__lamp-configurator",
+    "url": "/tools/lamp-configurator.html",
+    "title": "귀사가 원하는 UV LAMP 리트젠과 함께 설계하세요.  (/tools/lamp-configurator.html)"
+  },
+  {
+    "name": "uvc-disinfection",
+    "url": "/uvc-disinfection/",
+    "title": "UV-C 자외선 소독 솔루션  (/uvc-disinfection/)"
+  },
+  {
+    "name": "uvc-disinfection__applications",
+    "url": "/uvc-disinfection/applications/",
+    "title": "UV-C 소독 적용 공간  (/uvc-disinfection/applications/)"
+  },
+  {
+    "name": "uvc-disinfection__evidence",
+    "url": "/uvc-disinfection/evidence/",
+    "title": "UV-C 소독기 시험·인증 근거  (/uvc-disinfection/evidence/)"
+  },
+  {
+    "name": "website",
+    "url": "/website/",
+    "title": "리트젠 LICHTZEN  (/website/)"
+  }
+]

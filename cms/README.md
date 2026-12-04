@@ -2,8 +2,8 @@
 
 직원이 홈페이지의 글과 사진을 고치는 화면입니다. 배치와 디자인은 바뀌지 않고, 내용만 바뀝니다.
 
-- 주소: https://lichtzen01-commits.github.io/LICHTZEN_Website/admin/
-- 프로그램: Decap CMS 3.17.3 (무료, 오픈소스)
+- 눌러서 고치기: https://lichtzen01-commits.github.io/LICHTZEN_Website/admin/ (`cms/admin/index.html`, `editor.js`)
+- 소식·전시회 전용 화면: https://lichtzen01-commits.github.io/LICHTZEN_Website/admin/cms/ (Decap CMS 3.17.3, `cms/admin/cms/`)
 - 고친 내용은 이 저장소의 `content/` 폴더에 저장됩니다. 저장소에 올라가면 홈페이지가 자동으로 다시 만들어집니다.
 
 ## 고칠 수 있는 것
@@ -62,7 +62,7 @@ Cloudflare → 이 Worker → Settings → Variables and Secrets:
 
 ### 4. 관리 화면에 Worker 주소 적기
 
-`cms/admin/config.yml`의 `base_url`을 Worker 주소로 바꿉니다.
+`cms/admin/cms/config.yml`의 `base_url`과 `cms/admin/editor.js`의 `AUTH`을 Worker 주소로 바꿉니다.
 
 ```yaml
   base_url: https://ltz-cms-auth.<계정이름>.workers.dev
@@ -72,7 +72,7 @@ Cloudflare → 이 Worker → Settings → Variables and Secrets:
 
 - 직원마다 GitHub 계정을 만들고 2단계 인증(2FA)을 켜게 합니다.
 - 저장소 Settings → Collaborators에서 **Write** 권한으로 초대합니다. 퇴사하면 바로 제거합니다.
-- 권장: Settings → Branches에서 `main`에 보호 규칙을 걸고, 게시 전에 관리자 승인을 받게 합니다.
+- 눌러서 고치기 화면은 `main`에 바로 저장합니다. `main`에 승인 필수 보호 규칙을 걸면 이 화면의 게시가 막히니, 걸지 마세요 (기록은 모두 남습니다).
 
 ## 보안
 
@@ -82,15 +82,23 @@ Cloudflare → 이 Worker → Settings → Variables and Secrets:
 - 관리 화면은 검색엔진에 노출되지 않습니다 (noindex).
 - 이 저장소는 공개입니다. 고객 정보, 견적, 계좌 같은 내부 자료는 올리지 마세요.
 
-## 직원 사용법
+## 직원 사용법 (눌러서 고치기)
 
-1. 관리 화면 주소로 가서 "GitHub으로 로그인"을 누릅니다.
-2. 왼쪽에서 메뉴를 고릅니다.
-   - 페이지 문구·사진: 페이지를 고르면 그 화면의 글과 사진이 위에서부터 순서대로 나옵니다. 항목을 펼쳐 한국어와 외국어 번역을 고칩니다.
-   - 소식: "새 소식 글" 버튼으로 씁니다. 주소(영문)는 게시 후 바꾸지 마세요.
-3. 위쪽 "저장"을 누르면 바로 게시되지 않고 "작성 중"으로 저장됩니다.
-4. 상태를 "검토 중" → "게시 준비"로 바꾸고 "게시"를 누르면 몇 분 뒤 홈페이지에 반영됩니다.
-5. 저장하면 GitHub에서 자동 검사가 돌아갑니다. 검사 결과 페이지(Actions → Check editor changes → Summary)에 고칠 점이 나옵니다.
+1. https://lichtzen01-commits.github.io/LICHTZEN_Website/admin/ 에서 "GitHub 계정으로 로그인"을 누릅니다.
+2. 실제 홈페이지가 그대로 보입니다. 고치고 싶은 글이나 사진 위에 마우스를 올리면 **파란 점선**이 생깁니다. 누르면 오른쪽에 고치는 창이 열립니다.
+   - 글: 한국어를 고치고, 아래 외국어 번역도 고칩니다. 메뉴·바닥글은 모든 페이지에 함께 바뀝니다.
+   - 사진: "새 사진 고르기"로 바꾸고, 사진 설명도 고칩니다.
+   - 🔎 검색 결과 문구: 구글·네이버에 보이는 제목과 설명.
+3. "적용"을 누르면 화면에 바로 보입니다 (주황색 테두리 = 아직 게시 전).
+4. 다른 페이지는 위쪽 목록에서 고르거나, "👆 둘러보기"로 바꿔 링크를 눌러 이동합니다.
+5. 다 고쳤으면 오른쪽 위 **게시하기**. 3~5분 뒤 홈페이지에 반영되고, 위쪽에 "✓ 반영되었습니다"가 뜹니다.
+6. 소식 글과 전시회 목록은 그 부분을 누르면 전용 편집 화면(/admin/cms/)이 새 탭에서 열립니다.
+
+고친 기록은 저장소에 모두 남고(오른쪽 위 사진 → 고친 기록), 개발자가 언제든 되돌릴 수 있습니다.
+
+### 전용 편집 화면 (/admin/cms/, Decap CMS)
+
+소식 글 쓰기, 전시회 목록, 그리고 목록 형태로 모든 문구를 보는 화면입니다. 여기서 저장하면 "작성 중 → 검토 중 → 게시 준비 → 게시" 단계를 거치고, 저장할 때마다 자동 검사(Actions → Check editor changes)가 돌아갑니다.
 
 ### 꼭 지켜 주세요
 

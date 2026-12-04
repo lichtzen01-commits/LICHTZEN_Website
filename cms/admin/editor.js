@@ -1,0 +1,739 @@
+// 리트젠 홈페이지 편집 (/admin): the real homepage in a frame; click a text or photo to change it.
+//
+// Edits are saved in the same files as the Decap screen (content/pages/<page>.json, matched by the
+// original Korean text "base"), committed straight to main with the editor's GitHub login, and the
+// deploy workflow rebuilds the site (scripts/build_deploy.sh). Login goes through the same
+// Cloudflare Worker as Decap (cms/oauth-worker). News posts and the exhibition list open in Decap.
+(function () {
+  'use strict';
+
+  var REPO = 'lichtzen01-commits/LICHTZEN_Website';
+  var BRANCH = 'main';
+  var AUTH = 'https://ltz-cms-auth.lichtzen01.workers.dev';
+  var API = 'https://api.github.com';
+  var DEPLOY_WORKFLOW = 'deploy-pages.yml';
+  var LANGS = [['en', 'English'], ['zh', '中文'], ['ja', '日本語'], ['hi', 'हिन्दी'], ['es', 'Español']];
+  var BASE = location.pathname.replace(/\/admin(\/.*)?$/, '');   // "/LICHTZEN_Website" on GitHub Pages
+  var COMMON = '_common';
+  var TOKEN_KEY = 'ltz-editor-token';
+  var SKIP_SEL = 'script,style,svg,noscript,template,code,pre,title,[data-cms-skip],[data-cms-news]';
+
+  var $ = function (id) { return document.getElementById(id); };
+  var token = null;
+  var pages = [];            // [{name, url, title}]
+  var files = {};            // name -> parsed content/pages/<name>.json (as on main)
+  var changes = new Map();   // "file|type|base" -> {file, type, base, where, ko, tr, upload}
+  var mode = 'edit';
+  var cur = { name: null, doc: null };
+  var reg = null;            // per loaded page: what is editable where
+  var drawerTarget = null;
+  var publishing = false;
+
+  // ------------------------------------------------------------------ GitHub
+  function api(path, opt) {
+    opt = opt || {};
+    var headers = Object.assign({ Accept: 'application/vnd.github+json', Authorization: 'token ' + token }, opt.headers || {});
+    return fetch(API + path, { method: opt.method || 'GET', headers: headers, cache: 'no-store',
+      body: opt.body ? JSON.stringify(opt.body) : undefined }).then(function (r) {
+      if (r.status === 401) { logout(); throw new Error('로그인이 끝났습니다. 다시 로그인해 주세요.'); }
+      if (!r.ok) return r.text().then(function (t) { var e = new Error('GitHub ' + r.status + ': ' + t.slice(0, 200)); e.status = r.status; throw e; });
+      return opt.raw ? r.text() : r.json();
+    });
+  }
+  function readFile(path, ref) {
+    var p = path.split('/').map(encodeURIComponent).join('/');
+    return api('/repos/' + REPO + '/contents/' + p + '?ref=' + encodeURIComponent(ref || BRANCH),
+      { raw: true, headers: { Accept: 'application/vnd.github.raw+json' } });
+  }
+  function loadFile(name) {
+    if (files[name]) return Promise.resolve(files[name]);
+    return readFile('content/pages/' + name + '.json').then(function (t) { files[name] = JSON.parse(t); return files[name]; });
+  }
+
+  // ------------------------------------------------------------------ login
+  function login() {
+    return new Promise(function (resolve, reject) {
+      var w = window.open(AUTH + '/auth?provider=github&site_id=' + encodeURIComponent(location.host) + '&scope=public_repo',
+        'ltz-login', 'width=620,height=740');
+      if (!w) { reject(new Error('팝업이 막혔습니다. 브라우저 주소창 오른쪽에서 팝업을 허용해 주세요.')); return; }
+      function onMsg(e) {
+        if (e.origin !== AUTH || typeof e.data !== 'string') return;
+        if (e.data === 'authorizing:github') { w.postMessage('authorizing:github', e.origin); return; }
+        var m = /^authorization:github:(success|error):([\s\S]*)$/.exec(e.data);
+        if (!m) return;
+        window.removeEventListener('message', onMsg);
+        var c = {};
+        try { c = JSON.parse(m[2]); } catch (err) { /* keep empty */ }
+        if (m[1] === 'success' && c.token) resolve(c.token); else reject(new Error(c.message || '로그인에 실패했습니다.'));
+      }
+      window.addEventListener('message', onMsg);
+    });
+  }
+  function savedToken() {
+    try { var t = sessionStorage.getItem(TOKEN_KEY); if (t) return t; } catch (e) { /* storage blocked */ }
+    try { var d = JSON.parse(localStorage.getItem('decap-cms-user') || 'null'); if (d && d.token) return d.token; } catch (e) { /* ignore */ }
+    return null;
+  }
+  function logout() {
+    try { sessionStorage.removeItem(TOKEN_KEY); localStorage.removeItem('decap-cms-user'); } catch (e) { /* ignore */ }
+    token = null;
+    $('app').hidden = true;
+    $('login').hidden = false;
+  }
+  function start(t) {
+    token = t;
+    return Promise.all([api('/user'), api('/repos/' + REPO)]).then(function (r) {
+      var user = r[0], repo = r[1];
+      if (!repo.permissions || !repo.permissions.push) {
+        throw new Error(user.login + ' 계정에는 편집 권한이 없습니다. 관리자에게 저장소 초대(Write 권한)를 요청해 주세요.');
+      }
+      try { sessionStorage.setItem(TOKEN_KEY, t); } catch (e) { /* ignore */ }
+      $('who-img').src = user.avatar_url;
+      $('who-name').textContent = (user.name || user.login) + ' 님';
+      return fetch('pages.json', { cache: 'no-store' }).then(function (r2) { return r2.json(); });
+    }).then(function (list) {
+      pages = list.filter(function (p) { return p.name !== COMMON; })
+        .sort(function (a, b) { return a.url === '/' ? -1 : b.url === '/' ? 1 : a.url.localeCompare(b.url); });
+      fillPageSelect();
+      $('login').hidden = true;
+      $('app').hidden = false;
+      try { if (!localStorage.getItem('ltz-editor-hint-seen')) $('hint').hidden = false; } catch (e) { $('hint').hidden = false; }
+      var want = new URLSearchParams(location.search).get('page') || '/';
+      goTo(want);
+    });
+  }
+
+  // ------------------------------------------------------------------ page frame
+  function cleanTitle(p) { return (p.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim() || p.url; }
+  function fillPageSelect() {
+    var sel = $('page-select');
+    sel.innerHTML = '';
+    pages.forEach(function (p) {
+      var o = document.createElement('option');
+      o.value = p.url;
+      o.textContent = (p.url === '/' ? '첫 화면' : cleanTitle(p)) + '  ·  ' + p.url;
+      sel.appendChild(o);
+    });
+  }
+  function goTo(url) {
+    $('frame').src = BASE + url;
+  }
+  function relPath(win) {
+    var p = win.location.pathname;
+    if (p.indexOf(BASE + '/') === 0) p = p.slice(BASE.length);
+    return p.replace(/index\.html$/, '');
+  }
+  function notice(html) {
+    var n = $('notice');
+    if (!html) { n.hidden = true; n.innerHTML = ''; return; }
+    n.innerHTML = html;
+    n.hidden = false;
+  }
+
+  function onFrameLoad() {
+    closeDrawer();
+    var win = $('frame').contentWindow, doc, path;
+    try { doc = win.document; path = relPath(win); } catch (e) {
+      cur = { name: null, doc: null }; reg = null;
+      notice('홈페이지 밖의 화면입니다. 위쪽에서 페이지를 골라 주세요.');
+      return;
+    }
+    var lang = /^\/(en|zh|ja|hi|es)\//.exec(path);
+    var page = pages.filter(function (p) { return p.url === path; })[0];
+    cur = { name: page ? page.name : null, doc: doc };
+    reg = null;
+    if (page) $('page-select').value = page.url;
+    if (lang) {
+      notice('외국어 페이지는 직접 고치지 않습니다. 한국어 페이지에서 문구를 누르면 아래에 외국어 번역 칸이 함께 나옵니다. ' +
+        '<button type="button" class="link-btn" id="to-ko">한국어 페이지로 가기</button>');
+      $('to-ko').onclick = function () { goTo(path.slice(3) || '/'); };
+      return;
+    }
+    if (!page) { notice('이 화면은 편집할 수 없습니다. 위쪽에서 페이지를 골라 주세요.'); return; }
+    notice('');
+    injectFrameStyle(doc);
+    hookFrame(doc);
+    setStatus('불러오는 중…', 'busy');
+    Promise.all([loadFile(page.name), loadFile(COMMON)]).then(function () {
+      if (cur.doc !== doc) return;
+      scan(doc);
+      setStatus('');
+      updateCount();
+    }).catch(function (e) { setStatus('불러오기 실패', 'bad'); toast(e.message); });
+  }
+
+  // ------------------------------------------------------------------ what is editable on the page
+  function key(file, type, base) { return file + '|' + type + '|' + base; }
+  function current(file, item) {
+    var c = changes.get(key(file, item.type, item.base));
+    return c ? c : item;
+  }
+  function srcKey(src) {
+    src = (src || '').split('?')[0].split('#')[0];
+    try { src = new URL(src, location.href).pathname; } catch (e) { /* keep */ }
+    if (src.indexOf(BASE + '/') === 0) src = src.slice(BASE.length);
+    return src;
+  }
+  function index(file) {
+    var text = new Map(), image = new Map(), seo = [];
+    var items = (files[file] && files[file].items) || [];
+    items.forEach(function (it) {
+      if (it.seo) { seo.push(it); return; }
+      var c = current(file, it);
+      if (it.type === 'image') {
+        [it.base, it.ko, c.ko].forEach(function (s) {
+          if (!s) return;
+          image.set(s, it);
+          image.set(s.replace(/\.(jpe?g|png)$/i, '.webp'), it);
+        });
+      } else {
+        [it.base, it.ko, c.ko].forEach(function (s) { if (s && !text.has(s.trim())) text.set(s.trim(), it); });
+      }
+    });
+    return { text: text, image: image, seo: seo };
+  }
+  function regionFile(doc, el) {
+    var n = el;
+    while (n && n.parentElement && n.parentElement !== doc.body) n = n.parentElement;
+    if (!n || n === doc.body || n === doc.documentElement) return cur.name;
+    var tag = n.tagName.toLowerCase();
+    return (tag === 'header' || tag === 'footer' || n.classList.contains('ltz-chat') || n.classList.contains('skip')) ? COMMON : cur.name;
+  }
+  function scan(doc) {
+    var idx = {};
+    idx[cur.name] = index(cur.name);
+    idx[COMMON] = index(COMMON);
+    reg = { idx: idx, texts: new Map(), nodesByKey: new Map(), imgs: new Map() };
+    doc.querySelectorAll('[data-ltz-e],[data-ltz-img],[data-ltz-ph]').forEach(function (el) {
+      el.removeAttribute('data-ltz-e'); el.removeAttribute('data-ltz-img'); el.removeAttribute('data-ltz-ph');
+    });
+    var walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
+    var node;
+    while ((node = walker.nextNode())) {
+      var t = node.data.trim();
+      var el = node.parentElement;
+      if (!t || !el || el.closest(SKIP_SEL) || el.closest('#ltz-tip')) continue;
+      var file = regionFile(doc, el);
+      var it = idx[file].text.get(t);
+      if (!it) continue;
+      var k = key(file, it.type, it.base);
+      el.setAttribute('data-ltz-e', '');
+      if (!reg.texts.has(el)) reg.texts.set(el, []);
+      reg.texts.get(el).push({ node: node, file: file, item: it, key: k });
+      if (!reg.nodesByKey.has(k)) reg.nodesByKey.set(k, []);
+      reg.nodesByKey.get(k).push(node);
+    }
+    doc.querySelectorAll('img').forEach(function (img) {
+      if (img.closest(SKIP_SEL)) return;
+      var file = regionFile(doc, img);
+      var it = idx[file].image.get(srcKey(img.getAttribute('src')));
+      var alt = (img.getAttribute('alt') || '').trim();
+      var altItem = alt ? idx[file].text.get(alt) : null;
+      if (!it && !altItem) return;
+      img.setAttribute('data-ltz-img', '');
+      reg.imgs.set(img, { file: file, item: it, alt: altItem });
+    });
+    doc.querySelectorAll('input[placeholder],textarea[placeholder]').forEach(function (inp) {
+      if (inp.closest(SKIP_SEL)) return;
+      var file = regionFile(doc, inp);
+      var it = idx[file].text.get(inp.getAttribute('placeholder').trim());
+      if (!it) return;
+      inp.setAttribute('data-ltz-ph', '');
+      reg.texts.set(inp, [{ node: null, attr: 'placeholder', el: inp, file: file, item: it, key: key(file, it.type, it.base) }]);
+    });
+    markChanged();
+  }
+
+  // ------------------------------------------------------------------ frame interaction
+  var FRAME_CSS = [
+    'html.ltz-editing [data-ltz-e], html.ltz-editing [data-ltz-img], html.ltz-editing [data-ltz-ph] { cursor: pointer !important; }',
+    'html.ltz-editing a, html.ltz-editing button { cursor: pointer; }',
+    'html.ltz-editing .ltz-hover { outline: 2px dashed #2563eb !important; outline-offset: 3px !important; background-color: rgba(37,99,235,.07) !important; }',
+    'html.ltz-editing .ltz-hover-skip { outline: 2px dashed #8b5cf6 !important; outline-offset: 3px !important; }',
+    'html.ltz-editing.ltz-show-all [data-ltz-e], html.ltz-editing.ltz-show-all [data-ltz-img], html.ltz-editing.ltz-show-all [data-ltz-ph] { outline: 1px dashed rgba(37,99,235,.55) !important; outline-offset: 2px; }',
+    '[data-ltz-changed] { outline: 2px solid #f59e0b !important; outline-offset: 3px !important; }',
+    '#ltz-tip { position: fixed; z-index: 2147483647; pointer-events: none; background: #1d232b; color: #fff; font: 600 12px/1 system-ui, sans-serif;',
+    '  padding: 6px 8px; border-radius: 6px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.25); }'
+  ].join('\n');
+  function injectFrameStyle(doc) {
+    if (doc.getElementById('ltz-edit-style')) return;
+    var s = doc.createElement('style');
+    s.id = 'ltz-edit-style';
+    s.textContent = FRAME_CSS;
+    doc.head.appendChild(s);
+    var tip = doc.createElement('div');
+    tip.id = 'ltz-tip';
+    tip.hidden = true;
+    doc.body.appendChild(tip);
+    applyMode();
+  }
+  function pick(doc, e) {
+    var list = doc.elementsFromPoint ? doc.elementsFromPoint(e.clientX, e.clientY) : [e.target];
+    for (var i = 0; i < list.length; i++) {
+      var el = list[i];
+      if (el.id === 'ltz-tip') continue;
+      var skip = el.closest && el.closest('[data-cms-skip],[data-cms-news]');
+      if (skip) return { kind: 'skip', el: skip };
+      if (el.hasAttribute('data-ltz-img')) return { kind: 'image', el: el };
+      if (el.hasAttribute('data-ltz-ph')) return { kind: 'text', el: el };
+      if (el.hasAttribute('data-ltz-e')) return { kind: 'text', el: el };
+    }
+    var t = e.target && e.target.closest ? e.target.closest('[data-ltz-e]') : null;
+    return t ? { kind: 'text', el: t } : null;
+  }
+  function hookFrame(doc) {
+    if (doc.__ltzHooked) return;
+    doc.__ltzHooked = true;
+    var hovered = null;
+    var tip = function () { return doc.getElementById('ltz-tip'); };
+    doc.addEventListener('mousemove', function (e) {
+      if (mode !== 'edit' || !reg) return;
+      var p = pick(doc, e);
+      var el = p ? p.el : null;
+      if (hovered && hovered !== el) hovered.classList.remove('ltz-hover', 'ltz-hover-skip');
+      hovered = el;
+      var tp = tip();
+      if (!el) { if (tp) tp.hidden = true; return; }
+      el.classList.add(p.kind === 'skip' ? 'ltz-hover-skip' : 'ltz-hover');
+      if (tp) {
+        tp.textContent = p.kind === 'skip' ? '🗂 소식·전시회 편집 화면에서 고칩니다 (클릭)' : p.kind === 'image' ? '📷 눌러서 사진 바꾸기' : '✏️ 눌러서 고치기';
+        tp.hidden = false;
+        var r = el.getBoundingClientRect();
+        tp.style.left = Math.max(4, Math.min(r.left, doc.documentElement.clientWidth - 260)) + 'px';
+        tp.style.top = (r.top > 30 ? r.top - 28 : r.bottom + 6) + 'px';
+      }
+    }, true);
+    doc.addEventListener('mouseleave', function () { var tp = tip(); if (tp) tp.hidden = true; });
+    var block = function (e) {
+      if (mode !== 'edit') return;
+      e.preventDefault();
+      e.stopPropagation();
+      e.stopImmediatePropagation();
+    };
+    doc.addEventListener('click', function (e) {
+      if (mode !== 'edit') return;
+      block(e);
+      if (!reg) return;
+      var p = pick(doc, e);
+      if (!p) {
+        if (e.target.closest && e.target.closest('a[href]')) toast('다른 페이지로 가려면 위쪽 "👆 둘러보기"를 누르거나 페이지를 고르세요.');
+        return;
+      }
+      if (hovered) hovered.classList.remove('ltz-hover', 'ltz-hover-skip');
+      if (tip()) tip().hidden = true;
+      if (p.kind === 'skip') return openSkip(p.el);
+      openDrawer(p);
+    }, true);
+    ['submit', 'auxclick', 'dblclick'].forEach(function (t) { doc.addEventListener(t, block, true); });
+    // Text the page's own scripts add later (menus, sliders) is picked up on the next scan.
+    var timer = null;
+    new MutationObserver(function () {
+      clearTimeout(timer);
+      timer = setTimeout(function () { if (cur.doc === doc && reg && !$('drawer').classList.contains('open')) scan(doc); }, 600);
+    }).observe(doc.body, { childList: true, subtree: true });
+  }
+  function applyMode() {
+    var doc = cur.doc;
+    $('mode-edit').classList.toggle('on', mode === 'edit');
+    $('mode-browse').classList.toggle('on', mode === 'browse');
+    $('mode-edit').setAttribute('aria-pressed', String(mode === 'edit'));
+    $('mode-browse').setAttribute('aria-pressed', String(mode === 'browse'));
+    if (!doc || !doc.documentElement) return;
+    doc.documentElement.classList.toggle('ltz-editing', mode === 'edit');
+    doc.documentElement.classList.toggle('ltz-show-all', $('show-all').checked);
+    if (mode !== 'edit') {
+      doc.querySelectorAll('.ltz-hover,.ltz-hover-skip').forEach(function (el) { el.classList.remove('ltz-hover', 'ltz-hover-skip'); });
+      var tp = doc.getElementById('ltz-tip');
+      if (tp) tp.hidden = true;
+    }
+  }
+  function openSkip(el) {
+    var news = el.matches('[data-cms-news]') || el.closest('[data-cms-news]') || /news/.test(el.getAttribute('data-cms-skip') || '');
+    var url = news ? 'cms/#/collections/news' : 'cms/#/collections/exhibitions/entries/exhibitions';
+    toast(news ? '소식 글은 "소식" 편집 화면에서 고칩니다. 새 탭에서 엽니다.' : '전시회 목록은 "전시회 목록" 편집 화면에서 고칩니다. 새 탭에서 엽니다.');
+    window.open(url, '_blank', 'noopener');
+  }
+
+  // ------------------------------------------------------------------ drawer
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function textField(entry, i, label) {
+    var c = current(entry.file, entry.item);
+    var tr = c.tr || entry.item.tr || {};
+    var h = '<div class="field" data-i="' + i + '">' +
+      '<p class="where">' + esc(label || entry.item.where) + (entry.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
+      '<label class="lbl" for="ko-' + i + '">한국어</label>' +
+      '<textarea class="ko" id="ko-' + i + '" rows="2">' + esc(c.ko) + '</textarea>' +
+      '<div class="row">' + (c.ko !== entry.item.base ? '<button type="button" class="link-btn" data-reset="' + i + '">처음 문구로 되돌리기</button>' : '') +
+      '<span class="muted">비우면 화면에서 이 문구가 사라집니다.</span></div>' +
+      '<details class="tr-box"' + (c.ko !== entry.item.base ? ' open' : '') + '><summary>외국어 번역 (영어·중국어·일본어·힌디어·스페인어)</summary>' +
+      '<p class="tr-note" data-note="' + i + '" hidden>한국어를 고쳤습니다. 번역도 고쳐 주세요. 그대로 두면 외국어 페이지에는 고친 한국어가 보입니다.</p>';
+    LANGS.forEach(function (l) {
+      h += '<label class="lbl" for="tr-' + i + '-' + l[0] + '">' + l[1] + '</label>' +
+        '<textarea class="tr" id="tr-' + i + '-' + l[0] + '" data-lang="' + l[0] + '" rows="1">' + esc(tr[l[0]] || '') + '</textarea>';
+    });
+    return h + '</details></div>';
+  }
+  function openDrawer(p) {
+    var body = $('drawer-body');
+    var entries = [];
+    if (p.kind === 'image') {
+      var info = reg.imgs.get(p.el);
+      drawerTarget = { kind: 'image', el: p.el, info: info, upload: null };
+      var h = '';
+      if (info.item) {
+        var c = current(info.file, info.item);
+        h += '<div class="field"><p class="where">' + esc(info.item.where) + (info.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
+          '<img class="img-prev" id="img-prev" alt="" src="' + esc(c.upload ? c.upload.url : p.el.currentSrc || p.el.src) + '">' +
+          '<div class="row"><label class="btn"><input type="file" id="img-file" accept="image/jpeg,image/png,image/webp" hidden>📷 새 사진 고르기</label>' +
+          (c.ko !== info.item.base ? '<button type="button" class="link-btn" id="img-reset">처음 사진으로 되돌리기</button>' : '') + '</div>' +
+          '<p class="muted">JPG·PNG·WebP. 큰 사진은 가로 1600px로 줄여서 올립니다. 회사가 찍었거나 사용 허락을 받은 사진만 올려 주세요.</p></div>';
+      } else {
+        h += '<p class="muted">이 사진은 바꿀 수 없고, 설명만 고칠 수 있습니다.</p>';
+      }
+      if (info.alt) {
+        entries.push({ file: info.file, item: info.alt, key: key(info.file, 'text', info.alt.base) });
+        h += textField(entries[0], 0, '사진 설명 (사진을 볼 수 없는 사람과 검색엔진이 읽는 글)');
+      }
+      body.innerHTML = h;
+      $('drawer-title').textContent = '사진 바꾸기';
+      var f = $('img-file');
+      if (f) f.onchange = function () { if (f.files[0]) prepareImage(f.files[0]); };
+      var rs = $('img-reset');
+      if (rs) rs.onclick = function () { drawerTarget.upload = 'reset'; $('img-prev').src = BASE + info.item.base; };
+    } else {
+      var seen = {};
+      (reg.texts.get(p.el) || []).forEach(function (e) { if (!seen[e.key]) { seen[e.key] = 1; entries.push(e); } });
+      drawerTarget = { kind: 'text', el: p.el };
+      body.innerHTML = entries.map(function (e, i) { return textField(e, i, entries.length > 1 ? e.item.where.split(' · ')[0] + ' · ' + (i + 1) + '번째 부분' : null); }).join('');
+      $('drawer-title').textContent = entries.length > 1 ? '문구 고치기 (' + entries.length + '개)' : '문구 고치기';
+    }
+    drawerTarget.entries = entries;
+    wireTextFields(entries);
+    $('drawer').classList.add('open');
+    $('drawer').setAttribute('aria-hidden', 'false');
+    var first = body.querySelector('textarea.ko');
+    if (first && p.kind !== 'image') { first.focus(); first.setSelectionRange(first.value.length, first.value.length); }
+  }
+  function wireTextFields(entries) {
+    entries.forEach(function (e, i) {
+      var ko = $('ko-' + i);
+      if (!ko) return;
+      var touched = {};
+      var trs = document.querySelectorAll('#drawer-body [data-i="' + i + '"] textarea.tr');
+      trs.forEach(function (t) { t.addEventListener('input', function () { touched[t.dataset.lang] = 1; t.classList.remove('stale'); }); });
+      ko.addEventListener('input', function () {
+        var changed = ko.value.trim() !== current(e.file, e.item).ko.trim();
+        var note = document.querySelector('[data-note="' + i + '"]');
+        if (note) note.hidden = !changed;
+        if (changed) ko.closest('.field').querySelector('details').open = true;
+        trs.forEach(function (t) { t.classList.toggle('stale', changed && !touched[t.dataset.lang]); });
+      });
+      var rb = document.querySelector('[data-reset="' + i + '"]');
+      if (rb) rb.onclick = function () { ko.value = e.item.base; ko.dispatchEvent(new Event('input')); };
+    });
+  }
+  function closeDrawer() {
+    $('drawer').classList.remove('open');
+    $('drawer').setAttribute('aria-hidden', 'true');
+    drawerTarget = null;
+  }
+  function prepareImage(file) {
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { toast('JPG, PNG, WebP 사진만 올릴 수 있습니다.'); return; }
+    setStatus('사진 준비 중…', 'busy');
+    createImageBitmap(file).then(function (bmp) {
+      var w = bmp.width, h = bmp.height;
+      if (w > 1600) { h = Math.round(h * 1600 / w); w = 1600; }
+      var c = document.createElement('canvas');
+      c.width = w; c.height = h;
+      c.getContext('2d').drawImage(bmp, 0, 0, w, h);
+      return new Promise(function (res) { c.toBlob(function (b) { res(b); }, 'image/webp', 0.85); });
+    }).then(function (blob) {
+      var ext = blob.type === 'image/webp' ? 'webp' : 'png';
+      var d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
+      var stamp = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
+      var name = 'photo-' + stamp + '-' + Math.random().toString(36).slice(2, 6) + '.' + ext;
+      drawerTarget.upload = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
+      $('img-prev').src = drawerTarget.upload.url;
+      setStatus('');
+    }).catch(function () { setStatus(''); toast('사진을 읽지 못했습니다. 다른 사진으로 해 보세요.'); });
+  }
+
+  function setChange(file, item, ko, tr, upload) {
+    var k = key(file, item.type, item.base);
+    var sameKo = ko === item.ko;
+    var sameTr = !tr || LANGS.every(function (l) { return (tr[l[0]] || '') === ((item.tr || {})[l[0]] || ''); });
+    if (sameKo && sameTr && !upload) { changes.delete(k); return; }
+    changes.set(k, { file: file, type: item.type, base: item.base, where: item.where, ko: ko, tr: tr, upload: upload || null,
+      oldKo: item.ko, trTouched: !sameTr });
+  }
+  function applyDrawer() {
+    var t = drawerTarget;
+    if (!t) return;
+    t.entries.forEach(function (e, i) {
+      var koEl = $('ko-' + i);
+      if (!koEl) return;
+      var tr = {};
+      document.querySelectorAll('#drawer-body [data-i="' + i + '"] textarea.tr').forEach(function (x) { tr[x.dataset.lang] = x.value.trim(); });
+      var ko = koEl.value.trim();
+      var before = current(e.file, e.item).ko;
+      setChange(e.file, e.item, ko, tr);
+      // Show it on the page right away.
+      (reg.nodesByKey.get(e.key) || []).forEach(function (n) {
+        var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data);
+        n.data = ko ? m[1] + ko + m[2] : '';
+      });
+      if (e.attr) e.el.setAttribute(e.attr, ko);
+      if (t.kind === 'image' && e.item === (t.info && t.info.alt)) t.el.setAttribute('alt', ko);
+      if (before !== ko) reindexText(e, before, ko);
+    });
+    if (t.kind === 'image' && t.info.item && t.upload) {
+      var it = t.info.item;
+      if (t.upload === 'reset') {
+        setChange(t.info.file, it, it.base, null);
+        swapImage(t.info, BASE + it.base);
+      } else {
+        setChange(t.info.file, it, t.upload.src, null, t.upload);
+        swapImage(t.info, t.upload.url);
+      }
+    }
+    closeDrawer();
+    markChanged();
+    updateCount();
+  }
+  function reindexText(e, before, ko) {
+    var idx = reg.idx[e.file];
+    if (ko) idx.text.set(ko, e.item);
+  }
+  function swapImage(info, url) {
+    var k = key(info.file, 'image', info.item.base);
+    reg.imgs.forEach(function (v, img) {
+      if (v.item && key(v.file, 'image', v.item.base) === k) {
+        img.removeAttribute('srcset');
+        img.removeAttribute('sizes');
+        img.src = url;
+      }
+    });
+  }
+  function markChanged() {
+    if (!reg || !cur.doc) return;
+    cur.doc.querySelectorAll('[data-ltz-changed]').forEach(function (el) { el.removeAttribute('data-ltz-changed'); });
+    reg.texts.forEach(function (list, el) {
+      if (list.some(function (e) { return changes.has(e.key); })) el.setAttribute('data-ltz-changed', '');
+    });
+    reg.imgs.forEach(function (v, img) {
+      if ((v.item && changes.has(key(v.file, 'image', v.item.base))) || (v.alt && changes.has(key(v.file, 'text', v.alt.base)))) {
+        img.setAttribute('data-ltz-changed', '');
+      }
+      if (v.item) {
+        var c = changes.get(key(v.file, 'image', v.item.base));
+        if (c && c.upload && img.src !== c.upload.url) { img.removeAttribute('srcset'); img.src = c.upload.url; }
+      }
+    });
+    // Text changed earlier in this session but not yet published: keep showing the new wording.
+    changes.forEach(function (c, k) {
+      if (c.type !== 'text' || c.upload) return;
+      (reg.nodesByKey.get(k) || []).forEach(function (n) {
+        var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data);
+        if (n.data.trim() !== c.ko) n.data = c.ko ? m[1] + c.ko + m[2] : '';
+      });
+    });
+  }
+  function updateCount() {
+    var n = changes.size;
+    $('publish-btn').disabled = !n || publishing;
+    $('publish-btn').textContent = n ? '게시하기 (' + n + '건)' : '게시하기';
+  }
+
+  // ------------------------------------------------------------------ search result texts (title, description)
+  function openSeo() {
+    if (!cur.name || !reg) { toast('먼저 한국어 페이지를 여세요.'); return; }
+    var entries = reg.idx[cur.name].seo.map(function (it) { return { file: cur.name, item: it, key: key(cur.name, 'text', it.base) }; });
+    if (!entries.length) { toast('이 페이지에는 검색 결과 문구가 없습니다.'); return; }
+    drawerTarget = { kind: 'seo', entries: entries };
+    $('drawer-body').innerHTML = '<p class="muted">구글·네이버 검색 결과에 보이는 제목과 설명입니다. 화면에는 보이지 않습니다.</p>' +
+      entries.map(function (e, i) { return textField(e, i); }).join('');
+    $('drawer-title').textContent = '검색 결과 문구';
+    wireTextFields(entries);
+    $('drawer').classList.add('open');
+    $('drawer').setAttribute('aria-hidden', 'false');
+  }
+
+  // ------------------------------------------------------------------ publish
+  function titleOf(file) {
+    if (file === COMMON) return '모든 페이지 공통 (메뉴·바닥글)';
+    var p = pages.filter(function (x) { return x.name === file; })[0];
+    return p ? (p.url === '/' ? '첫 화면' : cleanTitle(p)) : file;
+  }
+  function openPublish() {
+    var list = $('publish-list');
+    var stale = 0;
+    list.innerHTML = '';
+    changes.forEach(function (c) {
+      var d = document.createElement('div');
+      var what = c.type === 'image' ? '📷 사진 바꿈' : '<del>' + esc(c.oldKo) + '</del> → <ins>' + esc(c.ko || '(지움)') + '</ins>';
+      d.innerHTML = '<div class="pg">' + esc(titleOf(c.file)) + ' · ' + esc(c.where) + '</div>' + what;
+      list.appendChild(d);
+      if (c.type === 'text' && c.ko && c.ko !== c.oldKo && !c.trTouched) stale++;
+    });
+    $('publish-warn').hidden = !stale;
+    $('publish-warn').textContent = '외국어 번역을 고치지 않은 문구가 ' + stale + '개 있습니다. 그 문구는 외국어 페이지에 한국어로 보입니다. 지금 게시하고 번역은 나중에 고쳐도 됩니다.';
+    $('publish-dlg').showModal();
+  }
+  function b64(blob) {
+    return new Promise(function (res, rej) {
+      var r = new FileReader();
+      r.onload = function () { res(String(r.result).split(',')[1]); };
+      r.onerror = rej;
+      r.readAsDataURL(blob);
+    });
+  }
+  function publish() {
+    if (!changes.size || publishing) return;
+    publishing = true;
+    updateCount();
+    setStatus('게시하는 중…', 'busy');
+    var todo = Array.from(changes.values());
+    var byFile = {};
+    todo.forEach(function (c) { (byFile[c.file] = byFile[c.file] || []).push(c); });
+    var blobs = {};
+    var uploads = todo.filter(function (c) { return c.upload; });
+    var missing = [];
+    var upload = uploads.reduce(function (p, c) {
+      return p.then(function () { return b64(c.upload.blob); }).then(function (data) {
+        return api('/repos/' + REPO + '/git/blobs', { method: 'POST', body: { content: data, encoding: 'base64' } });
+      }).then(function (r) { blobs[c.upload.path] = r.sha; });
+    }, Promise.resolve());
+
+    function attempt(n) {
+      var head, baseTree;
+      return api('/repos/' + REPO + '/git/ref/heads/' + BRANCH).then(function (r) {
+        head = r.object.sha;
+        return api('/repos/' + REPO + '/git/commits/' + head);
+      }).then(function (c) {
+        baseTree = c.tree.sha;
+        missing = [];
+        return Promise.all(Object.keys(byFile).map(function (file) {
+          var path = 'content/pages/' + file + '.json';
+          return readFile(path, head).then(function (text) {
+            var data = JSON.parse(text);
+            byFile[file].forEach(function (ch) {
+              var it = (data.items || []).concat(data.orphans || []).filter(function (x) { return x.type === ch.type && x.base === ch.base; })[0];
+              if (!it) { missing.push(ch); return; }
+              it.ko = ch.ko;
+              if (ch.tr) it.tr = Object.assign({}, it.tr || {}, ch.tr);
+            });
+            files[file] = data;
+            return { path: path, mode: '100644', type: 'blob', content: JSON.stringify(data, null, 2) + '\n' };
+          });
+        }));
+      }).then(function (tree) {
+        Object.keys(blobs).forEach(function (p) { tree.push({ path: p, mode: '100644', type: 'blob', sha: blobs[p] }); });
+        return api('/repos/' + REPO + '/git/trees', { method: 'POST', body: { base_tree: baseTree, tree: tree } });
+      }).then(function (t) {
+        var names = Object.keys(byFile).map(titleOf);
+        var msg = '홈페이지 편집: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ' 외 ' + (names.length - 3) + '곳' : '') + ' (' + todo.length + '건)';
+        return api('/repos/' + REPO + '/git/commits', { method: 'POST', body: { message: msg, tree: t.sha, parents: [head] } });
+      }).then(function (c) {
+        return api('/repos/' + REPO + '/git/refs/heads/' + BRANCH, { method: 'PATCH', body: { sha: c.sha, force: false } })
+          .then(function () { return c.sha; });
+      }).catch(function (e) {
+        // Someone else published at the same moment: start again from the newest version.
+        if (n < 3 && (e.status === 422 || e.status === 409)) return attempt(n + 1);
+        throw e;
+      });
+    }
+
+    upload.then(function () { return attempt(1); }).then(function (sha) {
+      todo.forEach(function (c) { changes.delete(key(c.file, c.type, c.base)); });
+      publishing = false;
+      updateCount();
+      if (missing.length) toast(missing.length + '건은 페이지가 바뀌어 저장하지 못했습니다. 다시 고쳐 주세요.');
+      watchDeploy(sha);
+      if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); markChanged(); }
+    }).catch(function (e) {
+      publishing = false;
+      updateCount();
+      setStatus('게시하지 못했습니다', 'bad');
+      toast('게시하지 못했습니다: ' + e.message);
+    });
+  }
+  function watchDeploy(sha) {
+    var started = Date.now();
+    setStatus('게시됨 · 홈페이지에 반영하는 중 (3~5분)…', 'busy');
+    (function poll() {
+      api('/repos/' + REPO + '/actions/workflows/' + DEPLOY_WORKFLOW + '/runs?head_sha=' + sha + '&per_page=5').then(function (r) {
+        var run = (r.workflow_runs || [])[0];
+        if (run && run.status === 'completed') {
+          if (run.conclusion === 'success') {
+            setStatus('✓ 홈페이지에 반영되었습니다', 'ok');
+            setTimeout(function () { if (!changes.size) reloadFrame(); }, 20000);
+          } else if (run.conclusion !== 'cancelled') {
+            setStatus('반영 중 문제가 생겼습니다', 'bad');
+            notice('홈페이지 반영 중 문제가 생겼습니다. 고친 내용은 저장되어 있습니다. <a href="' + esc(run.html_url) + '" target="_blank" rel="noopener">자세히 보기</a> — 관리자에게 알려 주세요.');
+          } else {
+            setStatus('다음 게시와 함께 반영됩니다', 'ok');
+          }
+          return;
+        }
+        if (Date.now() - started > 15 * 60 * 1000) { setStatus('반영 확인이 늦어지고 있습니다', 'bad'); return; }
+        setTimeout(poll, 15000);
+      }).catch(function () { setTimeout(poll, 30000); });
+    })();
+  }
+  function reloadFrame() {
+    var f = $('frame');
+    try { f.contentWindow.location.reload(); } catch (e) { f.src = f.src; }
+  }
+
+  // ------------------------------------------------------------------ small helpers
+  var toastTimer = null;
+  function toast(msg) {
+    var t = $('toast');
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.hidden = true; }, 4500);
+  }
+  function setStatus(msg, kind) {
+    var s = $('status');
+    s.textContent = msg;
+    s.className = 'status' + (kind ? ' ' + kind : '');
+  }
+
+  // ------------------------------------------------------------------ wiring
+  $('login-btn').onclick = function () {
+    $('login-msg').textContent = '';
+    login().then(start).catch(function (e) { $('login-msg').textContent = e.message; logout(); $('login-msg').textContent = e.message; });
+  };
+  $('logout-btn').onclick = function () {
+    if (changes.size && !confirm('게시하지 않은 수정 ' + changes.size + '건이 사라집니다. 로그아웃할까요?')) return;
+    changes.clear();
+    logout();
+  };
+  $('frame').addEventListener('load', onFrameLoad);
+  $('page-select').onchange = function () { goTo(this.value); };
+  $('mode-edit').onclick = function () { mode = 'edit'; applyMode(); };
+  $('mode-browse').onclick = function () { mode = 'browse'; closeDrawer(); applyMode(); };
+  $('show-all').onchange = applyMode;
+  $('seo-btn').onclick = openSeo;
+  $('drawer-x').onclick = closeDrawer;
+  $('drawer-cancel').onclick = closeDrawer;
+  $('drawer-apply').onclick = applyDrawer;
+  $('publish-btn').onclick = openPublish;
+  $('publish-dlg').addEventListener('close', function () { if ($('publish-dlg').returnValue === 'ok') publish(); });
+  $('hint-close').onclick = function () { $('hint').hidden = true; try { localStorage.setItem('ltz-editor-hint-seen', '1'); } catch (e) { /* ignore */ } };
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && $('drawer').classList.contains('open')) closeDrawer();
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && $('drawer').classList.contains('open')) applyDrawer();
+  });
+  window.addEventListener('beforeunload', function (e) {
+    if (changes.size) { e.preventDefault(); e.returnValue = ''; }
+  });
+
+  var t0 = savedToken();
+  if (t0) {
+    start(t0).catch(function (e) { logout(); $('login-msg').textContent = e.message; });
+  } else {
+    $('login').hidden = false;
+  }
+})();

@@ -1,0 +1,95 @@
+{
+  "tr": {
+    "페이지를 찾을 수 없습니다. | 리트젠 LICHTZEN": {
+      "en": "Page not found | LICHTZEN",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "주소를 확인하거나 제품 목록에서 필요한 제품을 찾아주세요.": {
+      "en": "Check the address or find the product you need in the product list.",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "페이지 안내": {
+      "en": "Page notice",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "404": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "페이지를 찾을 수 없습니다.": {
+      "en": "Page not found.",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 목록에서 필요한 정보를 다시 찾아보세요.": {
+      "en": "Find what you need again in the product list.",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 찾기": {
+      "en": "Find products",
+      "zh": "查找产品",
+      "ja": "製品検索",
+      "hi": "उत्पाद खोजें",
+      "es": "Buscar productos"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

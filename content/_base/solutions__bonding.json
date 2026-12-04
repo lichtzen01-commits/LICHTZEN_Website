@@ -1,0 +1,277 @@
+{
+  "tr": {
+    "정밀 본딩·조립 | 리트젠 LICHTZEN": {
+      "en": "Precision Bonding & Assembly | LICHTZEN",
+      "zh": "精密粘接·组装 | LICHTZEN",
+      "ja": "精密接着・組立 | LICHTZEN",
+      "hi": "सटीक बॉन्डिंग और असेंबली | LICHTZEN",
+      "es": "Unión y montaje de precisión | LICHTZEN"
+    },
+    "카메라 모듈·디스플레이 정밀 접합과 조립 공정의 UV 조사 조건(형상·접합 부위·조사 면적·공정 시간)과 리트젠 스팟·라인·면광원 장비를 확인하세요.": {
+      "en": "UV conditions for precision bonding of camera modules and displays (shape, bond area, irradiation area, cycle time) and LICHTZEN spot, line and area sources.",
+      "zh": "摄像头模组·显示屏精密粘接与组装工艺的UV照射条件（形状、粘接部位、照射面积、工艺时间）及LICHTZEN点状·线状·面状光源设备。",
+      "ja": "カメラモジュール・ディスプレイの精密接着・組立工程のUV照射条件（形状・接着部・照射面積・工程時間）と、LICHTZENのスポット・ライン・エリア光源装置。",
+      "hi": "कैमरा मॉड्यूल और डिस्प्ले की सटीक बॉन्डिंग के UV शर्तें (आकार, बॉन्ड क्षेत्र, विकिरण क्षेत्र, समय) और LICHTZEN स्पॉट, लाइन व एरिया स्रोत।",
+      "es": "Condiciones UV para unir módulos de cámara y pantallas (forma, zona de unión, área y tiempo) y fuentes LICHTZEN puntuales, lineales y de área."
+    },
+    "← 전체 적용 분야": {
+      "en": "← All applications",
+      "zh": "← 全部应用领域",
+      "ja": "← すべての用途分野",
+      "hi": "← सभी अनुप्रयोग",
+      "es": "← Todas las aplicaciones"
+    },
+    "PRECISION BONDING": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "정밀 본딩·조립": {
+      "en": "Precision bonding & assembly",
+      "zh": "精密粘接·组装",
+      "ja": "精密接着・組立",
+      "hi": "सटीक बॉन्डिंग और असेंबली",
+      "es": "Unión y montaje de precisión"
+    },
+    "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
+      "en": "From process conditions to related light sources and equipment, check what is needed for the review.",
+      "zh": "从工艺条件到相关光源与设备，确认评估所需的项目。",
+      "ja": "工程条件から関連する光源・設備まで、検討に必要な項目をご確認ください。",
+      "hi": "प्रक्रिया शर्तों से लेकर संबंधित प्रकाश स्रोत व उपकरण तक, समीक्षा के लिए आवश्यक बातें देखें।",
+      "es": "Desde las condiciones del proceso hasta las fuentes de luz y equipos relacionados, revise lo necesario para la evaluación."
+    },
+    "카메라 모듈·디스플레이": {
+      "en": "Camera modules & displays",
+      "zh": "摄像头模组·显示屏",
+      "ja": "カメラモジュール・ディスプレイ",
+      "hi": "कैमरा मॉड्यूल और डिस्प्ले",
+      "es": "Módulos de cámara y pantallas"
+    },
+    "접착 부위의 UV 조사": {
+      "en": "UV irradiation of bonded areas",
+      "zh": "粘接部位的UV照射",
+      "ja": "接着部へのUV照射",
+      "hi": "बॉन्डिंग क्षेत्रों पर UV विकिरण",
+      "es": "Irradiación UV de zonas de unión"
+    },
+    "이 공정으로 기술 상담": {
+      "en": "Technical consultation for this process",
+      "zh": "就此工艺进行技术咨询",
+      "ja": "この工程で技術相談",
+      "hi": "इस प्रक्रिया के लिए तकनीकी परामर्श",
+      "es": "Consulta técnica para este proceso"
+    },
+    "정밀 본딩·조립 적용 장비": {
+      "en": "Equipment for precision bonding & assembly",
+      "zh": "精密粘接·组装应用设备",
+      "ja": "精密接着・組立向け装置",
+      "hi": "सटीक बॉन्डिंग और असेंबली के उपकरण",
+      "es": "Equipos para unión y montaje de precisión"
+    },
+    "PROCESS REQUIREMENTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "먼저 확인할 공정 조건": {
+      "en": "Process conditions to check first",
+      "zh": "需要先确认的工艺条件",
+      "ja": "まず確認する工程条件",
+      "hi": "पहले जाँचने वाली प्रक्रिया शर्तें",
+      "es": "Condiciones del proceso a revisar primero"
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 형상과 접착 부위": {
+      "en": "Product shape and bonding area",
+      "zh": "产品形状和粘接部位",
+      "ja": "製品形状と接着部",
+      "hi": "उत्पाद का आकार और बॉन्डिंग क्षेत्र",
+      "es": "Forma del producto y zona de unión"
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "조사 면적·거리와 공정 시간": {
+      "en": "Irradiation area, distance and process time",
+      "zh": "照射面积·距离和工艺时间",
+      "ja": "照射面積・距離と工程時間",
+      "hi": "विकिरण क्षेत्र, दूरी और प्रक्रिया समय",
+      "es": "Área y distancia de irradiación y tiempo de proceso"
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "스팟·선형·면형 광원과 장비 연계": {
+      "en": "Spot, line and area light sources and equipment integration",
+      "zh": "点状·线状·面状光源与设备联动",
+      "ja": "スポット・ライン・エリア光源と装置の連携",
+      "hi": "स्पॉट, लाइन और एरिया प्रकाश स्रोत और उपकरण एकीकरण",
+      "es": "Fuentes puntuales, lineales y de área e integración con equipos"
+    },
+    "RELATED SYSTEMS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "관련 광원·시스템": {
+      "en": "Related light sources & systems",
+      "zh": "相关光源·系统",
+      "ja": "関連する光源・システム",
+      "hi": "संबंधित प्रकाश स्रोत व सिस्टम",
+      "es": "Fuentes de luz y sistemas relacionados"
+    },
+    "제품별 상세 사양과 적용 조건을 확인하세요.": {
+      "en": "Check detailed specifications and application conditions by product.",
+      "zh": "查看各产品的详细规格与适用条件。",
+      "ja": "製品ごとの詳細仕様と適用条件をご確認ください。",
+      "hi": "प्रत्येक उत्पाद के विस्तृत विनिर्देश व अनुप्रयोग शर्तें देखें।",
+      "es": "Consulte las especificaciones y condiciones de aplicación de cada producto."
+    },
+    "카메라 모듈·LCD 본딩 UV 시스템": {
+      "en": "Camera module & LCD bonding UV system",
+      "zh": "摄像头模组·LCD粘接UV系统",
+      "ja": "カメラモジュール・LCD接着UVシステム",
+      "hi": "कैमरा मॉड्यूल व LCD बॉन्डिंग UV सिस्टम",
+      "es": "Sistema UV para unión de módulos de cámara y LCD"
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "사양 확인": {
+      "en": "View specifications",
+      "zh": "查看规格",
+      "ja": "仕様を見る",
+      "hi": "विनिर्देश देखें",
+      "es": "Ver especificaciones"
+    },
+    "접착용 UV 시스템": {
+      "en": "UV system for bonding",
+      "zh": "粘接用UV系统",
+      "ja": "接着用UVシステム",
+      "hi": "बॉन्डिंग के लिए UV सिस्टम",
+      "es": "Sistema UV para adhesión"
+    },
+    "SPOT UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "TALK TO OUR ENGINEERING TEAM": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "검토 자료를 준비하셨나요?": {
+      "en": "Have your review materials ready?",
+      "zh": "评估资料准备好了吗？",
+      "ja": "検討資料のご準備はできましたか？",
+      "hi": "क्या समीक्षा सामग्री तैयार है?",
+      "es": "¿Tiene listo el material para la evaluación?"
+    },
+    "소재·공정 조건, 장비 사진과 도면 또는 기존 모델명을 함께 보내주세요.": {
+      "en": "Please send material and process conditions, photos and drawings of the equipment, or the existing model name.",
+      "zh": "请一并发送材料·工艺条件、设备照片与图纸或现有型号。",
+      "ja": "材料・工程条件、装置の写真や図面、または既存の型番をお送りください。",
+      "hi": "सामग्री व प्रक्रिया शर्तें, उपकरण की फ़ोटो व ड्रॉइंग, या मौजूदा मॉडल नाम भेजें।",
+      "es": "Envíenos las condiciones de material y proceso, fotos y planos del equipo o el modelo actual."
+    },
+    "공정 조건 전달하기": {
+      "en": "Send your process conditions",
+      "zh": "提交工艺条件",
+      "ja": "工程条件を送る",
+      "hi": "प्रक्रिया शर्तें भेजें",
+      "es": "Enviar condiciones del proceso"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "INNOCURE 5000": {
+      "en": "INNOCURE 5000",
+      "zh": "INNOCURE 5000",
+      "ja": "INNOCURE 5000",
+      "hi": "INNOCURE 5000",
+      "es": "INNOCURE 5000"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

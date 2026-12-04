@@ -1,0 +1,625 @@
+{
+  "title": "LCD·디스플레이 인쇄 UV 시스템  (/products/display-printing-uv/)",
+  "url": "/products/display-printing-uv/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "LCD·디스플레이 인쇄 UV 시스템 | 리트젠 LICHTZEN",
+      "ko": "LCD·디스플레이 인쇄 UV 시스템 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "LCD & Display Printing UV System | LICHTZEN",
+        "zh": "LCD·显示屏印刷UV系统 | LICHTZEN",
+        "ja": "LCD・ディスプレイ印刷UVシステム | LICHTZEN",
+        "hi": "LCD और डिस्प्ले प्रिंटिंग UV सिस्टम | LICHTZEN",
+        "es": "Sistema UV para impresión de LCD y pantallas | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "LCD·디스플레이 인쇄 UV 시스템. 이물 없는 특수 벨트와 흡착 시스템, 디지털 온도·속도 제어로 디스플레이 소재 인쇄·코팅을 경화합니다.",
+      "ko": "LCD·디스플레이 인쇄 UV 시스템. 이물 없는 특수 벨트와 흡착 시스템, 디지털 온도·속도 제어로 디스플레이 소재 인쇄·코팅을 경화합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "LCD and display printing UV system with a particle-free belt, suction system and digital temperature and speed control for curing display materials.",
+        "zh": "LCD·显示屏印刷UV系统。采用无异物特殊皮带、吸附系统和数字温度·速度控制，固化显示屏材料的印刷·涂布。",
+        "ja": "LCD・ディスプレイ印刷UVシステム。異物の出ない特殊ベルトと吸着システム、デジタル温度・速度制御でディスプレイ材料の印刷・コーティングを硬化します。",
+        "hi": "कण-रहित बेल्ट, सक्शन सिस्टम और डिजिटल तापमान व गति नियंत्रण वाला LCD और डिस्प्ले प्रिंटिंग UV सिस्टम।",
+        "es": "Sistema UV para impresión de LCD y pantallas con banda especial sin partículas, sistema de succión y control digital de temperatura y velocidad."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "LCD·디스플레이 인쇄 UV 시스템",
+      "ko": "LCD·디스플레이 인쇄 UV 시스템",
+      "tr": {
+        "en": "LCD & display printing UV system",
+        "zh": "LCD·显示屏印刷UV系统",
+        "ja": "LCD・ディスプレイ印刷UVシステム",
+        "hi": "LCD व डिस्प्ले प्रिंटिंग UV सिस्टम",
+        "es": "Sistema UV para impresión de LCD y pantallas"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "/assets/optimized/ad179fc177a8.webp",
+      "ko": "/assets/optimized/ad179fc177a8.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "각 종 LCD, 디스플레이 소재 등의 분야에 적합",
+      "ko": "각 종 LCD, 디스플레이 소재 등의 분야에 적합",
+      "tr": {
+        "en": "Suitable for LCDs and other display materials",
+        "zh": "适用于各种LCD、显示屏材料等领域",
+        "ja": "各種LCD、ディスプレイ材料などの分野に最適",
+        "hi": "LCD और अन्य डिस्प्ले सामग्री के लिए उपयुक्त",
+        "es": "Apto para LCD y otros materiales de pantalla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "특수 롤러 장착으로 벨트 쓸림 현상 없음",
+      "ko": "특수 롤러 장착으로 벨트 쓸림 현상 없음",
+      "tr": {
+        "en": "Special rollers prevent belt slipping",
+        "zh": "配备特殊辊轮，无皮带跑偏现象",
+        "ja": "特殊ローラー搭載でベルトのずれがない",
+        "hi": "विशेष रोलर बेल्ट फिसलने से रोकते हैं",
+        "es": "Rodillos especiales que evitan el deslizamiento de la cinta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "내부 온도, 속도 제어(디지털 디스플레이 방식) 등으로 정확한 셋팅 용이",
+      "ko": "내부 온도, 속도 제어(디지털 디스플레이 방식) 등으로 정확한 셋팅 용이",
+      "tr": {
+        "en": "Accurate setup with digital display of internal temperature and speed control",
+        "zh": "内部温度、速度控制（数字显示方式）等便于精确设定",
+        "ja": "内部温度・速度制御（デジタル表示方式）などで正確な設定が容易",
+        "hi": "आंतरिक तापमान और गति के डिजिटल प्रदर्शन से सटीक सेटिंग",
+        "es": "Ajuste preciso con indicación digital de temperatura interna y velocidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "특수 코팅 제작된 벨트 사용으로 이물(Particle) 발생 없음",
+      "ko": "특수 코팅 제작된 벨트 사용으로 이물(Particle) 발생 없음",
+      "tr": {
+        "en": "Specially coated belt produces no particles",
+        "zh": "使用特殊涂层皮带，不产生异物（颗粒）",
+        "ja": "特殊コーティングベルトの使用で異物（パーティクル）が発生しない",
+        "hi": "विशेष कोटिंग वाली बेल्ट कोई कण नहीं बनाती",
+        "es": "La banda con recubrimiento especial no genera partículas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "램프 하우징 높낮이 조절 장치 (Up/Down Unit) 기본 탑재",
+      "ko": "램프 하우징 높낮이 조절 장치 (Up/Down Unit) 기본 탑재",
+      "tr": {
+        "en": "Lamp housing up/down unit as standard",
+        "zh": "标配灯罩升降装置",
+        "ja": "ランプハウジング昇降ユニットを標準装備",
+        "hi": "लैंप हाउसिंग अप/डाउन यूनिट मानक रूप से",
+        "es": "Unidad de elevación de la carcasa de lámpara de serie"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "자체 개발한 흡착(Air Suction) 시스템 적용 (제품 날림현상 방지, 초기 오존 누출 최소화, 내부 온도 감소 효과)",
+      "ko": "자체 개발한 흡착(Air Suction) 시스템 적용 (제품 날림현상 방지, 초기 오존 누출 최소화, 내부 온도 감소 효과)",
+      "tr": {
+        "en": "In-house air suction system (prevents products from blowing around, minimises initial ozone leakage, lowers internal temperature)",
+        "zh": "采用自主研发的吸附（Air Suction）系统（防止产品飞散、尽量减少初期臭氧泄漏、降低内部温度）",
+        "ja": "自社開発の吸着（Air Suction）システムを採用（製品の飛散防止、初期オゾン漏れの最小化、内部温度の低減）",
+        "hi": "स्वयं विकसित एयर सक्शन सिस्टम (उत्पाद उड़ने से रोकता है, शुरुआती ओज़ोन रिसाव कम करता है, आंतरिक तापमान घटाता है)",
+        "es": "Sistema de succión de aire propio (evita que el producto se desplace, minimiza la fuga inicial de ozono y reduce la temperatura interna)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "램프, 배기장치, 에러 경보 및 전력차단, 도어 개폐 등 각 종 안전장치",
+      "ko": "램프, 배기장치, 에러 경보 및 전력차단, 도어 개폐 등 각 종 안전장치",
+      "tr": {
+        "en": "Safety devices for lamp, exhaust, error alarm and power cut-off, door opening and more",
+        "zh": "灯、排气装置、错误报警及断电、门开关等各种安全装置",
+        "ja": "ランプ、排気装置、エラー警報と電源遮断、ドア開閉など各種安全装置",
+        "hi": "लैंप, एग्ज़ॉस्ट, त्रुटि अलार्म और बिजली कटौती, दरवाज़ा खुलने आदि के सुरक्षा उपकरण",
+        "es": "Dispositivos de seguridad de lámpara, extracción, alarma de error y corte de energía, apertura de puerta, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "초저온 유지/관리 (특수 석영관 사용 - 3 Level Hot Mirror)",
+      "ko": "초저온 유지/관리 (특수 석영관 사용 - 3 Level Hot Mirror)",
+      "tr": {
+        "en": "Maintains ultra-low temperature (special quartz tube, 3-level hot mirror)",
+        "zh": "超低温维持/管理（使用特殊石英管 - 3级热镜）",
+        "ja": "超低温の維持・管理（特殊石英管使用 - 3レベル ホットミラー）",
+        "hi": "अत्यंत कम तापमान बनाए रखता है (विशेष क्वार्ट्ज़ ट्यूब, 3-स्तरीय हॉट मिरर)",
+        "es": "Mantiene temperatura ultrabaja (tubo de cuarzo especial, espejo caliente de 3 niveles)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "사이즈",
+      "ko": "사이즈",
+      "tr": {
+        "en": "Size",
+        "zh": "尺寸",
+        "ja": "サイズ",
+        "hi": "आकार",
+        "es": "Tamaño"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "분류",
+      "ko": "분류",
+      "tr": {
+        "en": "Category",
+        "zh": "分类",
+        "ja": "分類",
+        "hi": "श्रेणी",
+        "es": "Categoría"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "내용",
+      "ko": "내용",
+      "tr": {
+        "en": "Message",
+        "zh": "内容",
+        "ja": "内容",
+        "hi": "संदेश",
+        "es": "Mensaje"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "Length of Conveyor",
+      "ko": "Length of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "2,000~4,000mm",
+      "ko": "2,000~4,000mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "Width of Conveyor",
+      "ko": "Width of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "400~1,500mm",
+      "ko": "400~1,500mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "UV Lamp Q’ty",
+      "ko": "UV Lamp Q’ty",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "2~4 (Mercury, Metal Halide)",
+      "ko": "2~4 (Mercury, Metal Halide)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "ko": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "tr": {
+        "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+        "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+        "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+        "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+        "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · LCD·디스플레이 인쇄 UV 시스템",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

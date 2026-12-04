@@ -140,6 +140,10 @@ def add_image_sizes(root, h):
 
 def main(root, config):
     cfg = {k: v for k, v in json.load(open(config, encoding="utf-8")).items() if not k.startswith("_")}
+    extra = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "seo", "pages.content.json")
+    if os.path.exists(extra):   # news posts from content/news (scripts/news_pages.py)
+        for k, v in json.load(open(extra, encoding="utf-8")).items():
+            cfg.setdefault(k, {}).update(v)
     today = datetime.date.today().isoformat()
     pages = sorted(p for p in glob.glob(os.path.join(root, "**", "index.html"), recursive=True)
                    if f"{os.sep}tools{os.sep}" not in p)

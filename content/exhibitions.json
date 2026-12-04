@@ -1,0 +1,618 @@
+{
+  "shows": [
+    {
+      "year": "2025",
+      "name": "Labelexpo Europe 2025",
+      "country": "스페인",
+      "city": "바르셀로나",
+      "role": "미정",
+      "field": "라벨·패키지 인쇄",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Spain",
+          "city": "Barcelona",
+          "field": "Label & package printing"
+        },
+        "zh": {
+          "name": "",
+          "country": "西班牙",
+          "city": "巴塞罗那",
+          "field": "标签·包装印刷"
+        },
+        "ja": {
+          "name": "",
+          "country": "スペイン",
+          "city": "バルセロナ",
+          "field": "ラベル・パッケージ印刷"
+        },
+        "hi": {
+          "name": "",
+          "country": "स्पेन",
+          "city": "बार्सिलोना",
+          "field": "लेबल व पैकेज प्रिंटिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "España",
+          "city": "Barcelona",
+          "field": "Impresión de etiquetas y envases"
+        }
+      }
+    },
+    {
+      "year": "2025",
+      "name": "NEPCON Vietnam 2025",
+      "country": "베트남",
+      "city": "",
+      "role": "미정",
+      "field": "전자 제조",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Vietnam",
+          "city": "",
+          "field": "Electronics manufacturing"
+        },
+        "zh": {
+          "name": "",
+          "country": "越南",
+          "city": "",
+          "field": "电子制造"
+        },
+        "ja": {
+          "name": "",
+          "country": "ベトナム",
+          "city": "",
+          "field": "電子製造"
+        },
+        "hi": {
+          "name": "",
+          "country": "वियतनाम",
+          "city": "",
+          "field": "इलेक्ट्रॉनिक्स निर्माण"
+        },
+        "es": {
+          "name": "",
+          "country": "Vietnam",
+          "city": "",
+          "field": "Fabricación electrónica"
+        }
+      }
+    },
+    {
+      "year": "2024",
+      "name": "drupa 2024",
+      "country": "독일",
+      "city": "뒤셀도르프",
+      "role": "참가",
+      "field": "인쇄·미디어",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Germany",
+          "city": "Düsseldorf",
+          "field": "Print & media"
+        },
+        "zh": {
+          "name": "",
+          "country": "德国",
+          "city": "杜塞尔多夫",
+          "field": "印刷·媒体"
+        },
+        "ja": {
+          "name": "",
+          "country": "ドイツ",
+          "city": "デュッセルドルフ",
+          "field": "印刷・メディア"
+        },
+        "hi": {
+          "name": "",
+          "country": "जर्मनी",
+          "city": "ड्यूसेलडॉर्फ़",
+          "field": "प्रिंट व मीडिया"
+        },
+        "es": {
+          "name": "",
+          "country": "Alemania",
+          "city": "Düsseldorf",
+          "field": "Impresión y medios"
+        }
+      }
+    },
+    {
+      "year": "2024",
+      "name": "Labelexpo India 2024",
+      "country": "인도",
+      "city": "",
+      "role": "참관",
+      "field": "라벨·패키지 인쇄",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "India",
+          "city": "",
+          "field": "Label & package printing"
+        },
+        "zh": {
+          "name": "",
+          "country": "印度",
+          "city": "",
+          "field": "标签·包装印刷"
+        },
+        "ja": {
+          "name": "",
+          "country": "インド",
+          "city": "",
+          "field": "ラベル・パッケージ印刷"
+        },
+        "hi": {
+          "name": "",
+          "country": "भारत",
+          "city": "",
+          "field": "लेबल व पैकेज प्रिंटिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "India",
+          "city": "",
+          "field": "Impresión de etiquetas y envases"
+        }
+      }
+    },
+    {
+      "year": "2024",
+      "name": "접착·접합 EXPO (고기능 소재 Week 2024)",
+      "country": "일본",
+      "city": "",
+      "role": "참가",
+      "field": "접착·접합 소재",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "Adhesion & Joining Expo (Highly Functional Material Week 2024)",
+          "country": "Japan",
+          "city": "",
+          "field": "Adhesion & joining materials"
+        },
+        "zh": {
+          "name": "粘合·接合展(高功能材料周 2024)",
+          "country": "日本",
+          "city": "",
+          "field": "粘合·接合材料"
+        },
+        "ja": {
+          "name": "接着・接合EXPO(高機能素材Week 2024)",
+          "country": "日本",
+          "city": "",
+          "field": "接着・接合材料"
+        },
+        "hi": {
+          "name": "एडहेसन व जॉइनिंग एक्सपो (Highly Functional Material Week 2024)",
+          "country": "जापान",
+          "city": "",
+          "field": "एडहेसन व जॉइनिंग सामग्री"
+        },
+        "es": {
+          "name": "Adhesion & Joining Expo (Highly Functional Material Week 2024)",
+          "country": "Japón",
+          "city": "",
+          "field": "Materiales de adhesión y unión"
+        }
+      }
+    },
+    {
+      "year": "2024",
+      "name": "K-Print 2024",
+      "country": "한국",
+      "city": "고양 킨텍스",
+      "role": "참관",
+      "field": "인쇄·라벨·패키지",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Korea",
+          "city": "KINTEX, Goyang",
+          "field": "Printing, labels & packaging"
+        },
+        "zh": {
+          "name": "",
+          "country": "韩国",
+          "city": "高阳 KINTEX",
+          "field": "印刷·标签·包装"
+        },
+        "ja": {
+          "name": "",
+          "country": "韓国",
+          "city": "高陽 KINTEX",
+          "field": "印刷・ラベル・パッケージ"
+        },
+        "hi": {
+          "name": "",
+          "country": "कोरिया",
+          "city": "KINTEX, गोयांग",
+          "field": "प्रिंटिंग, लेबल व पैकेजिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "Corea",
+          "city": "KINTEX, Goyang",
+          "field": "Impresión, etiquetas y envases"
+        }
+      }
+    },
+    {
+      "year": "2024",
+      "name": "ATEM FAIR 2024 (국제 접착·코팅·필름 산업전)",
+      "country": "한국",
+      "city": "고양 킨텍스",
+      "role": "참가",
+      "field": "접착·코팅·필름",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "ATEM FAIR 2024 (International Adhesive, Coating & Film Exhibition)",
+          "country": "Korea",
+          "city": "KINTEX, Goyang",
+          "field": "Adhesives, coatings & films"
+        },
+        "zh": {
+          "name": "ATEM FAIR 2024(国际粘合·涂层·薄膜产业展)",
+          "country": "韩国",
+          "city": "高阳 KINTEX",
+          "field": "粘合·涂层·薄膜"
+        },
+        "ja": {
+          "name": "ATEM FAIR 2024(国際接着・コーティング・フィルム産業展)",
+          "country": "韓国",
+          "city": "高陽 KINTEX",
+          "field": "接着・コーティング・フィルム"
+        },
+        "hi": {
+          "name": "ATEM FAIR 2024 (अंतरराष्ट्रीय एडहेसिव, कोटिंग और फ़िल्म प्रदर्शनी)",
+          "country": "कोरिया",
+          "city": "KINTEX, गोयांग",
+          "field": "एडहेसिव, कोटिंग व फ़िल्म"
+        },
+        "es": {
+          "name": "ATEM FAIR 2024 (Feria internacional de adhesivos, recubrimientos y films)",
+          "country": "Corea",
+          "city": "KINTEX, Goyang",
+          "field": "Adhesivos, recubrimientos y films"
+        }
+      }
+    },
+    {
+      "year": "2023",
+      "name": "Labelexpo Europe 2023",
+      "country": "벨기에",
+      "city": "브뤼셀",
+      "role": "참관",
+      "field": "라벨·패키지 인쇄",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Belgium",
+          "city": "Brussels",
+          "field": "Label & package printing"
+        },
+        "zh": {
+          "name": "",
+          "country": "比利时",
+          "city": "布鲁塞尔",
+          "field": "标签·包装印刷"
+        },
+        "ja": {
+          "name": "",
+          "country": "ベルギー",
+          "city": "ブリュッセル",
+          "field": "ラベル・パッケージ印刷"
+        },
+        "hi": {
+          "name": "",
+          "country": "बेल्जियम",
+          "city": "ब्रसेल्स",
+          "field": "लेबल व पैकेज प्रिंटिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "Bélgica",
+          "city": "Bruselas",
+          "field": "Impresión de etiquetas y envases"
+        }
+      }
+    },
+    {
+      "year": "2023",
+      "name": "C-Touch & Display Shenzhen 2023",
+      "country": "중국",
+      "city": "선전",
+      "role": "참가",
+      "field": "터치·디스플레이",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "China",
+          "city": "Shenzhen",
+          "field": "Touch & display"
+        },
+        "zh": {
+          "name": "",
+          "country": "中国",
+          "city": "深圳",
+          "field": "触控·显示"
+        },
+        "ja": {
+          "name": "",
+          "country": "中国",
+          "city": "深圳",
+          "field": "タッチ・ディスプレイ"
+        },
+        "hi": {
+          "name": "",
+          "country": "चीन",
+          "city": "शेनझेन",
+          "field": "टच व डिस्प्ले"
+        },
+        "es": {
+          "name": "",
+          "country": "China",
+          "city": "Shenzhen",
+          "field": "Táctil y pantallas"
+        }
+      }
+    },
+    {
+      "year": "2023",
+      "name": "Labelexpo Asia 2023",
+      "country": "중국",
+      "city": "상하이",
+      "role": "참관",
+      "field": "라벨·패키지 인쇄",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "China",
+          "city": "Shanghai",
+          "field": "Label & package printing"
+        },
+        "zh": {
+          "name": "",
+          "country": "中国",
+          "city": "上海",
+          "field": "标签·包装印刷"
+        },
+        "ja": {
+          "name": "",
+          "country": "中国",
+          "city": "上海",
+          "field": "ラベル・パッケージ印刷"
+        },
+        "hi": {
+          "name": "",
+          "country": "चीन",
+          "city": "शंघाई",
+          "field": "लेबल व पैकेज प्रिंटिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "China",
+          "city": "Shanghái",
+          "field": "Impresión de etiquetas y envases"
+        }
+      }
+    },
+    {
+      "year": "2022",
+      "name": "IGAS 2022",
+      "country": "일본",
+      "city": "도쿄",
+      "role": "참관",
+      "field": "인쇄 기자재",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "Japan",
+          "city": "Tokyo",
+          "field": "Printing equipment"
+        },
+        "zh": {
+          "name": "",
+          "country": "日本",
+          "city": "东京",
+          "field": "印刷器材"
+        },
+        "ja": {
+          "name": "",
+          "country": "日本",
+          "city": "東京",
+          "field": "印刷機材"
+        },
+        "hi": {
+          "name": "",
+          "country": "जापान",
+          "city": "टोक्यो",
+          "field": "प्रिंटिंग उपकरण"
+        },
+        "es": {
+          "name": "",
+          "country": "Japón",
+          "city": "Tokio",
+          "field": "Equipos de impresión"
+        }
+      }
+    },
+    {
+      "year": "",
+      "name": "Sign & Graphic Imaging Middle East",
+      "country": "아랍에미리트",
+      "city": "두바이",
+      "role": "미정",
+      "field": "사인·그래픽 인쇄",
+      "photo": "",
+      "tr": {
+        "en": {
+          "name": "",
+          "country": "",
+          "city": "Dubai",
+          "field": "Signage & graphics printing"
+        },
+        "zh": {
+          "name": "",
+          "country": "",
+          "city": "迪拜",
+          "field": "标识·图文印刷"
+        },
+        "ja": {
+          "name": "",
+          "country": "",
+          "city": "ドバイ",
+          "field": "サイン・グラフィック印刷"
+        },
+        "hi": {
+          "name": "",
+          "country": "",
+          "city": "दुबई",
+          "field": "साइनेज व ग्राफ़िक्स प्रिंटिंग"
+        },
+        "es": {
+          "name": "",
+          "country": "",
+          "city": "Dubái",
+          "field": "Rotulación e impresión gráfica"
+        }
+      }
+    }
+  ],
+  "features": [
+    {
+      "photo": "/assets/media/expo/labelexpo-europe-2025.webp",
+      "alt": "Labelexpo Europe 2025 로고",
+      "tag": "2025 · 스페인",
+      "title": "Labelexpo Europe 2025",
+      "text": "스페인 바르셀로나에서 열린 라벨·패키지 인쇄 전시회에서 라벨 인쇄 업계 고객을 만났습니다.",
+      "link": "",
+      "tr": {
+        "en": {
+          "alt": "Labelexpo Europe 2025 logo",
+          "tag": "2025 · Spain",
+          "title": "",
+          "text": "At the label and package printing show in Barcelona, Spain, we met customers from the label printing industry."
+        },
+        "zh": {
+          "alt": "Labelexpo Europe 2025 标志",
+          "tag": "2025 · 西班牙",
+          "title": "",
+          "text": "在西班牙巴塞罗那举行的标签·包装印刷展上,我们与标签印刷行业的客户见面。"
+        },
+        "ja": {
+          "alt": "Labelexpo Europe 2025 ロゴ",
+          "tag": "2025 · スペイン",
+          "title": "",
+          "text": "スペイン・バルセロナで開かれたラベル・パッケージ印刷展示会で、ラベル印刷業界のお客様と出会いました。"
+        },
+        "hi": {
+          "alt": "Labelexpo Europe 2025 लोगो",
+          "tag": "2025 · स्पेन",
+          "title": "",
+          "text": "स्पेन के बार्सिलोना में लेबल व पैकेज प्रिंटिंग प्रदर्शनी में हमने लेबल प्रिंटिंग उद्योग के ग्राहकों से मुलाकात की।"
+        },
+        "es": {
+          "alt": "Logotipo de Labelexpo Europe 2025",
+          "tag": "2025 · España",
+          "title": "",
+          "text": "En la feria de impresión de etiquetas y envases de Barcelona nos reunimos con clientes del sector de la impresión de etiquetas."
+        }
+      }
+    },
+    {
+      "photo": "",
+      "alt": "뒤셀도르프 전시장",
+      "tag": "2024 · 독일 참가",
+      "title": "drupa 2024",
+      "text": "독일 뒤셀도르프 인쇄 전시회 drupa에 참가해 인쇄·코팅 라인용 UV LED 경화 장비를 선보였습니다.",
+      "link": "",
+      "tr": {
+        "en": {
+          "alt": "",
+          "tag": "2024 · Exhibitor, Germany",
+          "title": "",
+          "text": "We exhibited at drupa, the printing trade fair in Düsseldorf, Germany, showing UV LED curing equipment for printing and coating lines."
+        },
+        "zh": {
+          "alt": "",
+          "tag": "2024 · 德国 参展",
+          "title": "",
+          "text": "我们参加了德国杜塞尔多夫印刷展drupa,展示了用于印刷·涂装产线的UV LED固化设备。"
+        },
+        "ja": {
+          "alt": "",
+          "tag": "2024 · ドイツ 出展",
+          "title": "",
+          "text": "ドイツ・デュッセルドルフの印刷展示会drupaに出展し、印刷・コーティングライン用UV LED硬化装置を紹介しました。"
+        },
+        "hi": {
+          "alt": "",
+          "tag": "2024 · जर्मनी, प्रदर्शक",
+          "title": "",
+          "text": "हमने जर्मनी के ड्यूसेलडॉर्फ़ में प्रिंटिंग प्रदर्शनी drupa में भाग लिया और प्रिंटिंग व कोटिंग लाइनों के लिए UV LED क्योरिंग उपकरण प्रदर्शित किए।"
+        },
+        "es": {
+          "alt": "",
+          "tag": "2024 · Expositor, Alemania",
+          "title": "",
+          "text": "Expusimos en drupa, la feria de impresión de Düsseldorf (Alemania), con equipos de curado UV LED para líneas de impresión y recubrimiento."
+        }
+      }
+    },
+    {
+      "photo": "/assets/media/expo/icck-award.webp",
+      "alt": "ICCK 비즈니스 어워즈 2026 반도체·첨단제조 부문 시상",
+      "tag": "2026 · 수상",
+      "title": "ICCK 비즈니스 어워즈 2026",
+      "text": "주한인도상공회의소 주관 어워즈에서 반도체·첨단제조 부문을 수상했습니다.",
+      "link": "/news/icck-business-awards-2026/",
+      "tr": {
+        "en": {
+          "alt": "ICCK Business Awards 2026, Semiconductor & Advanced Manufacturing award",
+          "tag": "2026 · Award",
+          "title": "ICCK Business Awards 2026",
+          "text": "We won the Semiconductor & Advanced Manufacturing award at the awards organised by the Indian Chamber of Commerce in Korea."
+        },
+        "zh": {
+          "alt": "ICCK商业大奖2026 半导体·先进制造类别颁奖",
+          "tag": "2026 · 获奖",
+          "title": "ICCK商业大奖2026",
+          "text": "我们在韩国印度商会主办的大奖中荣获半导体·先进制造类别奖项。"
+        },
+        "ja": {
+          "alt": "ICCKビジネスアワード2026 半導体・先端製造部門の授賞",
+          "tag": "2026 · 受賞",
+          "title": "ICCKビジネスアワード2026",
+          "text": "在韓インド商工会議所主催のアワードで半導体・先端製造部門を受賞しました。"
+        },
+        "hi": {
+          "alt": "ICCK बिज़नेस अवॉर्ड्स 2026 सेमीकंडक्टर व एडवांस्ड मैन्युफ़ैक्चरिंग पुरस्कार",
+          "tag": "2026 · पुरस्कार",
+          "title": "ICCK बिज़नेस अवॉर्ड्स 2026",
+          "text": "हमने इंडियन चैंबर ऑफ़ कॉमर्स इन कोरिया के पुरस्कारों में सेमीकंडक्टर व एडवांस्ड मैन्युफ़ैक्चरिंग पुरस्कार जीता।"
+        },
+        "es": {
+          "alt": "Premios ICCK 2026, categoría Semiconductores y Fabricación Avanzada",
+          "tag": "2026 · Premio",
+          "title": "Premios Empresariales ICCK 2026",
+          "text": "Ganamos el premio de Semiconductores y Fabricación Avanzada de la Cámara de Comercio de la India en Corea."
+        }
+      }
+    }
+  ]
+}

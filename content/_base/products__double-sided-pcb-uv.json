@@ -1,0 +1,326 @@
+{
+  "tr": {
+    "양면 PCB 경화 UV 시스템 | 리트젠 LICHTZEN": {
+      "en": "Double-sided PCB Curing UV System | LICHTZEN",
+      "zh": "双面PCB固化UV系统 | LICHTZEN",
+      "ja": "両面PCB硬化UVシステム | LICHTZEN",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम | LICHTZEN",
+      "es": "Sistema UV de curado de PCB de doble cara | LICHTZEN"
+    },
+    "양면 PCB 경화 UV 시스템. 롤러형·밸류형으로 상하 UV 광량 편차 ±5% 이하를 유지하며 수은·메탈할라이드·오존리스 램프를 적용합니다.": {
+      "en": "Double-sided PCB curing UV system. Roller and value types keep top/bottom UV intensity variation within ±5%, using mercury, metal halide or ozone-free lamps.",
+      "zh": "双面PCB固化UV系统。滚轮型·输送型保持上下UV光量偏差±5%以内，适用汞灯·金属卤化物灯·无臭氧灯。",
+      "ja": "両面PCB硬化UVシステム。ローラー型・バリュー型で上下のUV光量偏差を±5%以下に保ち、水銀・メタルハライド・オゾンレスランプを使用します。",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम: ऊपर/नीचे UV भिन्नता ±5% के भीतर, मर्करी, मेटल हैलाइड या ओज़ोन-रहित लैंप के साथ।",
+      "es": "Sistema UV de curado de PCB de doble cara que mantiene la variación UV superior/inferior dentro de ±5%, con lámparas de mercurio, halogenuros metálicos o sin ozono."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV 경화 시스템": {
+      "en": "Products / UV curing systems",
+      "zh": "产品 / UV固化系统",
+      "ja": "製品 / UV硬化システム",
+      "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+      "es": "Productos / Sistemas de curado UV"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "양면 PCB 경화 UV 시스템": {
+      "en": "Double-sided PCB curing UV system",
+      "zh": "双面PCB固化UV系统",
+      "ja": "両面PCB硬化UVシステム",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम",
+      "es": "Sistema UV de curado de PCB por ambas caras"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "Roller Type": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "특징": {
+      "en": "Features",
+      "zh": "特点",
+      "ja": "特長",
+      "hi": "विशेषताएँ",
+      "es": "Características"
+    },
+    "롤러 형태의 양면 PCB 전용 경화": {
+      "en": "Roller-type curing dedicated to double-sided PCBs",
+      "zh": "滚轮式双面PCB专用固化",
+      "ja": "ローラー型の両面PCB専用硬化",
+      "hi": "दो-तरफ़ा PCB के लिए समर्पित रोलर-प्रकार क्योरिंग",
+      "es": "Curado por rodillos exclusivo para PCB de doble cara"
+    },
+    "중압/고압 UV LAMP 적용 가능 (수은, 메탈할라이드 램프, 오존레스 램프)": {
+      "en": "Accepts medium/high-pressure UV lamps (mercury, metal halide, ozone-free)",
+      "zh": "可使用中压/高压UV灯（汞灯、金属卤化物灯、无臭氧灯）",
+      "ja": "中圧・高圧UVランプに対応（水銀、メタルハライド、オゾンレスランプ）",
+      "hi": "मध्यम/उच्च दाब UV लैंप के अनुकूल (पारा, मेटल हैलाइड, ओज़ोन-मुक्त)",
+      "es": "Admite lámparas UV de media/alta presión (mercurio, halogenuros metálicos, sin ozono)"
+    },
+    "내부 온도 표시 기능": {
+      "en": "Internal temperature display",
+      "zh": "内部温度显示功能",
+      "ja": "内部温度表示機能",
+      "hi": "आंतरिक तापमान प्रदर्शन",
+      "es": "Indicación de temperatura interna"
+    },
+    "Hot Mirror (적외선 컷트 필터) 장착": {
+      "en": "Hot mirror (infrared cut filter) fitted",
+      "zh": "配备热镜（红外截止滤光片）",
+      "ja": "ホットミラー（赤外線カットフィルター）搭載",
+      "hi": "हॉट मिरर (इन्फ्रारेड कट फ़िल्टर) लगा हुआ",
+      "es": "Espejo caliente (filtro de corte IR) incluido"
+    },
+    "컨베이어 속도 제어 기능": {
+      "en": "Conveyor speed control",
+      "zh": "输送机速度控制功能",
+      "ja": "コンベア速度制御機能",
+      "hi": "कन्वेयर गति नियंत्रण",
+      "es": "Control de velocidad del transportador"
+    },
+    "상하 UV 광량 편차 +/- 5% 이하": {
+      "en": "Top/bottom UV intensity variation within ±5%",
+      "zh": "上下UV光量偏差±5%以内",
+      "ja": "上下UV光量偏差 ±5%以下",
+      "hi": "ऊपर/नीचे UV भिन्नता ±5% के भीतर",
+      "es": "Variación UV superior/inferior dentro de ±5%"
+    },
+    "Value Type": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Value Type UV System": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "양면 UV 경화 능력 탁월": {
+      "en": "Excellent double-sided UV curing",
+      "zh": "双面UV固化能力出色",
+      "ja": "優れた両面UV硬化能力",
+      "hi": "उत्कृष्ट दो-तरफ़ा UV क्योरिंग",
+      "es": "Excelente curado UV a doble cara"
+    },
+    "콤팩트한 디자인": {
+      "en": "Compact design",
+      "zh": "紧凑设计",
+      "ja": "コンパクトな設計",
+      "hi": "कॉम्पैक्ट डिज़ाइन",
+      "es": "Diseño compacto"
+    },
+    "제품 손상 없음": {
+      "en": "No product damage",
+      "zh": "不损伤产品",
+      "ja": "製品へのダメージなし",
+      "hi": "उत्पाद को कोई क्षति नहीं",
+      "es": "Sin daños al producto"
+    },
+    "50%, 100% UV 광량 조절 기능": {
+      "en": "50% / 100% UV intensity selection",
+      "zh": "50%、100% UV光量调节功能",
+      "ja": "50%・100% UV光量切替機能",
+      "hi": "50% / 100% UV तीव्रता चयन",
+      "es": "Selección de intensidad UV al 50% / 100%"
+    },
+    "작업 종료 후 냉각장치, 컨베이어 및 메인 전원 자동 OFF 기능": {
+      "en": "Cooling unit, conveyor and main power switch off automatically after work",
+      "zh": "作业结束后冷却装置、输送机及主电源自动关闭",
+      "ja": "作業終了後、冷却装置・コンベア・主電源を自動OFF",
+      "hi": "काम ख़त्म होने पर कूलिंग, कन्वेयर और मुख्य बिजली स्वतः बंद",
+      "es": "Apagado automático de refrigeración, transportador y alimentación principal al terminar"
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "PCB 포팅용 UV LED 365nm 컨베이어": {
+      "en": "365nm UV LED conveyor for PCB potting",
+      "zh": "PCB灌封用UV LED 365nm输送机",
+      "ja": "PCBポッティング用UV LED 365nmコンベア",
+      "hi": "PCB पॉटिंग के लिए 365nm UV LED कन्वेयर",
+      "es": "Transportador UV LED de 365 nm para encapsulado de PCB"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

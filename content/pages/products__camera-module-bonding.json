@@ -1,0 +1,625 @@
+{
+  "title": "카메라 모듈·LCD 본딩 UV 시스템  (/products/camera-module-bonding/)",
+  "url": "/products/camera-module-bonding/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "카메라 모듈·LCD 본딩 UV 시스템 | 리트젠 LICHTZEN",
+      "ko": "카메라 모듈·LCD 본딩 UV 시스템 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Camera Module & LCD Bonding UV System | LICHTZEN",
+        "zh": "摄像头模组·LCD粘接UV系统 | LICHTZEN",
+        "ja": "カメラモジュール・LCD接着UVシステム | LICHTZEN",
+        "hi": "कैमरा मॉड्यूल और LCD बॉन्डिंग UV सिस्टम | LICHTZEN",
+        "es": "Sistema UV para unión de módulos de cámara y LCD | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "카메라 모듈·LCD 본딩 UV 시스템. 60℃ 이하 저온 경화로 열에 약한 PCB·전자부품·반도체 접합에 적용하는 컴팩트 컨베이어형 경화기입니다.",
+      "ko": "카메라 모듈·LCD 본딩 UV 시스템. 60℃ 이하 저온 경화로 열에 약한 PCB·전자부품·반도체 접합에 적용하는 컴팩트 컨베이어형 경화기입니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Compact conveyor UV system for camera module and LCD bonding, curing below 60 °C for heat-sensitive PCBs, electronic parts and semiconductors.",
+        "zh": "摄像头模组·LCD粘接UV系统。60℃以下低温固化的紧凑型输送式固化机，适用于不耐热的PCB·电子零件·半导体粘接。",
+        "ja": "カメラモジュール・LCD接着UVシステム。60℃以下の低温硬化で、熱に弱いPCB・電子部品・半導体の接着に用いるコンパクトなコンベア式硬化装置です。",
+        "hi": "कैमरा मॉड्यूल और LCD बॉन्डिंग के लिए कॉम्पैक्ट कन्वेयर UV सिस्टम, 60 °C से कम पर क्योरिंग, ताप-संवेदनशील PCB, इलेक्ट्रॉनिक पुर्ज़ों और सेमीकंडक्टर के लिए।",
+        "es": "Sistema UV compacto con transportador para unión de módulos de cámara y LCD, con curado por debajo de 60 °C para PCB, componentes y semiconductores sensibles al calor."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "카메라 모듈·LCD 본딩 UV 시스템",
+      "ko": "카메라 모듈·LCD 본딩 UV 시스템",
+      "tr": {
+        "en": "Camera module & LCD bonding UV system",
+        "zh": "摄像头模组·LCD粘接UV系统",
+        "ja": "カメラモジュール・LCD接着UVシステム",
+        "hi": "कैमरा मॉड्यूल व LCD बॉन्डिंग UV सिस्टम",
+        "es": "Sistema UV para unión de módulos de cámara y LCD"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "/assets/optimized/a68c5ad53dfe.webp",
+      "ko": "/assets/optimized/a68c5ad53dfe.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "컴팩트한 디자인으로 작업공간 최소화",
+      "ko": "컴팩트한 디자인으로 작업공간 최소화",
+      "tr": {
+        "en": "Compact design minimizes workspace",
+        "zh": "紧凑设计，作业空间最小化",
+        "ja": "コンパクト設計で作業スペースを最小化",
+        "hi": "कॉम्पैक्ट डिज़ाइन से कार्यस्थान न्यूनतम",
+        "es": "Diseño compacto que reduce el espacio de trabajo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "램프소등 감지장치 및 각종 안전장치 내장",
+      "ko": "램프소등 감지장치 및 각종 안전장치 내장",
+      "tr": {
+        "en": "Built-in lamp-out detector and various safety devices",
+        "zh": "内置灯熄灭检测装置及各种安全装置",
+        "ja": "ランプ消灯検知装置と各種安全装置を内蔵",
+        "hi": "लैंप-बंद डिटेक्टर और विभिन्न सुरक्षा उपकरण अंतर्निहित",
+        "es": "Detector de lámpara apagada y diversos dispositivos de seguridad integrados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "PCB, 전자부품, 반도체의 본딩 및 경화용으로 사용",
+      "ko": "PCB, 전자부품, 반도체의 본딩 및 경화용으로 사용",
+      "tr": {
+        "en": "Used for bonding and curing PCBs, electronic components and semiconductors",
+        "zh": "用于PCB、电子零件、半导体的粘接及固化",
+        "ja": "PCB、電子部品、半導体の接着および硬化に使用",
+        "hi": "PCB, इलेक्ट्रॉनिक पुर्ज़ों और सेमीकंडक्टर की बॉन्डिंग और क्योरिंग के लिए",
+        "es": "Para unión y curado de PCB, componentes electrónicos y semiconductores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "특수 롤러 장착으로 벨트 편중 현상 개선",
+      "ko": "특수 롤러 장착으로 벨트 편중 현상 개선",
+      "tr": {
+        "en": "Special rollers reduce belt drift",
+        "zh": "安装特殊滚轮，改善皮带跑偏",
+        "ja": "特殊ローラーでベルトの片寄りを改善",
+        "hi": "विशेष रोलर बेल्ट के भटकाव को कम करते हैं",
+        "es": "Rodillos especiales que reducen el desvío de la banda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "저온 경화능력 탁월함 (60℃ 이하) (열에 약한 제품 경화에 적용 가능)",
+      "ko": "저온 경화능력 탁월함 (60℃ 이하) (열에 약한 제품 경화에 적용 가능)",
+      "tr": {
+        "en": "Excellent low-temperature curing (below 60 °C), suitable for heat-sensitive products",
+        "zh": "低温固化能力出色（60℃以下）（适用于不耐热产品）",
+        "ja": "優れた低温硬化能力（60℃以下）（熱に弱い製品にも対応）",
+        "hi": "उत्कृष्ट कम-तापमान क्योरिंग (60 °C से कम), ताप-संवेदनशील उत्पादों के लिए उपयुक्त",
+        "es": "Excelente curado a baja temperatura (por debajo de 60 °C), apto para productos sensibles al calor"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "특수 석영관 사용으로 제품 표면에 전달되는 열 감소",
+      "ko": "특수 석영관 사용으로 제품 표면에 전달되는 열 감소",
+      "tr": {
+        "en": "Special quartz tube reduces heat reaching the product surface",
+        "zh": "使用特殊石英管，减少传递到产品表面的热量",
+        "ja": "特殊石英管により製品表面に伝わる熱を低減",
+        "hi": "विशेष क्वार्ट्ज़ ट्यूब उत्पाद सतह तक पहुँचने वाली गर्मी कम करती है",
+        "es": "El tubo de cuarzo especial reduce el calor que llega a la superficie del producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "자동전원 컨트롤 기능 내장 (불필요한 전력 소모 억제 및 시스템의 수명 연장)",
+      "ko": "자동전원 컨트롤 기능 내장 (불필요한 전력 소모 억제 및 시스템의 수명 연장)",
+      "tr": {
+        "en": "Built-in automatic power control (reduces unnecessary power use and extends system life)",
+        "zh": "内置自动电源控制功能（抑制不必要的耗电并延长系统寿命）",
+        "ja": "自動電源制御機能を内蔵（不要な電力消費を抑え、システム寿命を延長）",
+        "hi": "अंतर्निहित स्वचालित पावर नियंत्रण (अनावश्यक बिजली खपत घटाता है और सिस्टम का जीवन बढ़ाता है)",
+        "es": "Control automático de potencia integrado (reduce consumo innecesario y prolonga la vida del sistema)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "램프 사용시간이 표시되어 교체 시점 확인 가능",
+      "ko": "램프 사용시간이 표시되어 교체 시점 확인 가능",
+      "tr": {
+        "en": "Lamp operating hours are displayed so you can see when to replace it",
+        "zh": "显示灯使用时间，可确认更换时机",
+        "ja": "ランプ使用時間を表示し、交換時期を確認可能",
+        "hi": "लैंप के उपयोग के घंटे दिखते हैं ताकि बदलने का समय पता चले",
+        "es": "Muestra las horas de uso de la lámpara para saber cuándo cambiarla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "사이즈",
+      "ko": "사이즈",
+      "tr": {
+        "en": "Size",
+        "zh": "尺寸",
+        "ja": "サイズ",
+        "hi": "आकार",
+        "es": "Tamaño"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "분류",
+      "ko": "분류",
+      "tr": {
+        "en": "Category",
+        "zh": "分类",
+        "ja": "分類",
+        "hi": "श्रेणी",
+        "es": "Categoría"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "내용",
+      "ko": "내용",
+      "tr": {
+        "en": "Message",
+        "zh": "内容",
+        "ja": "内容",
+        "hi": "संदेश",
+        "es": "Mensaje"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "Length of Conveyor",
+      "ko": "Length of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "1,200~4,000mm",
+      "ko": "1,200~4,000mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "Width of Conveyor",
+      "ko": "Width of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "200~400mm",
+      "ko": "200~400mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "UV Lamp Q’ty",
+      "ko": "UV Lamp Q’ty",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "1~2 (Mercury, Metal Halide)",
+      "ko": "1~2 (Mercury, Metal Halide)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "ko": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "tr": {
+        "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+        "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+        "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+        "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+        "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 카메라 모듈·LCD 본딩 UV 시스템",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

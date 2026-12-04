@@ -1,0 +1,177 @@
+{
+  "title": "페이지를 찾을 수 없습니다.  (/404.html)",
+  "url": "/404.html",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "페이지를 찾을 수 없습니다. | 리트젠 LICHTZEN",
+      "ko": "페이지를 찾을 수 없습니다. | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Page not found | LICHTZEN",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "주소를 확인하거나 제품 목록에서 필요한 제품을 찾아주세요.",
+      "ko": "주소를 확인하거나 제품 목록에서 필요한 제품을 찾아주세요.",
+      "seo": "description",
+      "tr": {
+        "en": "Check the address or find the product you need in the product list.",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "페이지 안내",
+      "ko": "페이지 안내",
+      "tr": {
+        "en": "Page notice",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "404",
+      "ko": "404",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "페이지를 찾을 수 없습니다.",
+      "ko": "페이지를 찾을 수 없습니다.",
+      "tr": {
+        "en": "Page not found.",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 페이지를 찾을 수 없습니다.",
+      "base": "제품 목록에서 필요한 정보를 다시 찾아보세요.",
+      "ko": "제품 목록에서 필요한 정보를 다시 찾아보세요.",
+      "tr": {
+        "en": "Find what you need again in the product list.",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 페이지를 찾을 수 없습니다.",
+      "base": "제품 찾기",
+      "ko": "제품 찾기",
+      "tr": {
+        "en": "Find products",
+        "zh": "查找产品",
+        "ja": "製品検索",
+        "hi": "उत्पाद खोजें",
+        "es": "Buscar productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 페이지를 찾을 수 없습니다.",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

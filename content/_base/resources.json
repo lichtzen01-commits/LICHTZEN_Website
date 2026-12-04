@@ -1,0 +1,466 @@
+{
+  "tr": {
+    "기술자료 | 리트젠 LICHTZEN": {
+      "en": "Technical Resources | LICHTZEN",
+      "zh": "技术资料 | LICHTZEN",
+      "ja": "技術資料 | LICHTZEN",
+      "hi": "तकनीकी संसाधन | LICHTZEN",
+      "es": "Recursos técnicos | LICHTZEN"
+    },
+    "리트젠 제품별 상세 사양과 2026 회사소개서(PDF), UV-C 살균 제품 자료를 확인하세요. 도면·추가 기술자료는 문의로 요청할 수 있습니다.": {
+      "en": "LICHTZEN product specifications, the 2026 company profile (PDF) and UV-C disinfection materials. Request drawings and technical data by inquiry.",
+      "zh": "LICHTZEN产品详细规格、2026公司介绍（PDF）及UV-C杀菌产品资料。图纸和更多技术资料可通过咨询申请。",
+      "ja": "LICHTZEN製品の詳細仕様、2026年会社案内（PDF）、UV-C殺菌製品資料。図面や追加の技術資料はお問い合わせでご依頼いただけます。",
+      "hi": "LICHTZEN उत्पाद विनिर्देश, 2026 कंपनी प्रोफ़ाइल (PDF) और UV-C कीटाणुशोधन सामग्री। ड्रॉइंग और तकनीकी डेटा पूछताछ से माँगें।",
+      "es": "Especificaciones de productos LICHTZEN, presentación 2026 (PDF) y materiales de desinfección UV-C. Solicite planos y datos técnicos por consulta."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "기술자료": {
+      "en": "Technical data",
+      "zh": "技术资料",
+      "ja": "技術資料",
+      "hi": "तकनीकी डेटा",
+      "es": "Datos técnicos"
+    },
+    "TECHNICAL RESOURCES": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 상세 사양과 공개 카탈로그를 확인하세요. 추가 자료는 상담을 통해 요청할 수 있습니다.": {
+      "en": "See detailed product specifications and public catalogues. Additional materials can be requested through a consultation.",
+      "zh": "查看产品详细规格和公开目录。更多资料可通过咨询申请。",
+      "ja": "製品の詳細仕様と公開カタログをご覧ください。追加資料はご相談の上でご依頼いただけます。",
+      "hi": "उत्पादों के विस्तृत विनिर्देश और सार्वजनिक कैटलॉग देखें। अतिरिक्त सामग्री परामर्श के माध्यम से माँगी जा सकती है।",
+      "es": "Consulte las especificaciones detalladas de los productos y los catálogos públicos. Puede solicitar más materiales mediante una consulta."
+    },
+    "ENGINEERING RESOURCES": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "선정에 필요한 기준과 자료.": {
+      "en": "Criteria and materials for selection.",
+      "zh": "选型所需的标准与资料。",
+      "ja": "選定に必要な基準と資料。",
+      "hi": "चयन के लिए मानदंड और सामग्री।",
+      "es": "Criterios y materiales para la selección."
+    },
+    "광원 선택 기준, 제품 사양, 회사소개서를 확인하고 필요한 도면을 요청하세요.": {
+      "en": "Check light source selection criteria, product specifications and the company profile, and request the drawings you need.",
+      "zh": "查看光源选择标准、产品规格和公司介绍，并申请所需图纸。",
+      "ja": "光源の選定基準、製品仕様、会社案内を確認し、必要な図面をご依頼ください。",
+      "hi": "प्रकाश स्रोत चयन मानदंड, उत्पाद विनिर्देश और कंपनी प्रोफ़ाइल देखें, और आवश्यक ड्रॉइंग माँगें।",
+      "es": "Consulte los criterios de selección de fuentes de luz, las especificaciones y la presentación de la empresa, y solicite los planos que necesite."
+    },
+    "광원·기술 선택 안내": {
+      "en": "Light source selection",
+      "zh": "光源选型指南",
+      "ja": "光源・技術の選び方",
+      "hi": "प्रकाश स्रोत चयन",
+      "es": "Selección de fuentes de luz"
+    },
+    "2026 회사소개서 PDF": {
+      "en": "2026 company profile (PDF)",
+      "zh": "2026公司介绍 PDF",
+      "ja": "2026年会社案内 PDF",
+      "hi": "2026 कंपनी प्रोफ़ाइल (PDF)",
+      "es": "Presentación de la empresa 2026 (PDF)"
+    },
+    "도면·자료 요청": {
+      "en": "Request drawings & documents",
+      "zh": "索取图纸与资料",
+      "ja": "図面・資料請求",
+      "hi": "ड्रॉइंग और दस्तावेज़ अनुरोध",
+      "es": "Solicitar planos y documentos"
+    },
+    "CATALOG & SPECIFICATIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 검토 자료": {
+      "en": "Product review materials",
+      "zh": "产品评估资料",
+      "ja": "製品検討資料",
+      "hi": "उत्पाद मूल्यांकन सामग्री",
+      "es": "Materiales para evaluación de productos"
+    },
+    "리트젠 222nm 소독기 카탈로그": {
+      "en": "LICHTZEN 222 nm disinfection device catalogue",
+      "zh": "LICHTZEN 222nm消毒器目录",
+      "ja": "LICHTZEN 222nm殺菌装置カタログ",
+      "hi": "LICHTZEN 222nm कीटाणुशोधक कैटलॉग",
+      "es": "Catálogo del desinfectante de 222 nm de LICHTZEN"
+    },
+    "PDF 다운로드": {
+      "en": "Download PDF",
+      "zh": "下载PDF",
+      "ja": "PDFをダウンロード",
+      "hi": "PDF डाउनलोड करें",
+      "es": "Descargar PDF"
+    },
+    "리트젠 254nm 소독기 카탈로그": {
+      "en": "LICHTZEN 254 nm disinfection device catalogue",
+      "zh": "LICHTZEN 254nm消毒器目录",
+      "ja": "LICHTZEN 254nm殺菌装置カタログ",
+      "hi": "LICHTZEN 254nm कीटाणुशोधक कैटलॉग",
+      "es": "Catálogo del desinfectante de 254 nm de LICHTZEN"
+    },
+    "UV-C 소독기 제품 안내": {
+      "en": "UV-C disinfection device information",
+      "zh": "UV-C消毒器产品介绍",
+      "ja": "UV-C消毒器製品のご案内",
+      "hi": "UV-C कीटाणुशोधक उत्पाद जानकारी",
+      "es": "Información sobre desinfectantes UV-C"
+    },
+    "기존 공식 안내 ↗": {
+      "en": "Previous official notice ↗",
+      "zh": "原官方公告 ↗",
+      "ja": "以前の公式案内 ↗",
+      "hi": "पिछली आधिकारिक सूचना ↗",
+      "es": "Aviso oficial anterior ↗"
+    },
+    "산업용 UV·IR 제품별 상세 사양": {
+      "en": "Detailed specifications of industrial UV and IR products",
+      "zh": "工业用UV·IR产品详细规格",
+      "ja": "産業用UV・IR製品の詳細仕様",
+      "hi": "औद्योगिक UV और IR उत्पादों के विस्तृत विनिर्देश",
+      "es": "Especificaciones detalladas de productos UV e IR industriales"
+    },
+    "제품 정보에서 확인": {
+      "en": "See product information",
+      "zh": "在产品信息中查看",
+      "ja": "製品情報で確認",
+      "hi": "उत्पाद जानकारी में देखें",
+      "es": "Ver en información de productos"
+    },
+    "도면·사양서 등 추가 기술자료 요청": {
+      "en": "Request additional technical materials such as drawings and specifications",
+      "zh": "申请图纸·规格书等更多技术资料",
+      "ja": "図面・仕様書など追加技術資料のご依頼",
+      "hi": "ड्रॉइंग और विनिर्देश जैसी अतिरिक्त तकनीकी सामग्री माँगें",
+      "es": "Solicitar materiales técnicos adicionales como planos y especificaciones"
+    },
+    "담당자 문의": {
+      "en": "Contact our team",
+      "zh": "联系负责人",
+      "ja": "担当者に問い合わせる",
+      "hi": "हमारी टीम से संपर्क करें",
+      "es": "Contactar con nuestro equipo"
+    },
+    "리트젠 소식": {
+      "en": "LICHTZEN news",
+      "zh": "LICHTZEN新闻",
+      "ja": "LICHTZENニュース",
+      "hi": "LICHTZEN समाचार",
+      "es": "Noticias de LICHTZEN"
+    },
+    "수상": {
+      "en": "Awards",
+      "zh": "获奖",
+      "ja": "受賞",
+      "hi": "पुरस्कार",
+      "es": "Premios"
+    },
+    "2026.12.02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "리트젠, ‘ICCK 비즈니스 어워즈 2026’ 반도체·첨단제조 부문 수상": {
+      "en": "LICHTZEN wins the Semiconductor & Advanced Manufacturing award at the ICCK Business Awards 2026",
+      "zh": "Lichtzen荣获“ICCK商业大奖2026”半导体·先进制造类别奖项",
+      "ja": "Lichtzen、「ICCKビジネスアワード2026」半導体・先端製造部門を受賞",
+      "hi": "Lichtzen को ‘ICCK बिज़नेस अवॉर्ड्स 2026’ में सेमीकंडक्टर व एडवांस्ड मैन्युफ़ैक्चरिंग पुरस्कार",
+      "es": "LICHTZEN gana el premio de Semiconductores y Fabricación Avanzada en los Premios ICCK 2026"
+    },
+    "전시회": {
+      "en": "Exhibition",
+      "zh": "展会",
+      "ja": "展示会",
+      "hi": "प्रदर्शनी",
+      "es": "Feria"
+    },
+    "2026.05.27": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "대한의료관련감염관리학회 제31차 학술대회와 연수교육 ( 2026. 05. 28 ~ 29)  병설 전시회  출전": {
+      "en": "Exhibiting at the 31st Annual Conference of the Korean Society for Healthcare-associated Infection Control and Prevention (28–29 May 2026)",
+      "zh": "参展韩国医疗相关感染管理学会第31届学术大会及研修教育（2026.05.28~29）同期展会",
+      "ja": "大韓医療関連感染管理学会 第31回学術大会・研修教育（2026.05.28〜29）併設展示会に出展",
+      "hi": "कोरियन सोसाइटी फ़ॉर हेल्थकेयर-एसोसिएटेड इंफ़ेक्शन कंट्रोल के 31वें सम्मेलन (28–29 मई 2026) की प्रदर्शनी में भागीदारी",
+      "es": "Participación en la exposición del 31.º Congreso de la Sociedad Coreana de Control de Infecciones Asociadas a la Atención Sanitaria (28–29 de mayo de 2026)"
+    },
+    "제품 자료": {
+      "en": "Product info",
+      "zh": "产品资料",
+      "ja": "製品資料",
+      "hi": "उत्पाद जानकारी",
+      "es": "Información de producto"
+    },
+    "2026.02.03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV-C 222nm 및 254nm 파장을 적용한 ㈜리트젠 소독기 제품 자료": {
+      "en": "LICHTZEN disinfection products using UV-C 222 nm and 254 nm wavelengths",
+      "zh": "采用UV-C 222nm和254nm波长的LICHTZEN消毒器产品资料",
+      "ja": "UV-C 222nm・254nm波長を用いたLICHTZEN殺菌装置の製品資料",
+      "hi": "UV-C 222nm और 254nm तरंगदैर्ध्य वाले LICHTZEN कीटाणुशोधन उत्पाद",
+      "es": "Productos de desinfección LICHTZEN con longitudes de onda UV-C de 222 nm y 254 nm"
+    },
+    "리트젠 영상": {
+      "en": "LICHTZEN videos",
+      "zh": "LICHTZEN视频",
+      "ja": "LICHTZEN動画",
+      "hi": "LICHTZEN वीडियो",
+      "es": "Vídeos de LICHTZEN"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "화장품 용기 UV LED 시스템": {
+      "en": "UV LED system for cosmetic containers",
+      "zh": "化妆品容器UV LED系统",
+      "ja": "化粧品容器用UV LEDシステム",
+      "hi": "कॉस्मेटिक कंटेनरों के लिए UV LED सिस्टम",
+      "es": "Sistema UV LED para envases cosméticos"
+    },
+    "고출력 UV/IR LED 시스템": {
+      "en": "High-power UV/IR LED system",
+      "zh": "高功率UV/IR LED系统",
+      "ja": "高出力UV/IR LEDシステム",
+      "hi": "हाई-पावर UV/IR LED सिस्टम",
+      "es": "Sistema UV/IR LED de alta potencia"
+    },
+    "UV 램프 제작 과정": {
+      "en": "How we make UV lamps",
+      "zh": "UV灯管制作过程",
+      "ja": "UVランプの製作工程",
+      "hi": "UV लैंप निर्माण प्रक्रिया",
+      "es": "Fabricación de lámparas UV"
+    },
+    "UV & IR LED 경화·건조 복합 시스템": {
+      "en": "Combined UV & IR LED curing and drying system",
+      "zh": "UV & IR LED固化·干燥复合系统",
+      "ja": "UV & IR LED硬化・乾燥複合システム",
+      "hi": "UV और IR LED क्योरिंग-ड्रायिंग संयुक्त सिस्टम",
+      "es": "Sistema combinado UV e IR LED de curado y secado"
+    },
+    "UV 경화기와 광량계": {
+      "en": "UV curing unit and radiometer",
+      "zh": "UV固化机与光量计",
+      "ja": "UV硬化装置と光量計",
+      "hi": "UV क्योरिंग यूनिट और रेडियोमीटर",
+      "es": "Equipo de curado UV y radiómetro"
+    },
+    "UV 경화기 시연": {
+      "en": "UV curing unit demonstration",
+      "zh": "UV固化机演示",
+      "ja": "UV硬化装置のデモ",
+      "hi": "UV क्योरिंग यूनिट का प्रदर्शन",
+      "es": "Demostración del equipo de curado UV"
+    },
+    "UV 경화율 측정기": {
+      "en": "UV cure rate meter",
+      "zh": "UV固化率测量仪",
+      "ja": "UV硬化率測定器",
+      "hi": "UV क्योर रेट मीटर",
+      "es": "Medidor del grado de curado UV"
+    },
+    "INNOCURE 5000": {
+      "en": "INNOCURE 5000",
+      "zh": "INNOCURE 5000",
+      "ja": "INNOCURE 5000",
+      "hi": "INNOCURE 5000",
+      "es": "INNOCURE 5000"
+    },
+    "자동 셔터 UV 램프 하우징": {
+      "en": "UV lamp housing with automatic shutters",
+      "zh": "带自动快门的UV灯罩",
+      "ja": "自動シャッター付きUVランプハウジング",
+      "hi": "स्वचालित शटर वाला UV लैंप हाउसिंग",
+      "es": "Carcasa de lámpara UV con obturadores automáticos"
+    },
+    "222nm·254nm Far-UVC 솔루션": {
+      "en": "222nm and 254nm Far-UVC solutions",
+      "zh": "222nm·254nm Far-UVC解决方案",
+      "ja": "222nm・254nm Far-UVCソリューション",
+      "hi": "222nm और 254nm Far-UVC समाधान",
+      "es": "Soluciones Far-UVC de 222 nm y 254 nm"
+    },
+    "UVC 자동 소독 시스템 시연": {
+      "en": "Automatic UVC disinfection demo",
+      "zh": "UVC自动消毒系统演示",
+      "ja": "UVC自動消毒システムのデモ",
+      "hi": "स्वचालित UVC कीटाणुशोधन प्रदर्शन",
+      "es": "Demostración de desinfección UVC automática"
+    },
+    "UV-C 공간 소독 시스템 Wonder-Ray S8W4": {
+      "en": "UV-C room disinfection system Wonder-Ray S8W4",
+      "zh": "UV-C空间消毒系统 Wonder-Ray S8W4",
+      "ja": "UV-C空間消毒システム Wonder-Ray S8W4",
+      "hi": "UV-C कक्ष कीटाणुशोधन सिस्टम Wonder-Ray S8W4",
+      "es": "Sistema de desinfección de salas UV-C Wonder-Ray S8W4"
+    },
+    "병실·요양시설 UV-C 소독": {
+      "en": "UV-C disinfection for wards and care homes",
+      "zh": "病房·养老设施UV-C消毒",
+      "ja": "病室・介護施設のUV-C消毒",
+      "hi": "वार्ड और देखभाल केंद्रों के लिए UV-C कीटाणुशोधन",
+      "es": "Desinfección UV-C para habitaciones y residencias"
+    },
+    "엑시머 실험 설비": {
+      "en": "Excimer test equipment",
+      "zh": "准分子实验设备",
+      "ja": "エキシマ実験設備",
+      "hi": "एक्साइमर परीक्षण उपकरण",
+      "es": "Equipo de pruebas excímero"
+    },
+    "서랍형 UV LED 경화기": {
+      "en": "Drawer-type UV LED curing unit",
+      "zh": "抽屉式UV LED固化机",
+      "ja": "引き出し式UV LED硬化装置",
+      "hi": "ड्रॉअर-प्रकार UV LED क्योरिंग यूनिट",
+      "es": "Equipo de curado UV LED tipo cajón"
+    },
+    "NIR 근적외선 건조기": {
+      "en": "NIR dryer",
+      "zh": "NIR近红外干燥机",
+      "ja": "NIR近赤外線乾燥機",
+      "hi": "NIR ड्रायर",
+      "es": "Secador NIR"
+    },
+    "IR 적외선 건조 시스템": {
+      "en": "IR drying system",
+      "zh": "IR红外干燥系统",
+      "ja": "IR赤外線乾燥システム",
+      "hi": "IR ड्रायिंग सिस्टम",
+      "es": "Sistema de secado IR"
+    },
+    "IR 적외선 모듈 장치": {
+      "en": "IR module unit",
+      "zh": "IR红外模块装置",
+      "ja": "IR赤外線モジュール装置",
+      "hi": "IR मॉड्यूल यूनिट",
+      "es": "Módulo IR"
+    },
+    "자동화 설비": {
+      "en": "Automation equipment",
+      "zh": "自动化设备",
+      "ja": "自動化設備",
+      "hi": "ऑटोमेशन उपकरण",
+      "es": "Equipos de automatización"
+    },
+    "복합식 LAB용 UV LED 경화기": {
+      "en": "Combined UV LED curing unit for labs",
+      "zh": "实验室用复合式UV LED固化机",
+      "ja": "ラボ用複合UV LED硬化装置",
+      "hi": "प्रयोगशालाओं के लिए संयुक्त UV LED क्योरिंग यूनिट",
+      "es": "Equipo combinado de curado UV LED para laboratorio"
+    },
+    "화장품 경화기": {
+      "en": "Cosmetics curing unit",
+      "zh": "化妆品固化机",
+      "ja": "化粧品硬化装置",
+      "hi": "कॉस्मेटिक्स क्योरिंग यूनिट",
+      "es": "Equipo de curado para cosméticos"
+    },
+    "박스 오븐": {
+      "en": "Box oven",
+      "zh": "箱式烘箱",
+      "ja": "ボックスオーブン",
+      "hi": "बॉक्स ओवन",
+      "es": "Horno de caja"
+    },
+    "셔터 모듈형 경화 시스템": {
+      "en": "Curing system with shutter module",
+      "zh": "快门模块型固化系统",
+      "ja": "シャッターモジュール型硬化システム",
+      "hi": "शटर मॉड्यूल वाला क्योरिंग सिस्टम",
+      "es": "Sistema de curado con módulo de obturador"
+    },
+    "PCB 포팅용 UV LED 365nm 컨베이어": {
+      "en": "365nm UV LED conveyor for PCB potting",
+      "zh": "PCB灌封用UV LED 365nm输送机",
+      "ja": "PCBポッティング用UV LED 365nmコンベア",
+      "hi": "PCB पॉटिंग के लिए 365nm UV LED कन्वेयर",
+      "es": "Transportador UV LED de 365 nm para encapsulado de PCB"
+    },
+    "VCSEL 적외선 LED 가열": {
+      "en": "VCSEL infrared LED heating",
+      "zh": "VCSEL红外LED加热",
+      "ja": "VCSEL赤外線LED加熱",
+      "hi": "VCSEL इन्फ्रारेड LED हीटिंग",
+      "es": "Calentamiento con LED infrarrojo VCSEL"
+    },
+    "금속판 스크린 인쇄 UV LED 경화": {
+      "en": "UV LED curing of screen printing on metal plate",
+      "zh": "金属板丝网印刷UV LED固化",
+      "ja": "金属板スクリーン印刷のUV LED硬化",
+      "hi": "धातु प्लेट पर स्क्रीन प्रिंटिंग की UV LED क्योरिंग",
+      "es": "Curado UV LED de serigrafía sobre placa metálica"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

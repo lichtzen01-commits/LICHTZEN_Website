@@ -1,0 +1,986 @@
+{
+  "title": "기술과 품질의 기록.  (/company/certifications/)",
+  "url": "/company/certifications/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "특허·인증 | 리트젠 LICHTZEN",
+      "ko": "특허·인증 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Patents & Certifications | LICHTZEN",
+        "zh": "专利·认证 | LICHTZEN",
+        "ja": "特許・認証 | LICHTZEN",
+        "hi": "पेटेंट और प्रमाणन | LICHTZEN",
+        "es": "Patentes y certificaciones | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "리트젠의 특허·실용신안·상표, ISO 9001·ISO 14001·CE 등 인증, 백만불 수출의 탑 등 수상 자료를 모았습니다. 적용 범위와 유효기간은 각 증서에서 확인하세요.",
+      "ko": "리트젠의 특허·실용신안·상표, ISO 9001·ISO 14001·CE 등 인증, 백만불 수출의 탑 등 수상 자료를 모았습니다. 적용 범위와 유효기간은 각 증서에서 확인하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN patents, utility models and trademarks, ISO 9001, ISO 14001 and CE certifications, and awards. Scope and validity are shown on each certificate.",
+        "zh": "LICHTZEN的专利、实用新型、商标，ISO 9001·ISO 14001·CE等认证以及百万美元出口塔等获奖资料。适用范围和有效期请以各证书为准。",
+        "ja": "LICHTZENの特許・実用新案・商標、ISO 9001・ISO 14001・CEなどの認証、百万ドル輸出の塔などの受賞資料。適用範囲と有効期間は各証書でご確認ください。",
+        "hi": "LICHTZEN के पेटेंट, यूटिलिटी मॉडल और ट्रेडमार्क, ISO 9001, ISO 14001 व CE प्रमाणन और पुरस्कार। दायरा और वैधता प्रत्येक प्रमाणपत्र पर देखें।",
+        "es": "Patentes, modelos de utilidad y marcas de LICHTZEN, certificaciones ISO 9001, ISO 14001 y CE, y premios. El alcance y la vigencia figuran en cada certificado."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 소개",
+      "ko": "리트젠 소개",
+      "tr": {
+        "en": "About LICHTZEN",
+        "zh": "LICHTZEN简介",
+        "ja": "LICHTZENについて",
+        "hi": "LICHTZEN के बारे में",
+        "es": "Acerca de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "인사말",
+      "ko": "인사말",
+      "tr": {
+        "en": "Greeting",
+        "zh": "致辞",
+        "ja": "ごあいさつ",
+        "hi": "अभिवादन",
+        "es": "Saludo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "연혁",
+      "ko": "연혁",
+      "tr": {
+        "en": "History",
+        "zh": "发展历程",
+        "ja": "沿革",
+        "hi": "इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "사업부·조직",
+      "ko": "사업부·조직",
+      "tr": {
+        "en": "Divisions & organization",
+        "zh": "事业部与组织",
+        "ja": "事業部・組織",
+        "hi": "विभाग और संगठन",
+        "es": "Divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "특허·인증",
+      "ko": "특허·인증",
+      "tr": {
+        "en": "Patents & certificates",
+        "zh": "专利与认证",
+        "ja": "特許・認証",
+        "hi": "पेटेंट और प्रमाणपत्र",
+        "es": "Patentes y certificados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "채용",
+      "ko": "채용",
+      "tr": {
+        "en": "Careers",
+        "zh": "招聘",
+        "ja": "採用情報",
+        "hi": "करियर",
+        "es": "Empleo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "오시는 길",
+      "ko": "오시는 길",
+      "tr": {
+        "en": "Location",
+        "zh": "交通指南",
+        "ja": "アクセス",
+        "hi": "स्थान",
+        "es": "Ubicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PATENTS & CERTIFICATES",
+      "ko": "PATENTS & CERTIFICATES",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "기술과 품질의 기록.",
+      "ko": "기술과 품질의 기록.",
+      "tr": {
+        "en": "A record of technology and quality.",
+        "zh": "技术与品质的记录。",
+        "ja": "技術と品質の記録。",
+        "hi": "तकनीक और गुणवत्ता का रिकॉर्ड।",
+        "es": "Un registro de tecnología y calidad."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 기술과 품질의 기록.",
+      "base": "리트젠이 공개한 특허·인증·등록·수상 자료를 확인하세요.",
+      "ko": "리트젠이 공개한 특허·인증·등록·수상 자료를 확인하세요.",
+      "tr": {
+        "en": "Patents, certifications, registrations and awards published by LICHTZEN.",
+        "zh": "查看LICHTZEN公开的专利、认证、注册及获奖资料。",
+        "ja": "LICHTZENが公開している特許・認証・登録・受賞資料をご覧ください。",
+        "hi": "LICHTZEN द्वारा प्रकाशित पेटेंट, प्रमाणन, पंजीकरण और पुरस्कार देखें।",
+        "es": "Consulte las patentes, certificaciones, registros y premios publicados por LICHTZEN."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 기술과 품질의 기록.",
+      "base": "전체 33",
+      "ko": "전체 33",
+      "tr": {
+        "en": "All 33",
+        "zh": "全部 33",
+        "ja": "すべて 33",
+        "hi": "सभी 33",
+        "es": "Todos 33"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 기술과 품질의 기록.",
+      "base": "특허·지식재산",
+      "ko": "특허·지식재산",
+      "tr": {
+        "en": "Patents & IP",
+        "zh": "专利·知识产权",
+        "ja": "特許・知的財産",
+        "hi": "पेटेंट और बौद्धिक संपदा",
+        "es": "Patentes y propiedad intelectual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 기술과 품질의 기록.",
+      "base": "인증·등록",
+      "ko": "인증·등록",
+      "tr": {
+        "en": "Certifications & registrations",
+        "zh": "认证·注册",
+        "ja": "認証・登録",
+        "hi": "प्रमाणन और पंजीकरण",
+        "es": "Certificaciones y registros"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 기술과 품질의 기록.",
+      "base": "수상",
+      "ko": "수상",
+      "tr": {
+        "en": "Awards",
+        "zh": "获奖",
+        "ja": "受賞",
+        "hi": "पुरस्कार",
+        "es": "Premios"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 기술과 품질의 기록.",
+      "base": "기존 리트젠 홈페이지에 공개된 특허·인증·수상 자료를 모았습니다. 발급 당시의 기록이며, 적용 범위와 유효기간은 각 증서에서 확인해 주세요.",
+      "ko": "기존 리트젠 홈페이지에 공개된 특허·인증·수상 자료를 모았습니다. 발급 당시의 기록이며, 적용 범위와 유효기간은 각 증서에서 확인해 주세요.",
+      "tr": {
+        "en": "Patents, certifications and awards published on the previous LICHTZEN website. These are records as issued; please check each certificate for scope and validity.",
+        "zh": "汇集了原LICHTZEN网站公开的专利、认证及获奖资料。均为发证时的记录，适用范围和有效期请以各证书为准。",
+        "ja": "旧LICHTZENウェブサイトで公開していた特許・認証・受賞資料をまとめました。発行当時の記録であり、適用範囲と有効期間は各証書でご確認ください。",
+        "hi": "पिछली LICHTZEN वेबसाइट पर प्रकाशित पेटेंट, प्रमाणन और पुरस्कार यहाँ एकत्र हैं। ये जारी होने के समय के रिकॉर्ड हैं; दायरा और वैधता प्रत्येक प्रमाणपत्र पर देखें।",
+        "es": "Reunimos las patentes, certificaciones y premios publicados en el anterior sitio web de LICHTZEN. Son registros de la fecha de emisión; el alcance y la vigencia figuran en cada certificado."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/6e7e5d0cf7dc.webp",
+      "ko": "/assets/legacy/6e7e5d0cf7dc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "상표등록증 증서",
+      "ko": "상표등록증 증서",
+      "tr": {
+        "en": "Trademark registration certificate",
+        "zh": "商标注册证 证书",
+        "ja": "商標登録証 証書",
+        "hi": "ट्रेडमार्क पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de marca"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "상표등록증",
+      "ko": "상표등록증",
+      "tr": {
+        "en": "Trademark registration",
+        "zh": "商标注册证",
+        "ja": "商標登録証",
+        "hi": "ट्रेडमार्क पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de marca"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/9c1b834c4e35.webp",
+      "ko": "/assets/legacy/9c1b834c4e35.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/da0b8c97b511.webp",
+      "ko": "/assets/legacy/da0b8c97b511.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/c5b35fde6f2b.webp",
+      "ko": "/assets/legacy/c5b35fde6f2b.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/1f84b77d7689.webp",
+      "ko": "/assets/legacy/1f84b77d7689.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "실용신안등록증 증서",
+      "ko": "실용신안등록증 증서",
+      "tr": {
+        "en": "Utility model registration certificate",
+        "zh": "实用新型注册证 证书",
+        "ja": "実用新案登録証 証書",
+        "hi": "यूटिलिटी मॉडल पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de modelo de utilidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "실용신안등록증",
+      "ko": "실용신안등록증",
+      "tr": {
+        "en": "Utility model registration",
+        "zh": "实用新型注册证",
+        "ja": "実用新案登録証",
+        "hi": "यूटिलिटी मॉडल पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de modelo de utilidad"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/2061a910302b.webp",
+      "ko": "/assets/legacy/2061a910302b.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/54621234aef2.webp",
+      "ko": "/assets/legacy/54621234aef2.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/818b9e9e95bc.webp",
+      "ko": "/assets/legacy/818b9e9e95bc.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/804056e0056e.webp",
+      "ko": "/assets/legacy/804056e0056e.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "의장등록증 증서",
+      "ko": "의장등록증 증서",
+      "tr": {
+        "en": "Design registration certificate",
+        "zh": "外观设计注册证 证书",
+        "ja": "意匠登録証 証書",
+        "hi": "डिज़ाइन पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de diseño"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "의장등록증",
+      "ko": "의장등록증",
+      "tr": {
+        "en": "Design registration",
+        "zh": "外观设计注册证",
+        "ja": "意匠登録証",
+        "hi": "डिज़ाइन पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de diseño"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/e27eaef28e21.webp",
+      "ko": "/assets/legacy/e27eaef28e21.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "중국 특허증 증서",
+      "ko": "중국 특허증 증서",
+      "tr": {
+        "en": "Chinese patent certificate",
+        "zh": "中国专利证书 证书",
+        "ja": "中国特許証 証書",
+        "hi": "चीनी पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente china"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "중국 특허증",
+      "ko": "중국 특허증",
+      "tr": {
+        "en": "Chinese patent",
+        "zh": "中国专利证书",
+        "ja": "中国特許証",
+        "hi": "चीनी पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente china"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/d033eacf21ca.webp",
+      "ko": "/assets/legacy/d033eacf21ca.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "특허증 증서",
+      "ko": "특허증 증서",
+      "tr": {
+        "en": "Patent certificate",
+        "zh": "专利证书 证书",
+        "ja": "特許証 証書",
+        "hi": "पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "특허증",
+      "ko": "특허증",
+      "tr": {
+        "en": "Patent certificate",
+        "zh": "专利证书",
+        "ja": "特許証",
+        "hi": "पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/309cc05e0527.webp",
+      "ko": "/assets/legacy/309cc05e0527.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 특허·지식재산",
+      "base": "US 특허증 증서",
+      "ko": "US 특허증 증서",
+      "tr": {
+        "en": "US patent certificate",
+        "zh": "美国专利证书 证书",
+        "ja": "米国特許証 証書",
+        "hi": "अमेरिकी पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente de EE. UU."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특허·지식재산",
+      "base": "US 특허증",
+      "ko": "US 특허증",
+      "tr": {
+        "en": "US patent",
+        "zh": "美国专利证书",
+        "ja": "米国特許証",
+        "hi": "अमेरिकी पेटेंट प्रमाणपत्र",
+        "es": "Certificado de patente de EE. UU."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/a2085d395f51.webp",
+      "ko": "/assets/legacy/a2085d395f51.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/a45cb6853bc3.webp",
+      "ko": "/assets/legacy/a45cb6853bc3.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/e6d4a18bb296.webp",
+      "ko": "/assets/legacy/e6d4a18bb296.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/735cb27e648f.webp",
+      "ko": "/assets/legacy/735cb27e648f.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/e3ef0ca7d189.webp",
+      "ko": "/assets/legacy/e3ef0ca7d189.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/a1380135b3b1.webp",
+      "ko": "/assets/legacy/a1380135b3b1.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/393d352af919.webp",
+      "ko": "/assets/legacy/393d352af919.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특허·지식재산",
+      "base": "/assets/legacy/dbbf83ef1856.webp",
+      "ko": "/assets/legacy/dbbf83ef1856.webp"
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/b19012440183.webp",
+      "ko": "/assets/legacy/b19012440183.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "강소기업 확인서 증서",
+      "ko": "강소기업 확인서 증서",
+      "tr": {
+        "en": "Strong Small Business certificate",
+        "zh": "强小企业确认书 证书",
+        "ja": "強小企業確認書 証書",
+        "hi": "सशक्त SME प्रमाणपत्र",
+        "es": "Certificado de pyme fuerte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "강소기업 확인서",
+      "ko": "강소기업 확인서",
+      "tr": {
+        "en": "Certificate of Strong Small Business",
+        "zh": "强小企业确认书",
+        "ja": "強小企業確認書",
+        "hi": "सशक्त SME प्रमाणपत्र",
+        "es": "Certificado de pyme fuerte"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/82346a310275.webp",
+      "ko": "/assets/legacy/82346a310275.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "수출유망기업 증서",
+      "ko": "수출유망기업 증서",
+      "tr": {
+        "en": "Promising Export Company certificate",
+        "zh": "出口潜力企业 证书",
+        "ja": "輸出有望企業 証書",
+        "hi": "संभावनाशील निर्यातक कंपनी प्रमाणपत्र",
+        "es": "Certificado de empresa exportadora prometedora"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "수출유망기업",
+      "ko": "수출유망기업",
+      "tr": {
+        "en": "Promising Export Company",
+        "zh": "出口潜力企业",
+        "ja": "輸出有望企業",
+        "hi": "संभावनाशील निर्यातक कंपनी",
+        "es": "Empresa exportadora prometedora"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/f303134ad80b.webp",
+      "ko": "/assets/legacy/f303134ad80b.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "공장등록증 증서",
+      "ko": "공장등록증 증서",
+      "tr": {
+        "en": "Factory registration certificate",
+        "zh": "工厂注册证 证书",
+        "ja": "工場登録証 証書",
+        "hi": "कारखाना पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de fábrica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "공장등록증",
+      "ko": "공장등록증",
+      "tr": {
+        "en": "Factory registration",
+        "zh": "工厂注册证",
+        "ja": "工場登録証",
+        "hi": "कारखाना पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro de fábrica"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/e606b43d20a6.webp",
+      "ko": "/assets/legacy/e606b43d20a6.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "사업자등록증 증서",
+      "ko": "사업자등록증 증서",
+      "tr": {
+        "en": "Business registration certificate",
+        "zh": "营业执照 证书",
+        "ja": "事業者登録証 証書",
+        "hi": "व्यवसाय पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro empresarial"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "사업자등록증",
+      "ko": "사업자등록증",
+      "tr": {
+        "en": "Business registration",
+        "zh": "营业执照",
+        "ja": "事業者登録証",
+        "hi": "व्यवसाय पंजीकरण प्रमाणपत्र",
+        "es": "Certificado de registro empresarial"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/e44402e882c4.webp",
+      "ko": "/assets/legacy/e44402e882c4.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "원산지인증수출자 증서",
+      "ko": "원산지인증수출자 증서",
+      "tr": {
+        "en": "Approved Exporter certificate",
+        "zh": "原产地认证出口商 证书",
+        "ja": "原産地認定輸出者 証書",
+        "hi": "अधिकृत मूल-प्रमाणित निर्यातक प्रमाणपत्र",
+        "es": "Certificado de exportador autorizado de origen"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "원산지인증수출자",
+      "ko": "원산지인증수출자",
+      "tr": {
+        "en": "Approved Exporter (origin certification)",
+        "zh": "原产地认证出口商",
+        "ja": "原産地認定輸出者",
+        "hi": "अधिकृत मूल-प्रमाणित निर्यातक",
+        "es": "Exportador autorizado de origen"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/d5053d976341.webp",
+      "ko": "/assets/legacy/d5053d976341.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "TUV 증서",
+      "ko": "TUV 증서",
+      "tr": {
+        "en": "TÜV certificate",
+        "zh": "TUV 证书",
+        "ja": "TUV 証書",
+        "hi": "TUV प्रमाणपत्र",
+        "es": "Certificado TUV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "TUV",
+      "ko": "TUV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/ad7663a4f150.webp",
+      "ko": "/assets/legacy/ad7663a4f150.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "CE인증 증서",
+      "ko": "CE인증 증서",
+      "tr": {
+        "en": "CE certificate",
+        "zh": "CE认证 证书",
+        "ja": "CE認証 証書",
+        "hi": "CE प्रमाणपत्र",
+        "es": "Certificado CE"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "CE인증",
+      "ko": "CE인증",
+      "tr": {
+        "en": "CE certification",
+        "zh": "CE认证",
+        "ja": "CE認証",
+        "hi": "CE प्रमाणन",
+        "es": "Certificación CE"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/7e516d95ec43.webp",
+      "ko": "/assets/legacy/7e516d95ec43.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "이노비즈 증서",
+      "ko": "이노비즈 증서",
+      "tr": {
+        "en": "INNOBIZ certificate",
+        "zh": "INNOBIZ 证书",
+        "ja": "INNOBIZ 証書",
+        "hi": "INNOBIZ प्रमाणपत्र",
+        "es": "Certificado INNOBIZ"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "이노비즈",
+      "ko": "이노비즈",
+      "tr": {
+        "en": "INNOBIZ",
+        "zh": "INNOBIZ",
+        "ja": "INNOBIZ",
+        "hi": "INNOBIZ",
+        "es": "INNOBIZ"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/9f154d321851.webp",
+      "ko": "/assets/legacy/9f154d321851.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "환경경영인증 증서",
+      "ko": "환경경영인증 증서",
+      "tr": {
+        "en": "Environmental management certificate",
+        "zh": "环境管理认证 证书",
+        "ja": "環境マネジメント認証 証書",
+        "hi": "पर्यावरण प्रबंधन प्रमाणपत्र",
+        "es": "Certificado de gestión ambiental"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "환경경영인증",
+      "ko": "환경경영인증",
+      "tr": {
+        "en": "Environmental management certification",
+        "zh": "环境管理认证",
+        "ja": "環境マネジメント認証",
+        "hi": "पर्यावरण प्रबंधन प्रमाणन",
+        "es": "Certificación de gestión ambiental"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 인증·등록",
+      "base": "/assets/legacy/df72d921ad3c.webp",
+      "ko": "/assets/legacy/df72d921ad3c.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 인증·등록",
+      "base": "품질경영인증 증서",
+      "ko": "품질경영인증 증서",
+      "tr": {
+        "en": "Quality management certificate",
+        "zh": "质量管理认证 证书",
+        "ja": "品質マネジメント認証 証書",
+        "hi": "गुणवत्ता प्रबंधन प्रमाणपत्र",
+        "es": "Certificado de gestión de calidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 인증·등록",
+      "base": "품질경영인증",
+      "ko": "품질경영인증",
+      "tr": {
+        "en": "Quality management certification",
+        "zh": "质量管理认证",
+        "ja": "品質マネジメント認証",
+        "hi": "गुणवत्ता प्रबंधन प्रमाणन",
+        "es": "Certificación de gestión de calidad"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수상",
+      "base": "/assets/legacy/dca71d50d2e8.webp",
+      "ko": "/assets/legacy/dca71d50d2e8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수상",
+      "base": "중소기업인상 증서",
+      "ko": "중소기업인상 증서",
+      "tr": {
+        "en": "SME Award certificate",
+        "zh": "中小企业人奖 证书",
+        "ja": "中小企業人賞 証書",
+        "hi": "SME पुरस्कार प्रमाणपत्र",
+        "es": "Certificado del premio a la pyme"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 수상",
+      "base": "중소기업인상",
+      "ko": "중소기업인상",
+      "tr": {
+        "en": "SME Award",
+        "zh": "中小企业人奖",
+        "ja": "中小企業人賞",
+        "hi": "SME पुरस्कार",
+        "es": "Premio a la pyme"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수상",
+      "base": "/assets/legacy/bae51de5fc77.webp",
+      "ko": "/assets/legacy/bae51de5fc77.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수상",
+      "base": "백만불 수출의 탑 증서",
+      "ko": "백만불 수출의 탑 증서",
+      "tr": {
+        "en": "Million Dollar Export Tower certificate",
+        "zh": "百万美元出口塔 证书",
+        "ja": "百万ドル輸出の塔 証書",
+        "hi": "दस लाख डॉलर निर्यात टावर प्रमाणपत्र",
+        "es": "Certificado de la torre de exportación de un millón de dólares"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 수상",
+      "base": "백만불 수출의 탑",
+      "ko": "백만불 수출의 탑",
+      "tr": {
+        "en": "Million Dollar Export Tower",
+        "zh": "百万美元出口塔",
+        "ja": "百万ドル輸出の塔",
+        "hi": "दस लाख डॉलर निर्यात टावर",
+        "es": "Torre de exportación de un millón de dólares"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수상",
+      "base": "/assets/legacy/177d0a0912cb.webp",
+      "ko": "/assets/legacy/177d0a0912cb.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수상",
+      "base": "국무총리상 증서",
+      "ko": "국무총리상 증서",
+      "tr": {
+        "en": "Prime Minister's Award certificate",
+        "zh": "国务总理奖 证书",
+        "ja": "国務総理賞 証書",
+        "hi": "प्रधानमंत्री पुरस्कार प्रमाणपत्र",
+        "es": "Certificado del Premio del Primer Ministro"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 수상",
+      "base": "국무총리상",
+      "ko": "국무총리상",
+      "tr": {
+        "en": "Prime Minister's Award",
+        "zh": "国务总理奖",
+        "ja": "国務総理賞",
+        "hi": "प्रधानमंत्री पुरस्कार",
+        "es": "Premio del Primer Ministro"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 수상",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

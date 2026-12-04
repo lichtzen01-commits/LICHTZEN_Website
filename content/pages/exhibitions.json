@@ -1,0 +1,261 @@
+{
+  "title": "세계 전시회에서 만나는 리트젠  (/exhibitions/)",
+  "url": "/exhibitions/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "전시회 · 참가·참관 이력 | 리트젠 LICHTZEN",
+      "ko": "전시회 · 참가·참관 이력 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Trade Shows · Exhibited & Visited | LICHTZEN",
+        "zh": "展会 · 参展与参观记录 | LICHTZEN",
+        "ja": "展示会 · 出展・視察の実績 | LICHTZEN",
+        "hi": "प्रदर्शनियाँ · भागीदारी व दौरे | LICHTZEN",
+        "es": "Ferias · Exposiciones y visitas | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "리트젠이 참가·참관한 세계 전시회: drupa 2024, Labelexpo Europe·India·Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, 접착·접합 EXPO, ATEM FAIR, K-Print, IGAS.",
+      "ko": "리트젠이 참가·참관한 세계 전시회: drupa 2024, Labelexpo Europe·India·Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, 접착·접합 EXPO, ATEM FAIR, K-Print, IGAS.",
+      "seo": "description",
+      "tr": {
+        "en": "Trade shows LICHTZEN has exhibited at or visited: drupa 2024, Labelexpo Europe, India and Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, Adhesion & Joining Expo, ATEM FAIR, K-Print and IGAS.",
+        "zh": "Lichtzen参展·参观的全球展会:drupa 2024、Labelexpo Europe·India·Asia、NEPCON Vietnam、C-Touch & Display Shenzhen、粘合·接合展、ATEM FAIR、K-Print、IGAS。",
+        "ja": "Lichtzenが出展・視察した世界の展示会:drupa 2024、Labelexpo Europe・India・Asia、NEPCON Vietnam、C-Touch & Display Shenzhen、接着・接合EXPO、ATEM FAIR、K-Print、IGAS。",
+        "hi": "Lichtzen द्वारा भाग ली गई या देखी गई प्रदर्शनियाँ: drupa 2024, Labelexpo Europe, India और Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, एडहेसन व जॉइनिंग एक्सपो, ATEM FAIR, K-Print और IGAS।",
+        "es": "Ferias en las que LICHTZEN ha expuesto o que ha visitado: drupa 2024, Labelexpo Europe, India y Asia, NEPCON Vietnam, C-Touch & Display Shenzhen, Adhesion & Joining Expo, ATEM FAIR, K-Print e IGAS."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "전시회",
+      "ko": "전시회",
+      "tr": {
+        "en": "Exhibition",
+        "zh": "展会",
+        "ja": "展示会",
+        "hi": "प्रदर्शनी",
+        "es": "Feria"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "EXHIBITIONS",
+      "ko": "EXHIBITIONS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "세계 전시회에서 만나는 리트젠",
+      "ko": "세계 전시회에서 만나는 리트젠",
+      "tr": {
+        "en": "Meet LICHTZEN at trade shows worldwide",
+        "zh": "在全球展会上与Lichtzen相遇",
+        "ja": "世界の展示会で出会うLichtzen",
+        "hi": "दुनिया भर की प्रदर्शनियों में Lichtzen से मिलें",
+        "es": "Conozca a LICHTZEN en ferias de todo el mundo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 세계 전시회에서 만나는 리트젠",
+      "base": "라벨·인쇄, 전자·디스플레이, 접착·코팅 분야 전시회에 참가하고 참관하며 각 나라 고객의 공정을 직접 만나고 있습니다.",
+      "ko": "라벨·인쇄, 전자·디스플레이, 접착·코팅 분야 전시회에 참가하고 참관하며 각 나라 고객의 공정을 직접 만나고 있습니다.",
+      "tr": {
+        "en": "We exhibit at and visit trade shows for labels and printing, electronics and displays, and adhesives and coatings, meeting customers’ processes first-hand in each country.",
+        "zh": "我们参展并参观标签·印刷、电子·显示、粘合·涂层领域的展会,在各国直接了解客户的工艺。",
+        "ja": "ラベル・印刷、電子・ディスプレイ、接着・コーティング分野の展示会に出展・視察し、各国のお客様の工程を直接見ています。",
+        "hi": "हम लेबल व प्रिंटिंग, इलेक्ट्रॉनिक्स व डिस्प्ले और एडहेसिव व कोटिंग प्रदर्शनियों में भाग लेते और उनका दौरा करते हैं, ताकि हर देश में ग्राहकों की प्रक्रियाओं को सीधे समझ सकें।",
+        "es": "Exponemos y visitamos ferias de etiquetas e impresión, electrónica y pantallas, y adhesivos y recubrimientos para conocer de primera mano los procesos de clientes en cada país."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 세계 전시회에서 만나는 리트젠",
+      "base": "/assets/media/expo/icck-group.webp",
+      "ko": "/assets/media/expo/icck-group.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 세계 전시회에서 만나는 리트젠",
+      "base": "ICCK 비즈니스 어워즈 2026 수상 기업 단체 사진",
+      "ko": "ICCK 비즈니스 어워즈 2026 수상 기업 단체 사진",
+      "tr": {
+        "en": "Group photo of the ICCK Business Awards 2026 winners",
+        "zh": "ICCK商业大奖2026获奖企业合影",
+        "ja": "ICCKビジネスアワード2026受賞企業の集合写真",
+        "hi": "ICCK बिज़नेस अवॉर्ड्स 2026 विजेताओं की समूह फ़ोटो",
+        "es": "Foto de grupo de los premiados ICCK 2026"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 세계 전시회에서 만나는 리트젠",
+      "base": "SHOWS",
+      "ko": "SHOWS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "참가·참관 전시회",
+      "ko": "참가·참관 전시회",
+      "tr": {
+        "en": "Shows we exhibited at and visited",
+        "zh": "参展与参观的展会",
+        "ja": "出展・視察した展示会",
+        "hi": "जिन प्रदर्शनियों में भाग लिया और जिन्हें देखा",
+        "es": "Ferias en las que expusimos y que visitamos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 참가·참관 전시회",
+      "base": "참가는 부스를 열고 장비를 전시한 전시회, 참관은 시장 조사와 고객 미팅으로 방문한 전시회입니다.",
+      "ko": "참가는 부스를 열고 장비를 전시한 전시회, 참관은 시장 조사와 고객 미팅으로 방문한 전시회입니다.",
+      "tr": {
+        "en": "“Exhibitor” means we had a booth and showed equipment; “Visitor” means we attended for market research and customer meetings.",
+        "zh": "“参展”指设立展位并展出设备的展会,“参观”指为市场调研和客户会面而前往的展会。",
+        "ja": "「出展」はブースを設けて装置を展示した展示会、「視察」は市場調査と顧客との打ち合わせのために訪れた展示会です。",
+        "hi": "“प्रदर्शक” का अर्थ है हमने बूथ लगाकर उपकरण प्रदर्शित किए; “आगंतुक” का अर्थ है बाज़ार अध्ययन और ग्राहक बैठकों के लिए भ्रमण।",
+        "es": "«Expositor» significa que tuvimos stand y mostramos equipos; «Visitante», que acudimos para estudiar el mercado y reunirnos con clientes."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "전시회에서 보신 장비가 궁금하신가요?",
+      "ko": "전시회에서 보신 장비가 궁금하신가요?",
+      "tr": {
+        "en": "Interested in equipment you saw at a show?",
+        "zh": "对展会上看到的设备感兴趣吗?",
+        "ja": "展示会でご覧になった装置が気になりますか?",
+        "hi": "क्या प्रदर्शनी में देखे गए उपकरण में आपकी रुचि है?",
+        "es": "¿Le interesa un equipo que vio en una feria?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 전시회에서 보신 장비가 궁금하신가요?",
+      "base": "전시 장비와 같은 사양 또는 공정에 맞춘 사양으로 검토해 드립니다.",
+      "ko": "전시 장비와 같은 사양 또는 공정에 맞춘 사양으로 검토해 드립니다.",
+      "tr": {
+        "en": "We can quote the exhibited specification or one matched to your process.",
+        "zh": "我们可按展出设备的规格或根据您的工艺定制规格进行评估。",
+        "ja": "展示装置と同じ仕様、または工程に合わせた仕様でご検討いたします。",
+        "hi": "हम प्रदर्शित उपकरण जैसी या आपकी प्रक्रिया के अनुरूप विशिष्टता पर विचार कर सकते हैं।",
+        "es": "Podemos estudiar la misma especificación del equipo expuesto o una adaptada a su proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 전시회에서 보신 장비가 궁금하신가요?",
+      "base": "상담 요청",
+      "ko": "상담 요청",
+      "tr": {
+        "en": "Request a consultation",
+        "zh": "申请咨询",
+        "ja": "相談を依頼",
+        "hi": "परामर्श का अनुरोध",
+        "es": "Solicitar asesoramiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전시회에서 보신 장비가 궁금하신가요?",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "tr": {
+    "필름·연속 생산 공정 | 리트젠 LICHTZEN": {
+      "en": "Film & Continuous Production | LICHTZEN",
+      "zh": "薄膜·连续生产工艺 | LICHTZEN",
+      "ja": "フィルム・連続生産工程 | LICHTZEN",
+      "hi": "फ़िल्म और निरंतर उत्पादन | LICHTZEN",
+      "es": "Película y producción continua | LICHTZEN"
+    },
+    "필름·광학 소재의 롤투롤 UV 경화·코팅 공정에서 검토할 경화 폭·라인 속도·냉각 조건과 리트젠 ROLL-TO-ROLL·모듈형 UV 시스템을 확인하세요.": {
+      "en": "Roll-to-roll UV curing and coating of film and optical materials: curing width, line speed and cooling, with LICHTZEN roll-to-roll and modular UV systems.",
+      "zh": "薄膜·光学材料卷对卷UV固化·涂布工艺：需评估的固化宽度、线速、冷却条件，以及LICHTZEN卷对卷·模块化UV系统。",
+      "ja": "フィルム・光学材料のロールツーロールUV硬化・コーティング工程で検討すべき硬化幅・ライン速度・冷却条件と、LICHTZENのロールツーロール・モジュール型UVシステム。",
+      "hi": "फ़िल्म और ऑप्टिकल सामग्री की रोल-टू-रोल UV क्योरिंग: क्योरिंग चौड़ाई, लाइन गति और कूलिंग, LICHTZEN रोल-टू-रोल और मॉड्यूलर UV सिस्टम के साथ।",
+      "es": "Curado y recubrimiento UV roll-to-roll de película y materiales ópticos: ancho, velocidad y refrigeración, con sistemas UV roll-to-roll y modulares de LICHTZEN."
+    },
+    "← 전체 적용 분야": {
+      "en": "← All applications",
+      "zh": "← 全部应用领域",
+      "ja": "← すべての用途分野",
+      "hi": "← सभी अनुप्रयोग",
+      "es": "← Todas las aplicaciones"
+    },
+    "FILM & ROLL-TO-ROLL": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "필름·연속 생산 공정": {
+      "en": "Film & continuous production",
+      "zh": "薄膜·连续生产工艺",
+      "ja": "フィルム・連続生産工程",
+      "hi": "फ़िल्म व निरंतर उत्पादन",
+      "es": "Película y producción continua"
+    },
+    "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
+      "en": "From process conditions to related light sources and equipment, check what is needed for the review.",
+      "zh": "从工艺条件到相关光源与设备，确认评估所需的项目。",
+      "ja": "工程条件から関連する光源・設備まで、検討に必要な項目をご確認ください。",
+      "hi": "प्रक्रिया शर्तों से लेकर संबंधित प्रकाश स्रोत व उपकरण तक, समीक्षा के लिए आवश्यक बातें देखें।",
+      "es": "Desde las condiciones del proceso hasta las fuentes de luz y equipos relacionados, revise lo necesario para la evaluación."
+    },
+    "필름·광학 소재": {
+      "en": "Film & optical materials",
+      "zh": "薄膜·光学材料",
+      "ja": "フィルム・光学材料",
+      "hi": "फ़िल्म और ऑप्टिकल सामग्री",
+      "es": "Película y materiales ópticos"
+    },
+    "경화·코팅·연속 이송": {
+      "en": "Curing, coating & continuous transport",
+      "zh": "固化·涂布·连续输送",
+      "ja": "硬化・コーティング・連続搬送",
+      "hi": "क्योरिंग, कोटिंग और निरंतर परिवहन",
+      "es": "Curado, recubrimiento y transporte continuo"
+    },
+    "이 공정으로 기술 상담": {
+      "en": "Technical consultation for this process",
+      "zh": "就此工艺进行技术咨询",
+      "ja": "この工程で技術相談",
+      "hi": "इस प्रक्रिया के लिए तकनीकी परामर्श",
+      "es": "Consulta técnica para este proceso"
+    },
+    "필름·연속 생산 공정 적용 장비": {
+      "en": "Film & continuous production equipment",
+      "zh": "薄膜·连续生产应用设备",
+      "ja": "フィルム・連続生産の適用装置",
+      "hi": "फ़िल्म व निरंतर उत्पादन उपकरण",
+      "es": "Equipo para película y producción continua"
+    },
+    "PROCESS REQUIREMENTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "먼저 확인할 공정 조건": {
+      "en": "Process conditions to check first",
+      "zh": "需要先确认的工艺条件",
+      "ja": "まず確認する工程条件",
+      "hi": "पहले जाँचने वाली प्रक्रिया शर्तें",
+      "es": "Condiciones del proceso a revisar primero"
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "경화 대상과 소재의 열·변형 조건": {
+      "en": "Curing target and the material's heat and deformation limits",
+      "zh": "固化对象及材料的耐热·变形条件",
+      "ja": "硬化対象と材料の耐熱・変形条件",
+      "hi": "क्योरिंग लक्ष्य और सामग्री की ताप व विरूपण सीमाएँ",
+      "es": "Objeto de curado y límites térmicos y de deformación del material"
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "유효 조사 폭과 이송 속도": {
+      "en": "Effective irradiation width and line speed",
+      "zh": "有效照射宽度和输送速度",
+      "ja": "有効照射幅と搬送速度",
+      "hi": "प्रभावी विकिरण चौड़ाई और लाइन गति",
+      "es": "Ancho efectivo de irradiación y velocidad de línea"
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "냉각·코터 모듈과 라인 설치 조건": {
+      "en": "Cooling and coater modules and line installation conditions",
+      "zh": "冷却·涂布模块和产线安装条件",
+      "ja": "冷却・コーターモジュールとラインの設置条件",
+      "hi": "कूलिंग व कोटर मॉड्यूल और लाइन स्थापना शर्तें",
+      "es": "Módulos de refrigeración y recubrimiento y condiciones de instalación"
+    },
+    "RELATED SYSTEMS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "관련 광원·시스템": {
+      "en": "Related light sources & systems",
+      "zh": "相关光源·系统",
+      "ja": "関連する光源・システム",
+      "hi": "संबंधित प्रकाश स्रोत व सिस्टम",
+      "es": "Fuentes de luz y sistemas relacionados"
+    },
+    "제품별 상세 사양과 적용 조건을 확인하세요.": {
+      "en": "Check detailed specifications and application conditions by product.",
+      "zh": "查看各产品的详细规格与适用条件。",
+      "ja": "製品ごとの詳細仕様と適用条件をご確認ください。",
+      "hi": "प्रत्येक उत्पाद के विस्तृत विनिर्देश व अनुप्रयोग शर्तें देखें।",
+      "es": "Consulte las especificaciones y condiciones de aplicación de cada producto."
+    },
+    "ROLL-TO-ROLL UV 시스템": {
+      "en": "ROLL-TO-ROLL UV system",
+      "zh": "ROLL-TO-ROLL UV系统",
+      "ja": "ROLL-TO-ROLL UVシステム",
+      "hi": "ROLL-TO-ROLL UV सिस्टम",
+      "es": "Sistema UV ROLL-TO-ROLL"
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "필름 및 TSP 분야를 위한 Roll-to-Roll UV 경화 시스템입니다. 경화 폭과 코터 모듈 등 공정 조건에 맞춰 검토합니다.": {
+      "en": "Roll-to-Roll UV curing system for film and TSP applications, reviewed for curing width and coater modules to fit your process.",
+      "zh": "面向薄膜和TSP领域的卷对卷UV固化系统，按固化宽度和涂布模块等工艺条件进行评估。",
+      "ja": "フィルム・TSP分野向けのロール・ツー・ロールUV硬化システムです。硬化幅やコーターモジュールなど工程条件に合わせて検討します。",
+      "hi": "फ़िल्म और TSP के लिए रोल-टू-रोल UV क्योरिंग सिस्टम, क्योरिंग चौड़ाई और कोटर मॉड्यूल के अनुसार समीक्षा।",
+      "es": "Sistema de curado UV roll-to-roll para película y TSP, revisado según ancho de curado y módulos de recubrimiento."
+    },
+    "사양 확인": {
+      "en": "View specifications",
+      "zh": "查看规格",
+      "ja": "仕様を見る",
+      "hi": "विनिर्देश देखें",
+      "es": "Ver especificaciones"
+    },
+    "필름·PMMA·PC·PET 인쇄·코팅 UV 시스템": {
+      "en": "Film, PMMA, PC & PET printing and coating UV system",
+      "zh": "薄膜·PMMA·PC·PET印刷·涂布UV系统",
+      "ja": "フィルム・PMMA・PC・PET印刷・コーティングUVシステム",
+      "hi": "फ़िल्म, PMMA, PC व PET प्रिंटिंग·कोटिंग UV सिस्टम",
+      "es": "Sistema UV para impresión y recubrimiento de película, PMMA, PC y PET"
+    },
+    "UV 모듈 시스템": {
+      "en": "UV module system",
+      "zh": "UV模块系统",
+      "ja": "UVモジュールシステム",
+      "hi": "UV मॉड्यूल सिस्टम",
+      "es": "Sistema de módulos UV"
+    },
+    "광학필름·인쇄·코팅 공정에 적용하는 모듈형 UV 경화 시스템입니다. 조사장치와 전원장치의 조합을 검토할 수 있습니다.": {
+      "en": "Modular UV curing system for optical film, printing and coating processes. Lamp head and power supply combinations can be reviewed.",
+      "zh": "适用于光学膜、印刷、涂布工艺的模块化UV固化系统，可评估照射装置与电源装置的组合。",
+      "ja": "光学フィルム・印刷・コーティング工程向けのモジュール型UV硬化システムです。照射装置と電源装置の組み合わせを検討できます。",
+      "hi": "ऑप्टिकल फ़िल्म, प्रिंटिंग और कोटिंग प्रक्रियाओं के लिए मॉड्यूलर UV क्योरिंग सिस्टम। लैंप हेड और पावर सप्लाई के संयोजन की समीक्षा संभव है।",
+      "es": "Sistema modular de curado UV para película óptica, impresión y recubrimiento. Se pueden revisar combinaciones de cabezal y fuente de alimentación."
+    },
+    "TALK TO OUR ENGINEERING TEAM": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "검토 자료를 준비하셨나요?": {
+      "en": "Have your review materials ready?",
+      "zh": "评估资料准备好了吗？",
+      "ja": "検討資料のご準備はできましたか？",
+      "hi": "क्या समीक्षा सामग्री तैयार है?",
+      "es": "¿Tiene listo el material para la evaluación?"
+    },
+    "소재·공정 조건, 장비 사진과 도면 또는 기존 모델명을 함께 보내주세요.": {
+      "en": "Please send material and process conditions, photos and drawings of the equipment, or the existing model name.",
+      "zh": "请一并发送材料·工艺条件、设备照片与图纸或现有型号。",
+      "ja": "材料・工程条件、装置の写真や図面、または既存の型番をお送りください。",
+      "hi": "सामग्री व प्रक्रिया शर्तें, उपकरण की फ़ोटो व ड्रॉइंग, या मौजूदा मॉडल नाम भेजें।",
+      "es": "Envíenos las condiciones de material y proceso, fotos y planos del equipo o el modelo actual."
+    },
+    "공정 조건 전달하기": {
+      "en": "Send your process conditions",
+      "zh": "提交工艺条件",
+      "ja": "工程条件を送る",
+      "hi": "प्रक्रिया शर्तें भेजें",
+      "es": "Enviar condiciones del proceso"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "고출력 UV/IR LED 시스템": {
+      "en": "High-power UV/IR LED system",
+      "zh": "高功率UV/IR LED系统",
+      "ja": "高出力UV/IR LEDシステム",
+      "hi": "हाई-पावर UV/IR LED सिस्टम",
+      "es": "Sistema UV/IR LED de alta potencia"
+    },
+    "셔터 모듈형 경화 시스템": {
+      "en": "Curing system with shutter module",
+      "zh": "快门模块型固化系统",
+      "ja": "シャッターモジュール型硬化システム",
+      "hi": "शटर मॉड्यूल वाला क्योरिंग सिस्टम",
+      "es": "Sistema de curado con módulo de obturador"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

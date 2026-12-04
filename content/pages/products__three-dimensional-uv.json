@@ -1,0 +1,741 @@
+{
+  "title": "특수 곡면(3D) UV 시스템  (/products/three-dimensional-uv/)",
+  "url": "/products/three-dimensional-uv/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "특수 곡면(3D) UV 시스템 | 리트젠 LICHTZEN",
+      "ko": "특수 곡면(3D) UV 시스템 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Special Curved-surface (3D) UV System | LICHTZEN",
+        "zh": "特殊曲面（3D）UV系统 | LICHTZEN",
+        "ja": "特殊曲面（3D）UVシステム | LICHTZEN",
+        "hi": "विशेष वक्र-सतह (3D) UV सिस्टम | LICHTZEN",
+        "es": "Sistema UV para superficies curvas (3D) | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "특수 곡면(3D) UV 시스템. 튜브·화장품 용기 등 곡면 제품의 측면과 상면을 동시에 균일하게 경화하며 제품 크기에 맞춰 제작합니다.",
+      "ko": "특수 곡면(3D) UV 시스템. 튜브·화장품 용기 등 곡면 제품의 측면과 상면을 동시에 균일하게 경화하며 제품 크기에 맞춰 제작합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "3D curved-surface UV system curing the sides and top of tubes, cosmetic containers and other curved products evenly at once, built to product size.",
+        "zh": "特殊曲面（3D）UV系统。同时均匀固化管材·化妆品容器等曲面产品的侧面和顶面，按产品尺寸制作。",
+        "ja": "特殊曲面（3D）UVシステム。チューブや化粧品容器などの曲面製品の側面と上面を同時に均一に硬化し、製品サイズに合わせて製作します。",
+        "hi": "विशेष वक्र-सतह (3D) UV सिस्टम: ट्यूब, कॉस्मेटिक कंटेनर जैसे वक्र उत्पादों के किनारे और ऊपरी भाग को एक साथ समान रूप से क्योर करता है, उत्पाद आकार के अनुसार निर्मित।",
+        "es": "Sistema UV para superficies curvas (3D): cura de forma uniforme y simultánea los laterales y la parte superior de tubos, envases cosméticos y otros productos curvos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "특수 곡면(3D) UV 시스템",
+      "ko": "특수 곡면(3D) UV 시스템",
+      "tr": {
+        "en": "Special curved-surface (3D) UV system",
+        "zh": "特殊曲面(3D) UV系统",
+        "ja": "特殊曲面(3D) UVシステム",
+        "hi": "विशेष वक्र-सतह (3D) UV सिस्टम",
+        "es": "Sistema UV para superficies curvas (3D)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 특수 곡면(3D) UV 시스템",
+      "base": "/assets/optimized/a75c02730d01.webp",
+      "ko": "/assets/optimized/a75c02730d01.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 특수 곡면(3D) UV 시스템",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 특수 곡면(3D) UV 시스템",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 특수 곡면(3D) UV 시스템",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 특수 곡면(3D) UV 시스템",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 특수 곡면(3D) UV 시스템",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 특수 곡면(3D) UV 시스템",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 특수 곡면(3D) UV 시스템",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 특수 곡면(3D) UV 시스템",
+      "base": "냉각 방식",
+      "ko": "냉각 방식",
+      "tr": {
+        "en": "Cooling",
+        "zh": "冷却方式",
+        "ja": "冷却方式",
+        "hi": "शीतलन",
+        "es": "Refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 특수 곡면(3D) UV 시스템",
+      "base": "공랭식",
+      "ko": "공랭식",
+      "tr": {
+        "en": "Air cooled",
+        "zh": "风冷",
+        "ja": "空冷",
+        "hi": "वायु शीतित",
+        "es": "Refrigerado por aire"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특수 곡면(3D) UV 시스템",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "TUBE, 화장품 용기, 3D 형상 제품",
+      "ko": "TUBE, 화장품 용기, 3D 형상 제품",
+      "tr": {
+        "en": "Tubes, cosmetic containers and 3D-shaped products",
+        "zh": "管材、化妆品容器、3D形状产品",
+        "ja": "チューブ、化粧品容器、3D形状の製品",
+        "hi": "ट्यूब, कॉस्मेटिक कंटेनर और 3D आकार के उत्पाद",
+        "es": "Tubos, envases cosméticos y productos con forma 3D"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "UV Cure System 일체 조사방식 - 측면, 상면",
+      "ko": "UV Cure System 일체 조사방식 - 측면, 상면",
+      "tr": {
+        "en": "Integrated UV cure system irradiating sides and top",
+        "zh": "UV固化系统一体照射方式 - 侧面、顶面",
+        "ja": "UV硬化システム一体型照射方式 - 側面・上面",
+        "hi": "किनारे और ऊपर को विकिरित करने वाला एकीकृत UV क्योरिंग सिस्टम",
+        "es": "Sistema de curado UV integrado que irradia laterales y parte superior"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "여러 형태의 곡면 제품 동시 Cure 가능",
+      "ko": "여러 형태의 곡면 제품 동시 Cure 가능",
+      "tr": {
+        "en": "Cures curved products of various shapes at once",
+        "zh": "可同时固化多种形状的曲面产品",
+        "ja": "さまざまな形状の曲面製品を同時に硬化可能",
+        "hi": "विभिन्न आकार के वक्र उत्पादों की एक साथ क्योरिंग",
+        "es": "Cura a la vez productos curvos de distintas formas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "제품 크기, 높이, 지름에 따라 제작 가능",
+      "ko": "제품 크기, 높이, 지름에 따라 제작 가능",
+      "tr": {
+        "en": "Built to suit product size, height and diameter",
+        "zh": "可按产品尺寸、高度、直径制作",
+        "ja": "製品サイズ・高さ・直径に合わせて製作可能",
+        "hi": "उत्पाद के आकार, ऊँचाई और व्यास के अनुसार निर्मित",
+        "es": "Se fabrica según el tamaño, la altura y el diámetro del producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "엣지 부분 및 각진 부분의 균일한 UV 조사",
+      "ko": "엣지 부분 및 각진 부분의 균일한 UV 조사",
+      "tr": {
+        "en": "Even UV irradiation of edges and corners",
+        "zh": "边缘及棱角部位的均匀UV照射",
+        "ja": "エッジ部や角部への均一なUV照射",
+        "hi": "किनारों और कोनों का समान UV विकिरण",
+        "es": "Irradiación UV uniforme de bordes y esquinas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "피조사물과 광원의 조사 높이, 각도 조절 가능",
+      "ko": "피조사물과 광원의 조사 높이, 각도 조절 가능",
+      "tr": {
+        "en": "Adjustable irradiation height and angle between object and light source",
+        "zh": "可调节被照射物与光源的照射高度和角度",
+        "ja": "被照射物と光源の照射高さ・角度を調整可能",
+        "hi": "वस्तु और प्रकाश स्रोत के बीच विकिरण ऊँचाई और कोण समायोज्य",
+        "es": "Altura y ángulo de irradiación ajustables entre objeto y fuente"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "컨베이어 속도 조절",
+      "ko": "컨베이어 속도 조절",
+      "tr": {
+        "en": "Conveyor speed control",
+        "zh": "输送速度调节",
+        "ja": "コンベア速度調整",
+        "hi": "कन्वेयर गति नियंत्रण",
+        "es": "Ajuste de velocidad del transportador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "수은 / 메탈할라이드 램프 겸용",
+      "ko": "수은 / 메탈할라이드 램프 겸용",
+      "tr": {
+        "en": "Works with mercury and metal halide lamps",
+        "zh": "汞灯 / 金属卤化物灯通用",
+        "ja": "水銀 / メタルハライドランプ兼用",
+        "hi": "मर्करी और मेटल हैलाइड दोनों लैंप के साथ",
+        "es": "Compatible con lámparas de mercurio y de halogenuros metálicos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "램프 사용시간 타이머, 램프 소등 감지 장치 내장",
+      "ko": "램프 사용시간 타이머, 램프 소등 감지 장치 내장",
+      "tr": {
+        "en": "Built-in lamp hour timer and lamp-out detector",
+        "zh": "内置灯管使用时间计时器与熄灯检测装置",
+        "ja": "ランプ使用時間タイマー・ランプ消灯検知装置を内蔵",
+        "hi": "अंतर्निहित लैंप घंटा टाइमर व लैंप-बंद डिटेक्टर",
+        "es": "Contador de horas y detector de lámpara apagada integrados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 특수 곡면(3D) UV 시스템",
+      "base": "강제 공냉식 냉각 방식",
+      "ko": "강제 공냉식 냉각 방식",
+      "tr": {
+        "en": "Forced air cooling",
+        "zh": "强制风冷冷却方式",
+        "ja": "強制空冷方式",
+        "hi": "फ़ोर्स्ड एयर कूलिंग",
+        "es": "Refrigeración por aire forzado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특수 곡면(3D) UV 시스템",
+      "base": "사이즈",
+      "ko": "사이즈",
+      "tr": {
+        "en": "Size",
+        "zh": "尺寸",
+        "ja": "サイズ",
+        "hi": "आकार",
+        "es": "Tamaño"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 특수 곡면(3D) UV 시스템",
+      "base": "분류",
+      "ko": "분류",
+      "tr": {
+        "en": "Category",
+        "zh": "分类",
+        "ja": "分類",
+        "hi": "श्रेणी",
+        "es": "Categoría"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 특수 곡면(3D) UV 시스템",
+      "base": "내용",
+      "ko": "내용",
+      "tr": {
+        "en": "Message",
+        "zh": "内容",
+        "ja": "内容",
+        "hi": "संदेश",
+        "es": "Mensaje"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "Length of Conveyor",
+      "ko": "Length of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "1,500~3,000mm",
+      "ko": "1,500~3,000mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "Width of Conveyor",
+      "ko": "Width of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "300~800mm",
+      "ko": "300~800mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "UV Lamp Q'ty",
+      "ko": "UV Lamp Q'ty",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 특수 곡면(3D) UV 시스템",
+      "base": "2~4 (Mercury, Metal Halide)",
+      "ko": "2~4 (Mercury, Metal Halide)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 특수 곡면(3D) UV 시스템",
+      "base": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "ko": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "tr": {
+        "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+        "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+        "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+        "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+        "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 특수 곡면(3D) UV 시스템",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 특수 곡면(3D) UV 시스템",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 특수 곡면(3D) UV 시스템",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 특수 곡면(3D) UV 시스템",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 특수 곡면(3D) UV 시스템",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/N7_0g4ogf5o.webp",
+      "ko": "/assets/media/yt/N7_0g4ogf5o.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "화장품 용기 UV LED 시스템",
+      "ko": "화장품 용기 UV LED 시스템",
+      "tr": {
+        "en": "UV LED system for cosmetic containers",
+        "zh": "化妆品容器UV LED系统",
+        "ja": "化粧品容器用UV LEDシステム",
+        "hi": "कॉस्मेटिक कंटेनरों के लिए UV LED सिस्टम",
+        "es": "Sistema UV LED para envases cosméticos"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/xohZHZim4KY.webp",
+      "ko": "/assets/media/yt/xohZHZim4KY.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "화장품 경화기",
+      "ko": "화장품 경화기",
+      "tr": {
+        "en": "Cosmetics curing unit",
+        "zh": "化妆品固化机",
+        "ja": "化粧品硬化装置",
+        "hi": "कॉस्मेटिक्स क्योरिंग यूनिट",
+        "es": "Equipo de curado para cosméticos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

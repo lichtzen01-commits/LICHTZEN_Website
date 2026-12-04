@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="same-origin">
+  <title>리트젠 홈페이지 관리</title>
+  <link href="config.yml" type="text/yaml" rel="cms-config-url">
+  <style>
+    :root { color-scheme: light; }
+    body { margin: 0; background: #eff0f4; }
+  </style>
+</head>
+<body>
+  <!-- Decap CMS, pinned version with an integrity check. Its other files load from the same folder on jsDelivr. -->
+  <script src="https://cdn.jsdelivr.net/npm/decap-cms@3.17.3/dist/decap-cms.js"
+          integrity="sha384-RWRzuHfiZSWCt3nEvG7B0v3cMgM1C2UuJmgBSL92GQh4uXmNSkbcthql/mNBqvjr"
+          crossorigin="anonymous"></script>
+  <script>
+    // Site photos are stored as /assets/... (the site root). The editor lives one folder down (/admin/),
+    // so show their previews from ../assets/... — this only changes the preview, never the saved value.
+    new MutationObserver(function () {
+      document.querySelectorAll('img[src^="/assets/"]').forEach(function (img) {
+        img.setAttribute('src', '..' + img.getAttribute('src'));
+      });
+    }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['src'] });
+  </script>
+</body>
+</html>

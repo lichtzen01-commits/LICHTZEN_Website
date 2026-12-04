@@ -1,0 +1,33 @@
+{
+  "title": "리트젠 LICHTZEN  (/website/)",
+  "url": "/website/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "리트젠 LICHTZEN",
+      "ko": "리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "LICHTZEN",
+        "zh": "LICHTZEN",
+        "ja": "LICHTZEN",
+        "hi": "LICHTZEN",
+        "es": "LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 홈페이지로 이동",
+      "ko": "리트젠 홈페이지로 이동",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    }
+  ]
+}

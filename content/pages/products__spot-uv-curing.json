@@ -1,0 +1,1989 @@
+{
+  "title": "SPOT UV 경화기  (/products/spot-uv-curing/)",
+  "url": "/products/spot-uv-curing/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "SPOT UV 경화기 | 리트젠 LICHTZEN",
+      "ko": "SPOT UV 경화기 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "SPOT UV Curing Unit | LICHTZEN",
+        "zh": "SPOT UV固化机 | LICHTZEN",
+        "ja": "SPOT UV硬化装置 | LICHTZEN",
+        "hi": "SPOT UV क्योरिंग यूनिट | LICHTZEN",
+        "es": "Unidad de curado SPOT UV | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "SPOT UV 경화기. 라이트가이드로 특정 부위에 UV를 집중해 두꺼운 접착제를 빠르게 경화하며 PLC 연동과 풋 스위치 셔터 제어를 지원합니다.",
+      "ko": "SPOT UV 경화기. 라이트가이드로 특정 부위에 UV를 집중해 두꺼운 접착제를 빠르게 경화하며 PLC 연동과 풋 스위치 셔터 제어를 지원합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "SPOT UV curing unit. A light guide concentrates UV on a specific area to cure thick adhesives quickly, with PLC integration and foot-switch shutter control.",
+        "zh": "SPOT UV固化机。通过光导将UV集中于特定部位，快速固化厚粘合剂，支持PLC联动和脚踏开关快门控制。",
+        "ja": "SPOT UV硬化装置。ライトガイドで特定部位にUVを集中させ厚い接着剤をすばやく硬化し、PLC連動とフットスイッチによるシャッター制御に対応します。",
+        "hi": "SPOT UV क्योरिंग यूनिट: लाइट गाइड UV को विशिष्ट क्षेत्र पर केंद्रित कर मोटे चिपकने वाले पदार्थ जल्दी क्योर करता है, PLC और फ़ुट-स्विच शटर नियंत्रण के साथ।",
+        "es": "Unidad de curado SPOT UV: una guía de luz concentra la UV en una zona concreta para curar rápido adhesivos gruesos, con conexión PLC y control del obturador por pedal."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "SPOT UV 경화기",
+      "ko": "SPOT UV 경화기",
+      "tr": {
+        "en": "SPOT UV curing unit",
+        "zh": "SPOT UV固化机",
+        "ja": "SPOT UV硬化機",
+        "hi": "SPOT UV क्योरिंग यूनिट",
+        "es": "Unidad de curado SPOT UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · SPOT UV 경화기",
+      "base": "/assets/media/innocure-5000.webp",
+      "ko": "/assets/media/innocure-5000.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · SPOT UV 경화기",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · SPOT UV 경화기",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · SPOT UV 경화기",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · SPOT UV 경화기",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · SPOT UV 경화기",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · SPOT UV 경화기",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · SPOT UV 경화기",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · SPOT UV 경화기",
+      "base": "파장",
+      "ko": "파장",
+      "tr": {
+        "en": "Wavelength",
+        "zh": "波长",
+        "ja": "波長",
+        "hi": "तरंगदैर्ध्य",
+        "es": "Longitud de onda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · SPOT UV 경화기",
+      "base": "365 nm",
+      "ko": "365 nm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · SPOT UV 경화기",
+      "base": "조사 방식",
+      "ko": "조사 방식",
+      "tr": {
+        "en": "Irradiation format",
+        "zh": "照射形式",
+        "ja": "照射形式",
+        "hi": "विकिरण स्वरूप",
+        "es": "Formato de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · SPOT UV 경화기",
+      "base": "스팟",
+      "ko": "스팟",
+      "tr": {
+        "en": "Spot",
+        "zh": "点光源",
+        "ja": "スポット",
+        "hi": "स्पॉट",
+        "es": "Puntual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · SPOT UV 경화기",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "부분적으로 높은 UV 강도가 요구되는 분야에 적합",
+      "ko": "부분적으로 높은 UV 강도가 요구되는 분야에 적합",
+      "tr": {
+        "en": "Suited to applications needing high UV intensity in specific areas",
+        "zh": "适用于局部需要高UV强度的领域",
+        "ja": "部分的に高いUV強度が求められる分野に最適",
+        "hi": "विशिष्ट क्षेत्रों में उच्च UV तीव्रता वाले अनुप्रयोगों के लिए उपयुक्त",
+        "es": "Adecuada para aplicaciones que requieren alta intensidad UV en zonas concretas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "라이트가이드를 이용한 조사장치로 특정 조사부위의 UV 강도를 집중시켜 경화시간 단축",
+      "ko": "라이트가이드를 이용한 조사장치로 특정 조사부위의 UV 강도를 집중시켜 경화시간 단축",
+      "tr": {
+        "en": "Light-guide irradiation concentrates UV intensity on the target area, shortening curing time",
+        "zh": "利用光导的照射装置，集中特定照射部位的UV强度，缩短固化时间",
+        "ja": "ライトガイドを用いた照射装置で特定部位のUV強度を集中させ、硬化時間を短縮",
+        "hi": "लाइट-गाइड विकिरण लक्षित क्षेत्र पर UV तीव्रता केंद्रित करता है, क्योरिंग समय घटाता है",
+        "es": "La irradiación con guía de luz concentra la intensidad UV en la zona objetivo y acorta el curado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "두꺼운 접착제 / 점착제에 대해 신속 경화 가능",
+      "ko": "두꺼운 접착제 / 점착제에 대해 신속 경화 가능",
+      "tr": {
+        "en": "Fast curing of thick adhesives and pressure-sensitive adhesives",
+        "zh": "可快速固化厚粘合剂/粘着剂",
+        "ja": "厚い接着剤・粘着剤も迅速に硬化",
+        "hi": "मोटे चिपकने वाले और दाब-संवेदी चिपकने वाले पदार्थों की तेज़ क्योरिंग",
+        "es": "Curado rápido de adhesivos y adhesivos sensibles a la presión gruesos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "마이크로프로세서 제어",
+      "ko": "마이크로프로세서 제어",
+      "tr": {
+        "en": "Microprocessor control",
+        "zh": "微处理器控制",
+        "ja": "マイクロプロセッサー制御",
+        "hi": "माइक्रोप्रोसेसर नियंत्रण",
+        "es": "Control por microprocesador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "PLC 인터페이스",
+      "ko": "PLC 인터페이스",
+      "tr": {
+        "en": "PLC interface",
+        "zh": "PLC接口",
+        "ja": "PLCインターフェース",
+        "hi": "PLC इंटरफ़ेस",
+        "es": "Interfaz PLC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "고연도 / 고역률",
+      "ko": "고연도 / 고역률",
+      "tr": {
+        "en": "High brightness / high power factor",
+        "zh": "高亮度 / 高功率因数",
+        "ja": "高輝度 / 高力率",
+        "hi": "उच्च चमक / उच्च पावर फ़ैक्टर",
+        "es": "Alto brillo / alto factor de potencia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "컴팩트한 디자인",
+      "ko": "컴팩트한 디자인",
+      "tr": {
+        "en": "Compact design",
+        "zh": "紧凑设计",
+        "ja": "コンパクトなデザイン",
+        "hi": "कॉम्पैक्ट डिज़ाइन",
+        "es": "Diseño compacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "UV 램프 사용자 직접 ON/OFF 가능",
+      "ko": "UV 램프 사용자 직접 ON/OFF 가능",
+      "tr": {
+        "en": "UV lamp can be switched on/off by the user",
+        "zh": "用户可直接开关UV灯",
+        "ja": "UVランプをユーザーが直接ON/OFF可能",
+        "hi": "उपयोगकर्ता UV लैंप चालू/बंद कर सकता है",
+        "es": "El usuario puede encender y apagar la lámpara UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "작업모드 기억 및 자동 복귀 기능",
+      "ko": "작업모드 기억 및 자동 복귀 기능",
+      "tr": {
+        "en": "Remembers operating mode and resumes automatically",
+        "zh": "作业模式记忆及自动恢复功能",
+        "ja": "作業モードの記憶と自動復帰機能",
+        "hi": "कार्य मोड याद रखता है और स्वतः फिर शुरू करता है",
+        "es": "Memoriza el modo de trabajo y lo recupera automáticamente"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "발판스위치에 의한 셔터스위치 ON/OFF 기능",
+      "ko": "발판스위치에 의한 셔터스위치 ON/OFF 기능",
+      "tr": {
+        "en": "Shutter on/off by foot switch",
+        "zh": "通过脚踏开关控制快门开关",
+        "ja": "フットスイッチによるシャッターON/OFF機能",
+        "hi": "फ़ुट स्विच से शटर चालू/बंद",
+        "es": "Obturador accionado por pedal"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "MANUAL / AUTO / PULSE MODE 지원",
+      "ko": "MANUAL / AUTO / PULSE MODE 지원",
+      "tr": {
+        "en": "MANUAL / AUTO / PULSE modes",
+        "zh": "支持MANUAL / AUTO / PULSE模式",
+        "ja": "MANUAL / AUTO / PULSEモード対応",
+        "hi": "MANUAL / AUTO / PULSE मोड",
+        "es": "Modos MANUAL / AUTO / PULSE"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "LCD 디스플레이",
+      "ko": "LCD 디스플레이",
+      "tr": {
+        "en": "LCD display",
+        "zh": "LCD显示屏",
+        "ja": "LCDディスプレイ",
+        "hi": "LCD डिस्प्ले",
+        "es": "Pantalla LCD"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "램프 교체 용이",
+      "ko": "램프 교체 용이",
+      "tr": {
+        "en": "Easy lamp replacement",
+        "zh": "便于更换灯",
+        "ja": "ランプ交換が簡単",
+        "hi": "लैंप बदलना आसान",
+        "es": "Fácil sustitución de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "경제적이고 합리적인 가격",
+      "ko": "경제적이고 합리적인 가격",
+      "tr": {
+        "en": "Economical, reasonable price",
+        "zh": "经济合理的价格",
+        "ja": "経済的で手頃な価格",
+        "hi": "किफ़ायती, उचित मूल्य",
+        "es": "Precio económico y razonable"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "CE 인증",
+      "ko": "CE 인증",
+      "tr": {
+        "en": "CE certified",
+        "zh": "CE认证",
+        "ja": "CE認証",
+        "hi": "CE प्रमाणित",
+        "es": "Certificación CE"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · SPOT UV 경화기",
+      "base": "적용",
+      "ko": "적용",
+      "tr": {
+        "en": "Applications",
+        "zh": "应用",
+        "ja": "用途",
+        "hi": "अनुप्रयोग",
+        "es": "Aplicaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "칩 본딩, 광학부품 접착, 스크린 인쇄의 국부 경화",
+      "ko": "칩 본딩, 광학부품 접착, 스크린 인쇄의 국부 경화",
+      "tr": {
+        "en": "Chip bonding, bonding optical parts, spot curing of screen printing",
+        "zh": "芯片粘接、光学零件粘接、丝网印刷的局部固化",
+        "ja": "チップボンディング、光学部品の接着、スクリーン印刷の局所硬化",
+        "hi": "चिप बॉन्डिंग, ऑप्टिकल पुर्ज़ों की बॉन्डिंग, स्क्रीन प्रिंटिंग की स्थानीय क्योरिंग",
+        "es": "Unión de chips, pegado de componentes ópticos, curado localizado de serigrafía"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "전자부품 고정, 유리부품 접착 (세라믹, 렌즈 등)",
+      "ko": "전자부품 고정, 유리부품 접착 (세라믹, 렌즈 등)",
+      "tr": {
+        "en": "Fixing electronic components, bonding glass parts (ceramics, lenses, etc.)",
+        "zh": "电子零件固定、玻璃零件粘接（陶瓷、透镜等）",
+        "ja": "電子部品の固定、ガラス部品の接着（セラミック、レンズなど）",
+        "hi": "इलेक्ट्रॉनिक पुर्ज़े फ़िक्स करना, काँच के पुर्ज़ों की बॉन्डिंग (सिरेमिक, लेंस आदि)",
+        "es": "Fijación de componentes electrónicos, pegado de piezas de vidrio (cerámica, lentes, etc.)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "코일 권선의 마감처리(본딩), 액정의 접착 씰",
+      "ko": "코일 권선의 마감처리(본딩), 액정의 접착 씰",
+      "tr": {
+        "en": "Finishing coil windings (bonding), adhesive seals for liquid crystals",
+        "zh": "线圈绕组的收尾处理（粘接）、液晶的粘接密封",
+        "ja": "コイル巻線の仕上げ（接着）、液晶の接着シール",
+        "hi": "कॉइल वाइंडिंग की फ़िनिशिंग (बॉन्डिंग), लिक्विड क्रिस्टल की चिपकने वाली सील",
+        "es": "Acabado (unión) de bobinados, sellos adhesivos de cristal líquido"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "전기 재료 보호 코팅(Potting & Encapsulating) 접합",
+      "ko": "전기 재료 보호 코팅(Potting & Encapsulating) 접합",
+      "tr": {
+        "en": "Protective coatings for electrical materials (potting & encapsulating)",
+        "zh": "电气材料保护涂层（灌封与封装）粘接",
+        "ja": "電気材料の保護コーティング（ポッティング・封止）の接着",
+        "hi": "विद्युत सामग्री की सुरक्षात्मक कोटिंग (पॉटिंग और एनकैप्सुलेटिंग)",
+        "es": "Recubrimientos protectores de materiales eléctricos (encapsulado)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "열에 약한 재질의 접착, 의료기기 부품 접착",
+      "ko": "열에 약한 재질의 접착, 의료기기 부품 접착",
+      "tr": {
+        "en": "Bonding heat-sensitive materials and medical device parts",
+        "zh": "不耐热材料的粘接、医疗器械零件粘接",
+        "ja": "熱に弱い材料の接着、医療機器部品の接着",
+        "hi": "ताप-संवेदनशील सामग्री और चिकित्सा उपकरण पुर्ज़ों की बॉन्डिंग",
+        "es": "Unión de materiales sensibles al calor y de piezas de dispositivos médicos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · SPOT UV 경화기",
+      "base": "기타 다양한 국부 경화를 필요로 하는 분야",
+      "ko": "기타 다양한 국부 경화를 필요로 하는 분야",
+      "tr": {
+        "en": "Other applications needing spot curing",
+        "zh": "其他需要局部固化的各种领域",
+        "ja": "その他、局所硬化が必要なさまざまな分野",
+        "hi": "स्थानीय क्योरिंग की आवश्यकता वाले अन्य अनुप्रयोग",
+        "es": "Otras aplicaciones que requieren curado localizado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · SPOT UV 경화기",
+      "base": "시스템 사양",
+      "ko": "시스템 사양",
+      "tr": {
+        "en": "System specifications",
+        "zh": "系统规格",
+        "ja": "システム仕様",
+        "hi": "सिस्टम विनिर्देश",
+        "es": "Especificaciones del sistema"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "MODEL",
+      "ko": "MODEL",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "INNO-CURE 2000",
+      "ko": "INNO-CURE 2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "INNO-CURE 5000",
+      "ko": "INNO-CURE 5000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "REMARKS",
+      "ko": "REMARKS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "입력사양",
+      "ko": "입력사양",
+      "tr": {
+        "en": "Input specifications",
+        "zh": "输入规格",
+        "ja": "入力仕様",
+        "hi": "इनपुट विनिर्देश",
+        "es": "Especificaciones de entrada"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "220VAC, 50/60Hz",
+      "ko": "220VAC, 50/60Hz",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "입력전력",
+      "ko": "입력전력",
+      "tr": {
+        "en": "Input power",
+        "zh": "输入功率",
+        "ja": "入力電力",
+        "hi": "इनपुट पावर",
+        "es": "Potencia de entrada"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "100W",
+      "ko": "100W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "200W",
+      "ko": "200W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "UV Lamp",
+      "ko": "UV Lamp",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Mercury Short Arc Lamp",
+      "ko": "Mercury Short Arc Lamp",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "램프용량",
+      "ko": "램프용량",
+      "tr": {
+        "en": "Lamp power",
+        "zh": "灯管功率",
+        "ja": "ランプ容量",
+        "hi": "लैंप पावर",
+        "es": "Potencia de la lámpara"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "80W",
+      "ko": "80W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "램프수명",
+      "ko": "램프수명",
+      "tr": {
+        "en": "Lamp life",
+        "zh": "灯寿命",
+        "ja": "ランプ寿命",
+        "hi": "लैंप जीवनकाल",
+        "es": "Vida útil de la lámpara"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "2,000HR",
+      "ko": "2,000HR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "UV 강도",
+      "ko": "UV 강도",
+      "tr": {
+        "en": "UV intensity",
+        "zh": "UV强度",
+        "ja": "UV強度",
+        "hi": "UV तीव्रता",
+        "es": "Intensidad UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Approx.2,000mW/㎠",
+      "ko": "Approx.2,000mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Approx.5,000mW/㎠",
+      "ko": "Approx.5,000mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "@365nm(peak)",
+      "ko": "@365nm(peak)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "총 UV 에너지",
+      "ko": "총 UV 에너지",
+      "tr": {
+        "en": "Total UV energy",
+        "zh": "总UV能量",
+        "ja": "総UVエネルギー",
+        "hi": "कुल UV ऊर्जा",
+        "es": "Energía UV total"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Approx.3,000mW/㎠",
+      "ko": "Approx.3,000mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Approx.7,000mW/㎠",
+      "ko": "Approx.7,000mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "250~450nm",
+      "ko": "250~450nm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "강도 조절",
+      "ko": "강도 조절",
+      "tr": {
+        "en": "Intensity adjustment",
+        "zh": "强度调节",
+        "ja": "強度調整",
+        "hi": "तीव्रता समायोजन",
+        "es": "Ajuste de intensidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "불가",
+      "ko": "불가",
+      "tr": {
+        "en": "Not available",
+        "zh": "不可",
+        "ja": "不可",
+        "hi": "उपलब्ध नहीं",
+        "es": "No disponible"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "조광판에 의한 수동제어",
+      "ko": "조광판에 의한 수동제어",
+      "tr": {
+        "en": "Manual control with dimming plate",
+        "zh": "通过调光板手动控制",
+        "ja": "調光板による手動制御",
+        "hi": "डिमिंग प्लेट से मैनुअल नियंत्रण",
+        "es": "Control manual con placa atenuadora"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "전원장치",
+      "ko": "전원장치",
+      "tr": {
+        "en": "Power supply",
+        "zh": "电源装置",
+        "ja": "電源装置",
+        "hi": "पावर सप्लाई",
+        "es": "Fuente de alimentación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "전자식 안정기",
+      "ko": "전자식 안정기",
+      "tr": {
+        "en": "Electronic ballast",
+        "zh": "电子镇流器",
+        "ja": "電子安定器",
+        "hi": "इलेक्ट्रॉनिक बैलास्ट",
+        "es": "Balasto electrónico"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "제어방식",
+      "ko": "제어방식",
+      "tr": {
+        "en": "Control method",
+        "zh": "控制方式",
+        "ja": "制御方式",
+        "hi": "नियंत्रण विधि",
+        "es": "Método de control"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "마이크로 프로세서",
+      "ko": "마이크로 프로세서",
+      "tr": {
+        "en": "Microprocessor",
+        "zh": "微处理器",
+        "ja": "マイクロプロセッサー",
+        "hi": "माइक्रोप्रोसेसर",
+        "es": "Microprocesador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "워밍업 대기시간",
+      "ko": "워밍업 대기시간",
+      "tr": {
+        "en": "Warm-up time",
+        "zh": "预热等待时间",
+        "ja": "ウォームアップ待機時間",
+        "hi": "वार्म-अप समय",
+        "es": "Tiempo de calentamiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "2분",
+      "ko": "2분",
+      "tr": {
+        "en": "2 minutes",
+        "zh": "2分钟",
+        "ja": "2分",
+        "hi": "2 मिनट",
+        "es": "2 minutos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "운용모드",
+      "ko": "운용모드",
+      "tr": {
+        "en": "Operating mode",
+        "zh": "运行模式",
+        "ja": "運転モード",
+        "hi": "संचालन मोड",
+        "es": "Modo de operación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Auto Mode : 설정된 조사시간에 의한 셔터 제어",
+      "ko": "Auto Mode : 설정된 조사시간에 의한 셔터 제어",
+      "tr": {
+        "en": "Auto mode: shutter control by set irradiation time",
+        "zh": "Auto Mode：按设定照射时间控制快门",
+        "ja": "Auto Mode：設定した照射時間によるシャッター制御",
+        "hi": "ऑटो मोड: निर्धारित विकिरण समय के अनुसार शटर नियंत्रण",
+        "es": "Modo Auto: control del obturador según el tiempo de irradiación fijado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Manual Mode : 수동에 의한 셔터 제어",
+      "ko": "Manual Mode : 수동에 의한 셔터 제어",
+      "tr": {
+        "en": "Manual mode: manual shutter control",
+        "zh": "Manual Mode：手动控制快门",
+        "ja": "Manual Mode：手動によるシャッター制御",
+        "hi": "मैनुअल मोड: हाथ से शटर नियंत्रण",
+        "es": "Modo Manual: control manual del obturador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Pulse Mode : 설정된 조사시간과 인터벌에 의한 주기적인 셔터 제어",
+      "ko": "Pulse Mode : 설정된 조사시간과 인터벌에 의한 주기적인 셔터 제어",
+      "tr": {
+        "en": "Pulse mode: periodic shutter control by set irradiation time and interval",
+        "zh": "Pulse Mode：按设定照射时间和间隔周期性控制快门",
+        "ja": "Pulse Mode：設定した照射時間と間隔による周期的なシャッター制御",
+        "hi": "पल्स मोड: निर्धारित विकिरण समय और अंतराल के अनुसार आवधिक शटर नियंत्रण",
+        "es": "Modo Pulse: control periódico del obturador según el tiempo e intervalo fijados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "표준사양",
+      "ko": "표준사양",
+      "tr": {
+        "en": "Standard specifications",
+        "zh": "标准规格",
+        "ja": "標準仕様",
+        "hi": "मानक विनिर्देश",
+        "es": "Especificaciones estándar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "모드조절",
+      "ko": "모드조절",
+      "tr": {
+        "en": "Mode control",
+        "zh": "模式调节",
+        "ja": "モード調整",
+        "hi": "मोड चयन",
+        "es": "Selección de modo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Auto Mode → Manual Mode → Pluse Mode → Operating Time → Turn On Time, Timer Set Mode",
+      "ko": "Auto Mode → Manual Mode → Pluse Mode → Operating Time → Turn On Time, Timer Set Mode",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "발판 스위치",
+      "ko": "발판 스위치",
+      "tr": {
+        "en": "Foot switch",
+        "zh": "脚踏开关",
+        "ja": "フットスイッチ",
+        "hi": "फ़ुट स्विच",
+        "es": "Pedal"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Shutter Open / Close",
+      "ko": "Shutter Open / Close",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "라이트 가이드",
+      "ko": "라이트 가이드",
+      "tr": {
+        "en": "Light guide",
+        "zh": "光导",
+        "ja": "ライトガイド",
+        "hi": "लाइट गाइड",
+        "es": "Guía de luz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Liquid Light Guide Type",
+      "ko": "Liquid Light Guide Type",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "1분기(Branch)×5mm(φ)×1,000mm(L)",
+      "ko": "1분기(Branch)×5mm(φ)×1,000mm(L)",
+      "tr": {
+        "en": "1 branch × 5 mm (φ) × 1,000 mm (L)",
+        "zh": "1分支×5mm(φ)×1,000mm(L)",
+        "ja": "1分岐×5mm(φ)×1,000mm(L)",
+        "hi": "1 शाखा × 5 mm (φ) × 1,000 mm (L)",
+        "es": "1 ramal × 5 mm (φ) × 1.000 mm (L)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "2분기(Branch)×5mm(φ)×1,000mm(L)",
+      "ko": "2분기(Branch)×5mm(φ)×1,000mm(L)",
+      "tr": {
+        "en": "2 branches × 5 mm (φ) × 1,000 mm (L)",
+        "zh": "2分支×5mm(φ)×1,000mm(L)",
+        "ja": "2分岐×5mm(φ)×1,000mm(L)",
+        "hi": "2 शाखाएँ × 5 mm (φ) × 1,000 mm (L)",
+        "es": "2 ramales × 5 mm (φ) × 1.000 mm (L)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "3분기(Branch)×5mm(φ)×1,000mm(L)",
+      "ko": "3분기(Branch)×5mm(φ)×1,000mm(L)",
+      "tr": {
+        "en": "3 branches × 5 mm (φ) × 1,000 mm (L)",
+        "zh": "3分支×5mm(φ)×1,000mm(L)",
+        "ja": "3分岐×5mm(φ)×1,000mm(L)",
+        "hi": "3 शाखाएँ × 5 mm (φ) × 1,000 mm (L)",
+        "es": "3 ramales × 5 mm (φ) × 1.000 mm (L)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "4분기(Branch)×5mm(φ)×1,000mm(L)",
+      "ko": "4분기(Branch)×5mm(φ)×1,000mm(L)",
+      "tr": {
+        "en": "4 branches × 5 mm (φ) × 1,000 mm (L)",
+        "zh": "4分支×5mm(φ)×1,000mm(L)",
+        "ja": "4分岐×5mm(φ)×1,000mm(L)",
+        "hi": "4 शाखाएँ × 5 mm (φ) × 1,000 mm (L)",
+        "es": "4 ramales × 5 mm (φ) × 1.000 mm (L)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "※ 그 외 사양 주문 제작 가능",
+      "ko": "※ 그 외 사양 주문 제작 가능",
+      "tr": {
+        "en": "※ Other specifications can be made to order",
+        "zh": "※ 其他规格可定制",
+        "ja": "※ その他の仕様も受注製作可能",
+        "hi": "※ अन्य विनिर्देश ऑर्डर पर",
+        "es": "※ Otras especificaciones a medida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Standard",
+      "ko": "Standard",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "Option",
+      "ko": "Option",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "안전",
+      "ko": "안전",
+      "tr": {
+        "en": "Safety",
+        "zh": "安全",
+        "ja": "安全",
+        "hi": "सुरक्षा",
+        "es": "Seguridad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "제품 커버 오픈, 동작 중 과열시 자동 전원 차단 기능",
+      "ko": "제품 커버 오픈, 동작 중 과열시 자동 전원 차단 기능",
+      "tr": {
+        "en": "Automatic power cut-off when the cover is opened or the unit overheats",
+        "zh": "产品盖打开或运行中过热时自动断电",
+        "ja": "製品カバーを開けたときや動作中の過熱時に自動で電源を遮断",
+        "hi": "कवर खुलने या अति-ताप होने पर स्वचालित बिजली कटौती",
+        "es": "Corte automático de alimentación al abrir la tapa o por sobrecalentamiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "제품크기",
+      "ko": "제품크기",
+      "tr": {
+        "en": "Dimensions",
+        "zh": "产品尺寸",
+        "ja": "製品サイズ",
+        "hi": "आयाम",
+        "es": "Dimensiones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "250(W)×275(D)×180(H)mm",
+      "ko": "250(W)×275(D)×180(H)mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "210(W)×300(D)×300(H)mm",
+      "ko": "210(W)×300(D)×300(H)mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "제품무게",
+      "ko": "제품무게",
+      "tr": {
+        "en": "Weight",
+        "zh": "产品重量",
+        "ja": "製品重量",
+        "hi": "वज़न",
+        "es": "Peso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "6.0kgs",
+      "ko": "6.0kgs",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "8.4kgs",
+      "ko": "8.4kgs",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · SPOT UV 경화기",
+      "base": "/assets/optimized/bb6ad20bbd23.webp",
+      "ko": "/assets/optimized/bb6ad20bbd23.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · SPOT UV 경화기",
+      "base": "Liquid Light Guide 케이블 이미지",
+      "ko": "Liquid Light Guide 케이블 이미지",
+      "tr": {
+        "en": "Liquid light guide cable image",
+        "zh": "液体光导电缆图片",
+        "ja": "リキッドライトガイドケーブル画像",
+        "hi": "लिक्विड लाइट गाइड केबल चित्र",
+        "es": "Imagen del cable de guía de luz líquida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "분기수",
+      "ko": "분기수",
+      "tr": {
+        "en": "Branches",
+        "zh": "分支数",
+        "ja": "分岐数",
+        "hi": "शाखाएँ",
+        "es": "Ramales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · SPOT UV 경화기",
+      "base": "세부사양",
+      "ko": "세부사양",
+      "tr": {
+        "en": "Detailed specifications",
+        "zh": "详细规格",
+        "ja": "詳細仕様",
+        "hi": "विस्तृत विनिर्देश",
+        "es": "Especificaciones detalladas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS13-1000",
+      "ko": "LS13-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "1",
+      "ko": "1",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "3mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "ko": "3mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS13-1500",
+      "ko": "LS13-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "3mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "ko": "3mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS13-2000",
+      "ko": "LS13-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "3mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "ko": "3mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS15-1000",
+      "ko": "LS15-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "5mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "ko": "5mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS15-1500",
+      "ko": "LS15-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "5mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "ko": "5mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS15-2000",
+      "ko": "LS15-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "5mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "ko": "5mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS18-1000",
+      "ko": "LS18-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "8mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "ko": "8mm(Φ)×1,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS18-1500",
+      "ko": "LS18-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "8mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "ko": "8mm(Φ)×1,500mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS18-2000",
+      "ko": "LS18-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "8mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "ko": "8mm(Φ)×2,000mm(L) Liquid Light Guide",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS23-1000",
+      "ko": "LS23-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "2",
+      "ko": "2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS23-1500",
+      "ko": "LS23-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS23-2000",
+      "ko": "LS23-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS33-1000",
+      "ko": "LS33-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "3",
+      "ko": "3",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS33-1500",
+      "ko": "LS33-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS33-2000",
+      "ko": "LS33-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS43-1000",
+      "ko": "LS43-1000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "4",
+      "ko": "4",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS43-1500",
+      "ko": "LS43-1500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · SPOT UV 경화기",
+      "base": "LS43-2000",
+      "ko": "LS43-2000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · SPOT UV 경화기",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · SPOT UV 경화기",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · SPOT UV 경화기",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · SPOT UV 경화기",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · SPOT UV 경화기",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/yMkU-Z1KLWM.webp",
+      "ko": "/assets/media/yt/yMkU-Z1KLWM.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "INNOCURE 5000",
+      "ko": "INNOCURE 5000",
+      "tr": {
+        "en": "INNOCURE 5000",
+        "zh": "INNOCURE 5000",
+        "ja": "INNOCURE 5000",
+        "hi": "INNOCURE 5000",
+        "es": "INNOCURE 5000"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

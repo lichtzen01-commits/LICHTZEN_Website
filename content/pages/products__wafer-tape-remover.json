@@ -1,0 +1,612 @@
+{
+  "title": "WAFER TAPE REMOVER UV 시스템  (/products/wafer-tape-remover/)",
+  "url": "/products/wafer-tape-remover/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "WAFER TAPE REMOVER UV 시스템 | 리트젠 LICHTZEN",
+      "ko": "WAFER TAPE REMOVER UV 시스템 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "WAFER TAPE REMOVER UV System | LICHTZEN",
+        "zh": "WAFER TAPE REMOVER UV系统 | LICHTZEN",
+        "ja": "WAFER TAPE REMOVER UVシステム | LICHTZEN",
+        "hi": "WAFER TAPE REMOVER UV सिस्टम | LICHTZEN",
+        "es": "Sistema UV WAFER TAPE REMOVER | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "WAFER TAPE REMOVER UV 시스템. 웨이퍼 테이프의 안정적인 박리를 위한 UV 경화기로 인치별 제작과 질소(N₂) 퍼지 적용이 가능합니다.",
+      "ko": "WAFER TAPE REMOVER UV 시스템. 웨이퍼 테이프의 안정적인 박리를 위한 UV 경화기로 인치별 제작과 질소(N₂) 퍼지 적용이 가능합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "WAFER TAPE REMOVER UV system. A UV curing unit for stable removal of wafer tape, built per wafer size with optional nitrogen (N₂) purging.",
+        "zh": "WAFER TAPE REMOVER UV系统。用于稳定剥离晶圆胶带的UV固化机，可按英寸尺寸制作并适用氮气（N₂）吹扫。",
+        "ja": "WAFER TAPE REMOVER UVシステム。ウェハーテープを安定して剥離するためのUV硬化装置で、インチ別の製作と窒素（N₂）パージに対応します。",
+        "hi": "WAFER TAPE REMOVER UV सिस्टम: वेफ़र टेप को स्थिरता से हटाने के लिए UV क्योरिंग यूनिट, इंच आकार के अनुसार निर्मित, वैकल्पिक नाइट्रोजन (N₂) पर्ज के साथ।",
+        "es": "Sistema UV WAFER TAPE REMOVER: unidad de curado para despegar de forma estable la cinta de obleas, fabricada por tamaño en pulgadas y con purga de nitrógeno (N₂) opcional."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "WAFER TAPE REMOVER UV 시스템",
+      "ko": "WAFER TAPE REMOVER UV 시스템",
+      "tr": {
+        "en": "WAFER TAPE REMOVER UV system",
+        "zh": "WAFER TAPE REMOVER UV系统",
+        "ja": "WAFER TAPE REMOVER UVシステム",
+        "hi": "WAFER TAPE REMOVER UV सिस्टम",
+        "es": "Sistema UV WAFER TAPE REMOVER"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · WAFER TAPE REMOVER UV 시스",
+      "base": "/assets/optimized/772994bd3cb4.webp",
+      "ko": "/assets/optimized/772994bd3cb4.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · WAFER TAPE REMOVER UV 시스",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · WAFER TAPE REMOVER UV 시스",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · WAFER TAPE REMOVER UV 시스",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · WAFER TAPE REMOVER UV 시스",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · WAFER TAPE REMOVER UV 시스",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · WAFER TAPE REMOVER UV 시스",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · WAFER TAPE REMOVER UV 시스",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · WAFER TAPE REMOVER UV 시스",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "Wafer Tape Remover용 UV 경화기",
+      "ko": "Wafer Tape Remover용 UV 경화기",
+      "tr": {
+        "en": "UV curing unit for wafer tape removal",
+        "zh": "Wafer Tape Remover用UV固化机",
+        "ja": "ウェハーテープリムーバー用UV硬化装置",
+        "hi": "वेफ़र टेप हटाने के लिए UV क्योरिंग यूनिट",
+        "es": "Unidad de curado UV para retirar cinta de obleas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "Tape의 안정적인 제거를 목적으로 한 장비로서 인치 별 제작이 가능",
+      "ko": "Tape의 안정적인 제거를 목적으로 한 장비로서 인치 별 제작이 가능",
+      "tr": {
+        "en": "Designed for stable tape removal and built per wafer size in inches",
+        "zh": "以稳定去除胶带为目的的设备，可按英寸尺寸制作",
+        "ja": "テープの安定した除去を目的とした装置で、インチ別に製作可能",
+        "hi": "टेप को स्थिरता से हटाने के लिए, वेफ़र आकार (इंच) के अनुसार निर्मित",
+        "es": "Diseñada para retirar la cinta de forma estable, fabricada según el tamaño de oblea en pulgadas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "램프의 높낮이를 간단하게 조절할 수 있는 장치(Up/Down Unit) 기본 탑재",
+      "ko": "램프의 높낮이를 간단하게 조절할 수 있는 장치(Up/Down Unit) 기본 탑재",
+      "tr": {
+        "en": "Lamp height adjuster (up/down unit) as standard",
+        "zh": "标配可简单调节灯高度的装置（升降装置）",
+        "ja": "ランプの高さを簡単に調整できる装置（昇降ユニット）を標準搭載",
+        "hi": "लैंप ऊँचाई समायोजक (अप/डाउन यूनिट) मानक रूप से",
+        "es": "Unidad de ajuste de altura de lámpara de serie"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "N2 Purge System 적용 가능",
+      "ko": "N2 Purge System 적용 가능",
+      "tr": {
+        "en": "N₂ purge system available",
+        "zh": "可适用N2吹扫系统",
+        "ja": "N2パージシステム適用可能",
+        "hi": "N₂ पर्ज सिस्टम उपलब्ध",
+        "es": "Sistema de purga de N₂ disponible"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "특수 석영관 사용으로 획기적인 열 감소",
+      "ko": "특수 석영관 사용으로 획기적인 열 감소",
+      "tr": {
+        "en": "Special quartz tube dramatically reduces heat",
+        "zh": "使用特殊石英管，大幅减少热量",
+        "ja": "特殊石英管の使用で熱を大幅に低減",
+        "hi": "विशेष क्वार्ट्ज़ ट्यूब से गर्मी में भारी कमी",
+        "es": "El tubo de cuarzo especial reduce drásticamente el calor"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "각 종 Indicator 설치로 시스템 상태 디스플레이",
+      "ko": "각 종 Indicator 설치로 시스템 상태 디스플레이",
+      "tr": {
+        "en": "Indicators display system status",
+        "zh": "安装各种指示灯，显示系统状态",
+        "ja": "各種インジケーターでシステム状態を表示",
+        "hi": "संकेतक सिस्टम की स्थिति दिखाते हैं",
+        "es": "Indicadores que muestran el estado del sistema"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · WAFER TAPE REMOVER UV 시스",
+      "base": "설치 및 조작이 간편",
+      "ko": "설치 및 조작이 간편",
+      "tr": {
+        "en": "Easy to install and operate",
+        "zh": "安装和操作简便",
+        "ja": "設置と操作が簡単",
+        "hi": "स्थापित करने और चलाने में आसान",
+        "es": "Fácil de instalar y manejar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · WAFER TAPE REMOVER UV 시스",
+      "base": "사이즈",
+      "ko": "사이즈",
+      "tr": {
+        "en": "Size",
+        "zh": "尺寸",
+        "ja": "サイズ",
+        "hi": "आकार",
+        "es": "Tamaño"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · WAFER TAPE REMOVER UV 시스",
+      "base": "분류",
+      "ko": "분류",
+      "tr": {
+        "en": "Category",
+        "zh": "分类",
+        "ja": "分類",
+        "hi": "श्रेणी",
+        "es": "Categoría"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · WAFER TAPE REMOVER UV 시스",
+      "base": "내용",
+      "ko": "내용",
+      "tr": {
+        "en": "Message",
+        "zh": "内容",
+        "ja": "内容",
+        "hi": "संदेश",
+        "es": "Mensaje"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "Length of Conveyor",
+      "ko": "Length of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "1,200~2,000mm",
+      "ko": "1,200~2,000mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "Width of Conveyor",
+      "ko": "Width of Conveyor",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "200~600mm",
+      "ko": "200~600mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "UV Lamp Q'ty",
+      "ko": "UV Lamp Q'ty",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · WAFER TAPE REMOVER UV 시스",
+      "base": "2 (Mercury, Metal Halide)",
+      "ko": "2 (Mercury, Metal Halide)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · WAFER TAPE REMOVER UV 시스",
+      "base": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "ko": "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)",
+      "tr": {
+        "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+        "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+        "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+        "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+        "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · WAFER TAPE REMOVER UV 시스",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · WAFER TAPE REMOVER UV 시스",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · WAFER TAPE REMOVER UV 시스",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · WAFER TAPE REMOVER UV 시스",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · WAFER TAPE REMOVER UV 시스",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · WAFER TAPE REMOVER UV 시스",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "title": "광원 선택은 공정 조건에서 시작합니다.  (/technology/)",
+  "url": "/technology/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "기술·광원 선택 | 리트젠 LICHTZEN",
+      "ko": "기술·광원 선택 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Technology & Light Source Selection | LICHTZEN",
+        "zh": "技术·光源选择 | LICHTZEN",
+        "ja": "技術・光源の選定 | LICHTZEN",
+        "hi": "तकनीक और प्रकाश स्रोत चयन | LICHTZEN",
+        "es": "Tecnología y selección de fuentes de luz | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "UV 램프·UV LED·IR(MIR·NIR) 광원을 고를 때 확인할 파장·조사 형태·냉각·공정 조건을 비교하고, 조건에 맞는 리트젠 제품으로 이동하세요.",
+      "ko": "UV 램프·UV LED·IR(MIR·NIR) 광원을 고를 때 확인할 파장·조사 형태·냉각·공정 조건을 비교하고, 조건에 맞는 리트젠 제품으로 이동하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "Compare wavelength, irradiation shape, cooling and process conditions for UV lamps, UV LEDs and IR (MIR/NIR) sources, and find matching LICHTZEN products.",
+        "zh": "比较选择UV灯·UV LED·IR（MIR·NIR）光源时需确认的波长、照射形态、冷却和工艺条件，并找到合适的LICHTZEN产品。",
+        "ja": "UVランプ・UV LED・IR（MIR・NIR）光源を選ぶ際の波長・照射形状・冷却・工程条件を比較し、条件に合うLICHTZEN製品へ進めます。",
+        "hi": "UV लैंप, UV LED और IR (MIR/NIR) स्रोतों की तरंगदैर्ध्य, विकिरण आकार, कूलिंग और प्रक्रिया शर्तों की तुलना करें और उपयुक्त LICHTZEN उत्पाद पाएँ।",
+        "es": "Compare longitud de onda, forma de irradiación, refrigeración y condiciones de proceso de lámparas UV, UV LED e IR (MIR/NIR), y encuentre productos LICHTZEN."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "TECHNOLOGY & ENGINEERING",
+      "ko": "TECHNOLOGY & ENGINEERING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "광원 선택은 공정 조건에서 시작합니다.",
+      "ko": "광원 선택은 공정 조건에서 시작합니다.",
+      "tr": {
+        "en": "Choosing a light source starts with process conditions.",
+        "zh": "光源选择从工艺条件开始。",
+        "ja": "光源の選定は工程条件から始まります。",
+        "hi": "प्रकाश स्रोत का चयन प्रक्रिया की शर्तों से शुरू होता है।",
+        "es": "La elección de la fuente de luz empieza por las condiciones del proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "UV 램프·UV LED·IR 시스템의 검토 항목을 확인하고 관련 제품으로 이동하세요.",
+      "ko": "UV 램프·UV LED·IR 시스템의 검토 항목을 확인하고 관련 제품으로 이동하세요.",
+      "tr": {
+        "en": "Check the review items for UV lamps, UV LEDs and IR systems, and go to related products.",
+        "zh": "查看UV灯、UV LED、IR系统的评估项目，并前往相关产品。",
+        "ja": "UVランプ・UV LED・IRシステムの検討項目を確認し、関連製品へ進んでください。",
+        "hi": "UV लैंप, UV LED और IR सिस्टम के मूल्यांकन बिंदु देखें और संबंधित उत्पादों पर जाएँ।",
+        "es": "Consulte los criterios de evaluación de lámparas UV, UV LED y sistemas IR, y vaya a los productos relacionados."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "UV 램프 시스템",
+      "ko": "UV 램프 시스템",
+      "tr": {
+        "en": "UV lamp systems",
+        "zh": "UV灯系统",
+        "ja": "UVランプシステム",
+        "hi": "UV लैंप सिस्टम",
+        "es": "Sistemas de lámparas UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "UV LED 시스템",
+      "ko": "UV LED 시스템",
+      "tr": {
+        "en": "UV LED systems",
+        "zh": "UV LED系统",
+        "ja": "UV LEDシステム",
+        "hi": "UV LED सिस्टम",
+        "es": "Sistemas UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "IR 가열·건조",
+      "ko": "IR 가열·건조",
+      "tr": {
+        "en": "IR heating & drying",
+        "zh": "IR加热与干燥",
+        "ja": "IR加熱・乾燥",
+        "hi": "IR हीटिंग और सुखाना",
+        "es": "Calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "/assets/optimized/c0d798d248f8.webp",
+      "ko": "/assets/optimized/c0d798d248f8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "UV 램프 시스템 리트젠 제품",
+      "ko": "UV 램프 시스템 리트젠 제품",
+      "tr": {
+        "en": "LICHTZEN UV lamp system products",
+        "zh": "LICHTZEN UV灯系统产品",
+        "ja": "LICHTZEN UVランプシステム製品",
+        "hi": "LICHTZEN UV लैंप सिस्टम उत्पाद",
+        "es": "Productos de sistemas de lámparas UV de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원 선택은 공정 조건에서 시작합니다.",
+      "base": "01 / 산업용 UV 광원과 경화 설비",
+      "ko": "01 / 산업용 UV 광원과 경화 설비",
+      "tr": {
+        "en": "01 / Industrial UV light sources and curing equipment",
+        "zh": "01 / 工业用UV光源与固化设备",
+        "ja": "01 / 産業用UV光源と硬化設備",
+        "hi": "01 / औद्योगिक UV प्रकाश स्रोत और क्योरिंग उपकरण",
+        "es": "01 / Fuentes de luz UV industriales y equipos de curado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 램프 시스템",
+      "base": "램프 종류·출력·길이와 조사 영역, 냉각·전원 조건을 함께 확인합니다.",
+      "ko": "램프 종류·출력·길이와 조사 영역, 냉각·전원 조건을 함께 확인합니다.",
+      "tr": {
+        "en": "We check lamp type, power and length together with irradiation area, cooling and power conditions.",
+        "zh": "一并确认灯的种类·功率·长度以及照射区域、冷却·电源条件。",
+        "ja": "ランプの種類・出力・長さと照射領域、冷却・電源条件を合わせて確認します。",
+        "hi": "हम लैंप का प्रकार, शक्ति और लंबाई विकिरण क्षेत्र, कूलिंग और बिजली की शर्तों के साथ जाँचते हैं।",
+        "es": "Verificamos el tipo de lámpara, la potencia y la longitud junto con el área de irradiación, la refrigeración y la alimentación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV 램프 시스템",
+      "base": "램프 종류와 기존 장비 사양",
+      "ko": "램프 종류와 기존 장비 사양",
+      "tr": {
+        "en": "Lamp type and existing equipment specifications",
+        "zh": "灯的种类和现有设备规格",
+        "ja": "ランプの種類と既存装置の仕様",
+        "hi": "लैंप का प्रकार और मौजूदा उपकरण के विनिर्देश",
+        "es": "Tipo de lámpara y especificaciones del equipo actual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV 램프 시스템",
+      "base": "조사 폭·거리와 이송 조건",
+      "ko": "조사 폭·거리와 이송 조건",
+      "tr": {
+        "en": "Irradiation width, distance and transport conditions",
+        "zh": "照射宽度·距离和输送条件",
+        "ja": "照射幅・距離と搬送条件",
+        "hi": "विकिरण चौड़ाई, दूरी और परिवहन शर्तें",
+        "es": "Ancho y distancia de irradiación y condiciones de transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV 램프 시스템",
+      "base": "전원·냉각·설치 공간",
+      "ko": "전원·냉각·설치 공간",
+      "tr": {
+        "en": "Power, cooling and installation space",
+        "zh": "电源·冷却·安装空间",
+        "ja": "電源・冷却・設置スペース",
+        "hi": "बिजली, कूलिंग और स्थापना स्थान",
+        "es": "Alimentación, refrigeración y espacio de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 램프 시스템",
+      "base": "관련 제품 찾기",
+      "ko": "관련 제품 찾기",
+      "tr": {
+        "en": "Find related products",
+        "zh": "查找相关产品",
+        "ja": "関連製品を探す",
+        "hi": "संबंधित उत्पाद खोजें",
+        "es": "Buscar productos relacionados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 램프 시스템",
+      "base": "조건별 선정 가이드",
+      "ko": "조건별 선정 가이드",
+      "tr": {
+        "en": "Selection guide by condition",
+        "zh": "按条件选型指南",
+        "ja": "条件別の選定ガイド",
+        "hi": "शर्तों के अनुसार चयन गाइड",
+        "es": "Guía de selección por condiciones"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · UV 램프 시스템",
+      "base": "/assets/legacy/c47e8b6a7d0e.gif",
+      "ko": "/assets/legacy/c47e8b6a7d0e.gif"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · UV 램프 시스템",
+      "base": "UV LED 시스템 리트젠 제품",
+      "ko": "UV LED 시스템 리트젠 제품",
+      "tr": {
+        "en": "LICHTZEN UV LED system products",
+        "zh": "LICHTZEN UV LED系统产品",
+        "ja": "LICHTZEN UV LEDシステム製品",
+        "hi": "LICHTZEN UV LED सिस्टम उत्पाद",
+        "es": "Productos de sistemas UV LED de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV 램프 시스템",
+      "base": "02 / 파장·형태·냉각 방식으로 선택",
+      "ko": "02 / 파장·형태·냉각 방식으로 선택",
+      "tr": {
+        "en": "02 / Choose by wavelength, shape and cooling method",
+        "zh": "02 / 按波长·形态·冷却方式选择",
+        "ja": "02 / 波長・形状・冷却方式で選ぶ",
+        "hi": "02 / तरंगदैर्ध्य, आकार और कूलिंग विधि से चुनें",
+        "es": "02 / Elegir por longitud de onda, forma y refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV LED 시스템",
+      "base": "제품별 공개 사양에서 스팟·선형·면형과 파장, 냉각 조건을 확인합니다.",
+      "ko": "제품별 공개 사양에서 스팟·선형·면형과 파장, 냉각 조건을 확인합니다.",
+      "tr": {
+        "en": "Check spot, line or area type, wavelength and cooling conditions in each product's published specifications.",
+        "zh": "在各产品公开规格中确认点状·线状·面状、波长和冷却条件。",
+        "ja": "製品ごとの公開仕様で、スポット・ライン・エリアと波長、冷却条件を確認します。",
+        "hi": "प्रत्येक उत्पाद के सार्वजनिक विनिर्देशों में स्पॉट, लाइन या एरिया प्रकार, तरंगदैर्ध्य और कूलिंग देखें।",
+        "es": "Verifique en las especificaciones públicas de cada producto el tipo puntual, lineal o de área, la longitud de onda y la refrigeración."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV LED 시스템",
+      "base": "365 / 385 / 395 / 405 nm 제품 조건",
+      "ko": "365 / 385 / 395 / 405 nm 제품 조건",
+      "tr": {
+        "en": "Products at 365 / 385 / 395 / 405 nm",
+        "zh": "365 / 385 / 395 / 405 nm产品条件",
+        "ja": "365 / 385 / 395 / 405 nmの製品条件",
+        "hi": "365 / 385 / 395 / 405 nm उत्पाद",
+        "es": "Productos a 365 / 385 / 395 / 405 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV LED 시스템",
+      "base": "스팟·선형·면형 조사 영역",
+      "ko": "스팟·선형·면형 조사 영역",
+      "tr": {
+        "en": "Spot, line and area irradiation",
+        "zh": "点状·线状·面状照射区域",
+        "ja": "スポット・ライン・エリアの照射領域",
+        "hi": "स्पॉट, लाइन और एरिया विकिरण",
+        "es": "Irradiación puntual, lineal y de área"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV LED 시스템",
+      "base": "공랭·수랭 등 제품별 냉각 조건",
+      "ko": "공랭·수랭 등 제품별 냉각 조건",
+      "tr": {
+        "en": "Cooling conditions by product, such as air or water cooling",
+        "zh": "风冷·水冷等各产品冷却条件",
+        "ja": "空冷・水冷など製品ごとの冷却条件",
+        "hi": "उत्पाद के अनुसार एयर या वॉटर कूलिंग",
+        "es": "Refrigeración por aire o agua según el producto"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · UV LED 시스템",
+      "base": "/assets/media/mir-700.webp",
+      "ko": "/assets/media/mir-700.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · UV LED 시스템",
+      "base": "IR 가열·건조 리트젠 제품",
+      "ko": "IR 가열·건조 리트젠 제품",
+      "tr": {
+        "en": "LICHTZEN IR heating & drying products",
+        "zh": "LICHTZEN IR加热·干燥产品",
+        "ja": "LICHTZEN IR加熱・乾燥製品",
+        "hi": "LICHTZEN IR हीटिंग और ड्रायिंग उत्पाद",
+        "es": "Productos de calentamiento y secado IR de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV LED 시스템",
+      "base": "03 / MIR·NIR 광원과 건조 시스템",
+      "ko": "03 / MIR·NIR 광원과 건조 시스템",
+      "tr": {
+        "en": "03 / MIR and NIR light sources and drying systems",
+        "zh": "03 / MIR·NIR光源与干燥系统",
+        "ja": "03 / MIR・NIR光源と乾燥システム",
+        "hi": "03 / MIR और NIR प्रकाश स्रोत और ड्रायिंग सिस्टम",
+        "es": "03 / Fuentes de luz MIR y NIR y sistemas de secado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · IR 가열·건조",
+      "base": "적용 소재와 목표 온도, 조사·이송 조건을 기준으로 관련 광원과 설비를 검토합니다.",
+      "ko": "적용 소재와 목표 온도, 조사·이송 조건을 기준으로 관련 광원과 설비를 검토합니다.",
+      "tr": {
+        "en": "We review related light sources and equipment based on material, target temperature, and irradiation and transport conditions.",
+        "zh": "根据应用材料、目标温度以及照射·输送条件评估相关光源和设备。",
+        "ja": "適用材料と目標温度、照射・搬送条件をもとに関連する光源と設備を検討します。",
+        "hi": "सामग्री, लक्ष्य तापमान और विकिरण व परिवहन शर्तों के आधार पर संबंधित प्रकाश स्रोत और उपकरण का मूल्यांकन।",
+        "es": "Evaluamos fuentes de luz y equipos según el material, la temperatura objetivo y las condiciones de irradiación y transporte."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · IR 가열·건조",
+      "base": "소재와 가열·건조 대상",
+      "ko": "소재와 가열·건조 대상",
+      "tr": {
+        "en": "Material and heating/drying target",
+        "zh": "材料和加热·干燥对象",
+        "ja": "材料と加熱・乾燥の対象",
+        "hi": "सामग्री और हीटिंग/ड्रायिंग का लक्ष्य",
+        "es": "Material y objeto de calentamiento o secado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · IR 가열·건조",
+      "base": "목표 온도·체류 시간·이송 조건",
+      "ko": "목표 온도·체류 시간·이송 조건",
+      "tr": {
+        "en": "Target temperature, dwell time and transport conditions",
+        "zh": "目标温度·停留时间·输送条件",
+        "ja": "目標温度・滞留時間・搬送条件",
+        "hi": "लक्ष्य तापमान, ठहराव समय और परिवहन शर्तें",
+        "es": "Temperatura objetivo, tiempo de permanencia y transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · IR 가열·건조",
+      "base": "열원 배치와 설치 환경",
+      "ko": "열원 배치와 설치 환경",
+      "tr": {
+        "en": "Heat source layout and installation environment",
+        "zh": "热源布置和安装环境",
+        "ja": "熱源配置と設置環境",
+        "hi": "ताप स्रोत की व्यवस्था और स्थापना वातावरण",
+        "es": "Disposición de la fuente de calor y entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "같은 기준으로 제품을 검토하세요.",
+      "ko": "같은 기준으로 제품을 검토하세요.",
+      "tr": {
+        "en": "Review products by the same criteria.",
+        "zh": "以相同标准评估产品。",
+        "ja": "同じ基準で製品を検討してください。",
+        "hi": "एक ही मानदंड से उत्पादों का मूल्यांकन करें।",
+        "es": "Evalúe los productos con los mismos criterios."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "검토 항목",
+      "ko": "검토 항목",
+      "tr": {
+        "en": "Review item",
+        "zh": "评估项目",
+        "ja": "検討項目",
+        "hi": "मूल्यांकन बिंदु",
+        "es": "Criterio de evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "UV 램프",
+      "ko": "UV 램프",
+      "tr": {
+        "en": "UV lamps",
+        "zh": "UV灯",
+        "ja": "UVランプ",
+        "hi": "UV लैंप",
+        "es": "Lámparas UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "UV LED",
+      "ko": "UV LED",
+      "tr": {
+        "en": "UV LED",
+        "zh": "UV LED",
+        "ja": "UV LED",
+        "hi": "UV LED",
+        "es": "UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "광원 확인",
+      "ko": "광원 확인",
+      "tr": {
+        "en": "Light source check",
+        "zh": "光源确认",
+        "ja": "光源の確認",
+        "hi": "प्रकाश स्रोत जाँच",
+        "es": "Verificación de la fuente de luz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "램프 종류·출력·치수",
+      "ko": "램프 종류·출력·치수",
+      "tr": {
+        "en": "Lamp type, power and dimensions",
+        "zh": "灯的种类·功率·尺寸",
+        "ja": "ランプの種類・出力・寸法",
+        "hi": "लैंप का प्रकार, शक्ति और आयाम",
+        "es": "Tipo de lámpara, potencia y dimensiones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "파장·조사 형태·냉각",
+      "ko": "파장·조사 형태·냉각",
+      "tr": {
+        "en": "Wavelength, irradiation shape and cooling",
+        "zh": "波长·照射形态·冷却",
+        "ja": "波長・照射形状・冷却",
+        "hi": "तरंगदैर्ध्य, विकिरण आकार और कूलिंग",
+        "es": "Longitud de onda, forma de irradiación y refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "MIR·NIR 등 광원과 배치",
+      "ko": "MIR·NIR 등 광원과 배치",
+      "tr": {
+        "en": "Light sources such as MIR and NIR, and their layout",
+        "zh": "MIR·NIR等光源及其布置",
+        "ja": "MIR・NIRなどの光源と配置",
+        "hi": "MIR और NIR जैसे प्रकाश स्रोत और उनकी व्यवस्था",
+        "es": "Fuentes de luz como MIR y NIR y su disposición"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "공정 조건",
+      "ko": "공정 조건",
+      "tr": {
+        "en": "Process conditions",
+        "zh": "工艺条件",
+        "ja": "工程条件",
+        "hi": "प्रक्रिया शर्तें",
+        "es": "Condiciones de proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "조사 영역·거리·이송 조건",
+      "ko": "조사 영역·거리·이송 조건",
+      "tr": {
+        "en": "Irradiation area, distance and transport conditions",
+        "zh": "照射区域·距离·输送条件",
+        "ja": "照射領域・距離・搬送条件",
+        "hi": "विकिरण क्षेत्र, दूरी और परिवहन शर्तें",
+        "es": "Área y distancia de irradiación y transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "소재·목표 온도·체류 시간",
+      "ko": "소재·목표 온도·체류 시간",
+      "tr": {
+        "en": "Material, target temperature and dwell time",
+        "zh": "材料·目标温度·停留时间",
+        "ja": "材料・目標温度・滞留時間",
+        "hi": "सामग्री, लक्ष्य तापमान और ठहराव समय",
+        "es": "Material, temperatura objetivo y tiempo de permanencia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "설치 조건",
+      "ko": "설치 조건",
+      "tr": {
+        "en": "Installation conditions",
+        "zh": "安装条件",
+        "ja": "設置条件",
+        "hi": "स्थापना शर्तें",
+        "es": "Condiciones de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "전원·열원·설치 환경",
+      "ko": "전원·열원·설치 환경",
+      "tr": {
+        "en": "Power, heat source and installation environment",
+        "zh": "电源·热源·安装环境",
+        "ja": "電源・熱源・設置環境",
+        "hi": "बिजली, ताप स्रोत और स्थापना वातावरण",
+        "es": "Alimentación, fuente de calor y entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 같은 기준으로 제품을 검토하세요.",
+      "base": "확인 자료",
+      "ko": "확인 자료",
+      "tr": {
+        "en": "Materials to check",
+        "zh": "确认资料",
+        "ja": "確認資料",
+        "hi": "जाँचने योग्य सामग्री",
+        "es": "Materiales a revisar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "기존 장비·램프 모델 및 사진",
+      "ko": "기존 장비·램프 모델 및 사진",
+      "tr": {
+        "en": "Existing equipment or lamp model and photos",
+        "zh": "现有设备·灯型号及照片",
+        "ja": "既存装置・ランプの型番と写真",
+        "hi": "मौजूदा उपकरण या लैंप का मॉडल और फ़ोटो",
+        "es": "Modelo y fotos del equipo o lámpara actual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "제품 사양과 공정 요구 조건",
+      "ko": "제품 사양과 공정 요구 조건",
+      "tr": {
+        "en": "Product specifications and process requirements",
+        "zh": "产品规格和工艺要求",
+        "ja": "製品仕様と工程の要求条件",
+        "hi": "उत्पाद विनिर्देश और प्रक्रिया आवश्यकताएँ",
+        "es": "Especificaciones del producto y requisitos del proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 같은 기준으로 제품을 검토하세요.",
+      "base": "소재·공정 조건 및 설비 도면",
+      "ko": "소재·공정 조건 및 설비 도면",
+      "tr": {
+        "en": "Material and process conditions and equipment drawings",
+        "zh": "材料·工艺条件及设备图纸",
+        "ja": "材料・工程条件と設備図面",
+        "hi": "सामग्री व प्रक्रिया शर्तें और उपकरण ड्रॉइंग",
+        "es": "Condiciones de material y proceso y planos del equipo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 같은 기준으로 제품을 검토하세요.",
+      "base": "제품별 지원 조건과 최종 사양은 상세 자료에서 확인합니다.",
+      "ko": "제품별 지원 조건과 최종 사양은 상세 자료에서 확인합니다.",
+      "tr": {
+        "en": "Supported conditions and final specifications for each product are confirmed in the detailed materials.",
+        "zh": "各产品支持条件和最终规格请在详细资料中确认。",
+        "ja": "製品ごとの対応条件と最終仕様は詳細資料でご確認ください。",
+        "hi": "प्रत्येक उत्पाद की समर्थित शर्तें और अंतिम विनिर्देश विस्तृत सामग्री में पुष्टि किए जाते हैं।",
+        "es": "Las condiciones admitidas y las especificaciones finales de cada producto se confirman en los materiales detallados."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "측정과 시연 영상",
+      "ko": "측정과 시연 영상",
+      "tr": {
+        "en": "Measurement and demo videos",
+        "zh": "测量与演示视频",
+        "ja": "測定とデモの動画",
+        "hi": "मापन और प्रदर्शन वीडियो",
+        "es": "Vídeos de medición y demostración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 측정과 시연 영상",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 측정과 시연 영상",
+      "base": "/assets/media/yt/ZOhE1TvRvak.webp",
+      "ko": "/assets/media/yt/ZOhE1TvRvak.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 측정과 시연 영상",
+      "base": "UV 경화기와 광량계",
+      "ko": "UV 경화기와 광량계",
+      "tr": {
+        "en": "UV curing unit and radiometer",
+        "zh": "UV固化机与光量计",
+        "ja": "UV硬化装置と光量計",
+        "hi": "UV क्योरिंग यूनिट और रेडियोमीटर",
+        "es": "Equipo de curado UV y radiómetro"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 측정과 시연 영상",
+      "base": "/assets/media/yt/1SqHTXdxlBg.webp",
+      "ko": "/assets/media/yt/1SqHTXdxlBg.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 측정과 시연 영상",
+      "base": "UV 경화율 측정기",
+      "ko": "UV 경화율 측정기",
+      "tr": {
+        "en": "UV cure rate meter",
+        "zh": "UV固化率测量仪",
+        "ja": "UV硬化率測定器",
+        "hi": "UV क्योर रेट मीटर",
+        "es": "Medidor del grado de curado UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 측정과 시연 영상",
+      "base": "/assets/media/yt/-GxOH3cY0eI.webp",
+      "ko": "/assets/media/yt/-GxOH3cY0eI.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 측정과 시연 영상",
+      "base": "UV 경화기 시연",
+      "ko": "UV 경화기 시연",
+      "tr": {
+        "en": "UV curing unit demonstration",
+        "zh": "UV固化机演示",
+        "ja": "UV硬化装置のデモ",
+        "hi": "UV क्योरिंग यूनिट का प्रदर्शन",
+        "es": "Demostración del equipo de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 측정과 시연 영상",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

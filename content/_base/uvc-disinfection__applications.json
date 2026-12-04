@@ -1,0 +1,452 @@
+{
+  "tr": {
+    "UV-C 소독 적용 공간 · 병원·요양시설·학교·사무실 | 리트젠 LICHTZEN": {
+      "en": "UV-C Disinfection Applications: Hospitals, Care Homes, Schools, Offices | LICHTZEN",
+      "zh": "UV-C 消毒应用空间 · 医院·养老机构·学校·办公室 | LICHTZEN",
+      "ja": "UV-C消毒の適用空間・病院・介護施設・学校・オフィス | LICHTZEN",
+      "hi": "UV-C कीटाणुशोधन अनुप्रयोग: अस्पताल, केयर होम, स्कूल, कार्यालय | LICHTZEN",
+      "es": "Aplicaciones de la desinfección UV-C: hospitales, residencias, escuelas y oficinas | LICHTZEN"
+    },
+    "병원, 요양시설, 학교, 사무실, 대중교통, 화장실, 식품 공장, 피트니스센터, 축사까지 공간별로 254nm UV-C와 222nm Far-UVC 소독 솔루션을 안내합니다.": {
+      "en": "254 nm UV-C and 222 nm Far-UVC disinfection by space: hospitals, care homes, schools, offices, public transport, restrooms, food plants, gyms and livestock barns.",
+      "zh": "按空间介绍254nm UV-C和222nm Far-UVC消毒方案：医院、养老机构、学校、办公室、公共交通、卫生间、食品工厂、健身中心和畜舍。",
+      "ja": "病院、介護施設、学校、オフィス、公共交通、トイレ、食品工場、フィットネスセンター、畜舎まで、空間別に254nm UV-Cと222nm Far-UVCの消毒ソリューションをご案内します。",
+      "hi": "स्थान के अनुसार 254 nm UV-C और 222 nm Far-UVC कीटाणुशोधन: अस्पताल, केयर होम, स्कूल, कार्यालय, सार्वजनिक परिवहन, शौचालय, खाद्य संयंत्र, जिम और पशु बाड़े।",
+      "es": "Desinfección UV-C de 254 nm y Far-UVC de 222 nm por espacio: hospitales, residencias, escuelas, oficinas, transporte público, aseos, plantas alimentarias, gimnasios y establos."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV-C 소독 솔루션": {
+      "en": "UV-C disinfection solutions",
+      "zh": "UV-C 消毒解决方案",
+      "ja": "UV-C消毒ソリューション",
+      "hi": "UV-C कीटाणुशोधन समाधान",
+      "es": "Soluciones de desinfección UV-C"
+    },
+    "적용 공간": {
+      "en": "Applications",
+      "zh": "应用空间",
+      "ja": "適用空間",
+      "hi": "उपयोग के स्थान",
+      "es": "Aplicaciones"
+    },
+    "APPLICATIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV-C 소독 적용 공간": {
+      "en": "Where UV-C disinfection is used",
+      "zh": "UV-C 消毒应用空间",
+      "ja": "UV-C消毒の適用空間",
+      "hi": "UV-C कीटाणुशोधन के उपयोग स्थान",
+      "es": "Espacios de aplicación de la desinfección UV-C"
+    },
+    "공간의 사용 방식에 따라 254nm UV-C와 222nm Far-UVC 중 알맞은 솔루션을 제안합니다.": {
+      "en": "We recommend 254 nm UV-C or 222 nm Far-UVC according to how each space is used.",
+      "zh": "根据空间的使用方式，在254nm UV-C和222nm Far-UVC中推荐合适的方案。",
+      "ja": "空間の使い方に応じて、254nm UV-Cと222nm Far-UVCから適切なソリューションをご提案します。",
+      "hi": "हर स्थान के उपयोग के अनुसार हम 254 nm UV-C या 222 nm Far-UVC की सलाह देते हैं।",
+      "es": "Recomendamos UV-C de 254 nm o Far-UVC de 222 nm según el uso de cada espacio."
+    },
+    "병원 적용 사례": {
+      "en": "Hospital application",
+      "zh": "医院应用案例",
+      "ja": "病院の適用事例",
+      "hi": "अस्पताल में उपयोग",
+      "es": "Aplicación hospitalaria"
+    },
+    "HOSPITAL & HEALTHCARE": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "병원 공간에 맞는 두 가지 자외선 솔루션": {
+      "en": "Two UV solutions for hospital spaces",
+      "zh": "适合医院空间的两种紫外线方案",
+      "ja": "病院空間に合わせた2つの紫外線ソリューション",
+      "hi": "अस्पताल के स्थानों के लिए दो UV समाधान",
+      "es": "Dos soluciones UV para espacios hospitalarios"
+    },
+    "병실, 중환자실처럼 소독 시간 동안 비워 둘 수 있는 공간은 254nm UV-C로 신속하게 소독합니다. 대기실, 복도처럼 사람이 계속 머무는 공간은 222nm Far-UVC로 지속적인 살균 환경을 만듭니다.": {
+      "en": "Spaces that can be emptied during disinfection, such as patient rooms and ICUs, are disinfected quickly with 254 nm UV-C. Spaces that stay occupied, such as waiting rooms and corridors, are kept continuously disinfected with 222 nm Far-UVC.",
+      "zh": "病房、重症监护室等消毒期间可清空的空间用254nm UV-C快速消毒；候诊室、走廊等持续有人的空间用222nm Far-UVC营造持续杀菌环境。",
+      "ja": "病室や集中治療室のように消毒中に空けられる空間は254nm UV-Cで迅速に消毒し、待合室や廊下のように人が居続ける空間は222nm Far-UVCで継続的な殺菌環境を作ります。",
+      "hi": "मरीज़ कक्ष और ICU जैसे कीटाणुशोधन के दौरान ख़ाली किए जा सकने वाले स्थान 254 nm UV-C से तेज़ी से कीटाणुरहित होते हैं, जबकि प्रतीक्षालय और गलियारे जैसे भरे रहने वाले स्थान 222 nm Far-UVC से लगातार कीटाणुरहित रहते हैं।",
+      "es": "Los espacios que pueden vaciarse durante la desinfección, como habitaciones y UCI, se desinfectan rápidamente con UV-C de 254 nm; los que permanecen ocupados, como salas de espera y pasillos, se mantienen desinfectados de forma continua con Far-UVC de 222 nm."
+    },
+    "사람이 없는 공간 → 254nm UV-C": {
+      "en": "Unoccupied spaces → 254 nm UV-C",
+      "zh": "无人空间 → 254nm UV-C",
+      "ja": "無人の空間 → 254nm UV-C",
+      "hi": "ख़ाली स्थान → 254 nm UV-C",
+      "es": "Espacios vacíos → UV-C de 254 nm"
+    },
+    "병실 · 중환자실 · 수술실 · 격리실": {
+      "en": "Patient rooms · ICUs · operating rooms · isolation rooms",
+      "zh": "病房 · 重症监护室 · 手术室 · 隔离病房",
+      "ja": "病室・集中治療室・手術室・隔離室",
+      "hi": "मरीज़ कक्ष · ICU · ऑपरेशन थिएटर · आइसोलेशन रूम",
+      "es": "Habitaciones · UCI · quirófanos · salas de aislamiento"
+    },
+    "254nm 제품 보기": {
+      "en": "View 254 nm products",
+      "zh": "查看254nm产品",
+      "ja": "254nm製品を見る",
+      "hi": "254 nm उत्पाद देखें",
+      "es": "Ver productos de 254 nm"
+    },
+    "사람이 있는 공간 → 222nm Far-UVC": {
+      "en": "Occupied spaces → 222 nm Far-UVC",
+      "zh": "有人空间 → 222nm Far-UVC",
+      "ja": "人がいる空間 → 222nm Far-UVC",
+      "hi": "लोगों वाले स्थान → 222 nm Far-UVC",
+      "es": "Espacios ocupados → Far-UVC de 222 nm"
+    },
+    "대기실 · 복도 · 접수공간 · 공용공간": {
+      "en": "Waiting rooms · corridors · reception · common areas",
+      "zh": "候诊室 · 走廊 · 接待区 · 公共区域",
+      "ja": "待合室・廊下・受付・共用スペース",
+      "hi": "प्रतीक्षालय · गलियारे · रिसेप्शन · साझा क्षेत्र",
+      "es": "Salas de espera · pasillos · recepción · zonas comunes"
+    },
+    "222nm 제품 보기": {
+      "en": "View 222 nm products",
+      "zh": "查看222nm产品",
+      "ja": "222nm製品を見る",
+      "hi": "222 nm उत्पाद देखें",
+      "es": "Ver productos de 222 nm"
+    },
+    "BY SPACE": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공간별 추천 솔루션": {
+      "en": "Recommended solution by space",
+      "zh": "按空间推荐的解决方案",
+      "ja": "空間別のおすすめソリューション",
+      "hi": "स्थान के अनुसार अनुशंसित समाधान",
+      "es": "Solución recomendada por espacio"
+    },
+    "요양시설 적용 예시": {
+      "en": "Care home example",
+      "zh": "养老机构应用示例",
+      "ja": "介護施設の適用例",
+      "hi": "केयर होम उदाहरण",
+      "es": "Ejemplo en residencia"
+    },
+    "254nm / 222nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "요양시설": {
+      "en": "Care homes",
+      "zh": "养老机构",
+      "ja": "介護施設",
+      "hi": "केयर होम",
+      "es": "Residencias"
+    },
+    "장기요양기관 2곳에서 임상평가를 완료했습니다. 병실은 254nm으로 소독하고, 공용 공간과 식당처럼 어르신이 머무는 곳은 222nm Far-UVC로 재실 중에도 상시 살균할 수 있습니다.": {
+      "en": "Clinical evaluation was completed at two long-term care facilities. Resident rooms are disinfected with 254 nm, while common areas and dining rooms where residents spend time can be disinfected continuously with 222 nm Far-UVC.",
+      "zh": "已在2家长期护理机构完成临床评估。病房用254nm消毒，公共区域和餐厅等老人停留的地方可用222nm Far-UVC在有人时持续杀菌。",
+      "ja": "長期療養施設2か所で臨床評価を完了しました。病室は254nmで消毒し、共用スペースや食堂のように高齢者が過ごす場所は222nm Far-UVCで在室中も常時殺菌できます。",
+      "hi": "दो दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन पूरा हुआ। निवासियों के कमरे 254 nm से कीटाणुरहित किए जाते हैं, जबकि साझा क्षेत्र और भोजन कक्ष 222 nm Far-UVC से लोगों के रहते लगातार कीटाणुरहित रहते हैं।",
+      "es": "Se completó la evaluación clínica en dos centros de cuidados prolongados. Las habitaciones se desinfectan con 254 nm y las zonas comunes y comedores, donde pasan el tiempo los residentes, pueden desinfectarse de forma continua con Far-UVC de 222 nm."
+    },
+    "학교 적용 예시": {
+      "en": "School example",
+      "zh": "学校应用示例",
+      "ja": "学校の適用例",
+      "hi": "स्कूल उदाहरण",
+      "es": "Ejemplo en escuela"
+    },
+    "222nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "학교": {
+      "en": "Schools",
+      "zh": "学校",
+      "ja": "学校",
+      "hi": "स्कूल",
+      "es": "Escuelas"
+    },
+    "교실처럼 하루 종일 사람이 머무는 공간은 222nm Far-UVC로 재실 중에도 공기와 표면을 살균할 수 있습니다. 공간 크기에 맞춰 타입 A·B·C 중 적합한 모델을 선택합니다.": {
+      "en": "In classrooms and other spaces occupied all day, 222 nm Far-UVC disinfects air and surfaces while people are present. Type A, B or C is chosen to suit the room size.",
+      "zh": "教室等全天有人停留的空间，可用222nm Far-UVC在有人时对空气和表面杀菌。根据空间大小在A·B·C型中选择合适型号。",
+      "ja": "教室のように一日中人がいる空間は、222nm Far-UVCで在室中も空気と表面を殺菌できます。空間の大きさに合わせてタイプA・B・Cから選びます。",
+      "hi": "कक्षा जैसे दिनभर भरे रहने वाले स्थानों में 222 nm Far-UVC लोगों की उपस्थिति में हवा और सतहों को कीटाणुरहित करता है। कमरे के आकार के अनुसार टाइप A, B या C चुना जाता है।",
+      "es": "En aulas y otros espacios ocupados todo el día, el Far-UVC de 222 nm desinfecta aire y superficies con las personas presentes. Se elige el tipo A, B o C según el tamaño del aula."
+    },
+    "사무실 적용 예시": {
+      "en": "Office example",
+      "zh": "办公室应用示例",
+      "ja": "オフィスの適用例",
+      "hi": "कार्यालय उदाहरण",
+      "es": "Ejemplo en oficina"
+    },
+    "사무실": {
+      "en": "Offices",
+      "zh": "办公室",
+      "ja": "オフィス",
+      "hi": "कार्यालय",
+      "es": "Oficinas"
+    },
+    "직원들이 상주하는 사무 공간에서도 222nm Far-UVC로 업무 중단 없이 공기와 표면을 지속적으로 관리할 수 있습니다.": {
+      "en": "In offices with staff present all day, 222 nm Far-UVC keeps air and surfaces clean continuously without interrupting work.",
+      "zh": "在员工常驻的办公空间，也可用222nm Far-UVC在不中断工作的情况下持续管理空气和表面。",
+      "ja": "従業員が常駐するオフィスでも、222nm Far-UVCで業務を止めずに空気と表面を継続的に管理できます。",
+      "hi": "दिनभर कर्मचारियों वाले कार्यालयों में 222 nm Far-UVC काम रोके बिना हवा और सतहों को लगातार साफ़ रखता है।",
+      "es": "En oficinas con personal todo el día, el Far-UVC de 222 nm mantiene limpios el aire y las superficies de forma continua sin interrumpir el trabajo."
+    },
+    "대중교통 적용 예시": {
+      "en": "Public transport example",
+      "zh": "公共交通应用示例",
+      "ja": "公共交通の適用例",
+      "hi": "सार्वजनिक परिवहन उदाहरण",
+      "es": "Ejemplo en transporte público"
+    },
+    "대중교통": {
+      "en": "Public transport",
+      "zh": "公共交通",
+      "ja": "公共交通",
+      "hi": "सार्वजनिक परिवहन",
+      "es": "Transporte público"
+    },
+    "버스, 지하철처럼 좁고 사람이 계속 오가는 공간에는 컴팩트한 222nm 타입 A·B 모듈이 적합합니다. 탑승객이 있는 상태에서도 작동합니다.": {
+      "en": "Compact 222 nm Type A and B modules suit narrow, busy spaces such as buses and subways, and they operate with passengers on board.",
+      "zh": "公交车、地铁等狭窄且人流不断的空间适合使用紧凑型222nm A·B型模块，有乘客时也可运行。",
+      "ja": "バスや地下鉄のように狭く人の往来が絶えない空間には、コンパクトな222nmタイプA・Bモジュールが適しています。乗客がいる状態でも作動します。",
+      "hi": "बसों और मेट्रो जैसे संकरे, व्यस्त स्थानों के लिए कॉम्पैक्ट 222 nm टाइप A और B मॉड्यूल उपयुक्त हैं, जो यात्रियों के रहते भी चलते हैं।",
+      "es": "Los módulos compactos de 222 nm tipo A y B se adaptan a espacios estrechos y concurridos como autobuses y metros, y funcionan con pasajeros a bordo."
+    },
+    "화장실 적용 예시": {
+      "en": "Restroom example",
+      "zh": "卫生间应用示例",
+      "ja": "トイレの適用例",
+      "hi": "शौचालय उदाहरण",
+      "es": "Ejemplo en aseo"
+    },
+    "화장실": {
+      "en": "Restrooms",
+      "zh": "卫生间",
+      "ja": "トイレ",
+      "hi": "शौचालय",
+      "es": "Aseos"
+    },
+    "이용자가 끊이지 않는 공용 화장실은 222nm Far-UVC로 공간을 비우지 않고도 공기와 표면을 관리할 수 있습니다.": {
+      "en": "In busy public restrooms, 222 nm Far-UVC keeps air and surfaces clean without closing the room.",
+      "zh": "使用者不断的公共卫生间，可用222nm Far-UVC在不清空空间的情况下管理空气和表面。",
+      "ja": "利用者が途切れない公共トイレは、222nm Far-UVCで空間を空けずに空気と表面を管理できます。",
+      "hi": "लगातार उपयोग होने वाले सार्वजनिक शौचालयों में 222 nm Far-UVC बिना ख़ाली किए हवा और सतहों को साफ़ रखता है।",
+      "es": "En aseos públicos muy concurridos, el Far-UVC de 222 nm mantiene limpios el aire y las superficies sin cerrar el espacio."
+    },
+    "식·음료 사업장 적용 예시": {
+      "en": "Food and beverage example",
+      "zh": "食品·饮料场所应用示例",
+      "ja": "食品・飲料事業所の適用例",
+      "hi": "खाद्य व पेय स्थल उदाहरण",
+      "es": "Ejemplo en alimentos y bebidas"
+    },
+    "식·음료 사업장": {
+      "en": "Food and beverage sites",
+      "zh": "食品·饮料场所",
+      "ja": "食品・飲料事業所",
+      "hi": "खाद्य व पेय स्थल",
+      "es": "Instalaciones de alimentos y bebidas"
+    },
+    "작업자가 상주하는 식품·음료 제조 및 가공 라인에서도 222nm Far-UVC로 공정을 멈추지 않고 공기와 표면을 관리할 수 있습니다.": {
+      "en": "On food and beverage production lines with staff present, 222 nm Far-UVC keeps air and surfaces clean without stopping the process.",
+      "zh": "在有工作人员常驻的食品·饮料生产加工线上，也可用222nm Far-UVC在不停止工序的情况下管理空气和表面。",
+      "ja": "作業者が常駐する食品・飲料の製造・加工ラインでも、222nm Far-UVCで工程を止めずに空気と表面を管理できます。",
+      "hi": "कर्मचारियों वाली खाद्य व पेय उत्पादन लाइनों में 222 nm Far-UVC प्रक्रिया रोके बिना हवा और सतहों को साफ़ रखता है।",
+      "es": "En líneas de producción de alimentos y bebidas con personal presente, el Far-UVC de 222 nm mantiene limpios el aire y las superficies sin detener el proceso."
+    },
+    "피트니스센터 적용 예시": {
+      "en": "Gym example",
+      "zh": "健身中心应用示例",
+      "ja": "フィットネスセンターの適用例",
+      "hi": "जिम उदाहरण",
+      "es": "Ejemplo en gimnasio"
+    },
+    "피트니스센터": {
+      "en": "Gyms",
+      "zh": "健身中心",
+      "ja": "フィットネスセンター",
+      "hi": "जिम",
+      "es": "Gimnasios"
+    },
+    "운동 기구를 여러 이용자가 함께 사용하는 피트니스센터에서도 222nm Far-UVC로 운영 중단 없이 공기와 표면을 관리할 수 있습니다.": {
+      "en": "In gyms where many people share equipment, 222 nm Far-UVC keeps air and surfaces clean without interrupting operation.",
+      "zh": "在多人共用运动器材的健身中心，也可用222nm Far-UVC在不中断运营的情况下管理空气和表面。",
+      "ja": "運動器具を多くの利用者が共用するフィットネスセンターでも、222nm Far-UVCで運営を止めずに空気と表面を管理できます。",
+      "hi": "जहाँ कई लोग उपकरण साझा करते हैं, ऐसे जिम में 222 nm Far-UVC संचालन रोके बिना हवा और सतहों को साफ़ रखता है।",
+      "es": "En gimnasios donde muchas personas comparten el equipo, el Far-UVC de 222 nm mantiene limpios el aire y las superficies sin interrumpir la actividad."
+    },
+    "축사 적용 예시": {
+      "en": "Livestock barn example",
+      "zh": "畜舍应用示例",
+      "ja": "畜舎の適用例",
+      "hi": "पशु बाड़ा उदाहरण",
+      "es": "Ejemplo en establo"
+    },
+    "축사": {
+      "en": "Livestock barns",
+      "zh": "畜舍",
+      "ja": "畜舎",
+      "hi": "पशु बाड़े",
+      "es": "Establos"
+    },
+    "가축이 있는 축사에서도 222nm Far-UVC를 지속적으로 운영할 수 있어 가축 전염병 예방 목적으로 활용할 수 있습니다.": {
+      "en": "222 nm Far-UVC can run continuously even with animals in the barn, helping to prevent livestock disease.",
+      "zh": "即使在有牲畜的畜舍中，222nm Far-UVC 也可持续运行，可用于预防家畜传染病。",
+      "ja": "家畜がいる畜舎でも222nm Far-UVCを継続運転でき、家畜伝染病の予防に活用できます。",
+      "hi": "पशुओं की उपस्थिति में भी बाड़े में 222 nm Far-UVC लगातार चल सकता है, जिससे पशु रोगों की रोकथाम में मदद मिलती है।",
+      "es": "El Far-UVC de 222 nm puede funcionar de forma continua aun con animales en el establo, lo que ayuda a prevenir enfermedades del ganado."
+    },
+    "카페·상업공간 적용 예시": {
+      "en": "Café and retail example",
+      "zh": "咖啡馆·商业空间应用示例",
+      "ja": "カフェ・商業空間の適用例",
+      "hi": "कैफ़े व दुकान उदाहरण",
+      "es": "Ejemplo en cafetería y comercio"
+    },
+    "카페·상업공간": {
+      "en": "Cafés and retail",
+      "zh": "咖啡馆·商业空间",
+      "ja": "カフェ・商業空間",
+      "hi": "कैफ़े और दुकानें",
+      "es": "Cafeterías y comercios"
+    },
+    "영업 시간 내내 고객과 직원이 함께 있는 카페, 매장에는 222nm 타입 B가 적합합니다. 영업을 중단하지 않고 살균 환경을 유지할 수 있습니다.": {
+      "en": "For cafés and shops where customers and staff are present all day, the 222 nm Type B is suitable, keeping the space disinfected without closing.",
+      "zh": "营业时间内顾客与员工一直在场的咖啡馆、门店适合使用222nm B型，无需停业即可保持杀菌环境。",
+      "ja": "営業時間中ずっと顧客と従業員がいるカフェや店舗には222nmタイプBが適しています。営業を止めずに殺菌環境を保てます。",
+      "hi": "दिनभर ग्राहकों और कर्मचारियों वाले कैफ़े व दुकानों के लिए 222 nm टाइप B उपयुक्त है, जो बिना बंद किए स्थान को कीटाणुरहित रखता है।",
+      "es": "Para cafeterías y tiendas con clientes y personal todo el día, el tipo B de 222 nm es adecuado y mantiene el espacio desinfectado sin cerrar."
+    },
+    "치과·의료기관 적용 예시": {
+      "en": "Dental and medical clinic example",
+      "zh": "牙科·医疗机构应用示例",
+      "ja": "歯科・医療機関の適用例",
+      "hi": "डेंटल व मेडिकल क्लिनिक उदाहरण",
+      "es": "Ejemplo en clínica"
+    },
+    "치과·의료기관": {
+      "en": "Dental and medical clinics",
+      "zh": "牙科·医疗机构",
+      "ja": "歯科・医療機関",
+      "hi": "डेंटल और मेडिकल क्लिनिक",
+      "es": "Clínicas dentales y médicas"
+    },
+    "진료 중에는 222nm Far-UVC로 진료실 공기와 표면을 살균하고, 진료가 없는 시간에는 254nm Wonder-Ray®로 공간 전체를 소독하는 이중 전략을 권장합니다.": {
+      "en": "We recommend a dual approach: 222 nm Far-UVC disinfects treatment-room air and surfaces during appointments, and the 254 nm Wonder-Ray® disinfects the whole room when no patients are present.",
+      "zh": "建议采用双重策略：诊疗时用222nm Far-UVC对诊室空气和表面杀菌，无诊疗时用254nm Wonder-Ray®对整个空间消毒。",
+      "ja": "診療中は222nm Far-UVCで診療室の空気と表面を殺菌し、診療のない時間は254nm Wonder-Ray®で空間全体を消毒する二重戦略をおすすめします。",
+      "hi": "हम दोहरी रणनीति सुझाते हैं: उपचार के दौरान 222 nm Far-UVC कक्ष की हवा और सतहों को कीटाणुरहित करे, और मरीज़ न होने पर 254 nm Wonder-Ray® पूरा कमरा कीटाणुरहित करे।",
+      "es": "Recomendamos una estrategia doble: el Far-UVC de 222 nm desinfecta el aire y las superficies de la consulta durante la atención, y el Wonder-Ray® de 254 nm desinfecta toda la sala cuando no hay pacientes."
+    },
+    "자주 묻는 질문": {
+      "en": "FAQ",
+      "zh": "常见问题",
+      "ja": "よくある質問",
+      "hi": "अक्सर पूछे जाने वाले प्रश्न",
+      "es": "Preguntas frecuentes"
+    },
+    "병원에서는 어떤 제품을 써야 하나요?": {
+      "en": "Which product should a hospital use?",
+      "zh": "医院应该使用哪种产品？",
+      "ja": "病院ではどの製品を使えばよいですか？",
+      "hi": "अस्पताल को कौन सा उत्पाद उपयोग करना चाहिए?",
+      "es": "¿Qué producto debe usar un hospital?"
+    },
+    "병실, 중환자실, 수술실, 격리실처럼 소독 시간 동안 비울 수 있는 공간은 254nm Wonder-Ray® 소독기를, 대기실·복도·접수공간처럼 사람이 계속 머무는 공간은 222nm Far-UVC를 권장합니다.": {
+      "en": "For spaces that can be emptied during disinfection, such as patient rooms, ICUs, operating rooms and isolation rooms, we recommend the 254 nm Wonder-Ray®. For spaces that stay occupied, such as waiting rooms, corridors and reception, we recommend 222 nm Far-UVC.",
+      "zh": "病房、重症监护室、手术室、隔离病房等消毒期间可清空的空间推荐254nm Wonder-Ray®消毒器；候诊室、走廊、接待区等持续有人的空间推荐222nm Far-UVC。",
+      "ja": "病室、集中治療室、手術室、隔離室のように消毒中に空けられる空間には254nm Wonder-Ray®消毒器を、待合室・廊下・受付のように人が居続ける空間には222nm Far-UVCをおすすめします。",
+      "hi": "मरीज़ कक्ष, ICU, ऑपरेशन थिएटर और आइसोलेशन रूम जैसे कीटाणुशोधन के दौरान ख़ाली किए जा सकने वाले स्थानों के लिए 254 nm Wonder-Ray® और प्रतीक्षालय, गलियारे, रिसेप्शन जैसे भरे रहने वाले स्थानों के लिए 222 nm Far-UVC की सलाह दी जाती है।",
+      "es": "Para espacios que pueden vaciarse durante la desinfección, como habitaciones, UCI, quirófanos y salas de aislamiento, recomendamos el Wonder-Ray® de 254 nm. Para espacios que permanecen ocupados, como salas de espera, pasillos y recepción, recomendamos el Far-UVC de 222 nm."
+    },
+    "사람이 계속 있는 사무실이나 학교에도 쓸 수 있나요?": {
+      "en": "Can it be used in offices or schools that are always occupied?",
+      "zh": "可以在一直有人的办公室或学校使用吗？",
+      "ja": "人が常にいるオフィスや学校でも使えますか？",
+      "hi": "क्या इसे हमेशा भरे रहने वाले कार्यालयों या स्कूलों में उपयोग किया जा सकता है?",
+      "es": "¿Se puede usar en oficinas o escuelas siempre ocupadas?"
+    },
+    "네. 222nm Far-UVC는 사람이 있는 동안에도 공기와 표면을 지속적으로 관리할 수 있도록 설계했습니다. 공간 크기에 따라 타입 A·B·C 중 선택합니다.": {
+      "en": "Yes. 222 nm Far-UVC is designed to keep air and surfaces clean continuously while people are present. Type A, B or C is chosen by room size.",
+      "zh": "可以。222nm Far-UVC 设计为在有人时也能持续管理空气和表面。根据空间大小选择A·B·C型。",
+      "ja": "はい。222nm Far-UVCは人がいる間も空気と表面を継続的に管理できるよう設計しています。空間の大きさに応じてタイプA・B・Cから選びます。",
+      "hi": "हाँ। 222 nm Far-UVC लोगों की उपस्थिति में हवा और सतहों को लगातार साफ़ रखने के लिए बना है। कमरे के आकार के अनुसार टाइप A, B या C चुना जाता है।",
+      "es": "Sí. El Far-UVC de 222 nm está diseñado para mantener limpios el aire y las superficies de forma continua con las personas presentes. Se elige el tipo A, B o C según el tamaño del espacio."
+    },
+    "축사나 식품 공장에도 적용할 수 있나요?": {
+      "en": "Can it be used in livestock barns or food plants?",
+      "zh": "可以用于畜舍或食品工厂吗？",
+      "ja": "畜舎や食品工場にも適用できますか？",
+      "hi": "क्या इसे पशु बाड़ों या खाद्य संयंत्रों में उपयोग किया जा सकता है?",
+      "es": "¿Se puede usar en establos o plantas alimentarias?"
+    },
+    "네. 가축이 있는 축사와 작업자가 상주하는 식품·음료 제조·가공 라인에서도 222nm Far-UVC를 운영을 멈추지 않고 사용할 수 있습니다.": {
+      "en": "Yes. 222 nm Far-UVC can be used without stopping operations in barns with animals and on food and beverage lines with staff present.",
+      "zh": "可以。在有牲畜的畜舍和有工作人员常驻的食品·饮料生产加工线上，也可在不停止运营的情况下使用222nm Far-UVC。",
+      "ja": "はい。家畜のいる畜舎や作業者が常駐する食品・飲料の製造・加工ラインでも、運営を止めずに222nm Far-UVCを使用できます。",
+      "hi": "हाँ। पशुओं वाले बाड़ों और कर्मचारियों वाली खाद्य व पेय उत्पादन लाइनों में भी 222 nm Far-UVC संचालन रोके बिना उपयोग किया जा सकता है।",
+      "es": "Sí. El Far-UVC de 222 nm puede usarse sin detener la actividad en establos con animales y en líneas de alimentos y bebidas con personal presente."
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

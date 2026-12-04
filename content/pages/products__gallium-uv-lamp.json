@@ -1,0 +1,3394 @@
+{
+  "title": "갈륨(Ga) 램프  (/products/gallium-uv-lamp/)",
+  "url": "/products/gallium-uv-lamp/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "갈륨(Ga) 램프 | 리트젠 LICHTZEN",
+      "ko": "갈륨(Ga) 램프 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Gallium (Ga) Lamp | LICHTZEN",
+        "zh": "镓（Ga）灯 | LICHTZEN",
+        "ja": "ガリウム（Ga）ランプ | LICHTZEN",
+        "hi": "गैलियम (Ga) लैंप | LICHTZEN",
+        "es": "Lámpara de galio (Ga) | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "갈륨(Ga) UV 램프. 400~450nm 장파장(420nm 중심)을 방사해 30μm 이상 두껍게 착색된 도료·코팅액 경화에 적합합니다. 모델별 사양표를 확인하세요.",
+      "ko": "갈륨(Ga) UV 램프. 400~450nm 장파장(420nm 중심)을 방사해 30μm 이상 두껍게 착색된 도료·코팅액 경화에 적합합니다. 모델별 사양표를 확인하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "Gallium (Ga) UV lamps emit 400–450 nm (peak 420 nm) for curing heavily pigmented paints and coatings over 30 μm. See specifications by model.",
+        "zh": "镓（Ga）UV灯。辐射以420nm为中心的400~450nm长波，适合固化30μm以上厚着色涂料·涂液。请查看各型号规格表。",
+        "ja": "ガリウム（Ga）UVランプ。420nmを中心とする400〜450nmの長波長を放射し、30μm以上の厚く着色された塗料・コーティング液の硬化に適しています。モデル別仕様表をご確認ください。",
+        "hi": "गैलियम (Ga) UV लैंप 400–450 nm (शिखर 420 nm) उत्सर्जित करते हैं, 30 μm से मोटे गहरे रंगीन पेंट और कोटिंग की क्योरिंग के लिए। मॉडल अनुसार विनिर्देश देखें।",
+        "es": "Lámparas UV de galio (Ga): emiten 400–450 nm (pico 420 nm) para curar pinturas y recubrimientos muy pigmentados de más de 30 μm. Vea las especificaciones por modelo."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV·IR 램프",
+      "ko": "제품 / UV·IR 램프",
+      "tr": {
+        "en": "Products / UV·IR lamps",
+        "zh": "产品 / UV·IR灯管",
+        "ja": "製品 / UV・IRランプ",
+        "hi": "उत्पाद / UV·IR लैंप",
+        "es": "Productos / Lámparas UV·IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "갈륨(Ga) 램프",
+      "ko": "갈륨(Ga) 램프",
+      "tr": {
+        "en": "Gallium (Ga) lamp",
+        "zh": "镓(Ga)灯",
+        "ja": "ガリウム(Ga)ランプ",
+        "hi": "गैलियम (Ga) लैंप",
+        "es": "Lámpara de galio (Ga)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 갈륨(Ga) 램프",
+      "base": "/assets/optimized/0e26dec4d851.webp",
+      "ko": "/assets/optimized/0e26dec4d851.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 갈륨(Ga) 램프",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 갈륨(Ga) 램프",
+      "base": "UV·IR 램프",
+      "ko": "UV·IR 램프",
+      "tr": {
+        "en": "UV·IR lamps",
+        "zh": "UV·IR灯管",
+        "ja": "UV・IRランプ",
+        "hi": "UV·IR लैंप",
+        "es": "Lámparas UV·IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 갈륨(Ga) 램프",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 갈륨(Ga) 램프",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 갈륨(Ga) 램프",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 갈륨(Ga) 램프",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 갈륨(Ga) 램프",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 갈륨(Ga) 램프",
+      "base": "갈륨uv 램프는",
+      "ko": "갈륨uv 램프는",
+      "tr": {
+        "en": "Gallium UV lamps",
+        "zh": "镓UV灯",
+        "ja": "ガリウムUVランプは",
+        "hi": "गैलियम UV लैंप",
+        "es": "Las lámparas UV de galio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "420nm의 파장을 중심으로 400nm~450nm의 원자외선 장파장을 주로 방사하며,\n\t\t\t        30μm 이상 두껍게 착색된 도료나 코팅액 경화에 적합하다.",
+      "ko": "420nm의 파장을 중심으로 400nm~450nm의 원자외선 장파장을 주로 방사하며,\n\t\t\t        30μm 이상 두껍게 착색된 도료나 코팅액 경화에 적합하다.",
+      "tr": {
+        "en": "mainly emit long-wave near-UV from 400 nm to 450 nm centred on 420 nm, and are suited to curing heavily pigmented paints and coatings thicker than 30 μm.",
+        "zh": "主要辐射以420nm为中心的400nm~450nm长波近紫外线，适合固化30μm以上厚着色涂料或涂液。",
+        "ja": "420nmを中心に400nm〜450nmの長波長近紫外線を主に放射し、30μm以上の厚く着色された塗料やコーティング液の硬化に適しています。",
+        "hi": "मुख्यतः 420 nm केंद्रित 400–450 nm की लंबी तरंग निकट-UV उत्सर्जित करते हैं, और 30 μm से मोटे गहरे रंगीन पेंट व कोटिंग की क्योरिंग के लिए उपयुक्त हैं।",
+        "es": "emiten principalmente UV cercano de onda larga entre 400 y 450 nm centrado en 420 nm, y son adecuadas para curar pinturas y recubrimientos muy pigmentados de más de 30 μm."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 갈륨(Ga) 램프",
+      "base": "상세사양",
+      "ko": "상세사양",
+      "tr": {
+        "en": "Detailed specifications",
+        "zh": "详细规格",
+        "ja": "詳細仕様",
+        "hi": "विस्तृत विनिर्देश",
+        "es": "Especificaciones detalladas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "■ 모델명 표기법 : LH - 발광장 / 램프용량 - 베이스 형번",
+      "ko": "■ 모델명 표기법 : LH - 발광장 / 램프용량 - 베이스 형번",
+      "tr": {
+        "en": "■ Model naming: LH - arc length / lamp power - base type",
+        "zh": "■ 型号标记方法：LH - 发光长度 / 灯管功率 - 灯座型号",
+        "ja": "■ 型番の表記：LH - 発光長 / ランプ容量 - ベース型番",
+        "hi": "■ मॉडल नामकरण: LH - आर्क लंबाई / लैंप पावर - बेस प्रकार",
+        "es": "■ Nomenclatura del modelo: LH - longitud de arco / potencia - tipo de casquillo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "ex) LH-100 / 800-A",
+      "ko": "ex) LH-100 / 800-A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "LH-발광장/",
+      "ko": "LH-발광장/",
+      "tr": {
+        "en": "LH-arc length/",
+        "zh": "LH-发光长度/",
+        "ja": "LH-発光長/",
+        "hi": "LH-आर्क लंबाई/",
+        "es": "LH-longitud de arco/"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "램프용량-",
+      "ko": "램프용량-",
+      "tr": {
+        "en": "Lamp power-",
+        "zh": "灯管功率-",
+        "ja": "ランプ容量-",
+        "hi": "लैंप पावर-",
+        "es": "Potencia-"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "베이스형번",
+      "ko": "베이스형번",
+      "tr": {
+        "en": "Base type",
+        "zh": "灯座型号",
+        "ja": "ベース型番",
+        "hi": "बेस प्रकार",
+        "es": "Tipo de casquillo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "MODEL",
+      "ko": "MODEL",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "발광장",
+      "ko": "발광장",
+      "tr": {
+        "en": "Arc length",
+        "zh": "发光长度",
+        "ja": "発光長",
+        "hi": "आर्क लंबाई",
+        "es": "Longitud de arco"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "(mm)",
+      "ko": "(mm)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "전장",
+      "ko": "전장",
+      "tr": {
+        "en": "Overall length",
+        "zh": "全长",
+        "ja": "全長",
+        "hi": "कुल लंबाई",
+        "es": "Longitud total"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "80W/cm",
+      "ko": "80W/cm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "7.5A",
+      "ko": "7.5A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "100W/cm",
+      "ko": "100W/cm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "9.0A",
+      "ko": "9.0A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "120W/cm",
+      "ko": "120W/cm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "10.5A",
+      "ko": "10.5A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "140W/cm",
+      "ko": "140W/cm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "12.0A",
+      "ko": "12.0A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "램프용량(W)",
+      "ko": "램프용량(W)",
+      "tr": {
+        "en": "Lamp power (W)",
+        "zh": "灯管功率(W)",
+        "ja": "ランプ容量(W)",
+        "hi": "लैंप पावर (W)",
+        "es": "Potencia de la lámpara (W)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 갈륨(Ga) 램프",
+      "base": "램프전압(V)",
+      "ko": "램프전압(V)",
+      "tr": {
+        "en": "Lamp voltage (V)",
+        "zh": "灯管电压(V)",
+        "ja": "ランプ電圧(V)",
+        "hi": "लैंप वोल्टेज (V)",
+        "es": "Tensión de la lámpara (V)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "100",
+      "ko": "100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "200",
+      "ko": "200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "800",
+      "ko": "800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "600",
+      "ko": "600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "120",
+      "ko": "120",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,000",
+      "ko": "1,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "125",
+      "ko": "125",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,200",
+      "ko": "1,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "133",
+      "ko": "133",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,400",
+      "ko": "1,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "130",
+      "ko": "130",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "140",
+      "ko": "140",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "260",
+      "ko": "260",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,120",
+      "ko": "1,120",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,170",
+      "ko": "1,170",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,600",
+      "ko": "1,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "175",
+      "ko": "175",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,680",
+      "ko": "1,680",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "180",
+      "ko": "180",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,960",
+      "ko": "1,960",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "185",
+      "ko": "185",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "320",
+      "ko": "320",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,400",
+      "ko": "2,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "240",
+      "ko": "240",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,000",
+      "ko": "2,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "250",
+      "ko": "250",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,800",
+      "ko": "2,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "370",
+      "ko": "370",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,500",
+      "ko": "2,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "300",
+      "ko": "300",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "3,000",
+      "ko": "3,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "3,500",
+      "ko": "3,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "420",
+      "ko": "420",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "380",
+      "ko": "380",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "3,800",
+      "ko": "3,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "400",
+      "ko": "400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "4,200",
+      "ko": "4,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "390",
+      "ko": "390",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "350",
+      "ko": "350",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "470",
+      "ko": "470",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "4,400",
+      "ko": "4,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "440",
+      "ko": "440",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "4,800",
+      "ko": "4,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "450",
+      "ko": "450",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "4,900",
+      "ko": "4,900",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "460",
+      "ko": "460",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "520",
+      "ko": "520",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "3,200",
+      "ko": "3,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "4,000",
+      "ko": "4,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "480",
+      "ko": "480",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "5,000",
+      "ko": "5,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "500",
+      "ko": "500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "5,600",
+      "ko": "5,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "530",
+      "ko": "530",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "570",
+      "ko": "570",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "3,600",
+      "ko": "3,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "5,400",
+      "ko": "5,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "540",
+      "ko": "540",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "5,200",
+      "ko": "5,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "560",
+      "ko": "560",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "580",
+      "ko": "580",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "6,300",
+      "ko": "6,300",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "590",
+      "ko": "590",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "620",
+      "ko": "620",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "6,000",
+      "ko": "6,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "625",
+      "ko": "625",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "6,500",
+      "ko": "6,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "650",
+      "ko": "650",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "7,000",
+      "ko": "7,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "660",
+      "ko": "660",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "550",
+      "ko": "550",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "670",
+      "ko": "670",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "6,600",
+      "ko": "6,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "5,500",
+      "ko": "5,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "690",
+      "ko": "690",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "710",
+      "ko": "710",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "7,700",
+      "ko": "7,700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "720",
+      "ko": "720",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "7,200",
+      "ko": "7,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "750",
+      "ko": "750",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "770",
+      "ko": "770",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "8,400",
+      "ko": "8,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "790",
+      "ko": "790",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "7,800",
+      "ko": "7,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "780",
+      "ko": "780",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "810",
+      "ko": "810",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "840",
+      "ko": "840",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "9,100",
+      "ko": "9,100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "890",
+      "ko": "890",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "700",
+      "ko": "700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "820",
+      "ko": "820",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "880",
+      "ko": "880",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "9,000",
+      "ko": "9,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "900",
+      "ko": "900",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "9,800",
+      "ko": "9,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "920",
+      "ko": "920",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "6,400",
+      "ko": "6,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "9,600",
+      "ko": "9,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "960",
+      "ko": "960",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "8,000",
+      "ko": "8,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,030",
+      "ko": "1,030",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "11,200",
+      "ko": "11,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,050",
+      "ko": "1,050",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,020",
+      "ko": "1,020",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "10,800",
+      "ko": "10,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,080",
+      "ko": "1,080",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,130",
+      "ko": "1,130",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,160",
+      "ko": "1,160",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "12,600",
+      "ko": "12,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,180",
+      "ko": "1,180",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "12,000",
+      "ko": "12,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "10,000",
+      "ko": "10,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,250",
+      "ko": "1,250",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,290",
+      "ko": "1,290",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "14,000",
+      "ko": "14,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,300",
+      "ko": "1,300",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,100",
+      "ko": "1,100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,220",
+      "ko": "1,220",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "8,800",
+      "ko": "8,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "13,200",
+      "ko": "13,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,320",
+      "ko": "1,320",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "11,000",
+      "ko": "11,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,370",
+      "ko": "1,370",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,410",
+      "ko": "1,410",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "15,400",
+      "ko": "15,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,450",
+      "ko": "1,450",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "14,400",
+      "ko": "14,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,440",
+      "ko": "1,440",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,500",
+      "ko": "1,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,540",
+      "ko": "1,540",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "16,800",
+      "ko": "16,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,580",
+      "ko": "1,580",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,420",
+      "ko": "1,420",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "10,400",
+      "ko": "10,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "15,600",
+      "ko": "15,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,560",
+      "ko": "1,560",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "13,000",
+      "ko": "13,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,620",
+      "ko": "1,620",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,700",
+      "ko": "1,700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "18,200",
+      "ko": "18,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,520",
+      "ko": "1,520",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,750",
+      "ko": "1,750",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,820",
+      "ko": "1,820",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "19,600",
+      "ko": "19,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,850",
+      "ko": "1,850",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "18,000",
+      "ko": "18,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,800",
+      "ko": "1,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "15,000",
+      "ko": "15,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,870",
+      "ko": "1,870",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,930",
+      "ko": "1,930",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "21,000",
+      "ko": "21,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,970",
+      "ko": "1,970",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,550",
+      "ko": "1,550",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,670",
+      "ko": "1,670",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "12,400",
+      "ko": "12,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "18,600",
+      "ko": "18,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,860",
+      "ko": "1,860",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "15,500",
+      "ko": "15,500",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,940",
+      "ko": "1,940",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,990",
+      "ko": "1,990",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "21,700",
+      "ko": "21,700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,030",
+      "ko": "2,030",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,720",
+      "ko": "1,720",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "12,800",
+      "ko": "12,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "19,200",
+      "ko": "19,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,920",
+      "ko": "1,920",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "16,000",
+      "ko": "16,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,060",
+      "ko": "2,060",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "22,400",
+      "ko": "22,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,100",
+      "ko": "2,100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "13,600",
+      "ko": "13,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "20,400",
+      "ko": "20,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,040",
+      "ko": "2,040",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "17,000",
+      "ko": "17,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,180",
+      "ko": "2,180",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "23,800",
+      "ko": "23,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,230",
+      "ko": "2,230",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "21,600",
+      "ko": "21,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,160",
+      "ko": "2,160",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,250",
+      "ko": "2,250",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,310",
+      "ko": "2,310",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "25,200",
+      "ko": "25,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,360",
+      "ko": "2,360",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "1,900",
+      "ko": "1,900",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,020",
+      "ko": "2,020",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "15,200",
+      "ko": "15,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "22,800",
+      "ko": "22,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,280",
+      "ko": "2,280",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "19,000",
+      "ko": "19,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,370",
+      "ko": "2,370",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,440",
+      "ko": "2,440",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "26,600",
+      "ko": "26,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,120",
+      "ko": "2,120",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "24,000",
+      "ko": "24,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "20,000",
+      "ko": "20,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,680",
+      "ko": "2,680",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "28,300",
+      "ko": "28,300",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,620",
+      "ko": "2,620",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,200",
+      "ko": "2,200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,320",
+      "ko": "2,320",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "17,600",
+      "ko": "17,600",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "26,400",
+      "ko": "26,400",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,640",
+      "ko": "2,640",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "22,000",
+      "ko": "22,000",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,750",
+      "ko": "2,750",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,830",
+      "ko": "2,830",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "30,800",
+      "ko": "30,800",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 갈륨(Ga) 램프",
+      "base": "2,900",
+      "ko": "2,900",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "Model Selection : LH-arc Length / Wattage-Base Type (ex, LH-100/800-A)",
+      "ko": "Model Selection : LH-arc Length / Wattage-Base Type (ex, LH-100/800-A)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "상기 규격 이외 램프 제작도 가능합니다. / 140W/cm 이상 주문제작 가능",
+      "ko": "상기 규격 이외 램프 제작도 가능합니다. / 140W/cm 이상 주문제작 가능",
+      "tr": {
+        "en": "Lamps outside the above specifications can also be made. / Custom orders of 140 W/cm or more available",
+        "zh": "也可制作上述规格以外的灯管。/ 可定制140W/cm以上",
+        "ja": "上記以外の仕様のランプも製作できます。/ 140W/cm以上の特注製作も可能",
+        "hi": "उपरोक्त विनिर्देशों से अलग लैंप भी बनाए जा सकते हैं। / 140 W/cm या अधिक के कस्टम ऑर्डर उपलब्ध",
+        "es": "También fabricamos lámparas fuera de estas especificaciones. / Pedidos a medida de 140 W/cm o más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 갈륨(Ga) 램프",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 갈륨(Ga) 램프",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 갈륨(Ga) 램프",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 갈륨(Ga) 램프",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

@@ -1,0 +1,914 @@
+{
+  "tr": {
+    "UV-C 자외선 소독기 · Far-UVC 222nm 살균 솔루션 | 리트젠 LICHTZEN": {
+      "en": "UV-C Disinfection Devices and Far-UVC 222 nm Solutions | LICHTZEN",
+      "zh": "UV-C 紫外线消毒器 · Far-UVC 222nm 杀菌解决方案 | LICHTZEN",
+      "ja": "UV-C紫外線消毒器・Far-UVC 222nm殺菌ソリューション | LICHTZEN",
+      "hi": "UV-C कीटाणुशोधक और Far-UVC 222 nm समाधान | LICHTZEN",
+      "es": "Equipos de desinfección UV-C y soluciones Far-UVC de 222 nm | LICHTZEN"
+    },
+    "병실은 254nm UV-C 소독기 Wonder-Ray®로 빠르게, 사람이 머무는 공간은 222nm Far-UVC로 지속적으로. KC 적합등록, KTL·KTR 시험, 임상평가로 확인한 리트젠 UV-C 소독 솔루션.": {
+      "en": "Patient rooms disinfected fast with the 254 nm Wonder-Ray®, occupied spaces continuously with 222 nm Far-UVC. LICHTZEN UV-C disinfection, confirmed by KC registration, KTL and KTR tests and clinical evaluation.",
+      "zh": "病房用254nm UV-C消毒器Wonder-Ray®快速消毒，有人空间用222nm Far-UVC持续杀菌。经KC合格注册、KTL·KTR测试和临床评估确认的LICHTZEN UV-C消毒方案。",
+      "ja": "病室は254nm UV-C消毒器Wonder-Ray®ですばやく、人のいる空間は222nm Far-UVCで継続的に。KC適合登録、KTL・KTR試験、臨床評価で確認したLICHTZENのUV-C消毒ソリューション。",
+      "hi": "मरीज़ कक्ष 254 nm Wonder-Ray® से तेज़ी से और लोगों वाले स्थान 222 nm Far-UVC से लगातार कीटाणुरहित। KC पंजीकरण, KTL व KTR परीक्षण और नैदानिक मूल्यांकन से पुष्ट LICHTZEN UV-C कीटाणुशोधन।",
+      "es": "Habitaciones desinfectadas rápidamente con el Wonder-Ray® de 254 nm y espacios ocupados de forma continua con Far-UVC de 222 nm. Desinfección UV-C de LICHTZEN, confirmada por el registro KC, ensayos KTL y KTR y evaluación clínica."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV-C 소독 솔루션": {
+      "en": "UV-C disinfection solutions",
+      "zh": "UV-C 消毒解决方案",
+      "ja": "UV-C消毒ソリューション",
+      "hi": "UV-C कीटाणुशोधन समाधान",
+      "es": "Soluciones de desinfección UV-C"
+    },
+    "UV-C DISINFECTION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV-C 자외선 소독 솔루션": {
+      "en": "UV-C ultraviolet disinfection solutions",
+      "zh": "UV-C 紫外线消毒解决方案",
+      "ja": "UV-C紫外線消毒ソリューション",
+      "hi": "UV-C पराबैंगनी कीटाणुशोधन समाधान",
+      "es": "Soluciones de desinfección ultravioleta UV-C"
+    },
+    "254nm UV-C로 비운 공간을 빠르게 소독하고, 222nm Far-UVC로 사람이 머무는 공간을 계속 관리합니다. 1995년부터 UV 광원을 만들어 온 리트젠의 Wonder-Ray® 시리즈입니다.": {
+      "en": "Disinfect empty rooms quickly with 254 nm UV-C and keep occupied spaces clean continuously with 222 nm Far-UVC. The Wonder-Ray® series from LICHTZEN, a UV light-source maker since 1995.",
+      "zh": "用254nm UV-C快速消毒无人空间，用222nm Far-UVC持续管理有人空间。这是自1995年起制造UV光源的LICHTZEN推出的Wonder-Ray®系列。",
+      "ja": "254nm UV-Cで空いた空間をすばやく消毒し、222nm Far-UVCで人のいる空間を継続的に管理します。1995年からUV光源を作り続けてきたLICHTZENのWonder-Ray®シリーズです。",
+      "hi": "254 nm UV-C से ख़ाली कमरों को तेज़ी से कीटाणुरहित करें और 222 nm Far-UVC से लोगों वाले स्थानों को लगातार साफ़ रखें। 1995 से UV प्रकाश-स्रोत बनाने वाली LICHTZEN की Wonder-Ray® श्रृंखला।",
+      "es": "Desinfecte rápidamente los espacios vacíos con UV-C de 254 nm y mantenga limpios de forma continua los espacios ocupados con Far-UVC de 222 nm. La serie Wonder-Ray® de LICHTZEN, fabricante de fuentes UV desde 1995."
+    },
+    "Wonder-Ray 254nm 소독기와 Far-UVC 222nm 모듈": {
+      "en": "Wonder-Ray 254 nm disinfector and Far-UVC 222 nm module",
+      "zh": "Wonder-Ray 254nm 消毒器与 Far-UVC 222nm 模块",
+      "ja": "Wonder-Ray 254nm消毒器とFar-UVC 222nmモジュール",
+      "hi": "Wonder-Ray 254 nm डिसइन्फेक्टर और Far-UVC 222 nm मॉड्यूल",
+      "es": "Desinfectante Wonder-Ray de 254 nm y módulo Far-UVC de 222 nm"
+    },
+    "PRODUCT LINE UP": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "병원부터 일상까지, 공간에 맞는 자외선 소독": {
+      "en": "From hospitals to everyday spaces: UV disinfection to suit each room",
+      "zh": "从医院到日常空间，适合空间的紫外线消毒",
+      "ja": "病院から日常まで、空間に合わせた紫外線消毒",
+      "hi": "अस्पताल से रोज़मर्रा के स्थानों तक: हर कमरे के अनुसार UV कीटाणुशोधन",
+      "es": "De hospitales a espacios cotidianos: desinfección UV adaptada a cada lugar"
+    },
+    "공간을 비울 수 있는지, 사람이 계속 머무는지에 따라 알맞은 제품이 다릅니다. 254nm는 무인 공간의 신속한 소독에, 222nm Far-UVC는 유인 공간의 지속적인 살균에 맞춰 설계했습니다.": {
+      "en": "The right product depends on whether the room can be emptied or stays occupied. 254 nm is designed for fast disinfection of empty rooms; 222 nm Far-UVC for continuous disinfection of occupied spaces.",
+      "zh": "根据空间能否清空、是否有人持续停留，适合的产品也不同。254nm 专为无人空间的快速消毒设计，222nm Far-UVC 专为有人空间的持续杀菌设计。",
+      "ja": "空間を空けられるか、人が居続けるかによって適した製品は異なります。254nmは無人空間の迅速な消毒に、222nm Far-UVCは有人空間の継続的な殺菌に合わせて設計しました。",
+      "hi": "सही उत्पाद इस पर निर्भर है कि कमरा ख़ाली किया जा सकता है या लोग लगातार रहते हैं। 254 nm ख़ाली कमरों के तेज़ कीटाणुशोधन के लिए और 222 nm Far-UVC लोगों वाले स्थानों के निरंतर कीटाणुशोधन के लिए बना है।",
+      "es": "El producto adecuado depende de si el espacio puede vaciarse o permanece ocupado. Los 254 nm están pensados para desinfectar rápidamente espacios vacíos y el Far-UVC de 222 nm para la desinfección continua de espacios ocupados."
+    },
+    ">99.999%": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "254nm 살균력 (5 Log)": {
+      "en": "254 nm germicidal efficacy (5 log)",
+      "zh": "254nm 杀菌力（5 Log）",
+      "ja": "254nm殺菌力（5 Log）",
+      "hi": "254 nm कीटाणुनाशक क्षमता (5 लॉग)",
+      "es": "Eficacia germicida a 254 nm (5 log)"
+    },
+    "BS 8628:2022 기준 자체시험": {
+      "en": "In-house test to BS 8628:2022",
+      "zh": "依据 BS 8628:2022 的自主测试",
+      "ja": "BS 8628:2022準拠の自社試験",
+      "hi": "BS 8628:2022 के अनुसार आंतरिक परीक्षण",
+      "es": "Ensayo interno según BS 8628:2022"
+    },
+    "99.9%": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "부유바이러스·부유세균 저감": {
+      "en": "Airborne virus and bacteria reduction",
+      "zh": "浮游病毒·浮游细菌降低",
+      "ja": "浮遊ウイルス・浮遊細菌の低減",
+      "hi": "वायुजनित वायरस व बैक्टीरिया में कमी",
+      "es": "Reducción de virus y bacterias en el aire"
+    },
+    "KTL 시험성적서 (2024.12)": {
+      "en": "KTL test reports (Dec 2024)",
+      "zh": "KTL 检测报告（2024.12）",
+      "ja": "KTL試験成績書（2024.12）",
+      "hi": "KTL परीक्षण रिपोर्ट (दिसंबर 2024)",
+      "es": "Informes de ensayo KTL (dic. 2024)"
+    },
+    "0.007 ppm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "측정 오존 농도": {
+      "en": "Measured ozone",
+      "zh": "实测臭氧浓度",
+      "ja": "測定オゾン濃度",
+      "hi": "मापी गई ओज़ोन",
+      "es": "Ozono medido"
+    },
+    "실내 기준 0.06 ppm 이하": {
+      "en": "Indoor limit 0.06 ppm or less",
+      "zh": "室内标准 0.06 ppm 以下",
+      "ja": "室内基準0.06 ppm以下",
+      "hi": "इनडोर सीमा 0.06 ppm या कम",
+      "es": "Límite interior de 0,06 ppm o menos"
+    },
+    "SOLUTIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "상황에 맞는 두 가지 UV-C 솔루션": {
+      "en": "Two UV-C solutions for different situations",
+      "zh": "适合不同情况的两种UV-C方案",
+      "ja": "状況に合わせた2つのUV-Cソリューション",
+      "hi": "अलग-अलग स्थितियों के लिए दो UV-C समाधान",
+      "es": "Dos soluciones UV-C para distintas situaciones"
+    },
+    "254nm UV-C 자외선 소독기": {
+      "en": "254 nm UV-C disinfection device",
+      "zh": "254nm UV-C 紫外线消毒器",
+      "ja": "254nm UV-C紫外線消毒器",
+      "hi": "254 nm UV-C पराबैंगनी कीटाणुशोधक",
+      "es": "Equipo de desinfección UV-C de 254 nm"
+    },
+    "신속한 공간 소독": {
+      "en": "Fast room disinfection",
+      "zh": "快速空间消毒",
+      "ja": "迅速な空間消毒",
+      "hi": "तेज़ कक्ष कीटाणुशोधन",
+      "es": "Desinfección rápida de espacios"
+    },
+    "사람이 잠시 비운 공간": {
+      "en": "Briefly vacated spaces",
+      "zh": "暂时无人的空间",
+      "ja": "人が一時的に空けた空間",
+      "hi": "थोड़ी देर ख़ाली किए गए स्थान",
+      "es": "Espacios vaciados temporalmente"
+    },
+    "병실, 중환자실, 격리실, 요양시설 등 사람이 잠시 비운 공간을 짧은 시간에 빠르고 효과적으로 소독합니다.": {
+      "en": "Quickly and effectively disinfects patient rooms, ICUs, isolation rooms, care homes and other spaces while they are briefly empty.",
+      "zh": "快速有效地消毒病房、重症监护室、隔离病房、养老机构等暂时无人的空间。",
+      "ja": "病室、集中治療室、隔離室、介護施設など人が一時的に空けた空間を短時間ですばやく効果的に消毒します。",
+      "hi": "मरीज़ कक्ष, ICU, आइसोलेशन रूम, केयर होम जैसे थोड़ी देर ख़ाली स्थानों को कम समय में तेज़ी और प्रभावी ढंग से कीटाणुरहित करता है।",
+      "es": "Desinfecta de forma rápida y eficaz habitaciones, UCI, salas de aislamiento, residencias y otros espacios mientras están vacíos."
+    },
+    "Wonder-Ray®-S8W4 (표준형) · Wonder-Ray®-S8 (소형)": {
+      "en": "Wonder-Ray®-S8W4 (standard) · Wonder-Ray®-S8 (compact)",
+      "zh": "Wonder-Ray®-S8W4（标准型）· Wonder-Ray®-S8（小型）",
+      "ja": "Wonder-Ray®-S8W4（標準型）・Wonder-Ray®-S8（小型）",
+      "hi": "Wonder-Ray®-S8W4 (स्टैंडर्ड) · Wonder-Ray®-S8 (कॉम्पैक्ट)",
+      "es": "Wonder-Ray®-S8W4 (estándar) · Wonder-Ray®-S8 (compacto)"
+    },
+    "제품 자세히 보기": {
+      "en": "View product details",
+      "zh": "查看产品详情",
+      "ja": "製品を詳しく見る",
+      "hi": "उत्पाद विवरण देखें",
+      "es": "Ver detalles del producto"
+    },
+    "222nm Far-UVC 자외선 소독기": {
+      "en": "222 nm Far-UVC disinfection device",
+      "zh": "222nm Far-UVC 紫外线消毒器",
+      "ja": "222nm Far-UVC紫外線消毒器",
+      "hi": "222 nm Far-UVC पराबैंगनी कीटाणुशोधक",
+      "es": "Equipo de desinfección UV Far-UVC de 222 nm"
+    },
+    "지속적인 공간 살균": {
+      "en": "Continuous room disinfection",
+      "zh": "持续空间杀菌",
+      "ja": "継続的な空間殺菌",
+      "hi": "निरंतर कक्ष कीटाणुशोधन",
+      "es": "Desinfección continua de espacios"
+    },
+    "사람이 머무는 공간": {
+      "en": "Occupied spaces",
+      "zh": "有人停留的空间",
+      "ja": "人が過ごす空間",
+      "hi": "लोगों वाले स्थान",
+      "es": "Espacios ocupados"
+    },
+    "병원 로비, 학교, 사무실, 대중교통처럼 사람이 머무는 공간에서 공기와 표면을 지속적으로 살균합니다.": {
+      "en": "Continuously disinfects air and surfaces in occupied spaces such as hospital lobbies, schools, offices and public transport.",
+      "zh": "在医院大厅、学校、办公室、公共交通等有人停留的空间持续对空气和表面杀菌。",
+      "ja": "病院ロビー、学校、オフィス、公共交通など人がいる空間で、空気と表面を継続的に殺菌します。",
+      "hi": "अस्पताल लॉबी, स्कूल, कार्यालय और सार्वजनिक परिवहन जैसे लोगों वाले स्थानों में हवा और सतहों को लगातार कीटाणुरहित करता है।",
+      "es": "Desinfecta de forma continua el aire y las superficies en espacios ocupados como vestíbulos de hospital, escuelas, oficinas y transporte público."
+    },
+    "Wonder-Ray® Far-UVC · 타입 A · B · C": {
+      "en": "Wonder-Ray® Far-UVC · Types A · B · C",
+      "zh": "Wonder-Ray® Far-UVC · A · B · C型",
+      "ja": "Wonder-Ray® Far-UVC・タイプA・B・C",
+      "hi": "Wonder-Ray® Far-UVC · टाइप A · B · C",
+      "es": "Wonder-Ray® Far-UVC · tipos A · B · C"
+    },
+    "HOW IT WORKS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "같은 UV-C, 다른 도달 깊이": {
+      "en": "Same UV-C, different depth",
+      "zh": "同为UV-C，到达深度不同",
+      "ja": "同じUV-C、異なる到達深度",
+      "hi": "एक ही UV-C, अलग गहराई",
+      "es": "Mismo UV-C, distinta profundidad"
+    },
+    "254nm는 미생물 DNA에 강하게 작용해 빠르게 살균하지만 사람의 살아있는 세포까지 닿고, 222nm는 피부 바깥에서 흡수되어 사람이 있는 공간에서도 쓸 수 있습니다.": {
+      "en": "254 nm acts strongly on microbial DNA and disinfects fast, but it also reaches living human cells. 222 nm is absorbed at the skin's surface, so it can be used with people present.",
+      "zh": "254nm强烈作用于微生物DNA，杀菌迅速，但也会到达人体活细胞；222nm在皮肤外层被吸收，因此可在有人空间使用。",
+      "ja": "254nmは微生物DNAに強く作用してすばやく殺菌しますが、人の生きた細胞まで届きます。222nmは皮膚の外側で吸収されるため、人がいる空間でも使えます。",
+      "hi": "254 nm सूक्ष्मजीवों के DNA पर तेज़ असर कर जल्दी कीटाणुरहित करता है, पर जीवित मानव कोशिकाओं तक भी पहुँचता है। 222 nm त्वचा की सतह पर अवशोषित होता है, इसलिए लोगों की उपस्थिति में उपयोग हो सकता है।",
+      "es": "Los 254 nm actúan con fuerza sobre el ADN microbiano y desinfectan rápido, pero también alcanzan células humanas vivas. Los 222 nm se absorben en la superficie de la piel, por lo que pueden usarse con personas presentes."
+    },
+    "222nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "254nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "각질층": {
+      "en": "Stratum corneum",
+      "zh": "角质层",
+      "ja": "角質層",
+      "hi": "स्ट्रेटम कॉर्नियम",
+      "es": "Capa córnea"
+    },
+    "표피": {
+      "en": "Epidermis",
+      "zh": "表皮",
+      "ja": "表皮",
+      "hi": "एपिडर्मिस",
+      "es": "Epidermis"
+    },
+    "기저세포": {
+      "en": "Basal cells",
+      "zh": "基底细胞",
+      "ja": "基底細胞",
+      "hi": "बेसल कोशिकाएँ",
+      "es": "Células basales"
+    },
+    "진피": {
+      "en": "Dermis",
+      "zh": "真皮",
+      "ja": "真皮",
+      "hi": "डर्मिस",
+      "es": "Dermis"
+    },
+    "222nm Far-UVC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "각질층에서 흡수": {
+      "en": "Absorbed in outer layer",
+      "zh": "在角质层被吸收",
+      "ja": "角質層で吸収",
+      "hi": "बाहरी परत में अवशोषित",
+      "es": "Absorbido en la capa externa"
+    },
+    "피부 바깥의 죽은 세포층에서 대부분 흡수되어 살아있는 세포에 거의 닿지 않습니다. 사람이 있는 공간에서도 사용할 수 있습니다.": {
+      "en": "Mostly absorbed in the dead outer layer of the skin, so it barely reaches living cells. It can be used with people present.",
+      "zh": "大部分被皮肤外层的死细胞层吸收，几乎不会到达活细胞，因此可在有人空间使用。",
+      "ja": "皮膚外側の死んだ細胞層でほとんど吸収され、生きた細胞にはほぼ届きません。人がいる空間でも使用できます。",
+      "hi": "त्वचा की बाहरी मृत परत में अधिकतर अवशोषित होता है, इसलिए जीवित कोशिकाओं तक मुश्किल से पहुँचता है। इसे लोगों की उपस्थिति में उपयोग किया जा सकता है।",
+      "es": "Se absorbe casi por completo en la capa muerta externa de la piel y apenas llega a células vivas. Puede usarse con personas presentes."
+    },
+    "254nm UV-C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "살아있는 세포까지 도달": {
+      "en": "Reaches living cells",
+      "zh": "到达活细胞",
+      "ja": "生きた細胞まで到達",
+      "hi": "जीवित कोशिकाओं तक पहुँच",
+      "es": "Llega a células vivas"
+    },
+    "미생물 DNA에 강하게 작용해 빠르게 살균하지만 사람의 살아있는 세포까지 닿으므로 사람이 없는 공간에서만 사용합니다.": {
+      "en": "Acts strongly on microbial DNA and disinfects fast, but it reaches living human cells, so it is used only in unoccupied rooms.",
+      "zh": "强烈作用于微生物DNA，杀菌迅速，但会到达人体活细胞，因此只在无人空间使用。",
+      "ja": "微生物DNAに強く作用してすばやく殺菌しますが、人の生きた細胞まで届くため、無人の空間でのみ使用します。",
+      "hi": "सूक्ष्मजीवों के DNA पर तेज़ असर कर जल्दी कीटाणुरहित करता है, पर जीवित मानव कोशिकाओं तक पहुँचता है, इसलिए केवल ख़ाली कमरों में उपयोग होता है।",
+      "es": "Actúa con fuerza sobre el ADN microbiano y desinfecta rápido, pero llega a células humanas vivas, por lo que solo se usa en espacios desocupados."
+    },
+    "WHICH SPACE": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "어떤 공간을 소독하시나요?": {
+      "en": "What kind of space do you need to disinfect?",
+      "zh": "您要消毒什么样的空间？",
+      "ja": "どんな空間を消毒しますか？",
+      "hi": "आपको किस तरह के स्थान को कीटाणुरहित करना है?",
+      "es": "¿Qué tipo de espacio necesita desinfectar?"
+    },
+    "공간의 사용 방식에 따라 적합한 자외선 소독 방식이 달라집니다.": {
+      "en": "The right UV disinfection method depends on how the space is used.",
+      "zh": "根据空间的使用方式，适合的紫外线消毒方式也不同。",
+      "ja": "空間の使い方によって適した紫外線消毒方式は異なります。",
+      "hi": "उपयुक्त UV कीटाणुशोधन विधि स्थान के उपयोग पर निर्भर करती है।",
+      "es": "El método de desinfección UV adecuado depende del uso del espacio."
+    },
+    "UV-C 소독기가 놓인 병실": {
+      "en": "Patient room with a UV-C disinfector",
+      "zh": "放置UV-C消毒器的病房",
+      "ja": "UV-C消毒器が置かれた病室",
+      "hi": "UV-C डिसइन्फेक्टर वाला मरीज़ कक्ष",
+      "es": "Habitación con un desinfectante UV-C"
+    },
+    "254nm 추천": {
+      "en": "254 nm recommended",
+      "zh": "推荐254nm",
+      "ja": "254nmがおすすめ",
+      "hi": "254 nm अनुशंसित",
+      "es": "Se recomienda 254 nm"
+    },
+    "병실 · 중환자실 · 격리실 · 요양시설 · 수술실": {
+      "en": "Patient rooms · ICUs · isolation rooms · care homes · operating rooms",
+      "zh": "病房 · 重症监护室 · 隔离病房 · 养老机构 · 手术室",
+      "ja": "病室・集中治療室・隔離室・介護施設・手術室",
+      "hi": "मरीज़ कक्ष · ICU · आइसोलेशन रूम · केयर होम · ऑपरेशन थिएटर",
+      "es": "Habitaciones · UCI · salas de aislamiento · residencias · quirófanos"
+    },
+    "짧은 시간 안에 공간 전체를 빠르게 소독합니다.": {
+      "en": "Disinfects the whole room in a short time.",
+      "zh": "在短时间内快速消毒整个空间。",
+      "ja": "短時間で空間全体をすばやく消毒します。",
+      "hi": "कम समय में पूरे कमरे को कीटाणुरहित करता है।",
+      "es": "Desinfecta toda la sala en poco tiempo."
+    },
+    "사람이 머무는 병원 대기실": {
+      "en": "Occupied hospital waiting room",
+      "zh": "有人停留的医院候诊室",
+      "ja": "人がいる病院の待合室",
+      "hi": "लोगों से भरा अस्पताल प्रतीक्षालय",
+      "es": "Sala de espera de hospital ocupada"
+    },
+    "222nm 추천": {
+      "en": "222 nm recommended",
+      "zh": "推荐222nm",
+      "ja": "222nmがおすすめ",
+      "hi": "222 nm अनुशंसित",
+      "es": "Se recomienda 222 nm"
+    },
+    "병원 로비 · 학교 · 사무실 · 대중교통 · 상업공간": {
+      "en": "Hospital lobbies · schools · offices · public transport · retail",
+      "zh": "医院大厅 · 学校 · 办公室 · 公共交通 · 商业空间",
+      "ja": "病院ロビー・学校・オフィス・公共交通・商業空間",
+      "hi": "अस्पताल लॉबी · स्कूल · कार्यालय · सार्वजनिक परिवहन · दुकानें",
+      "es": "Vestíbulos de hospital · escuelas · oficinas · transporte público · comercios"
+    },
+    "사람이 있는 동안에도 공기와 표면을 살균합니다.": {
+      "en": "Disinfects air and surfaces while people are present.",
+      "zh": "有人在时也能对空气和表面杀菌。",
+      "ja": "人がいる間も空気と表面を殺菌します。",
+      "hi": "लोगों के रहते हवा और सतहों को कीटाणुरहित करता है।",
+      "es": "Desinfecta aire y superficies con las personas presentes."
+    },
+    "CLINICAL EVIDENCE": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "일반 청소로 놓칠 수 있는 부분까지": {
+      "en": "Reaching what routine cleaning can miss",
+      "zh": "连常规清洁可能遗漏的地方也不放过",
+      "ja": "通常清掃で見落としがちな部分まで",
+      "hi": "जो सामान्य सफ़ाई में छूट सकता है, वहाँ तक",
+      "es": "Hasta donde la limpieza habitual no llega"
+    },
+    "사람이 직접 하는 청소만으로는 손이 닿지 않거나 놓치는 부분이 생길 수 있습니다. 254nm UV-C 소독으로 청소 후 남을 수 있는 오염을 추가로 관리합니다.": {
+      "en": "Manual cleaning alone can miss hard-to-reach spots. 254 nm UV-C disinfection deals with contamination that can remain after cleaning.",
+      "zh": "仅靠人工清洁可能会有够不到或遗漏的地方。用254nm UV-C消毒进一步处理清洁后可能残留的污染。",
+      "ja": "人の手による清掃だけでは手が届かない部分や見落としが生じることがあります。254nm UV-C消毒で清掃後に残り得る汚染を追加で管理します。",
+      "hi": "केवल हाथ से सफ़ाई में कठिन जगहें छूट सकती हैं। 254 nm UV-C कीटाणुशोधन सफ़ाई के बाद बचे संदूषण को संभालता है।",
+      "es": "La limpieza manual por sí sola puede dejar zonas sin tratar. La desinfección UV-C de 254 nm se ocupa de la contaminación que puede quedar tras la limpieza."
+    },
+    "청소 전": {
+      "en": "Before cleaning",
+      "zh": "清洁前",
+      "ja": "清掃前",
+      "hi": "सफ़ाई से पहले",
+      "es": "Antes de limpiar"
+    },
+    "다양한 표면에서 오염균이 검출됨": {
+      "en": "Bacteria detected on many surfaces",
+      "zh": "多种表面检出污染菌",
+      "ja": "さまざまな表面で汚染菌を検出",
+      "hi": "कई सतहों पर बैक्टीरिया पाए गए",
+      "es": "Bacterias detectadas en muchas superficies"
+    },
+    "일반 청소 후": {
+      "en": "After routine cleaning",
+      "zh": "常规清洁后",
+      "ja": "通常清掃後",
+      "hi": "सामान्य सफ़ाई के बाद",
+      "es": "Tras la limpieza habitual"
+    },
+    "일부 오염이 남을 수 있음": {
+      "en": "Some contamination may remain",
+      "zh": "可能残留部分污染",
+      "ja": "一部の汚染が残る場合がある",
+      "hi": "कुछ संदूषण रह सकता है",
+      "es": "Puede quedar algo de contaminación"
+    },
+    "UV-C 소독 후": {
+      "en": "After UV-C disinfection",
+      "zh": "UV-C 消毒后",
+      "ja": "UV-C消毒後",
+      "hi": "UV-C कीटाणुशोधन के बाद",
+      "es": "Tras la desinfección UV-C"
+    },
+    "오염 수준이 크게 감소함": {
+      "en": "Contamination greatly reduced",
+      "zh": "污染水平大幅降低",
+      "ja": "汚染レベルが大きく減少",
+      "hi": "संदूषण में भारी कमी",
+      "es": "Contaminación muy reducida"
+    },
+    "종합병원 4곳 · 장기요양기관 2곳 임상평가 · 출처: 「의료환경에 적합한 자외선소독기 개발과 임상평가보고서」(2024년)": {
+      "en": "Clinical evaluation at 4 general hospitals and 2 long-term care facilities · Source: Development and Clinical Evaluation of a UV Disinfector for Healthcare Settings (report, 2024)",
+      "zh": "4家综合医院 · 2家长期护理机构临床评估 · 出处：《适用于医疗环境的紫外线消毒器开发与临床评估报告》（2024年）",
+      "ja": "総合病院4か所・長期療養施設2か所での臨床評価・出典：「医療環境に適した紫外線消毒器の開発と臨床評価報告書」（2024年）",
+      "hi": "4 सामान्य अस्पतालों और 2 दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन · स्रोत: स्वास्थ्य-सेवा हेतु UV डिसइन्फेक्टर का विकास और नैदानिक मूल्यांकन (रिपोर्ट, 2024)",
+      "es": "Evaluación clínica en 4 hospitales generales y 2 centros de cuidados prolongados · Fuente: Desarrollo y evaluación clínica de un desinfectante UV para entornos sanitarios (informe, 2024)"
+    },
+    "시험·임상 근거 자세히 보기": {
+      "en": "See test and clinical evidence",
+      "zh": "查看测试与临床依据",
+      "ja": "試験・臨床の根拠を詳しく見る",
+      "hi": "परीक्षण और नैदानिक साक्ष्य देखें",
+      "es": "Ver ensayos y evidencia clínica"
+    },
+    "APPLICATIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "적용 공간": {
+      "en": "Applications",
+      "zh": "应用空间",
+      "ja": "適用空間",
+      "hi": "उपयोग के स्थान",
+      "es": "Aplicaciones"
+    },
+    "요양시설 적용 예시": {
+      "en": "Care home example",
+      "zh": "养老机构应用示例",
+      "ja": "介護施設の適用例",
+      "hi": "केयर होम उदाहरण",
+      "es": "Ejemplo en residencia"
+    },
+    "254nm / 222nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "요양시설": {
+      "en": "Care homes",
+      "zh": "养老机构",
+      "ja": "介護施設",
+      "hi": "केयर होम",
+      "es": "Residencias"
+    },
+    "학교 적용 예시": {
+      "en": "School example",
+      "zh": "学校应用示例",
+      "ja": "学校の適用例",
+      "hi": "स्कूल उदाहरण",
+      "es": "Ejemplo en escuela"
+    },
+    "학교": {
+      "en": "Schools",
+      "zh": "学校",
+      "ja": "学校",
+      "hi": "स्कूल",
+      "es": "Escuelas"
+    },
+    "사무실 적용 예시": {
+      "en": "Office example",
+      "zh": "办公室应用示例",
+      "ja": "オフィスの適用例",
+      "hi": "कार्यालय उदाहरण",
+      "es": "Ejemplo en oficina"
+    },
+    "사무실": {
+      "en": "Offices",
+      "zh": "办公室",
+      "ja": "オフィス",
+      "hi": "कार्यालय",
+      "es": "Oficinas"
+    },
+    "대중교통 적용 예시": {
+      "en": "Public transport example",
+      "zh": "公共交通应用示例",
+      "ja": "公共交通の適用例",
+      "hi": "सार्वजनिक परिवहन उदाहरण",
+      "es": "Ejemplo en transporte público"
+    },
+    "대중교통": {
+      "en": "Public transport",
+      "zh": "公共交通",
+      "ja": "公共交通",
+      "hi": "सार्वजनिक परिवहन",
+      "es": "Transporte público"
+    },
+    "화장실 적용 예시": {
+      "en": "Restroom example",
+      "zh": "卫生间应用示例",
+      "ja": "トイレの適用例",
+      "hi": "शौचालय उदाहरण",
+      "es": "Ejemplo en aseo"
+    },
+    "화장실": {
+      "en": "Restrooms",
+      "zh": "卫生间",
+      "ja": "トイレ",
+      "hi": "शौचालय",
+      "es": "Aseos"
+    },
+    "식·음료 사업장 적용 예시": {
+      "en": "Food and beverage example",
+      "zh": "食品·饮料场所应用示例",
+      "ja": "食品・飲料事業所の適用例",
+      "hi": "खाद्य व पेय स्थल उदाहरण",
+      "es": "Ejemplo en alimentos y bebidas"
+    },
+    "식·음료 사업장": {
+      "en": "Food and beverage sites",
+      "zh": "食品·饮料场所",
+      "ja": "食品・飲料事業所",
+      "hi": "खाद्य व पेय स्थल",
+      "es": "Instalaciones de alimentos y bebidas"
+    },
+    "피트니스센터 적용 예시": {
+      "en": "Gym example",
+      "zh": "健身中心应用示例",
+      "ja": "フィットネスセンターの適用例",
+      "hi": "जिम उदाहरण",
+      "es": "Ejemplo en gimnasio"
+    },
+    "피트니스센터": {
+      "en": "Gyms",
+      "zh": "健身中心",
+      "ja": "フィットネスセンター",
+      "hi": "जिम",
+      "es": "Gimnasios"
+    },
+    "축사 적용 예시": {
+      "en": "Livestock barn example",
+      "zh": "畜舍应用示例",
+      "ja": "畜舎の適用例",
+      "hi": "पशु बाड़ा उदाहरण",
+      "es": "Ejemplo en establo"
+    },
+    "축사": {
+      "en": "Livestock barns",
+      "zh": "畜舍",
+      "ja": "畜舎",
+      "hi": "पशु बाड़े",
+      "es": "Establos"
+    },
+    "적용 공간 자세히 보기": {
+      "en": "See all applications",
+      "zh": "查看应用空间详情",
+      "ja": "適用空間を詳しく見る",
+      "hi": "सभी उपयोग स्थान देखें",
+      "es": "Ver todas las aplicaciones"
+    },
+    "WHY LICHTZEN": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "왜 리트젠인가": {
+      "en": "Why LICHTZEN",
+      "zh": "为什么选择LICHTZEN",
+      "ja": "なぜLICHTZENなのか",
+      "hi": "LICHTZEN क्यों",
+      "es": "Por qué LICHTZEN"
+    },
+    "리트젠 UV 램프": {
+      "en": "LICHTZEN UV lamps",
+      "zh": "LICHTZEN UV灯",
+      "ja": "LICHTZEN UVランプ",
+      "hi": "LICHTZEN UV लैंप",
+      "es": "Lámparas UV de LICHTZEN"
+    },
+    "1995": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "SINCE": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1995년부터 쌓은 광원 기술": {
+      "en": "Light-source expertise since 1995",
+      "zh": "自1995年积累的光源技术",
+      "ja": "1995年から積み重ねた光源技術",
+      "hi": "1995 से विकसित प्रकाश-स्रोत तकनीक",
+      "es": "Tecnología de fuentes de luz desde 1995"
+    },
+    "UV 램프, MIR 램프, UV 경화·노광 시스템, UV LED를 개발해 온 광원 설계·시스템 기술로 UV-C 공간 살균 솔루션을 만듭니다.": {
+      "en": "We build UV-C room disinfection solutions on the light-source and system know-how gained from developing UV lamps, MIR lamps, UV curing and exposure systems, and UV LEDs.",
+      "zh": "以开发UV灯、MIR灯、UV固化·曝光系统和UV LED积累的光源设计与系统技术，打造UV-C空间杀菌解决方案。",
+      "ja": "UVランプ、MIRランプ、UV硬化・露光システム、UV LEDを開発してきた光源設計・システム技術でUV-C空間殺菌ソリューションを作ります。",
+      "hi": "UV लैंप, MIR लैंप, UV क्योरिंग व एक्सपोज़र सिस्टम और UV LED विकसित करने से मिली प्रकाश-स्रोत व सिस्टम विशेषज्ञता से हम UV-C कक्ष कीटाणुशोधन समाधान बनाते हैं।",
+      "es": "Creamos soluciones de desinfección UV-C de espacios con la experiencia en fuentes de luz y sistemas adquirida desarrollando lámparas UV, lámparas MIR, sistemas de curado y exposición UV y LED UV."
+    },
+    "254 · 222": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공간에 맞는 두 가지 파장": {
+      "en": "Two wavelengths for different spaces",
+      "zh": "适合空间的两种波长",
+      "ja": "空間に合わせた2つの波長",
+      "hi": "अलग-अलग स्थानों के लिए दो तरंगदैर्ध्य",
+      "es": "Dos longitudes de onda para distintos espacios"
+    },
+    "254nm 단파장 UV-C는 무인 공간 소독에, 222nm Far-UVC는 유인 공간의 지속적인 관리에 맞춰 제공합니다.": {
+      "en": "254 nm short-wave UV-C for unoccupied rooms, 222 nm Far-UVC for continuous care of occupied spaces.",
+      "zh": "254nm 短波UV-C用于无人空间消毒，222nm Far-UVC用于有人空间的持续管理。",
+      "ja": "254nm短波長UV-Cは無人空間の消毒に、222nm Far-UVCは有人空間の継続的な管理に合わせて提供します。",
+      "hi": "ख़ाली कमरों के लिए 254 nm शॉर्ट-वेव UV-C और लोगों वाले स्थानों की निरंतर देखभाल के लिए 222 nm Far-UVC।",
+      "es": "UV-C de onda corta de 254 nm para espacios desocupados y Far-UVC de 222 nm para el cuidado continuo de espacios ocupados."
+    },
+    "방송통신기자재등 적합등록": {
+      "en": "Broadcasting and communication equipment conformity registration (KC)",
+      "zh": "广播通信器材合格注册（KC）",
+      "ja": "放送通信機器等の適合登録（KC）",
+      "hi": "प्रसारण एवं संचार उपकरण अनुरूपता पंजीकरण (KC)",
+      "es": "Registro de conformidad de equipos de radiodifusión y comunicación (KC)"
+    },
+    "KC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "KTL · KTR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "시험과 평가로 확인한 기술": {
+      "en": "Technology confirmed by testing and evaluation",
+      "zh": "经测试与评估确认的技术",
+      "ja": "試験と評価で確認した技術",
+      "hi": "परीक्षण और मूल्यांकन से पुष्ट तकनीक",
+      "es": "Tecnología confirmada con ensayos y evaluación"
+    },
+    "KC 적합등록, KTL·KTR 시험성적서, 종합병원·장기요양기관 임상평가로 효과와 안전성을 확인했습니다.": {
+      "en": "Efficacy and safety confirmed by KC registration, KTL and KTR test reports, and clinical evaluation at general hospitals and long-term care facilities.",
+      "zh": "通过KC合格注册、KTL·KTR检测报告以及综合医院和长期护理机构的临床评估确认了效果与安全性。",
+      "ja": "KC適合登録、KTL・KTR試験成績書、総合病院・長期療養施設での臨床評価で効果と安全性を確認しました。",
+      "hi": "KC पंजीकरण, KTL और KTR परीक्षण रिपोर्ट तथा सामान्य अस्पतालों व दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन से प्रभाव और सुरक्षा की पुष्टि हुई है।",
+      "es": "Eficacia y seguridad confirmadas por el registro KC, los informes de ensayo de KTL y KTR y la evaluación clínica en hospitales y centros de cuidados prolongados."
+    },
+    "자주 묻는 질문": {
+      "en": "FAQ",
+      "zh": "常见问题",
+      "ja": "よくある質問",
+      "hi": "अक्सर पूछे जाने वाले प्रश्न",
+      "es": "Preguntas frecuentes"
+    },
+    "254nm UV-C와 222nm Far-UVC는 어떻게 다른가요?": {
+      "en": "How do 254 nm UV-C and 222 nm Far-UVC differ?",
+      "zh": "254nm UV-C 和 222nm Far-UVC 有什么区别？",
+      "ja": "254nm UV-Cと222nm Far-UVCはどう違いますか？",
+      "hi": "254 nm UV-C और 222 nm Far-UVC में क्या अंतर है?",
+      "es": "¿En qué se diferencian el UV-C de 254 nm y el Far-UVC de 222 nm?"
+    },
+    "254nm UV-C는 미생물 DNA 흡수율이 높은 파장으로 짧은 시간에 강력하게 살균하지만 인체에도 작용하므로 사람이 없는 공간에서만 사용합니다. 222nm Far-UVC는 피부 표피의 각질층에서 대부분 흡수되어 피부 TLV가 479 mJ/cm²(254nm는 10 mJ/cm²)로, 사람이 있는 공간에서도 지속적으로 사용할 수 있습니다.": {
+      "en": "254 nm UV-C is strongly absorbed by microbial DNA and disinfects powerfully in a short time, but it also affects people, so it is used only in unoccupied rooms. 222 nm Far-UVC is mostly absorbed in the skin's outer dead-cell layer, giving a skin TLV of 479 mJ/cm² (10 mJ/cm² for 254 nm), so it can be used continuously in occupied rooms.",
+      "zh": "254nm UV-C 是微生物DNA吸收率高的波长，可在短时间内强力杀菌，但对人体同样有作用，只能在无人空间使用。222nm Far-UVC 大部分被皮肤表皮角质层吸收，皮肤TLV为479 mJ/cm²（254nm为10 mJ/cm²），可在有人空间持续使用。",
+      "ja": "254nm UV-Cは微生物DNAの吸収率が高く短時間で強力に殺菌しますが、人体にも作用するため無人の空間でのみ使用します。222nm Far-UVCは皮膚表皮の角質層でほとんど吸収され、皮膚TLVが479 mJ/cm²（254nmは10 mJ/cm²）のため、人のいる空間でも継続使用できます。",
+      "hi": "254 nm UV-C सूक्ष्मजीवों के DNA द्वारा तेज़ी से अवशोषित होकर कम समय में शक्तिशाली कीटाणुशोधन करता है, पर यह मनुष्यों को भी प्रभावित करता है, इसलिए केवल ख़ाली कमरों में उपयोग होता है। 222 nm Far-UVC त्वचा की बाहरी मृत परत में अधिकतर अवशोषित होता है, जिससे त्वचा TLV 479 mJ/cm² (254 nm के लिए 10 mJ/cm²) है और इसे लोगों की उपस्थिति में लगातार उपयोग किया जा सकता है।",
+      "es": "Los UV-C de 254 nm son muy absorbidos por el ADN de los microorganismos y desinfectan con gran potencia en poco tiempo, pero también afectan a las personas, por lo que solo se usan en espacios desocupados. Los Far-UVC de 222 nm se absorben casi por completo en la capa externa de la piel, con un TLV cutáneo de 479 mJ/cm² (10 mJ/cm² para 254 nm), y pueden usarse de forma continua en espacios ocupados."
+    },
+    "Wonder-Ray® 254nm 소독기를 사람이 있을 때 사용해도 되나요?": {
+      "en": "Is it safe to run the Wonder-Ray® 254 nm disinfector while people are in the room?",
+      "zh": "有人在场时可以使用Wonder-Ray® 254nm消毒器吗？",
+      "ja": "人がいるときにWonder-Ray® 254nm消毒器を使ってもよいですか？",
+      "hi": "क्या कमरे में लोगों के रहते Wonder-Ray® 254 nm डिसइन्फेक्टर चलाना सुरक्षित है?",
+      "es": "¿Es seguro usar el Wonder-Ray® de 254 nm con personas en la sala?"
+    },
+    "아니요. 254nm 소독기는 반드시 사람이 없는 공간에서만 작동해야 합니다. 360° 모션 감지 센서가 인체·동물을 감지하면 UV 조사 중이라도 램프 전원을 즉시 차단하고, 비상 정지 버튼으로 언제든 작동을 멈출 수 있습니다.": {
+      "en": "No. The 254 nm disinfector must run only in unoccupied rooms. If the 360° motion sensor detects a person or animal, lamp power is cut immediately even during exposure, and the emergency stop button can halt it at any time.",
+      "zh": "不可以。254nm消毒器必须仅在无人空间运行。360°动作感应器感应到人体或动物时，即使在照射中也会立即切断灯管电源，并可随时用紧急停止按钮停止运行。",
+      "ja": "いいえ。254nm消毒器は必ず無人の空間でのみ作動させる必要があります。360°モーション検知センサーが人体・動物を検知するとUV照射中でも直ちにランプ電源を遮断し、非常停止ボタンでいつでも停止できます。",
+      "hi": "नहीं। 254 nm डिसइन्फेक्टर केवल ख़ाली कमरों में ही चलना चाहिए। 360° मोशन सेंसर व्यक्ति या पशु का पता चलते ही एक्सपोज़र के दौरान भी लैंप की बिजली काट देता है, और आपातकालीन स्टॉप बटन से इसे कभी भी रोका जा सकता है।",
+      "es": "No. El desinfectante de 254 nm solo debe funcionar en espacios desocupados. Si el sensor de movimiento de 360° detecta a una persona o un animal, corta de inmediato la alimentación incluso durante la exposición, y el botón de parada de emergencia permite detenerlo en cualquier momento."
+    },
+    "한 번 소독하는 데 시간이 얼마나 걸리나요?": {
+      "en": "How long does one disinfection cycle take?",
+      "zh": "一次消毒需要多长时间？",
+      "ja": "1回の消毒にどのくらい時間がかかりますか？",
+      "hi": "एक कीटाणुशोधन चक्र में कितना समय लगता है?",
+      "es": "¿Cuánto dura un ciclo de desinfección?"
+    },
+    "병실 크기와 구조에 맞는 적정 조사 시간을 시뮬레이션으로 산출해 사용하며, 권장 시간은 30분 이상입니다. BS 8628:2022 기준 자체시험에서 15분 노출만으로 S. aureus 6.0 Log, E. coli 5.0 Log 감소를 확인했습니다.": {
+      "en": "The right exposure time is calculated by simulation for each room; 30 minutes or more is recommended. In in-house testing to BS 8628:2022, just 15 minutes gave a 6.0 log reduction for S. aureus and 5.0 log for E. coli.",
+      "zh": "根据病房大小和结构通过模拟计算适当照射时间，建议30分钟以上。在依据BS 8628:2022的自主测试中，仅照射15分钟即确认S. aureus降低6.0 Log、E. coli降低5.0 Log。",
+      "ja": "病室の大きさと構造に合う適正照射時間をシミュレーションで算出して使用し、推奨時間は30分以上です。BS 8628:2022準拠の自社試験では、15分の照射だけでS. aureus 6.0 Log、E. coli 5.0 Logの減少を確認しました。",
+      "hi": "हर कमरे के लिए उचित एक्सपोज़र समय सिमुलेशन से निकाला जाता है; 30 मिनट या अधिक की सलाह दी जाती है। BS 8628:2022 के आंतरिक परीक्षण में केवल 15 मिनट में S. aureus में 6.0 लॉग और E. coli में 5.0 लॉग कमी पाई गई।",
+      "es": "El tiempo de exposición adecuado se calcula por simulación para cada sala; se recomiendan 30 minutos o más. En ensayos internos según BS 8628:2022, solo 15 minutos lograron una reducción de 6,0 log en S. aureus y de 5,0 log en E. coli."
+    },
+    "소독 중 오존이 발생하지 않나요?": {
+      "en": "Does it produce ozone during disinfection?",
+      "zh": "消毒时会产生臭氧吗？",
+      "ja": "消毒中にオゾンは発生しませんか？",
+      "hi": "क्या कीटाणुशोधन के दौरान ओज़ोन बनती है?",
+      "es": "¿Genera ozono durante la desinfección?"
+    },
+    "Wonder-Ray®는 오존이 발생할 수 있는 특정 파장을 차단하도록 설계했습니다. KTL 시험(2024.12.10)에서 측정된 오존 농도는 0.007 ppm으로, 실내 오존 기준 0.06 ppm의 약 12% 수준입니다.": {
+      "en": "Wonder-Ray® is designed to block the specific wavelengths that can produce ozone. The ozone level measured in the KTL test (2024-12-10) was 0.007 ppm, about 12% of the 0.06 ppm indoor limit.",
+      "zh": "Wonder-Ray® 设计上可阻断可能产生臭氧的特定波长。KTL测试（2024.12.10）测得的臭氧浓度为0.007 ppm，约为室内臭氧标准0.06 ppm的12%。",
+      "ja": "Wonder-Ray®はオゾンを発生させ得る特定波長を遮断するよう設計しています。KTL試験（2024.12.10）で測定したオゾン濃度は0.007 ppmで、室内オゾン基準0.06 ppmの約12%です。",
+      "hi": "Wonder-Ray® को ओज़ोन बनाने वाली विशिष्ट तरंगदैर्ध्य रोकने के लिए डिज़ाइन किया गया है। KTL परीक्षण (2024-12-10) में मापा गया ओज़ोन स्तर 0.007 ppm था, जो 0.06 ppm की इनडोर सीमा का लगभग 12% है।",
+      "es": "Wonder-Ray® está diseñado para bloquear las longitudes de onda que pueden generar ozono. El ozono medido en el ensayo KTL (10/12/2024) fue de 0,007 ppm, alrededor del 12 % del límite interior de 0,06 ppm."
+    },
+    "어떤 인증과 시험을 받았나요?": {
+      "en": "What certifications and tests does it have?",
+      "zh": "获得了哪些认证和测试？",
+      "ja": "どんな認証と試験を受けていますか？",
+      "hi": "इसके पास कौन से प्रमाणन और परीक्षण हैं?",
+      "es": "¿Qué certificaciones y ensayos tiene?"
+    },
+    "방송통신기자재등의 적합등록(KC, R-R-LU0-WonderRay-W12), KTR 살균소독력 시험(TBK-2024-007080), KTL 부유바이러스·부유세균·오존 시험, 기능특허 10-2771631, 디자인특허 30-1329825를 보유하고 있습니다.": {
+      "en": "Wonder-Ray® holds KC conformity registration (R-R-LU0-WonderRay-W12), a KTR disinfection efficacy test (TBK-2024-007080), KTL airborne virus, airborne bacteria and ozone tests, utility patent 10-2771631 and design patent 30-1329825.",
+      "zh": "拥有广播通信器材合格注册（KC，R-R-LU0-WonderRay-W12）、KTR杀菌消毒力测试（TBK-2024-007080）、KTL浮游病毒·浮游细菌·臭氧测试、功能专利10-2771631和外观专利30-1329825。",
+      "ja": "放送通信機器等の適合登録（KC、R-R-LU0-WonderRay-W12）、KTR殺菌消毒力試験（TBK-2024-007080）、KTL浮遊ウイルス・浮遊細菌・オゾン試験、機能特許10-2771631、意匠特許30-1329825を保有しています。",
+      "hi": "Wonder-Ray® के पास KC अनुरूपता पंजीकरण (R-R-LU0-WonderRay-W12), KTR कीटाणुशोधन परीक्षण (TBK-2024-007080), KTL वायुजनित वायरस, बैक्टीरिया व ओज़ोन परीक्षण, कार्यात्मक पेटेंट 10-2771631 और डिज़ाइन पेटेंट 30-1329825 हैं।",
+      "es": "Wonder-Ray® cuenta con el registro de conformidad KC (R-R-LU0-WonderRay-W12), el ensayo de eficacia KTR (TBK-2024-007080), ensayos KTL de virus y bacterias en el aire y de ozono, la patente funcional 10-2771631 y la patente de diseño 30-1329825."
+    },
+    "보증 기간은 어떻게 되나요?": {
+      "en": "What is the warranty?",
+      "zh": "保修期是多久？",
+      "ja": "保証期間はどうなっていますか？",
+      "hi": "वारंटी क्या है?",
+      "es": "¿Cuál es la garantía?"
+    },
+    "기기 무상 A/S 보증은 1년, 램프 사용 보증시간은 5,000시간입니다. 222nm Far-UVC 램프는 사용 환경에 따라 최대 약 8,000시간까지 사용할 수 있습니다.": {
+      "en": "The unit has a 1-year free service warranty and the lamps a 5,000-hour warranty. 222 nm Far-UVC lamps can last up to about 8,000 hours depending on conditions.",
+      "zh": "设备免费保修1年，灯管保用5,000小时。222nm Far-UVC灯管视使用环境最长可用约8,000小时。",
+      "ja": "本体の無償A/S保証は1年、ランプ使用保証時間は5,000時間です。222nm Far-UVCランプは使用環境により最大約8,000時間使用できます。",
+      "hi": "उपकरण पर 1 वर्ष की मुफ़्त सेवा वारंटी और लैंप पर 5,000 घंटे की वारंटी है। 222 nm Far-UVC लैंप परिस्थितियों के अनुसार लगभग 8,000 घंटे तक चल सकते हैं।",
+      "es": "El equipo tiene 1 año de garantía de servicio gratuito y las lámparas 5.000 horas. Las lámparas Far-UVC de 222 nm pueden durar hasta unas 8.000 horas según las condiciones."
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "UV-C 공간 소독 시스템 Wonder-Ray S8W4": {
+      "en": "UV-C room disinfection system Wonder-Ray S8W4",
+      "zh": "UV-C空间消毒系统 Wonder-Ray S8W4",
+      "ja": "UV-C空間消毒システム Wonder-Ray S8W4",
+      "hi": "UV-C कक्ष कीटाणुशोधन सिस्टम Wonder-Ray S8W4",
+      "es": "Sistema de desinfección de salas UV-C Wonder-Ray S8W4"
+    },
+    "UVC 자동 소독 시스템 시연": {
+      "en": "Automatic UVC disinfection demo",
+      "zh": "UVC自动消毒系统演示",
+      "ja": "UVC自動消毒システムのデモ",
+      "hi": "स्वचालित UVC कीटाणुशोधन प्रदर्शन",
+      "es": "Demostración de desinfección UVC automática"
+    },
+    "병실·요양시설 UV-C 소독": {
+      "en": "UV-C disinfection for wards and care homes",
+      "zh": "病房·养老设施UV-C消毒",
+      "ja": "病室・介護施設のUV-C消毒",
+      "hi": "वार्ड और देखभाल केंद्रों के लिए UV-C कीटाणुशोधन",
+      "es": "Desinfección UV-C para habitaciones y residencias"
+    },
+    "222nm·254nm Far-UVC 솔루션": {
+      "en": "222nm and 254nm Far-UVC solutions",
+      "zh": "222nm·254nm Far-UVC解决方案",
+      "ja": "222nm・254nm Far-UVCソリューション",
+      "hi": "222nm और 254nm Far-UVC समाधान",
+      "es": "Soluciones Far-UVC de 222 nm y 254 nm"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

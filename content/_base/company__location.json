@@ -1,0 +1,256 @@
+{
+  "tr": {
+    "오시는 길 | 리트젠 LICHTZEN": {
+      "en": "Location | LICHTZEN",
+      "zh": "交通指南 | LICHTZEN",
+      "ja": "アクセス | LICHTZEN",
+      "hi": "स्थान | LICHTZEN",
+      "es": "Ubicación | LICHTZEN"
+    },
+    "리트젠 본사·공장·연구소 위치. 경기도 군포시 구군포3길 2(당정동). 방문 상담은 담당자와 일정을 확인한 뒤 진행해 주세요. Tel 031-419-6700.": {
+      "en": "LICHTZEN head office, factory and R&D center: 2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Korea. Please arrange visits in advance. Tel +82-31-419-6700.",
+      "zh": "LICHTZEN总部·工厂·研究所：韩国京畿道军浦市旧军浦3街2号（堂井洞）。来访前请与负责人确认日程。电话 +82-31-419-6700。",
+      "ja": "LICHTZEN本社・工場・研究所：韓国京畿道軍浦市旧軍浦3ギル2（堂井洞）。ご来社の際は事前に日程をご確認ください。Tel +82-31-419-6700。",
+      "hi": "LICHTZEN मुख्यालय, कारखाना और R&D केंद्र: 2 गुगुनपो 3-गिल, गुनपो-सी, ग्योंगगी-दो (दांगजोंग-दोंग), कोरिया। कृपया पहले से समय तय करें। फ़ोन +82-31-419-6700।",
+      "es": "Sede, fábrica y centro de I+D de LICHTZEN: 2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do (Dangjeong-dong), Corea. Concierte su visita con antelación. Tel. +82-31-419-6700."
+    },
+    "리트젠 소개": {
+      "en": "About LICHTZEN",
+      "zh": "LICHTZEN简介",
+      "ja": "LICHTZENについて",
+      "hi": "LICHTZEN के बारे में",
+      "es": "Acerca de LICHTZEN"
+    },
+    "인사말": {
+      "en": "Greeting",
+      "zh": "致辞",
+      "ja": "ごあいさつ",
+      "hi": "अभिवादन",
+      "es": "Saludo"
+    },
+    "연혁": {
+      "en": "History",
+      "zh": "发展历程",
+      "ja": "沿革",
+      "hi": "इतिहास",
+      "es": "Historia"
+    },
+    "사업부·조직": {
+      "en": "Divisions & organization",
+      "zh": "事业部与组织",
+      "ja": "事業部・組織",
+      "hi": "विभाग और संगठन",
+      "es": "Divisiones y organización"
+    },
+    "특허·인증": {
+      "en": "Patents & certificates",
+      "zh": "专利与认证",
+      "ja": "特許・認証",
+      "hi": "पेटेंट और प्रमाणपत्र",
+      "es": "Patentes y certificados"
+    },
+    "채용": {
+      "en": "Careers",
+      "zh": "招聘",
+      "ja": "採用情報",
+      "hi": "करियर",
+      "es": "Empleo"
+    },
+    "오시는 길": {
+      "en": "Location",
+      "zh": "交通指南",
+      "ja": "アクセス",
+      "hi": "स्थान",
+      "es": "Ubicación"
+    },
+    "VISIT LICHTZEN": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "설계와 제조가 만나는 곳.": {
+      "en": "Where design meets manufacturing.",
+      "zh": "设计与制造相遇的地方。",
+      "ja": "設計と製造が出会う場所。",
+      "hi": "जहाँ डिज़ाइन और निर्माण मिलते हैं।",
+      "es": "Donde el diseño se une con la fabricación."
+    },
+    "군포 본사·공장·연구소 안내": {
+      "en": "Gunpo head office, factory and R&D center",
+      "zh": "军浦总部·工厂·研究所",
+      "ja": "軍浦本社・工場・研究所のご案内",
+      "hi": "गुनपो मुख्यालय, कारखाना और अनुसंधान केंद्र",
+      "es": "Sede, fábrica y centro de I+D en Gunpo"
+    },
+    "리트젠 본사 건물": {
+      "en": "LICHTZEN head office building",
+      "zh": "LICHTZEN总部大楼",
+      "ja": "LICHTZEN本社ビル",
+      "hi": "LICHTZEN मुख्यालय भवन",
+      "es": "Edificio de la sede de LICHTZEN"
+    },
+    "주식회사 리트젠": {
+      "en": "LICHTZEN Co., Ltd.",
+      "zh": "LICHTZEN Co., Ltd.",
+      "ja": "LICHTZEN Co., Ltd.",
+      "hi": "LICHTZEN Co., Ltd.",
+      "es": "LICHTZEN Co., Ltd."
+    },
+    "주소": {
+      "en": "Address",
+      "zh": "地址",
+      "ja": "住所",
+      "hi": "पता",
+      "es": "Dirección"
+    },
+    "경기도 군포시 구군포3길 2 (당정동)": {
+      "en": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Korea",
+      "zh": "韩国京畿道军浦市旧军浦3街2号",
+      "ja": "京畿道軍浦市旧軍浦3キル2（堂井洞）",
+      "hi": "2 गुगुनपो 3-गिल, गुनपो-सी, ग्योंगगी-दो, कोरिया",
+      "es": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Corea"
+    },
+    "대표전화": {
+      "en": "Main phone",
+      "zh": "总机",
+      "ja": "代表電話",
+      "hi": "मुख्य फ़ोन",
+      "es": "Teléfono principal"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "팩스": {
+      "en": "Fax",
+      "zh": "传真",
+      "ja": "FAX",
+      "hi": "फ़ैक्स",
+      "es": "Fax"
+    },
+    "031-419-6226": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "이메일": {
+      "en": "Email",
+      "zh": "电子邮件",
+      "ja": "メール",
+      "hi": "ईमेल",
+      "es": "Correo electrónico"
+    },
+    "국내": {
+      "en": "Korea",
+      "zh": "国内",
+      "ja": "国内",
+      "hi": "कोरिया",
+      "es": "Corea"
+    },
+    "ltz@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "· 해외": {
+      "en": "· Overseas",
+      "zh": "· 海外",
+      "ja": "・海外",
+      "hi": "· विदेश",
+      "es": "· Internacional"
+    },
+    "itl@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "해외 영업": {
+      "en": "International sales",
+      "zh": "海外销售",
+      "ja": "海外営業",
+      "hi": "अंतरराष्ट्रीय बिक्री",
+      "es": "Ventas internacionales"
+    },
+    "070-4088-6117": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "방문 상담은 담당자와 일정을 확인한 뒤 진행해 주세요.": {
+      "en": "Please confirm a date with our staff before visiting.",
+      "zh": "来访咨询请先与负责人确认日程。",
+      "ja": "ご来社の際は事前に担当者と日程をご確認ください。",
+      "hi": "आने से पहले कृपया हमारे स्टाफ़ से तारीख़ तय कर लें।",
+      "es": "Confirme la fecha con nuestro personal antes de su visita."
+    },
+    "방문·기술 상담 문의": {
+      "en": "Visits & technical consultations",
+      "zh": "来访·技术咨询",
+      "ja": "来社・技術相談のお問い合わせ",
+      "hi": "विज़िट और तकनीकी परामर्श",
+      "es": "Visitas y consultas técnicas"
+    },
+    "Google 지도에서 위치 확인": {
+      "en": "Find us on Google Maps",
+      "zh": "在Google地图上查看位置",
+      "ja": "Googleマップで所在地を確認",
+      "hi": "Google Maps पर हमारा स्थान",
+      "es": "Encuéntrenos en Google Maps"
+    },
+    "Google 지도 길찾기 ↗": {
+      "en": "Directions in Google Maps ↗",
+      "zh": "Google地图路线 ↗",
+      "ja": "Googleマップでルート検索 ↗",
+      "hi": "Google Maps पर मार्ग ↗",
+      "es": "Cómo llegar en Google Maps ↗"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

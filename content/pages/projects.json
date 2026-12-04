@@ -1,0 +1,1276 @@
+{
+  "title": "공정에 맞춰 만든 장비 수행 사례  (/projects/)",
+  "url": "/projects/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "프로젝트 · 장비 수행 사례 | 리트젠 LICHTZEN",
+      "ko": "프로젝트 · 장비 수행 사례 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Projects · equipment we have built | LICHTZEN",
+        "zh": "项目 · 设备执行案例 | LICHTZEN",
+        "ja": "プロジェクト · 装置の実績 | LICHTZEN",
+        "hi": "परियोजनाएँ · हमारे बनाए उपकरण | LICHTZEN",
+        "es": "Proyectos · equipos que hemos construido | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "디스플레이 UTG UV LED 경화, 반도체 다이싱 테이프 UV 경화, PCB 양면 PSR, EV 배터리 NIR 오븐, 자동차 IR 건조, 필름 어닐링 등 리트젠 장비 수행 사례와 핵심 사양.",
+      "ko": "디스플레이 UTG UV LED 경화, 반도체 다이싱 테이프 UV 경화, PCB 양면 PSR, EV 배터리 NIR 오븐, 자동차 IR 건조, 필름 어닐링 등 리트젠 장비 수행 사례와 핵심 사양.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN equipment projects and key specifications: UTG UV LED curing for displays, dicing tape UV curing for semiconductors, double-sided PCB PSR, NIR ovens for EV batteries, automotive IR drying and film annealing.",
+        "zh": "力特珍设备案例与核心规格：显示器UTG UV LED固化、半导体切割胶带UV固化、PCB双面PSR、电动车电池NIR烘箱、汽车IR干燥、薄膜退火等。",
+        "ja": "リトゼンの装置実績と主要仕様：ディスプレイUTGのUV LED硬化、半導体ダイシングテープUV硬化、PCB両面PSR、EVバッテリーNIRオーブン、自動車IR乾燥、フィルムアニールなど。",
+        "hi": "LICHTZEN उपकरण परियोजनाएँ और मुख्य विनिर्देश: डिस्प्ले UTG UV LED क्योरिंग, सेमीकंडक्टर डाइसिंग टेप UV क्योरिंग, PCB डबल-साइडेड PSR, EV बैटरी NIR ओवन, ऑटोमोटिव IR ड्राइंग और फ़िल्म एनीलिंग।",
+        "es": "Proyectos de equipos LICHTZEN y especificaciones clave: curado UV LED de UTG para pantallas, curado UV de cinta de corte para semiconductores, PSR de PCB a doble cara, hornos NIR para baterías de VE, secado IR para automoción y recocido de películas."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "프로젝트",
+      "ko": "프로젝트",
+      "tr": {
+        "en": "Projects",
+        "zh": "项目",
+        "ja": "プロジェクト",
+        "hi": "परियोजनाएँ",
+        "es": "Proyectos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PROJECTS",
+      "ko": "PROJECTS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "공정에 맞춰 만든",
+      "ko": "공정에 맞춰 만든",
+      "tr": {
+        "en": "Built for the process:",
+        "zh": "按工艺打造的",
+        "ja": "工程に合わせてつくった",
+        "hi": "प्रक्रिया के अनुसार बनाए गए",
+        "es": "Construidos para cada proceso:"
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "장비 수행 사례",
+      "ko": "장비 수행 사례",
+      "tr": {
+        "en": "equipment projects",
+        "zh": "设备执行案例",
+        "ja": "装置の実績",
+        "hi": "उपकरण परियोजनाएँ",
+        "es": "proyectos de equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정에 맞춰 만든 장비 수행 사례",
+      "base": "회사소개서에 실린 수행 장비입니다. 고객사 이름은 밝히지 않고 공정과 핵심 사양만 소개합니다.",
+      "ko": "회사소개서에 실린 수행 장비입니다. 고객사 이름은 밝히지 않고 공정과 핵심 사양만 소개합니다.",
+      "tr": {
+        "en": "Equipment from our company profile. Customer names are withheld; we show only the process and key specifications.",
+        "zh": "以下为公司介绍资料中收录的设备。不公开客户名称，仅介绍工艺与核心规格。",
+        "ja": "会社案内に掲載した納入装置です。顧客名は伏せ、工程と主要仕様のみご紹介します。",
+        "hi": "हमारी कंपनी प्रोफ़ाइल से उपकरण। ग्राहकों के नाम नहीं दिए गए हैं; केवल प्रक्रिया और मुख्य विनिर्देश दिखाए गए हैं।",
+        "es": "Equipos de nuestro perfil corporativo. Omitimos los nombres de clientes; solo mostramos el proceso y las especificaciones clave."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 공정에 맞춰 만든 장비 수행 사례",
+      "base": "디스플레이·반도체",
+      "ko": "디스플레이·반도체",
+      "tr": {
+        "en": "Display & semiconductor",
+        "zh": "显示器·半导体",
+        "ja": "ディスプレイ・半導体",
+        "hi": "डिस्प्ले और सेमीकंडक्टर",
+        "es": "Pantallas y semiconductores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 공정에 맞춰 만든 장비 수행 사례",
+      "base": "PCB·전자",
+      "ko": "PCB·전자",
+      "tr": {
+        "en": "PCB·electronics",
+        "zh": "PCB·电子",
+        "ja": "PCB・電子",
+        "hi": "PCB·इलेक्ट्रॉनिक्स",
+        "es": "PCB·electrónica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 공정에 맞춰 만든 장비 수행 사례",
+      "base": "배터리·자동차",
+      "ko": "배터리·자동차",
+      "tr": {
+        "en": "Battery & automotive",
+        "zh": "电池·汽车",
+        "ja": "バッテリー・自動車",
+        "hi": "बैटरी और ऑटोमोटिव",
+        "es": "Baterías y automoción"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 공정에 맞춰 만든 장비 수행 사례",
+      "base": "필름·인쇄",
+      "ko": "필름·인쇄",
+      "tr": {
+        "en": "Film & printing",
+        "zh": "薄膜·印刷",
+        "ja": "フィルム・印刷",
+        "hi": "फ़िल्म और प्रिंटिंग",
+        "es": "Películas e impresión"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 디스플레이·반도체",
+      "base": "디스플레이",
+      "ko": "디스플레이",
+      "tr": {
+        "en": "Display",
+        "zh": "显示器",
+        "ja": "ディスプレイ",
+        "hi": "डिस्प्ले",
+        "es": "Pantallas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 디스플레이·반도체",
+      "base": "UV LED",
+      "ko": "UV LED",
+      "tr": {
+        "en": "UV LED",
+        "zh": "UV LED",
+        "ja": "UV LED",
+        "hi": "UV LED",
+        "es": "UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 디스플레이·반도체",
+      "base": "UTG+TSP OCA/OCR UV LED 경화 시스템",
+      "ko": "UTG+TSP OCA/OCR UV LED 경화 시스템",
+      "tr": {
+        "en": "UV LED curing system for UTG + TSP OCA/OCR",
+        "zh": "UTG+TSP OCA/OCR UV LED固化系统",
+        "ja": "UTG+TSP OCA/OCR UV LED硬化システム",
+        "hi": "UTG + TSP OCA/OCR के लिए UV LED क्योरिंग सिस्टम",
+        "es": "Sistema de curado UV LED para OCA/OCR de UTG + TSP"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "12채널 · 400×180mm",
+      "ko": "12채널 · 400×180mm",
+      "tr": {
+        "en": "12 channels · 400×180 mm",
+        "zh": "12通道 · 400×180mm",
+        "ja": "12チャンネル · 400×180mm",
+        "hi": "12 चैनल · 400×180mm",
+        "es": "12 canales · 400×180 mm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "500mW/㎠ 이상",
+      "ko": "500mW/㎠ 이상",
+      "tr": {
+        "en": "500 mW/cm² or more",
+        "zh": "500mW/㎠以上",
+        "ja": "500mW/㎠以上",
+        "hi": "500 mW/cm² या अधिक",
+        "es": "500 mW/cm² o más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "60°C 이하 저온 경화",
+      "ko": "60°C 이하 저온 경화",
+      "tr": {
+        "en": "Low-temperature curing below 60 °C",
+        "zh": "60°C以下低温固化",
+        "ja": "60°C以下の低温硬化",
+        "hi": "60°C से कम तापमान पर क्योरिंग",
+        "es": "Curado a baja temperatura, por debajo de 60 °C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "균일도 90% · CE",
+      "ko": "균일도 90% · CE",
+      "tr": {
+        "en": "90% uniformity · CE",
+        "zh": "均匀度90% · CE",
+        "ja": "均一度90% · CE",
+        "hi": "90% एकरूपता · CE",
+        "es": "Uniformidad del 90 % · CE"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 디스플레이·반도체",
+      "base": "비슷한 공정 상담",
+      "ko": "비슷한 공정 상담",
+      "tr": {
+        "en": "Discuss a similar process",
+        "zh": "咨询类似工艺",
+        "ja": "類似工程の相談",
+        "hi": "मिलती-जुलती प्रक्रिया पर परामर्श",
+        "es": "Consultar un proceso similar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 디스플레이·반도체",
+      "base": "Glass+DPM 셀 단위 UV LED 경화",
+      "ko": "Glass+DPM 셀 단위 UV LED 경화",
+      "tr": {
+        "en": "Cell-level UV LED curing for glass + DPM",
+        "zh": "Glass+DPM单元级UV LED固化",
+        "ja": "Glass+DPMセル単位UV LED硬化",
+        "hi": "ग्लास + DPM के लिए सेल-स्तरीय UV LED क्योरिंग",
+        "es": "Curado UV LED por celda para vidrio + DPM"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "10~13인치 셀",
+      "ko": "10~13인치 셀",
+      "tr": {
+        "en": "10–13 in cells",
+        "zh": "10~13英寸面板单元",
+        "ja": "10~13インチセル",
+        "hi": "10–13 इंच सेल",
+        "es": "Celdas de 10–13 in"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "Tact 7.5초",
+      "ko": "Tact 7.5초",
+      "tr": {
+        "en": "7.5 s tact time",
+        "zh": "节拍7.5秒",
+        "ja": "タクト7.5秒",
+        "hi": "7.5 सेकंड टैक्ट टाइम",
+        "es": "Tiempo de ciclo de 7,5 s"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "385nm 3,000mW/㎠ × 4",
+      "ko": "385nm 3,000mW/㎠ × 4",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "로봇 로딩",
+      "ko": "로봇 로딩",
+      "tr": {
+        "en": "Robot loading",
+        "zh": "机器人上料",
+        "ja": "ロボットローディング",
+        "hi": "रोबोट लोडिंग",
+        "es": "Carga robotizada"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 디스플레이·반도체",
+      "base": "반도체",
+      "ko": "반도체",
+      "tr": {
+        "en": "Semiconductor",
+        "zh": "半导体",
+        "ja": "半導体",
+        "hi": "सेमीकंडक्टर",
+        "es": "Semiconductores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 디스플레이·반도체",
+      "base": "UV 램프",
+      "ko": "UV 램프",
+      "tr": {
+        "en": "UV lamps",
+        "zh": "UV灯",
+        "ja": "UVランプ",
+        "hi": "UV लैंप",
+        "es": "Lámparas UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 디스플레이·반도체",
+      "base": "다이싱 테이프 UV 경화 (질소 퍼지)",
+      "ko": "다이싱 테이프 UV 경화 (질소 퍼지)",
+      "tr": {
+        "en": "Dicing tape UV curing (nitrogen purge)",
+        "zh": "切割胶带UV固化（氮气吹扫）",
+        "ja": "ダイシングテープUV硬化（窒素パージ）",
+        "hi": "डाइसिंग टेप UV क्योरिंग (नाइट्रोजन पर्ज)",
+        "es": "Curado UV de cinta de corte (purga de nitrógeno)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "4.2kW 고압 수은 램프",
+      "ko": "4.2kW 고압 수은 램프",
+      "tr": {
+        "en": "4.2 kW high-pressure mercury lamp",
+        "zh": "4.2kW高压汞灯",
+        "ja": "4.2kW高圧水銀ランプ",
+        "hi": "4.2kW हाई-प्रेशर मर्करी लैंप",
+        "es": "Lámpara de mercurio de alta presión de 4,2 kW"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "6/8/10인치 웨이퍼",
+      "ko": "6/8/10인치 웨이퍼",
+      "tr": {
+        "en": "6/8/10 in wafers",
+        "zh": "6/8/10英寸晶圆",
+        "ja": "6/8/10インチウェハ",
+        "hi": "6/8/10 इंच वेफ़र",
+        "es": "Obleas de 6/8/10 in"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 디스플레이·반도체",
+      "base": "70mW/㎠",
+      "ko": "70mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · PCB·전자",
+      "base": "PCB 패키지",
+      "ko": "PCB 패키지",
+      "tr": {
+        "en": "PCB package",
+        "zh": "PCB封装",
+        "ja": "PCBパッケージ",
+        "hi": "PCB पैकेज",
+        "es": "Encapsulado de PCB"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · PCB·전자",
+      "base": "비접촉 양면 PSR UV 경화",
+      "ko": "비접촉 양면 PSR UV 경화",
+      "tr": {
+        "en": "Non-contact double-sided PSR UV curing",
+        "zh": "非接触双面PSR UV固化",
+        "ja": "非接触両面PSR UV硬化",
+        "hi": "नॉन-कॉन्टैक्ट डबल-साइडेड PSR UV क्योरिंग",
+        "es": "Curado UV de PSR a doble cara sin contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "메탈할라이드 상3·하3",
+      "ko": "메탈할라이드 상3·하3",
+      "tr": {
+        "en": "Metal halide, 3 top + 3 bottom",
+        "zh": "金属卤化物 上3·下3",
+        "ja": "メタルハライド 上3・下3",
+        "hi": "मेटल हैलाइड, 3 ऊपर + 3 नीचे",
+        "es": "Halogenuro metálico, 3 arriba + 3 abajo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "2,000mJ/㎠ ±200",
+      "ko": "2,000mJ/㎠ ±200",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "3.5m/min",
+      "ko": "3.5m/min",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · PCB·전자",
+      "base": "엑시머",
+      "ko": "엑시머",
+      "tr": {
+        "en": "Excimer",
+        "zh": "准分子",
+        "ja": "エキシマ",
+        "hi": "एक्साइमर",
+        "es": "Excímero"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · PCB·전자",
+      "base": "엑시머 컨베이어 (DFR 잔사 제거)",
+      "ko": "엑시머 컨베이어 (DFR 잔사 제거)",
+      "tr": {
+        "en": "Excimer conveyor (DFR residue removal)",
+        "zh": "准分子输送机（DFR残渣去除）",
+        "ja": "エキシマコンベア（DFR残渣除去）",
+        "hi": "एक्साइमर कन्वेयर (DFR अवशेष हटाना)",
+        "es": "Transportador excímero (eliminación de residuos DFR)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "172nm 640W",
+      "ko": "172nm 640W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "질소 챔버",
+      "ko": "질소 챔버",
+      "tr": {
+        "en": "Nitrogen chamber",
+        "zh": "氮气腔",
+        "ja": "窒素チャンバー",
+        "hi": "नाइट्रोजन चैंबर",
+        "es": "Cámara de nitrógeno"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·전자",
+      "base": "오존·산소 센서",
+      "ko": "오존·산소 센서",
+      "tr": {
+        "en": "Ozone and oxygen sensors",
+        "zh": "臭氧·氧气传感器",
+        "ja": "オゾン・酸素センサー",
+        "hi": "ओज़ोन और ऑक्सीजन सेंसर",
+        "es": "Sensores de ozono y oxígeno"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 배터리·자동차",
+      "base": "EV 배터리",
+      "ko": "EV 배터리",
+      "tr": {
+        "en": "EV battery",
+        "zh": "电动车电池",
+        "ja": "EVバッテリー",
+        "hi": "EV बैटरी",
+        "es": "Batería de VE"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 배터리·자동차",
+      "base": "NIR",
+      "ko": "NIR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 배터리·자동차",
+      "base": "CTP 모듈 NIR+열풍 인라인 오븐",
+      "ko": "CTP 모듈 NIR+열풍 인라인 오븐",
+      "tr": {
+        "en": "NIR + hot-air in-line oven for CTP modules",
+        "zh": "CTP模组NIR+热风在线烘箱",
+        "ja": "CTPモジュール用NIR+熱風インラインオーブン",
+        "hi": "CTP मॉड्यूल के लिए NIR + हॉट-एयर इन-लाइन ओवन",
+        "es": "Horno en línea NIR + aire caliente para módulos CTP"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "80°C · 5분",
+      "ko": "80°C · 5분",
+      "tr": {
+        "en": "80 °C · 5 min",
+        "zh": "80°C · 5分钟",
+        "ja": "80°C · 5分",
+        "hi": "80°C · 5 मिनट",
+        "es": "80 °C · 5 min"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "30kW",
+      "ko": "30kW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 배터리·자동차",
+      "base": "2차전지",
+      "ko": "2차전지",
+      "tr": {
+        "en": "Secondary battery",
+        "zh": "二次电池",
+        "ja": "二次電池",
+        "hi": "सेकेंडरी बैटरी",
+        "es": "Batería secundaria"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 배터리·자동차",
+      "base": "고체전지 필름 롤투롤 UV LED 경화",
+      "ko": "고체전지 필름 롤투롤 UV LED 경화",
+      "tr": {
+        "en": "Roll-to-roll UV LED curing of solid-state battery film",
+        "zh": "固态电池薄膜卷对卷UV LED固化",
+        "ja": "固体電池フィルムのロールtoロールUV LED硬化",
+        "hi": "सॉलिड-स्टेट बैटरी फ़िल्म की रोल-टू-रोल UV LED क्योरिंग",
+        "es": "Curado UV LED rollo a rollo de película para baterías de estado sólido"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "365nm 2,000mW/㎠",
+      "ko": "365nm 2,000mW/㎠",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "600mm/s",
+      "ko": "600mm/s",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 배터리·자동차",
+      "base": "자동차",
+      "ko": "자동차",
+      "tr": {
+        "en": "Automotive",
+        "zh": "汽车",
+        "ja": "自動車",
+        "hi": "ऑटोमोटिव",
+        "es": "Automoción"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 배터리·자동차",
+      "base": "IR",
+      "ko": "IR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 배터리·자동차",
+      "base": "IR+열풍 하이브리드 건조 (방수 실링)",
+      "ko": "IR+열풍 하이브리드 건조 (방수 실링)",
+      "tr": {
+        "en": "IR + hot-air hybrid drying (waterproof sealing)",
+        "zh": "IR+热风混合干燥（防水密封）",
+        "ja": "IR+熱風ハイブリッド乾燥（防水シーリング）",
+        "hi": "IR + हॉट-एयर हाइब्रिड ड्राइंग (वॉटरप्रूफ़ सीलिंग)",
+        "es": "Secado híbrido IR + aire caliente (sellado impermeable)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "130~160°C",
+      "ko": "130~160°C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "144kW",
+      "ko": "144kW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 배터리·자동차",
+      "base": "범퍼 센서 공정 팔레트형 IR 건조",
+      "ko": "범퍼 센서 공정 팔레트형 IR 건조",
+      "tr": {
+        "en": "Pallet-type IR drying for bumper sensor lines",
+        "zh": "保险杠传感器工艺托盘式IR干燥",
+        "ja": "バンパーセンサー工程用パレット式IR乾燥",
+        "hi": "बम्पर सेंसर लाइन के लिए पैलेट-प्रकार IR ड्राइंग",
+        "es": "Secado IR tipo palé para líneas de sensores de parachoques"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "24kW × 4라인",
+      "ko": "24kW × 4라인",
+      "tr": {
+        "en": "24 kW × 4 lines",
+        "zh": "24kW × 4条线",
+        "ja": "24kW × 4ライン",
+        "hi": "24kW × 4 लाइनें",
+        "es": "24 kW × 4 líneas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 배터리·자동차",
+      "base": "존별 제어",
+      "ko": "존별 제어",
+      "tr": {
+        "en": "Zone-by-zone control",
+        "zh": "分区控制",
+        "ja": "ゾーン別制御",
+        "hi": "ज़ोन-वार नियंत्रण",
+        "es": "Control por zonas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 필름·인쇄",
+      "base": "필름",
+      "ko": "필름",
+      "tr": {
+        "en": "Film",
+        "zh": "薄膜",
+        "ja": "フィルム",
+        "hi": "फ़िल्म",
+        "es": "Películas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 필름·인쇄",
+      "base": "디스플레이 필름 어닐링 32m IR+열풍 건조",
+      "ko": "디스플레이 필름 어닐링 32m IR+열풍 건조",
+      "tr": {
+        "en": "32 m IR + hot-air annealing dryer for display film",
+        "zh": "显示器薄膜退火32m IR+热风干燥",
+        "ja": "ディスプレイフィルムアニール用32m IR+熱風乾燥",
+        "hi": "डिस्प्ले फ़िल्म एनीलिंग के लिए 32 मीटर IR + हॉट-एयर ड्रायर",
+        "es": "Secador de recocido IR + aire caliente de 32 m para película de pantalla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·인쇄",
+      "base": "110~160°C",
+      "ko": "110~160°C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·인쇄",
+      "base": "±3°C 균일도",
+      "ko": "±3°C 균일도",
+      "tr": {
+        "en": "±3 °C uniformity",
+        "zh": "±3°C均匀度",
+        "ja": "±3°C均一度",
+        "hi": "±3°C एकरूपता",
+        "es": "Uniformidad de ±3 °C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·인쇄",
+      "base": "480kW",
+      "ko": "480kW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 필름·인쇄",
+      "base": "인쇄",
+      "ko": "인쇄",
+      "tr": {
+        "en": "Printing",
+        "zh": "印刷",
+        "ja": "印刷",
+        "hi": "प्रिंटिंग",
+        "es": "Impresión"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 필름·인쇄",
+      "base": "컬러강판 고속 잉크젯 건조 라인",
+      "ko": "컬러강판 고속 잉크젯 건조 라인",
+      "tr": {
+        "en": "High-speed inkjet drying line for colour-coated steel",
+        "zh": "彩涂钢板高速喷墨干燥线",
+        "ja": "カラー鋼板の高速インクジェット乾燥ライン",
+        "hi": "कलर-कोटेड स्टील के लिए हाई-स्पीड इंकजेट ड्राइंग लाइन",
+        "es": "Línea de secado de inyección de tinta de alta velocidad para acero prepintado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·인쇄",
+      "base": "10초 안에 160°C",
+      "ko": "10초 안에 160°C",
+      "tr": {
+        "en": "160 °C within 10 s",
+        "zh": "10秒内达到160°C",
+        "ja": "10秒以内に160°C",
+        "hi": "10 सेकंड में 160°C",
+        "es": "160 °C en 10 s"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·인쇄",
+      "base": "540kW",
+      "ko": "540kW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 필름·인쇄",
+      "base": "ON SITE",
+      "ko": "ON SITE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "제작·시험 현장",
+      "ko": "제작·시험 현장",
+      "tr": {
+        "en": "On the shop floor",
+        "zh": "制造·测试现场",
+        "ja": "製作・試験の現場",
+        "hi": "निर्माण और परीक्षण स्थल पर",
+        "es": "En el taller"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 제작·시험 현장",
+      "base": "리트젠 유튜브 영상에서 가져온 장면입니다.",
+      "ko": "리트젠 유튜브 영상에서 가져온 장면입니다.",
+      "tr": {
+        "en": "Scenes taken from LICHTZEN's YouTube videos.",
+        "zh": "画面取自力特珍YouTube视频。",
+        "ja": "リトゼンのYouTube動画から取った場面です。",
+        "hi": "LICHTZEN के YouTube वीडियो से लिए गए दृश्य।",
+        "es": "Escenas tomadas de los vídeos de YouTube de LICHTZEN."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제작·시험 현장",
+      "base": "/assets/media/eng/led-system.webp",
+      "ko": "/assets/media/eng/led-system.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제작·시험 현장",
+      "base": "공장에서 시운전 중인 UV LED 경화 시스템",
+      "ko": "공장에서 시운전 중인 UV LED 경화 시스템",
+      "tr": {
+        "en": "UV LED curing system on a test run in the factory",
+        "zh": "工厂中试运行的UV LED固化系统",
+        "ja": "工場で試運転中のUV LED硬化システム",
+        "hi": "फ़ैक्टरी में टेस्ट रन पर UV LED क्योरिंग सिस्टम",
+        "es": "Sistema de curado UV LED en prueba en la fábrica"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제작·시험 현장",
+      "base": "/assets/media/eng/ir-oven.webp",
+      "ko": "/assets/media/eng/ir-oven.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제작·시험 현장",
+      "base": "UV·IR LED 경화·건조 복합 시스템 내부",
+      "ko": "UV·IR LED 경화·건조 복합 시스템 내부",
+      "tr": {
+        "en": "Inside a combined UV/IR LED curing and drying system",
+        "zh": "UV·IR LED固化·干燥复合系统内部",
+        "ja": "UV・IR LED硬化・乾燥複合システムの内部",
+        "hi": "संयुक्त UV/IR LED क्योरिंग और ड्राइंग सिस्टम का भीतरी भाग",
+        "es": "Interior de un sistema combinado de curado y secado UV/IR LED"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제작·시험 현장",
+      "base": "/assets/media/eng/lamp-line.webp",
+      "ko": "/assets/media/eng/lamp-line.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제작·시험 현장",
+      "base": "직접 생산하는 중적외선(MIR) 램프",
+      "ko": "직접 생산하는 중적외선(MIR) 램프",
+      "tr": {
+        "en": "Medium-wave infrared (MIR) lamps made in-house",
+        "zh": "自主生产的中红外（MIR）灯",
+        "ja": "自社生産の中赤外線（MIR）ランプ",
+        "hi": "इन-हाउस बने मीडियम-वेव इन्फ्रारेड (MIR) लैंप",
+        "es": "Lámparas de infrarrojo de onda media (MIR) de fabricación propia"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제작·시험 현장",
+      "base": "/assets/media/eng/shutter-housing.webp",
+      "ko": "/assets/media/eng/shutter-housing.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제작·시험 현장",
+      "base": "자동 셔터 UV 램프 하우징 시험",
+      "ko": "자동 셔터 UV 램프 하우징 시험",
+      "tr": {
+        "en": "Testing a UV lamp housing with automatic shutters",
+        "zh": "自动快门UV灯罩测试",
+        "ja": "自動シャッター付きUVランプハウジングの試験",
+        "hi": "स्वचालित शटर वाले UV लैंप हाउसिंग का परीक्षण",
+        "es": "Prueba de una carcasa de lámpara UV con obturadores automáticos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "비슷한 공정을 준비하고 계신가요?",
+      "ko": "비슷한 공정을 준비하고 계신가요?",
+      "tr": {
+        "en": "Planning a similar process?",
+        "zh": "正在准备类似的工艺吗？",
+        "ja": "類似の工程をご検討中ですか？",
+        "hi": "क्या आप ऐसी ही प्रक्रिया की योजना बना रहे हैं?",
+        "es": "¿Prepara un proceso similar?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 비슷한 공정을 준비하고 계신가요?",
+      "base": "공정과 목표 사양을 알려 주시면 수행 사례를 바탕으로 구성을 제안합니다.",
+      "ko": "공정과 목표 사양을 알려 주시면 수행 사례를 바탕으로 구성을 제안합니다.",
+      "tr": {
+        "en": "Share your process and target specifications and we will propose a configuration based on past projects.",
+        "zh": "告诉我们工艺和目标规格，我们将根据过往案例提出配置方案。",
+        "ja": "工程と目標仕様をお知らせいただければ、実績をもとに構成をご提案します。",
+        "hi": "अपनी प्रक्रिया और लक्ष्य विनिर्देश बताइए, हम पिछली परियोजनाओं के आधार पर कॉन्फ़िगरेशन सुझाएँगे।",
+        "es": "Indíquenos su proceso y las especificaciones objetivo y le propondremos una configuración basada en proyectos anteriores."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 비슷한 공정을 준비하고 계신가요?",
+      "base": "엔지니어 상담 요청",
+      "ko": "엔지니어 상담 요청",
+      "tr": {
+        "en": "Talk to an engineer",
+        "zh": "预约工程师咨询",
+        "ja": "エンジニアに相談する",
+        "hi": "इंजीनियर से बात करें",
+        "es": "Hablar con un ingeniero"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "수행 장비 영상",
+      "ko": "수행 장비 영상",
+      "tr": {
+        "en": "Videos of delivered equipment",
+        "zh": "已交付设备视频",
+        "ja": "納入装置の動画",
+        "hi": "डिलीवर किए गए उपकरणों के वीडियो",
+        "es": "Vídeos de equipos entregados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 수행 장비 영상",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/_c77coPgg1g.webp",
+      "ko": "/assets/media/yt/_c77coPgg1g.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "UV & IR LED 경화·건조 복합 시스템",
+      "ko": "UV & IR LED 경화·건조 복합 시스템",
+      "tr": {
+        "en": "Combined UV & IR LED curing and drying system",
+        "zh": "UV & IR LED固化·干燥复合系统",
+        "ja": "UV & IR LED硬化・乾燥複合システム",
+        "hi": "UV और IR LED क्योरिंग-ड्रायिंग संयुक्त सिस्टम",
+        "es": "Sistema combinado UV e IR LED de curado y secado"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/-GxOH3cY0eI.webp",
+      "ko": "/assets/media/yt/-GxOH3cY0eI.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "UV 경화기 시연",
+      "ko": "UV 경화기 시연",
+      "tr": {
+        "en": "UV curing unit demonstration",
+        "zh": "UV固化机演示",
+        "ja": "UV硬化装置のデモ",
+        "hi": "UV क्योरिंग यूनिट का प्रदर्शन",
+        "es": "Demostración del equipo de curado UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/KVBBP9EqYlw.webp",
+      "ko": "/assets/media/yt/KVBBP9EqYlw.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "PCB 포팅용 UV LED 365nm 컨베이어",
+      "ko": "PCB 포팅용 UV LED 365nm 컨베이어",
+      "tr": {
+        "en": "365nm UV LED conveyor for PCB potting",
+        "zh": "PCB灌封用UV LED 365nm输送机",
+        "ja": "PCBポッティング用UV LED 365nmコンベア",
+        "hi": "PCB पॉटिंग के लिए 365nm UV LED कन्वेयर",
+        "es": "Transportador UV LED de 365 nm para encapsulado de PCB"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/cWXZpnVgUD8.webp",
+      "ko": "/assets/media/yt/cWXZpnVgUD8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "셔터 모듈형 경화 시스템",
+      "ko": "셔터 모듈형 경화 시스템",
+      "tr": {
+        "en": "Curing system with shutter module",
+        "zh": "快门模块型固化系统",
+        "ja": "シャッターモジュール型硬化システム",
+        "hi": "शटर मॉड्यूल वाला क्योरिंग सिस्टम",
+        "es": "Sistema de curado con módulo de obturador"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/hra2egguWuA.webp",
+      "ko": "/assets/media/yt/hra2egguWuA.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "엑시머 실험 설비",
+      "ko": "엑시머 실험 설비",
+      "tr": {
+        "en": "Excimer test equipment",
+        "zh": "准分子实验设备",
+        "ja": "エキシマ実験設備",
+        "hi": "एक्साइमर परीक्षण उपकरण",
+        "es": "Equipo de pruebas excímero"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/lH2my7VAdwE.webp",
+      "ko": "/assets/media/yt/lH2my7VAdwE.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "VCSEL 적외선 LED 가열",
+      "ko": "VCSEL 적외선 LED 가열",
+      "tr": {
+        "en": "VCSEL infrared LED heating",
+        "zh": "VCSEL红外LED加热",
+        "ja": "VCSEL赤外線LED加熱",
+        "hi": "VCSEL इन्फ्रारेड LED हीटिंग",
+        "es": "Calentamiento con LED infrarrojo VCSEL"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/cAnGuVd0UJ4.webp",
+      "ko": "/assets/media/yt/cAnGuVd0UJ4.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "NIR 근적외선 건조기",
+      "ko": "NIR 근적외선 건조기",
+      "tr": {
+        "en": "NIR dryer",
+        "zh": "NIR近红外干燥机",
+        "ja": "NIR近赤外線乾燥機",
+        "hi": "NIR ड्रायर",
+        "es": "Secador NIR"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 수행 장비 영상",
+      "base": "/assets/media/yt/OBMfR0mZuF0.webp",
+      "ko": "/assets/media/yt/OBMfR0mZuF0.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 수행 장비 영상",
+      "base": "박스 오븐",
+      "ko": "박스 오븐",
+      "tr": {
+        "en": "Box oven",
+        "zh": "箱式烘箱",
+        "ja": "ボックスオーブン",
+        "hi": "बॉक्स ओवन",
+        "es": "Horno de caja"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 수행 장비 영상",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

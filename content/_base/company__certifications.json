@@ -1,0 +1,424 @@
+{
+  "tr": {
+    "특허·인증 | 리트젠 LICHTZEN": {
+      "en": "Patents & Certifications | LICHTZEN",
+      "zh": "专利·认证 | LICHTZEN",
+      "ja": "特許・認証 | LICHTZEN",
+      "hi": "पेटेंट और प्रमाणन | LICHTZEN",
+      "es": "Patentes y certificaciones | LICHTZEN"
+    },
+    "리트젠의 특허·실용신안·상표, ISO 9001·ISO 14001·CE 등 인증, 백만불 수출의 탑 등 수상 자료를 모았습니다. 적용 범위와 유효기간은 각 증서에서 확인하세요.": {
+      "en": "LICHTZEN patents, utility models and trademarks, ISO 9001, ISO 14001 and CE certifications, and awards. Scope and validity are shown on each certificate.",
+      "zh": "LICHTZEN的专利、实用新型、商标，ISO 9001·ISO 14001·CE等认证以及百万美元出口塔等获奖资料。适用范围和有效期请以各证书为准。",
+      "ja": "LICHTZENの特許・実用新案・商標、ISO 9001・ISO 14001・CEなどの認証、百万ドル輸出の塔などの受賞資料。適用範囲と有効期間は各証書でご確認ください。",
+      "hi": "LICHTZEN के पेटेंट, यूटिलिटी मॉडल और ट्रेडमार्क, ISO 9001, ISO 14001 व CE प्रमाणन और पुरस्कार। दायरा और वैधता प्रत्येक प्रमाणपत्र पर देखें।",
+      "es": "Patentes, modelos de utilidad y marcas de LICHTZEN, certificaciones ISO 9001, ISO 14001 y CE, y premios. El alcance y la vigencia figuran en cada certificado."
+    },
+    "리트젠 소개": {
+      "en": "About LICHTZEN",
+      "zh": "LICHTZEN简介",
+      "ja": "LICHTZENについて",
+      "hi": "LICHTZEN के बारे में",
+      "es": "Acerca de LICHTZEN"
+    },
+    "인사말": {
+      "en": "Greeting",
+      "zh": "致辞",
+      "ja": "ごあいさつ",
+      "hi": "अभिवादन",
+      "es": "Saludo"
+    },
+    "연혁": {
+      "en": "History",
+      "zh": "发展历程",
+      "ja": "沿革",
+      "hi": "इतिहास",
+      "es": "Historia"
+    },
+    "사업부·조직": {
+      "en": "Divisions & organization",
+      "zh": "事业部与组织",
+      "ja": "事業部・組織",
+      "hi": "विभाग और संगठन",
+      "es": "Divisiones y organización"
+    },
+    "특허·인증": {
+      "en": "Patents & certificates",
+      "zh": "专利与认证",
+      "ja": "特許・認証",
+      "hi": "पेटेंट और प्रमाणपत्र",
+      "es": "Patentes y certificados"
+    },
+    "채용": {
+      "en": "Careers",
+      "zh": "招聘",
+      "ja": "採用情報",
+      "hi": "करियर",
+      "es": "Empleo"
+    },
+    "오시는 길": {
+      "en": "Location",
+      "zh": "交通指南",
+      "ja": "アクセス",
+      "hi": "स्थान",
+      "es": "Ubicación"
+    },
+    "PATENTS & CERTIFICATES": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "기술과 품질의 기록.": {
+      "en": "A record of technology and quality.",
+      "zh": "技术与品质的记录。",
+      "ja": "技術と品質の記録。",
+      "hi": "तकनीक और गुणवत्ता का रिकॉर्ड।",
+      "es": "Un registro de tecnología y calidad."
+    },
+    "리트젠이 공개한 특허·인증·등록·수상 자료를 확인하세요.": {
+      "en": "Patents, certifications, registrations and awards published by LICHTZEN.",
+      "zh": "查看LICHTZEN公开的专利、认证、注册及获奖资料。",
+      "ja": "LICHTZENが公開している特許・認証・登録・受賞資料をご覧ください。",
+      "hi": "LICHTZEN द्वारा प्रकाशित पेटेंट, प्रमाणन, पंजीकरण और पुरस्कार देखें।",
+      "es": "Consulte las patentes, certificaciones, registros y premios publicados por LICHTZEN."
+    },
+    "전체 33": {
+      "en": "All 33",
+      "zh": "全部 33",
+      "ja": "すべて 33",
+      "hi": "सभी 33",
+      "es": "Todos 33"
+    },
+    "특허·지식재산": {
+      "en": "Patents & IP",
+      "zh": "专利·知识产权",
+      "ja": "特許・知的財産",
+      "hi": "पेटेंट और बौद्धिक संपदा",
+      "es": "Patentes y propiedad intelectual"
+    },
+    "인증·등록": {
+      "en": "Certifications & registrations",
+      "zh": "认证·注册",
+      "ja": "認証・登録",
+      "hi": "प्रमाणन और पंजीकरण",
+      "es": "Certificaciones y registros"
+    },
+    "수상": {
+      "en": "Awards",
+      "zh": "获奖",
+      "ja": "受賞",
+      "hi": "पुरस्कार",
+      "es": "Premios"
+    },
+    "기존 리트젠 홈페이지에 공개된 특허·인증·수상 자료를 모았습니다. 발급 당시의 기록이며, 적용 범위와 유효기간은 각 증서에서 확인해 주세요.": {
+      "en": "Patents, certifications and awards published on the previous LICHTZEN website. These are records as issued; please check each certificate for scope and validity.",
+      "zh": "汇集了原LICHTZEN网站公开的专利、认证及获奖资料。均为发证时的记录，适用范围和有效期请以各证书为准。",
+      "ja": "旧LICHTZENウェブサイトで公開していた特許・認証・受賞資料をまとめました。発行当時の記録であり、適用範囲と有効期間は各証書でご確認ください。",
+      "hi": "पिछली LICHTZEN वेबसाइट पर प्रकाशित पेटेंट, प्रमाणन और पुरस्कार यहाँ एकत्र हैं। ये जारी होने के समय के रिकॉर्ड हैं; दायरा और वैधता प्रत्येक प्रमाणपत्र पर देखें।",
+      "es": "Reunimos las patentes, certificaciones y premios publicados en el anterior sitio web de LICHTZEN. Son registros de la fecha de emisión; el alcance y la vigencia figuran en cada certificado."
+    },
+    "상표등록증 증서": {
+      "en": "Trademark registration certificate",
+      "zh": "商标注册证 证书",
+      "ja": "商標登録証 証書",
+      "hi": "ट्रेडमार्क पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de marca"
+    },
+    "상표등록증": {
+      "en": "Trademark registration",
+      "zh": "商标注册证",
+      "ja": "商標登録証",
+      "hi": "ट्रेडमार्क पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de marca"
+    },
+    "실용신안등록증 증서": {
+      "en": "Utility model registration certificate",
+      "zh": "实用新型注册证 证书",
+      "ja": "実用新案登録証 証書",
+      "hi": "यूटिलिटी मॉडल पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de modelo de utilidad"
+    },
+    "실용신안등록증": {
+      "en": "Utility model registration",
+      "zh": "实用新型注册证",
+      "ja": "実用新案登録証",
+      "hi": "यूटिलिटी मॉडल पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de modelo de utilidad"
+    },
+    "의장등록증 증서": {
+      "en": "Design registration certificate",
+      "zh": "外观设计注册证 证书",
+      "ja": "意匠登録証 証書",
+      "hi": "डिज़ाइन पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de diseño"
+    },
+    "의장등록증": {
+      "en": "Design registration",
+      "zh": "外观设计注册证",
+      "ja": "意匠登録証",
+      "hi": "डिज़ाइन पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de diseño"
+    },
+    "중국 특허증 증서": {
+      "en": "Chinese patent certificate",
+      "zh": "中国专利证书 证书",
+      "ja": "中国特許証 証書",
+      "hi": "चीनी पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente china"
+    },
+    "중국 특허증": {
+      "en": "Chinese patent",
+      "zh": "中国专利证书",
+      "ja": "中国特許証",
+      "hi": "चीनी पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente china"
+    },
+    "특허증 증서": {
+      "en": "Patent certificate",
+      "zh": "专利证书 证书",
+      "ja": "特許証 証書",
+      "hi": "पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente"
+    },
+    "특허증": {
+      "en": "Patent certificate",
+      "zh": "专利证书",
+      "ja": "特許証",
+      "hi": "पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente"
+    },
+    "US 특허증 증서": {
+      "en": "US patent certificate",
+      "zh": "美国专利证书 证书",
+      "ja": "米国特許証 証書",
+      "hi": "अमेरिकी पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente de EE. UU."
+    },
+    "US 특허증": {
+      "en": "US patent",
+      "zh": "美国专利证书",
+      "ja": "米国特許証",
+      "hi": "अमेरिकी पेटेंट प्रमाणपत्र",
+      "es": "Certificado de patente de EE. UU."
+    },
+    "강소기업 확인서 증서": {
+      "en": "Strong Small Business certificate",
+      "zh": "强小企业确认书 证书",
+      "ja": "強小企業確認書 証書",
+      "hi": "सशक्त SME प्रमाणपत्र",
+      "es": "Certificado de pyme fuerte"
+    },
+    "강소기업 확인서": {
+      "en": "Certificate of Strong Small Business",
+      "zh": "强小企业确认书",
+      "ja": "強小企業確認書",
+      "hi": "सशक्त SME प्रमाणपत्र",
+      "es": "Certificado de pyme fuerte"
+    },
+    "수출유망기업 증서": {
+      "en": "Promising Export Company certificate",
+      "zh": "出口潜力企业 证书",
+      "ja": "輸出有望企業 証書",
+      "hi": "संभावनाशील निर्यातक कंपनी प्रमाणपत्र",
+      "es": "Certificado de empresa exportadora prometedora"
+    },
+    "수출유망기업": {
+      "en": "Promising Export Company",
+      "zh": "出口潜力企业",
+      "ja": "輸出有望企業",
+      "hi": "संभावनाशील निर्यातक कंपनी",
+      "es": "Empresa exportadora prometedora"
+    },
+    "공장등록증 증서": {
+      "en": "Factory registration certificate",
+      "zh": "工厂注册证 证书",
+      "ja": "工場登録証 証書",
+      "hi": "कारखाना पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de fábrica"
+    },
+    "공장등록증": {
+      "en": "Factory registration",
+      "zh": "工厂注册证",
+      "ja": "工場登録証",
+      "hi": "कारखाना पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro de fábrica"
+    },
+    "사업자등록증 증서": {
+      "en": "Business registration certificate",
+      "zh": "营业执照 证书",
+      "ja": "事業者登録証 証書",
+      "hi": "व्यवसाय पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro empresarial"
+    },
+    "사업자등록증": {
+      "en": "Business registration",
+      "zh": "营业执照",
+      "ja": "事業者登録証",
+      "hi": "व्यवसाय पंजीकरण प्रमाणपत्र",
+      "es": "Certificado de registro empresarial"
+    },
+    "원산지인증수출자 증서": {
+      "en": "Approved Exporter certificate",
+      "zh": "原产地认证出口商 证书",
+      "ja": "原産地認定輸出者 証書",
+      "hi": "अधिकृत मूल-प्रमाणित निर्यातक प्रमाणपत्र",
+      "es": "Certificado de exportador autorizado de origen"
+    },
+    "원산지인증수출자": {
+      "en": "Approved Exporter (origin certification)",
+      "zh": "原产地认证出口商",
+      "ja": "原産地認定輸出者",
+      "hi": "अधिकृत मूल-प्रमाणित निर्यातक",
+      "es": "Exportador autorizado de origen"
+    },
+    "TUV 증서": {
+      "en": "TÜV certificate",
+      "zh": "TUV 证书",
+      "ja": "TUV 証書",
+      "hi": "TUV प्रमाणपत्र",
+      "es": "Certificado TUV"
+    },
+    "TUV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "CE인증 증서": {
+      "en": "CE certificate",
+      "zh": "CE认证 证书",
+      "ja": "CE認証 証書",
+      "hi": "CE प्रमाणपत्र",
+      "es": "Certificado CE"
+    },
+    "CE인증": {
+      "en": "CE certification",
+      "zh": "CE认证",
+      "ja": "CE認証",
+      "hi": "CE प्रमाणन",
+      "es": "Certificación CE"
+    },
+    "이노비즈 증서": {
+      "en": "INNOBIZ certificate",
+      "zh": "INNOBIZ 证书",
+      "ja": "INNOBIZ 証書",
+      "hi": "INNOBIZ प्रमाणपत्र",
+      "es": "Certificado INNOBIZ"
+    },
+    "이노비즈": {
+      "en": "INNOBIZ",
+      "zh": "INNOBIZ",
+      "ja": "INNOBIZ",
+      "hi": "INNOBIZ",
+      "es": "INNOBIZ"
+    },
+    "환경경영인증 증서": {
+      "en": "Environmental management certificate",
+      "zh": "环境管理认证 证书",
+      "ja": "環境マネジメント認証 証書",
+      "hi": "पर्यावरण प्रबंधन प्रमाणपत्र",
+      "es": "Certificado de gestión ambiental"
+    },
+    "환경경영인증": {
+      "en": "Environmental management certification",
+      "zh": "环境管理认证",
+      "ja": "環境マネジメント認証",
+      "hi": "पर्यावरण प्रबंधन प्रमाणन",
+      "es": "Certificación de gestión ambiental"
+    },
+    "품질경영인증 증서": {
+      "en": "Quality management certificate",
+      "zh": "质量管理认证 证书",
+      "ja": "品質マネジメント認証 証書",
+      "hi": "गुणवत्ता प्रबंधन प्रमाणपत्र",
+      "es": "Certificado de gestión de calidad"
+    },
+    "품질경영인증": {
+      "en": "Quality management certification",
+      "zh": "质量管理认证",
+      "ja": "品質マネジメント認証",
+      "hi": "गुणवत्ता प्रबंधन प्रमाणन",
+      "es": "Certificación de gestión de calidad"
+    },
+    "중소기업인상 증서": {
+      "en": "SME Award certificate",
+      "zh": "中小企业人奖 证书",
+      "ja": "中小企業人賞 証書",
+      "hi": "SME पुरस्कार प्रमाणपत्र",
+      "es": "Certificado del premio a la pyme"
+    },
+    "중소기업인상": {
+      "en": "SME Award",
+      "zh": "中小企业人奖",
+      "ja": "中小企業人賞",
+      "hi": "SME पुरस्कार",
+      "es": "Premio a la pyme"
+    },
+    "백만불 수출의 탑 증서": {
+      "en": "Million Dollar Export Tower certificate",
+      "zh": "百万美元出口塔 证书",
+      "ja": "百万ドル輸出の塔 証書",
+      "hi": "दस लाख डॉलर निर्यात टावर प्रमाणपत्र",
+      "es": "Certificado de la torre de exportación de un millón de dólares"
+    },
+    "백만불 수출의 탑": {
+      "en": "Million Dollar Export Tower",
+      "zh": "百万美元出口塔",
+      "ja": "百万ドル輸出の塔",
+      "hi": "दस लाख डॉलर निर्यात टावर",
+      "es": "Torre de exportación de un millón de dólares"
+    },
+    "국무총리상 증서": {
+      "en": "Prime Minister's Award certificate",
+      "zh": "国务总理奖 证书",
+      "ja": "国務総理賞 証書",
+      "hi": "प्रधानमंत्री पुरस्कार प्रमाणपत्र",
+      "es": "Certificado del Premio del Primer Ministro"
+    },
+    "국무총리상": {
+      "en": "Prime Minister's Award",
+      "zh": "国务总理奖",
+      "ja": "国務総理賞",
+      "hi": "प्रधानमंत्री पुरस्कार",
+      "es": "Premio del Primer Ministro"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

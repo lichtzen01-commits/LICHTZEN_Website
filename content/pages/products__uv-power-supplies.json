@@ -1,0 +1,468 @@
+{
+  "title": "UV 전원공급장치  (/products/uv-power-supplies/)",
+  "url": "/products/uv-power-supplies/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "UV 전원공급장치 | 리트젠 LICHTZEN",
+      "ko": "UV 전원공급장치 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "UV Power Supplies | LICHTZEN",
+        "zh": "UV电源装置 | LICHTZEN",
+        "ja": "UV電源装置 | LICHTZEN",
+        "hi": "UV पावर सप्लाई | LICHTZEN",
+        "es": "Fuentes de alimentación UV | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "UV 전원공급장치. 수은·메탈할라이드 램프용 전자식 안정기(정전류·정전력, 육상·해상)와 콘덴서·초크형 트랜스포머, 이그나이터를 공급합니다.",
+      "ko": "UV 전원공급장치. 수은·메탈할라이드 램프용 전자식 안정기(정전류·정전력, 육상·해상)와 콘덴서·초크형 트랜스포머, 이그나이터를 공급합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "UV power supplies: electronic ballasts (constant current/power, onshore and marine), capacitor and choke transformers, and igniters for UV lamps.",
+        "zh": "UV电源装置。供应汞灯·金属卤化物灯用电子镇流器（恒流·恒功率，陆用·船用）、电容·扼流式变压器和点火器。",
+        "ja": "UV電源装置。水銀・メタルハライドランプ用の電子安定器（定電流・定電力、陸上・船舶用）、コンデンサー・チョーク型トランス、イグナイターを供給します。",
+        "hi": "UV पावर सप्लाई: इलेक्ट्रॉनिक बैलास्ट (स्थिर धारा/शक्ति, थल और समुद्री), कैपेसिटर और चोक ट्रांसफ़ॉर्मर, और UV लैंप के लिए इग्नाइटर।",
+        "es": "Fuentes de alimentación UV: balastos electrónicos (corriente/potencia constante, uso terrestre y naval), transformadores de condensador y bobina, e ignitores."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / 컨베이어·부품",
+      "ko": "제품 / 컨베이어·부품",
+      "tr": {
+        "en": "Products / Conveyors·parts",
+        "zh": "产品 / 输送机·零部件",
+        "ja": "製品 / コンベア・部品",
+        "hi": "उत्पाद / कन्वेयर·पुर्ज़े",
+        "es": "Productos / Transportadores·piezas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "UV 전원공급장치",
+      "ko": "UV 전원공급장치",
+      "tr": {
+        "en": "UV power supply",
+        "zh": "UV电源装置",
+        "ja": "UV電源装置",
+        "hi": "UV पावर सप्लाई",
+        "es": "Fuente de alimentación UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · UV 전원공급장치",
+      "base": "/assets/optimized/26a8372c9a06.webp",
+      "ko": "/assets/optimized/26a8372c9a06.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV 전원공급장치",
+      "base": "PARTS",
+      "ko": "PARTS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV 전원공급장치",
+      "base": "컨베이어·부품",
+      "ko": "컨베이어·부품",
+      "tr": {
+        "en": "Conveyors & components",
+        "zh": "输送机与部件",
+        "ja": "コンベア・部品",
+        "hi": "कन्वेयर और पुर्जे",
+        "es": "Transportadores y componentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · UV 전원공급장치",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · UV 전원공급장치",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · UV 전원공급장치",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · UV 전원공급장치",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · UV 전원공급장치",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · UV 전원공급장치",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · UV 전원공급장치",
+      "base": "UV 램프(수은, 메탈할라이드)와 같은 방전램프의 경우 자체 점등이 불가능하므로\n\t\t\t      시동 및 안정된 점등을 유지하기 위해 적합한 안정기 즉, Transformer 및 점등 보조장치인\n\t\t\t      이그나이터(Ignitor)가 필요하다.",
+      "ko": "UV 램프(수은, 메탈할라이드)와 같은 방전램프의 경우 자체 점등이 불가능하므로\n\t\t\t      시동 및 안정된 점등을 유지하기 위해 적합한 안정기 즉, Transformer 및 점등 보조장치인\n\t\t\t      이그나이터(Ignitor)가 필요하다.",
+      "tr": {
+        "en": "Discharge lamps such as UV lamps (mercury, metal halide) cannot start on their own, so a suitable ballast — a transformer — and an igniter as a starting aid are needed to start them and keep them burning stably.",
+        "zh": "UV灯（汞灯、金属卤化物灯）等放电灯无法自行点亮，因此需要合适的镇流器即变压器，以及点亮辅助装置点火器（Ignitor），以启动并保持稳定点亮。",
+        "ja": "UVランプ（水銀、メタルハライド）などの放電ランプは自ら点灯できないため、始動と安定した点灯の維持には適切な安定器、つまりトランスと点灯補助装置のイグナイター（Ignitor）が必要です。",
+        "hi": "UV लैंप (मर्करी, मेटल हैलाइड) जैसे डिस्चार्ज लैंप स्वयं चालू नहीं हो सकते, इसलिए उन्हें चालू करने और स्थिर रखने के लिए उपयुक्त बैलास्ट — ट्रांसफ़ॉर्मर — और प्रारंभिक सहायता के रूप में इग्नाइटर चाहिए।",
+        "es": "Las lámparas de descarga, como las UV (mercurio, halogenuros metálicos), no pueden encenderse solas: necesitan un balasto adecuado —un transformador— y un ignitor como ayuda al arranque para encenderse y mantenerse estables."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "전자식 안정기 (Electronic Ballast) : 정전류 및 정전력 제어 (육상, 해상 적용 가능)",
+      "ko": "전자식 안정기 (Electronic Ballast) : 정전류 및 정전력 제어 (육상, 해상 적용 가능)",
+      "tr": {
+        "en": "Electronic ballast: constant-current and constant-power control (onshore and marine applications)",
+        "zh": "电子镇流器（Electronic Ballast）：恒流及恒功率控制（可用于陆用、船用）",
+        "ja": "電子安定器（Electronic Ballast）：定電流・定電力制御（陸上・船舶用に対応）",
+        "hi": "इलेक्ट्रॉनिक बैलास्ट: स्थिर-धारा और स्थिर-शक्ति नियंत्रण (थल और समुद्री अनुप्रयोग)",
+        "es": "Balasto electrónico: control de corriente y potencia constantes (uso terrestre y naval)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "UV Transformer (Condenser Type / Choke Type)",
+      "ko": "UV Transformer (Condenser Type / Choke Type)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · UV 전원공급장치",
+      "base": "/assets/optimized/26a56233736b.webp",
+      "ko": "/assets/optimized/26a56233736b.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · UV 전원공급장치",
+      "base": "UV Transformer Condenser & Choke Type",
+      "ko": "UV Transformer Condenser & Choke Type",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "Hybrid UV Transformer",
+      "ko": "Hybrid UV Transformer",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · UV 전원공급장치",
+      "base": "/assets/optimized/88d73049ccb2.webp",
+      "ko": "/assets/optimized/88d73049ccb2.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · UV 전원공급장치",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · UV 전원공급장치",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV 전원공급장치",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV 전원공급장치",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

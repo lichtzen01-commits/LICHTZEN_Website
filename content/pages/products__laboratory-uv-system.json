@@ -1,0 +1,585 @@
+{
+  "title": "초소형·실험실용 UV 시스템  (/products/laboratory-uv-system/)",
+  "url": "/products/laboratory-uv-system/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "초소형·실험실용 UV 시스템 | 리트젠 LICHTZEN",
+      "ko": "초소형·실험실용 UV 시스템 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Ultra-compact & Laboratory UV System | LICHTZEN",
+        "zh": "超小型·实验室用UV系统 | LICHTZEN",
+        "ja": "超小型・実験室用UVシステム | LICHTZEN",
+        "hi": "अति-कॉम्पैक्ट और प्रयोगशाला UV सिस्टम | LICHTZEN",
+        "es": "Sistema UV ultracompacto y de laboratorio | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "초소형·실험실용 UV 시스템. 탁상형 LAB 경화기로 수은·메탈할라이드·오존리스 램프를 적용하고 밴드패스 필터를 선택할 수 있습니다.",
+      "ko": "초소형·실험실용 UV 시스템. 탁상형 LAB 경화기로 수은·메탈할라이드·오존리스 램프를 적용하고 밴드패스 필터를 선택할 수 있습니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Ultra-compact and laboratory UV system. A benchtop lab curing unit using mercury, metal halide or ozone-free lamps, with an optional band-pass filter.",
+        "zh": "超小型·实验室用UV系统。台式实验室固化机，可使用汞灯·金属卤化物灯·无臭氧灯，可选带通滤光片。",
+        "ja": "超小型・実験室用UVシステム。卓上型のラボ用硬化装置で、水銀・メタルハライド・オゾンレスランプを使用でき、バンドパスフィルターも選べます。",
+        "hi": "अति-कॉम्पैक्ट और प्रयोगशाला UV सिस्टम: मर्करी, मेटल हैलाइड या ओज़ोन-रहित लैंप वाली बेंचटॉप यूनिट, वैकल्पिक बैंड-पास फ़िल्टर के साथ।",
+        "es": "Sistema UV ultracompacto y de laboratorio: unidad de sobremesa con lámparas de mercurio, halogenuros metálicos o sin ozono y filtro pasabanda opcional."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "초소형·실험실용 UV 시스템",
+      "ko": "초소형·실험실용 UV 시스템",
+      "tr": {
+        "en": "Ultra-compact & laboratory UV system",
+        "zh": "超小型·实验室用UV系统",
+        "ja": "超小型・実験室用UVシステム",
+        "hi": "अल्ट्रा-कॉम्पैक्ट व प्रयोगशाला UV सिस्टम",
+        "es": "Sistema UV ultracompacto y de laboratorio"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 초소형·실험실용 UV 시스템",
+      "base": "/assets/legacy/94664757efc5.gif",
+      "ko": "/assets/legacy/94664757efc5.gif"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 초소형·실험실용 UV 시스템",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 초소형·실험실용 UV 시스템",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 초소형·실험실용 UV 시스템",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 초소형·실험실용 UV 시스템",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 초소형·실험실용 UV 시스템",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 초소형·실험실용 UV 시스템",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 초소형·실험실용 UV 시스템",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 초소형·실험실용 UV 시스템",
+      "base": "냉각 방식",
+      "ko": "냉각 방식",
+      "tr": {
+        "en": "Cooling",
+        "zh": "冷却方式",
+        "ja": "冷却方式",
+        "hi": "शीतलन",
+        "es": "Refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 초소형·실험실용 UV 시스템",
+      "base": "공랭식",
+      "ko": "공랭식",
+      "tr": {
+        "en": "Air cooled",
+        "zh": "风冷",
+        "ja": "空冷",
+        "hi": "वायु शीतित",
+        "es": "Refrigerado por aire"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 초소형·실험실용 UV 시스템",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "탁상용으로서 LAB용 경화기로 적합",
+      "ko": "탁상용으로서 LAB용 경화기로 적합",
+      "tr": {
+        "en": "Benchtop unit, suitable as a lab curing unit",
+        "zh": "台式设计，适合作为实验室固化机",
+        "ja": "卓上型でラボ用硬化装置に最適",
+        "hi": "बेंचटॉप यूनिट, प्रयोगशाला क्योरिंग के लिए उपयुक्त",
+        "es": "Unidad de sobremesa, adecuada para curado en laboratorio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "중압/고압 UV LAMP 적용 가능 (수은, 메탈할라이드 램프, 오존레스 램프)",
+      "ko": "중압/고압 UV LAMP 적용 가능 (수은, 메탈할라이드 램프, 오존레스 램프)",
+      "tr": {
+        "en": "Accepts medium/high-pressure UV lamps (mercury, metal halide, ozone-free)",
+        "zh": "可使用中压/高压UV灯（汞灯、金属卤化物灯、无臭氧灯）",
+        "ja": "中圧・高圧UVランプに対応（水銀、メタルハライド、オゾンレスランプ）",
+        "hi": "मध्यम/उच्च दाब UV लैंप के अनुकूल (पारा, मेटल हैलाइड, ओज़ोन-मुक्त)",
+        "es": "Admite lámparas UV de media/alta presión (mercurio, halogenuros metálicos, sin ozono)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "220VAC, 2P, 50/60Hz",
+      "ko": "220VAC, 2P, 50/60Hz",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "Band Pass Filter 장착 기능 (선택사양)",
+      "ko": "Band Pass Filter 장착 기능 (선택사양)",
+      "tr": {
+        "en": "Band-pass filter mount (option)",
+        "zh": "可安装带通滤光片（选配）",
+        "ja": "バンドパスフィルター取付機能（オプション）",
+        "hi": "बैंड-पास फ़िल्टर माउंट (वैकल्पिक)",
+        "es": "Soporte para filtro pasabanda (opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "스피드 메터, 램프 사용 타이머 장착",
+      "ko": "스피드 메터, 램프 사용 타이머 장착",
+      "tr": {
+        "en": "Speed meter and lamp hour timer",
+        "zh": "配备速度计和灯使用计时器",
+        "ja": "スピードメーター、ランプ使用タイマー搭載",
+        "hi": "स्पीड मीटर और लैंप घंटा टाइमर",
+        "es": "Velocímetro y temporizador de horas de lámpara"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "강제 공냉식",
+      "ko": "강제 공냉식",
+      "tr": {
+        "en": "Forced air cooling",
+        "zh": "强制风冷",
+        "ja": "強制空冷",
+        "hi": "फ़ोर्स्ड एयर कूलिंग",
+        "es": "Refrigeración por aire forzado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "알루미늄 반사갓, 고휘도 알루미늄 반사갓, Cold Mirror, Hot Mirror (선택사양)",
+      "ko": "알루미늄 반사갓, 고휘도 알루미늄 반사갓, Cold Mirror, Hot Mirror (선택사양)",
+      "tr": {
+        "en": "Aluminium reflector, high-brightness aluminium reflector, cold mirror, hot mirror (options)",
+        "zh": "铝反射罩、高亮度铝反射罩、冷镜、热镜（选配）",
+        "ja": "アルミ反射板、高輝度アルミ反射板、コールドミラー、ホットミラー（オプション）",
+        "hi": "एल्युमिनियम रिफ़्लेक्टर, उच्च-चमक एल्युमिनियम रिफ़्लेक्टर, कोल्ड मिरर, हॉट मिरर (वैकल्पिक)",
+        "es": "Reflector de aluminio, reflector de aluminio de alto brillo, espejo frío, espejo caliente (opcionales)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 초소형·실험실용 UV 시스템",
+      "base": "750(L) × 340(D) × 880(H)mm",
+      "ko": "750(L) × 340(D) × 880(H)mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 초소형·실험실용 UV 시스템",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 초소형·실험실용 UV 시스템",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 초소형·실험실용 UV 시스템",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 초소형·실험실용 UV 시스템",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 초소형·실험실용 UV 시스템",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/WsRxg4tnlxc.webp",
+      "ko": "/assets/media/yt/WsRxg4tnlxc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "복합식 LAB용 UV LED 경화기",
+      "ko": "복합식 LAB용 UV LED 경화기",
+      "tr": {
+        "en": "Combined UV LED curing unit for labs",
+        "zh": "实验室用复合式UV LED固化机",
+        "ja": "ラボ用複合UV LED硬化装置",
+        "hi": "प्रयोगशालाओं के लिए संयुक्त UV LED क्योरिंग यूनिट",
+        "es": "Equipo combinado de curado UV LED para laboratorio"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/hra2egguWuA.webp",
+      "ko": "/assets/media/yt/hra2egguWuA.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "엑시머 실험 설비",
+      "ko": "엑시머 실험 설비",
+      "tr": {
+        "en": "Excimer test equipment",
+        "zh": "准分子实验设备",
+        "ja": "エキシマ実験設備",
+        "hi": "एक्साइमर परीक्षण उपकरण",
+        "es": "Equipo de pruebas excímero"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

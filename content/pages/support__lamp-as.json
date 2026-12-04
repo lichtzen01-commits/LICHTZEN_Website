@@ -1,0 +1,261 @@
+{
+  "title": "램프 A/S 접수  (/support/lamp-as/)",
+  "url": "/support/lamp-as/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "램프 A/S 접수 | 리트젠 LICHTZEN",
+      "ko": "램프 A/S 접수 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Lamp Service Request | LICHTZEN",
+        "zh": "灯售后申请 | LICHTZEN",
+        "ja": "ランプのアフターサービス受付 | LICHTZEN",
+        "hi": "लैंप सेवा अनुरोध | LICHTZEN",
+        "es": "Solicitud de servicio de lámparas | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "사용 중인 UV 램프의 점검·A/S를 QR 코드로 접수하세요. 모델명·사용 장비·증상 사진을 준비하면 확인이 빠르며, 전화 031-419-6700으로도 문의할 수 있습니다.",
+      "ko": "사용 중인 UV 램프의 점검·A/S를 QR 코드로 접수하세요. 모델명·사용 장비·증상 사진을 준비하면 확인이 빠르며, 전화 031-419-6700으로도 문의할 수 있습니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Request inspection or service for UV lamps in use via QR code. Have the model, equipment and symptom photos ready, or call +82-31-419-6700.",
+        "zh": "通过二维码申请使用中UV灯的检修·售后。准备好型号、使用设备和症状照片可加快确认，也可致电+82-31-419-6700。",
+        "ja": "使用中のUVランプの点検・アフターサービスはQRコードで受付。型番・使用装置・症状の写真があれば確認が早く、電話+82-31-419-6700でも承ります。",
+        "hi": "उपयोग में UV लैंप के निरीक्षण या सेवा का अनुरोध QR कोड से करें। मॉडल, उपकरण और लक्षण की फ़ोटो तैयार रखें, या +82-31-419-6700 पर कॉल करें।",
+        "es": "Solicite inspección o servicio de lámparas UV mediante código QR. Tenga a mano el modelo, el equipo y fotos del síntoma, o llame al +82-31-419-6700."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "고객지원",
+      "ko": "고객지원",
+      "tr": {
+        "en": "Support",
+        "zh": "客户支持",
+        "ja": "サポート",
+        "hi": "सहायता",
+        "es": "Soporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "CUSTOMER SUPPORT",
+      "ko": "CUSTOMER SUPPORT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "램프 A/S 접수",
+      "ko": "램프 A/S 접수",
+      "tr": {
+        "en": "Lamp service request",
+        "zh": "灯管售后申请",
+        "ja": "ランプ修理受付",
+        "hi": "लैंप सेवा अनुरोध",
+        "es": "Servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 램프 A/S 접수",
+      "base": "사용 중인 램프의 점검·서비스를 접수하세요.",
+      "ko": "사용 중인 램프의 점검·서비스를 접수하세요.",
+      "tr": {
+        "en": "Submit inspection and service requests for lamps in use.",
+        "zh": "申请使用中灯的检修·服务。",
+        "ja": "使用中のランプの点検・サービスをお申し込みください。",
+        "hi": "उपयोग में लैंप के निरीक्षण और सेवा का अनुरोध करें।",
+        "es": "Solicite inspección y servicio para lámparas en uso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 램프 A/S 접수",
+      "base": "LAMP AFTER-SALES SERVICE",
+      "ko": "LAMP AFTER-SALES SERVICE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 램프 A/S 접수",
+      "base": "아래 버튼을 누르거나 QR 코드를 스캔해 램프 A/S를 접수하세요. 모델명, 사용 장비와 증상 사진을 준비하면 확인에 도움이 됩니다.",
+      "ko": "아래 버튼을 누르거나 QR 코드를 스캔해 램프 A/S를 접수하세요. 모델명, 사용 장비와 증상 사진을 준비하면 확인에 도움이 됩니다.",
+      "tr": {
+        "en": "Tap the button below or scan the QR code to request lamp service. Having the model name, the equipment in use and photos of the problem ready helps us check faster.",
+        "zh": "请点击下方按钮或扫描二维码申请灯管售后服务。准备好型号、所用设备和故障照片，有助于快速确认。",
+        "ja": "下のボタンを押すか、QRコードを読み取ってランプのA/Sを受付してください。モデル名、使用装置、症状の写真をご用意いただくと確認がスムーズです。",
+        "hi": "लैंप सेवा के अनुरोध के लिए नीचे बटन दबाएँ या QR कोड स्कैन करें। मॉडल नाम, उपयोग में उपकरण और समस्या की फ़ोटो तैयार रखने से जाँच तेज़ होती है।",
+        "es": "Pulse el botón de abajo o escanee el código QR para solicitar el servicio de lámparas. Tener a mano el modelo, el equipo utilizado y fotos del problema agiliza la revisión."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 램프 A/S 접수",
+      "base": "A/S 접수 양식 열기",
+      "ko": "A/S 접수 양식 열기",
+      "tr": {
+        "en": "Open the service request form",
+        "zh": "打开售后申请表",
+        "ja": "A/S受付フォームを開く",
+        "hi": "सेवा अनुरोध फ़ॉर्म खोलें",
+        "es": "Abrir el formulario de servicio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 램프 A/S 접수",
+      "base": "홈페이지에서 사진과 함께 문의",
+      "ko": "홈페이지에서 사진과 함께 문의",
+      "tr": {
+        "en": "Send photos through our website",
+        "zh": "通过官网附照片咨询",
+        "ja": "ホームページから写真付きで問い合わせ",
+        "hi": "वेबसाइट से फ़ोटो सहित पूछताछ करें",
+        "es": "Enviar fotos desde la web"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 램프 A/S 접수",
+      "base": "PC에서는 휴대전화 카메라로 QR 코드를 읽어 접수할 수도 있습니다.",
+      "ko": "PC에서는 휴대전화 카메라로 QR 코드를 읽어 접수할 수도 있습니다.",
+      "tr": {
+        "en": "On a computer, you can also scan the QR code with your phone camera.",
+        "zh": "使用电脑时，也可以用手机相机扫描二维码申请。",
+        "ja": "パソコンの場合は、スマートフォンのカメラでQRコードを読み取って受付することもできます。",
+        "hi": "कंप्यूटर पर हों तो फ़ोन कैमरे से QR कोड स्कैन करके भी अनुरोध कर सकते हैं।",
+        "es": "Desde un ordenador, también puede escanear el código QR con la cámara del móvil."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 램프 A/S 접수",
+      "base": "접수 문의 031-419-6700",
+      "ko": "접수 문의 031-419-6700",
+      "tr": {
+        "en": "Request inquiries +82-31-419-6700",
+        "zh": "申请咨询 +82-31-419-6700",
+        "ja": "受付のお問い合わせ +82-31-419-6700",
+        "hi": "अनुरोध संबंधी पूछताछ +82-31-419-6700",
+        "es": "Consultas sobre solicitudes +82-31-419-6700"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 램프 A/S 접수",
+      "base": "/assets/optimized/637167068a01.webp",
+      "ko": "/assets/optimized/637167068a01.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 램프 A/S 접수",
+      "base": "램프 A/S 접수 QR 코드",
+      "ko": "램프 A/S 접수 QR 코드",
+      "tr": {
+        "en": "QR code for lamp service requests",
+        "zh": "灯管售后申请二维码",
+        "ja": "ランプのアフターサービス受付QRコード",
+        "hi": "लैंप सर्विस अनुरोध QR कोड",
+        "es": "Código QR para solicitudes de servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 램프 A/S 접수",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

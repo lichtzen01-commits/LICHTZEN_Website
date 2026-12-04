@@ -1,0 +1,1561 @@
+{
+  "title": "공정 사이를 연결하는 이송 시스템.  (/conveyors/)",
+  "url": "/conveyors/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "컨베이어 | 리트젠 LICHTZEN",
+      "ko": "컨베이어 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Conveyors | LICHTZEN",
+        "zh": "输送机 | LICHTZEN",
+        "ja": "コンベア | LICHTZEN",
+        "hi": "कन्वेयर | LICHTZEN",
+        "es": "Transportadores | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "오성유니콘 컨베이어의 표준 벨트·센터 드라이브·경사·커브·직각·체인·메쉬·롤러 구성을 확인하고, 반송물과 설치 조건에 맞는 구성을 상담하세요.",
+      "ko": "오성유니콘 컨베이어의 표준 벨트·센터 드라이브·경사·커브·직각·체인·메쉬·롤러 구성을 확인하고, 반송물과 설치 조건에 맞는 구성을 상담하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "Ohsung Unicon conveyors: standard belt, center drive, inclined, curved, right-angle, chain, mesh and roller types. Discuss the right setup for your line.",
+        "zh": "Ohsung Unicon输送机：标准皮带、中间驱动、倾斜、转弯、直角、链条、网带、滚筒配置，欢迎咨询适合您产线的配置。",
+        "ja": "Ohsung Uniconコンベアの標準ベルト・センタードライブ・傾斜・カーブ・直交・チェーン・メッシュ・ローラー構成を確認し、ラインに合う構成をご相談ください。",
+        "hi": "Ohsung Unicon कन्वेयर: मानक बेल्ट, सेंटर ड्राइव, झुका, घुमावदार, समकोण, चेन, मेश और रोलर प्रकार। अपनी लाइन के लिए सही सेटअप पर परामर्श करें।",
+        "es": "Transportadores Ohsung Unicon: banda estándar, accionamiento central, inclinado, curvo, en ángulo recto, cadena, malla y rodillos. Consulte la configuración ideal."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "CONVEYOR SOLUTIONS",
+      "ko": "CONVEYOR SOLUTIONS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "공정 사이를 연결하는 이송 시스템.",
+      "ko": "공정 사이를 연결하는 이송 시스템.",
+      "tr": {
+        "en": "Transport systems that connect process steps.",
+        "zh": "连接各工序的输送系统。",
+        "ja": "工程と工程をつなぐ搬送システム。",
+        "hi": "प्रक्रियाओं को जोड़ने वाले परिवहन सिस्टम।",
+        "es": "Sistemas de transporte que conectan los procesos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정 사이를 연결하는 이송 시스템.",
+      "base": "이송물과 설치 조건에 맞는 오성유니콘 컨베이어의 기본 구성을 확인하세요.",
+      "ko": "이송물과 설치 조건에 맞는 오성유니콘 컨베이어의 기본 구성을 확인하세요.",
+      "tr": {
+        "en": "See the basic configurations of Ohsung Unicon conveyors for your load and installation conditions.",
+        "zh": "查看适合输送物和安装条件的Ohsung Unicon输送机基本配置。",
+        "ja": "搬送物と設置条件に合ったOhsung Uniconコンベアの基本構成をご確認ください。",
+        "hi": "अपने भार और स्थापना शर्तों के अनुसार Ohsung Unicon कन्वेयर के मूल कॉन्फ़िगरेशन देखें।",
+        "es": "Vea las configuraciones básicas de los transportadores Ohsung Unicon según su carga y condiciones de instalación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공정 사이를 연결하는 이송 시스템.",
+      "base": "OHSUNG UNICON × LICHTZEN",
+      "ko": "OHSUNG UNICON × LICHTZEN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "어떤 이송 구성이 필요한가요?",
+      "ko": "어떤 이송 구성이 필요한가요?",
+      "tr": {
+        "en": "What kind of transport do you need?",
+        "zh": "需要什么样的输送配置？",
+        "ja": "どのような搬送構成が必要ですか？",
+        "hi": "आपको किस प्रकार का परिवहन चाहिए?",
+        "es": "¿Qué tipo de transporte necesita?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 어떤 이송 구성이 필요한가요?",
+      "base": "수평 이송, 높이 변화, 방향 전환과 작업 공간을 기준으로 제품군을 살펴보세요. 폭·길이·속도·하중과 재질은 적용 조건에 맞춰 확인합니다.",
+      "ko": "수평 이송, 높이 변화, 방향 전환과 작업 공간을 기준으로 제품군을 살펴보세요. 폭·길이·속도·하중과 재질은 적용 조건에 맞춰 확인합니다.",
+      "tr": {
+        "en": "Browse the product families by horizontal transport, height change, direction change and workspace. Width, length, speed, load and materials are confirmed for your application.",
+        "zh": "按水平输送、高度变化、方向转换和作业空间浏览产品系列。宽度、长度、速度、负载和材质根据应用条件确认。",
+        "ja": "水平搬送、高さの変化、方向転換、作業スペースを基準に製品群をご覧ください。幅・長さ・速度・荷重と材質は用途に合わせて確認します。",
+        "hi": "क्षैतिज परिवहन, ऊँचाई परिवर्तन, दिशा परिवर्तन और कार्यस्थान के अनुसार उत्पाद श्रृंखलाएँ देखें। चौड़ाई, लंबाई, गति, भार और सामग्री आपके अनुप्रयोग के अनुसार तय की जाती है।",
+        "es": "Explore las familias de productos por transporte horizontal, cambio de altura, cambio de dirección y espacio de trabajo. Ancho, longitud, velocidad, carga y materiales se confirman según la aplicación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 어떤 이송 구성이 필요한가요?",
+      "base": "오성유니콘",
+      "ko": "오성유니콘",
+      "tr": {
+        "en": "Ohsung Unicon",
+        "zh": "Ohsung Unicon",
+        "ja": "Ohsung Unicon",
+        "hi": "Ohsung Unicon",
+        "es": "Ohsung Unicon"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 어떤 이송 구성이 필요한가요?",
+      "base": "CONVEYOR & HANDLING SYSTEMS",
+      "ko": "CONVEYOR & HANDLING SYSTEMS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "오성유니콘 홈페이지 ↗",
+      "ko": "오성유니콘 홈페이지 ↗",
+      "tr": {
+        "en": "Ohsung Unicon website ↗",
+        "zh": "Ohsung Unicon网站 ↗",
+        "ja": "Ohsung Uniconサイト ↗",
+        "hi": "Ohsung Unicon वेबसाइट ↗",
+        "es": "Sitio de Ohsung Unicon ↗"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "오성유니콘 유튜브 ↗",
+      "ko": "오성유니콘 유튜브 ↗",
+      "tr": {
+        "en": "Ohsung Unicon on YouTube ↗",
+        "zh": "Ohsung Unicon YouTube ↗",
+        "ja": "Ohsung Unicon YouTube ↗",
+        "hi": "Ohsung Unicon YouTube ↗",
+        "es": "Ohsung Unicon en YouTube ↗"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "전체",
+      "ko": "전체",
+      "tr": {
+        "en": "All",
+        "zh": "全部",
+        "ja": "すべて",
+        "hi": "सभी",
+        "es": "Todos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "수평·작업형",
+      "ko": "수평·작업형",
+      "tr": {
+        "en": "Horizontal & workstation",
+        "zh": "水平·作业台型",
+        "ja": "水平・作業台型",
+        "hi": "क्षैतिज और वर्कस्टेशन",
+        "es": "Horizontal y puesto de trabajo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "경사형",
+      "ko": "경사형",
+      "tr": {
+        "en": "Inclined",
+        "zh": "倾斜型",
+        "ja": "傾斜型",
+        "hi": "झुका हुआ",
+        "es": "Inclinado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "방향 전환",
+      "ko": "방향 전환",
+      "tr": {
+        "en": "Direction change",
+        "zh": "方向转换",
+        "ja": "方向転換",
+        "hi": "दिशा परिवर्तन",
+        "es": "Cambio de dirección"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "체인·메시",
+      "ko": "체인·메시",
+      "tr": {
+        "en": "Chain & mesh",
+        "zh": "链条·网带",
+        "ja": "チェーン・メッシュ",
+        "hi": "चेन और मेश",
+        "es": "Cadena y malla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 어떤 이송 구성이 필요한가요?",
+      "base": "롤러형",
+      "ko": "롤러형",
+      "tr": {
+        "en": "Roller",
+        "zh": "滚筒型",
+        "ja": "ローラー型",
+        "hi": "रोलर",
+        "es": "Rodillos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 어떤 이송 구성이 필요한가요?",
+      "base": "13",
+      "ko": "13",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 어떤 이송 구성이 필요한가요?",
+      "base": "개 구성",
+      "ko": "개 구성",
+      "tr": {
+        "en": " configurations",
+        "zh": " 种配置",
+        "ja": " 構成",
+        "hi": " कॉन्फ़िगरेशन",
+        "es": " configuraciones"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 어떤 이송 구성이 필요한가요?",
+      "base": "/assets/legacy/a09732ae37d1.jpeg",
+      "ko": "/assets/legacy/a09732ae37d1.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 어떤 이송 구성이 필요한가요?",
+      "base": "표준형 벨트 컨베이어",
+      "ko": "표준형 벨트 컨베이어",
+      "tr": {
+        "en": "Standard belt conveyor",
+        "zh": "标准皮带输送机",
+        "ja": "標準ベルトコンベア",
+        "hi": "मानक बेल्ट कन्वेयर",
+        "es": "Transportador de banda estándar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 어떤 이송 구성이 필요한가요?",
+      "base": "수평 이송",
+      "ko": "수평 이송",
+      "tr": {
+        "en": "Horizontal transport",
+        "zh": "水平输送",
+        "ja": "水平搬送",
+        "hi": "क्षैतिज परिवहन",
+        "es": "Transporte horizontal"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 어떤 이송 구성이 필요한가요?",
+      "base": "C",
+      "ko": "C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "표준형 벨트",
+      "ko": "표준형 벨트",
+      "tr": {
+        "en": "Standard belt",
+        "zh": "标准皮带",
+        "ja": "標準ベルト",
+        "hi": "मानक बेल्ट",
+        "es": "Banda estándar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 표준형 벨트",
+      "base": "일반적인 직선 이송을 위한 기본 벨트 구성입니다.",
+      "ko": "일반적인 직선 이송을 위한 기본 벨트 구성입니다.",
+      "tr": {
+        "en": "Basic belt configuration for ordinary straight-line transport.",
+        "zh": "用于一般直线输送的基本皮带配置。",
+        "ja": "一般的な直線搬送のための基本ベルト構成です。",
+        "hi": "सामान्य सीधी रेखा परिवहन के लिए मूल बेल्ट कॉन्फ़िगरेशन।",
+        "es": "Configuración básica de banda para transporte en línea recta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 표준형 벨트",
+      "base": "이 구성으로 상담",
+      "ko": "이 구성으로 상담",
+      "tr": {
+        "en": "Discuss this configuration",
+        "zh": "按此配置咨询",
+        "ja": "この構成で相談する",
+        "hi": "इस कॉन्फ़िगरेशन पर परामर्श करें",
+        "es": "Consultar esta configuración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 표준형 벨트",
+      "base": "영상",
+      "ko": "영상",
+      "tr": {
+        "en": "Video",
+        "zh": "视频",
+        "ja": "動画",
+        "hi": "वीडियो",
+        "es": "Vídeo"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 표준형 벨트",
+      "base": "/assets/legacy/e414295b714d.jpeg",
+      "ko": "/assets/legacy/e414295b714d.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 표준형 벨트",
+      "base": "센터드라이브 컨베이어",
+      "ko": "센터드라이브 컨베이어",
+      "tr": {
+        "en": "Center-drive conveyor",
+        "zh": "中间驱动输送机",
+        "ja": "センタードライブコンベア",
+        "hi": "सेंटर ड्राइव कन्वेयर",
+        "es": "Transportador de accionamiento central"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 표준형 벨트",
+      "base": "CC",
+      "ko": "CC",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "센터드라이브",
+      "ko": "센터드라이브",
+      "tr": {
+        "en": "Center drive",
+        "zh": "中间驱动",
+        "ja": "センタードライブ",
+        "hi": "सेंटर ड्राइव",
+        "es": "Accionamiento central"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 센터드라이브",
+      "base": "구동부 위치와 주변 작업 공간을 함께 검토하는 중간 구동형입니다.",
+      "ko": "구동부 위치와 주변 작업 공간을 함께 검토하는 중간 구동형입니다.",
+      "tr": {
+        "en": "Center-drive type, reviewed together with drive position and the surrounding workspace.",
+        "zh": "同时考虑驱动部位置和周边作业空间的中间驱动型。",
+        "ja": "駆動部の位置と周辺の作業スペースを合わせて検討する中間駆動型です。",
+        "hi": "ड्राइव की स्थिति और आसपास के कार्यस्थान के साथ मूल्यांकित मध्य-ड्राइव प्रकार।",
+        "es": "Accionamiento intermedio, evaluado junto con la posición del motor y el espacio de trabajo."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 센터드라이브",
+      "base": "/assets/legacy/07ec138580a7.jpeg",
+      "ko": "/assets/legacy/07ec138580a7.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 센터드라이브",
+      "base": "나이프엣지 센터드라이브 컨베이어",
+      "ko": "나이프엣지 센터드라이브 컨베이어",
+      "tr": {
+        "en": "Knife-edge center-drive conveyor",
+        "zh": "刀口中间驱动输送机",
+        "ja": "ナイフエッジ センタードライブコンベア",
+        "hi": "नाइफ़-एज सेंटर ड्राइव कन्वेयर",
+        "es": "Transportador de accionamiento central con borde de cuchilla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 센터드라이브",
+      "base": "CCKN",
+      "ko": "CCKN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "나이프엣지 센터드라이브",
+      "ko": "나이프엣지 센터드라이브",
+      "tr": {
+        "en": "Knife-edge center drive",
+        "zh": "刀口中间驱动",
+        "ja": "ナイフエッジ センタードライブ",
+        "hi": "नाइफ़-एज सेंटर ड्राइव",
+        "es": "Accionamiento central con borde de cuchilla"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 나이프엣지 센터드라이브",
+      "base": "장비 사이 연결부와 소형 이송물의 전달 조건을 검토하는 구성입니다.",
+      "ko": "장비 사이 연결부와 소형 이송물의 전달 조건을 검토하는 구성입니다.",
+      "tr": {
+        "en": "For transfer points between machines and conveying small items.",
+        "zh": "用于设备之间衔接和小型输送物传递的配置。",
+        "ja": "装置間の受け渡し部と小型搬送物の受け渡し条件を検討する構成です。",
+        "hi": "मशीनों के बीच स्थानांतरण और छोटी वस्तुओं के परिवहन के लिए।",
+        "es": "Para puntos de transferencia entre máquinas y transporte de piezas pequeñas."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 나이프엣지 센터드라이브",
+      "base": "/assets/legacy/6b808e2827b5.jpeg",
+      "ko": "/assets/legacy/6b808e2827b5.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 나이프엣지 센터드라이브",
+      "base": "작업대형 컨베이어",
+      "ko": "작업대형 컨베이어",
+      "tr": {
+        "en": "Workstation conveyor",
+        "zh": "作业台型输送机",
+        "ja": "作業台型コンベア",
+        "hi": "वर्कस्टेशन कन्वेयर",
+        "es": "Transportador con puesto de trabajo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 나이프엣지 센터드라이브",
+      "base": "CTA / CCTA",
+      "ko": "CTA / CCTA",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "작업대형",
+      "ko": "작업대형",
+      "tr": {
+        "en": "Workstation type",
+        "zh": "作业台型",
+        "ja": "作業台型",
+        "hi": "वर्कस्टेशन प्रकार",
+        "es": "Con puesto de trabajo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 작업대형",
+      "base": "컨베이어 양측 또는 편측의 작업 테이블을 함께 구성합니다.",
+      "ko": "컨베이어 양측 또는 편측의 작업 테이블을 함께 구성합니다.",
+      "tr": {
+        "en": "Work tables built on one or both sides of the conveyor.",
+        "zh": "在输送机一侧或两侧配置作业台。",
+        "ja": "コンベアの片側または両側に作業テーブルを構成します。",
+        "hi": "कन्वेयर के एक या दोनों ओर कार्य टेबल।",
+        "es": "Mesas de trabajo a uno o ambos lados del transportador."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 작업대형",
+      "base": "/assets/legacy/86a2713de2dd.jpeg",
+      "ko": "/assets/legacy/86a2713de2dd.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 작업대형",
+      "base": "트윈벨트 컨베이어",
+      "ko": "트윈벨트 컨베이어",
+      "tr": {
+        "en": "Twin-belt conveyor",
+        "zh": "双皮带输送机",
+        "ja": "ツインベルトコンベア",
+        "hi": "ट्विन बेल्ट कन्वेयर",
+        "es": "Transportador de doble banda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 작업대형",
+      "base": "CTW",
+      "ko": "CTW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "트윈벨트",
+      "ko": "트윈벨트",
+      "tr": {
+        "en": "Twin belt",
+        "zh": "双皮带",
+        "ja": "ツインベルト",
+        "hi": "ट्विन बेल्ट",
+        "es": "Doble banda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 트윈벨트",
+      "base": "분리된 두 벨트를 대칭 배치한 이송 구성입니다.",
+      "ko": "분리된 두 벨트를 대칭 배치한 이송 구성입니다.",
+      "tr": {
+        "en": "Two separate belts arranged symmetrically.",
+        "zh": "将两条分离皮带对称布置的输送配置。",
+        "ja": "分離した2本のベルトを対称に配置した搬送構成です。",
+        "hi": "सममित रूप से रखी गई दो अलग बेल्टें।",
+        "es": "Dos bandas separadas dispuestas simétricamente."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 트윈벨트",
+      "base": "/assets/optimized/a318220b46ca.webp",
+      "ko": "/assets/optimized/a318220b46ca.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 트윈벨트",
+      "base": "신축형 컨베이어",
+      "ko": "신축형 컨베이어",
+      "tr": {
+        "en": "Telescopic conveyor",
+        "zh": "伸缩型输送机",
+        "ja": "伸縮型コンベア",
+        "hi": "टेलीस्कोपिक कन्वेयर",
+        "es": "Transportador telescópico"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 트윈벨트",
+      "base": "CVA",
+      "ko": "CVA",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "신축형",
+      "ko": "신축형",
+      "tr": {
+        "en": "Telescopic",
+        "zh": "伸缩型",
+        "ja": "伸縮型",
+        "hi": "टेलीस्कोपिक",
+        "es": "Telescópico"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 신축형",
+      "base": "작업 동선과 설비 간 통로를 고려해 신축 구간을 구성합니다.",
+      "ko": "작업 동선과 설비 간 통로를 고려해 신축 구간을 구성합니다.",
+      "tr": {
+        "en": "Telescopic sections planned around work flow and aisles between machines.",
+        "zh": "考虑作业动线和设备间通道配置伸缩区段。",
+        "ja": "作業動線と設備間の通路を考慮して伸縮区間を構成します。",
+        "hi": "कार्य प्रवाह और मशीनों के बीच रास्तों के अनुसार टेलीस्कोपिक खंड।",
+        "es": "Tramos telescópicos según el flujo de trabajo y los pasillos entre máquinas."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 신축형",
+      "base": "/assets/optimized/af5463ca01f6.webp",
+      "ko": "/assets/optimized/af5463ca01f6.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 신축형",
+      "base": "경사형 컨베이어",
+      "ko": "경사형 컨베이어",
+      "tr": {
+        "en": "Inclined conveyor",
+        "zh": "倾斜型输送机",
+        "ja": "傾斜型コンベア",
+        "hi": "झुका हुआ कन्वेयर",
+        "es": "Transportador inclinado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 신축형",
+      "base": "경사 이송",
+      "ko": "경사 이송",
+      "tr": {
+        "en": "Inclined transport",
+        "zh": "倾斜输送",
+        "ja": "傾斜搬送",
+        "hi": "झुका हुआ परिवहन",
+        "es": "Transporte inclinado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 신축형",
+      "base": "CSL",
+      "ko": "CSL",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 경사형",
+      "base": "서로 다른 높이의 수평·경사 구간을 연결합니다.",
+      "ko": "서로 다른 높이의 수평·경사 구간을 연결합니다.",
+      "tr": {
+        "en": "Connects horizontal and inclined sections at different heights.",
+        "zh": "连接不同高度的水平和倾斜区段。",
+        "ja": "高さの異なる水平・傾斜区間をつなぎます。",
+        "hi": "अलग-अलग ऊँचाई के क्षैतिज और झुके खंडों को जोड़ता है।",
+        "es": "Conecta tramos horizontales e inclinados a distintas alturas."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 경사형",
+      "base": "/assets/legacy/c5d0463ddd22.jpeg",
+      "ko": "/assets/legacy/c5d0463ddd22.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 경사형",
+      "base": "캐리어 부착형 컨베이어",
+      "ko": "캐리어 부착형 컨베이어",
+      "tr": {
+        "en": "Conveyor with carriers",
+        "zh": "带挡板输送机",
+        "ja": "桟付きコンベア",
+        "hi": "कैरियर सहित कन्वेयर",
+        "es": "Transportador con tacos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 경사형",
+      "base": "CA",
+      "ko": "CA",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "캐리어 부착형",
+      "ko": "캐리어 부착형",
+      "tr": {
+        "en": "With carriers",
+        "zh": "带挡板型",
+        "ja": "桟付き",
+        "hi": "कैरियर सहित",
+        "es": "Con tacos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 캐리어 부착형",
+      "base": "경사 이송물의 미끄럼 조건에 맞춰 벨트에 캐리어를 부착합니다.",
+      "ko": "경사 이송물의 미끄럼 조건에 맞춰 벨트에 캐리어를 부착합니다.",
+      "tr": {
+        "en": "Carriers (cleats) attached to the belt to stop items sliding on inclines.",
+        "zh": "根据倾斜输送物的防滑条件在皮带上安装挡板。",
+        "ja": "傾斜搬送物の滑り条件に合わせてベルトに桟を取り付けます。",
+        "hi": "ढलान पर वस्तुओं को फिसलने से रोकने के लिए बेल्ट पर कैरियर।",
+        "es": "Tacos fijados a la banda para evitar el deslizamiento en pendientes."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 캐리어 부착형",
+      "base": "/assets/legacy/08e19670301c.jpeg",
+      "ko": "/assets/legacy/08e19670301c.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 캐리어 부착형",
+      "base": "라운드·커브 벨트 컨베이어",
+      "ko": "라운드·커브 벨트 컨베이어",
+      "tr": {
+        "en": "Round & curved belt conveyor",
+        "zh": "圆弧·转弯皮带输送机",
+        "ja": "ラウンド・カーブベルトコンベア",
+        "hi": "गोल और घुमावदार बेल्ट कन्वेयर",
+        "es": "Transportador de banda curva"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 캐리어 부착형",
+      "base": "CRO",
+      "ko": "CRO",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "라운드·커브 벨트",
+      "ko": "라운드·커브 벨트",
+      "tr": {
+        "en": "Round & curved belt",
+        "zh": "圆弧·转弯皮带",
+        "ja": "ラウンド・カーブベルト",
+        "hi": "गोल और घुमावदार बेल्ट",
+        "es": "Banda curva"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 라운드·커브 벨트",
+      "base": "라인 배치에 맞춰 90도·180도 방향 전환을 구성합니다.",
+      "ko": "라인 배치에 맞춰 90도·180도 방향 전환을 구성합니다.",
+      "tr": {
+        "en": "90° or 180° turns configured to fit the line layout.",
+        "zh": "根据产线布局配置90度·180度转向。",
+        "ja": "ラインレイアウトに合わせて90度・180度の方向転換を構成します。",
+        "hi": "लाइन लेआउट के अनुसार 90° या 180° मोड़।",
+        "es": "Giros de 90° o 180° según la disposición de la línea."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 라운드·커브 벨트",
+      "base": "/assets/optimized/0a53a294cc4a.webp",
+      "ko": "/assets/optimized/0a53a294cc4a.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 라운드·커브 벨트",
+      "base": "직교형 컨베이어",
+      "ko": "직교형 컨베이어",
+      "tr": {
+        "en": "Right-angle conveyor",
+        "zh": "直角型输送机",
+        "ja": "直交型コンベア",
+        "hi": "समकोण कन्वेयर",
+        "es": "Transportador en ángulo recto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 라운드·커브 벨트",
+      "base": "CX",
+      "ko": "CX",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "직교형",
+      "ko": "직교형",
+      "tr": {
+        "en": "Right-angle transfer",
+        "zh": "直角型",
+        "ja": "直交型",
+        "hi": "समकोण प्रकार",
+        "es": "En ángulo recto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 직교형",
+      "base": "직교하는 이송 구간을 연결하는 구성입니다.",
+      "ko": "직교하는 이송 구간을 연결하는 구성입니다.",
+      "tr": {
+        "en": "Connects transport sections that meet at right angles.",
+        "zh": "连接直角相交输送区段的配置。",
+        "ja": "直交する搬送区間をつなぐ構成です。",
+        "hi": "समकोण पर मिलने वाले परिवहन खंडों को जोड़ता है।",
+        "es": "Conecta tramos de transporte que se cruzan en ángulo recto."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 직교형",
+      "base": "/assets/optimized/7885ee8c4399.webp",
+      "ko": "/assets/optimized/7885ee8c4399.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 직교형",
+      "base": "SUS 메시 컨베이어",
+      "ko": "SUS 메시 컨베이어",
+      "tr": {
+        "en": "Stainless steel mesh conveyor",
+        "zh": "不锈钢网带输送机",
+        "ja": "SUSメッシュコンベア",
+        "hi": "स्टेनलेस स्टील मेश कन्वेयर",
+        "es": "Transportador de malla de acero inoxidable"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 직교형",
+      "base": "CME",
+      "ko": "CME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "SUS 메시",
+      "ko": "SUS 메시",
+      "tr": {
+        "en": "Stainless steel mesh",
+        "zh": "不锈钢网带",
+        "ja": "SUSメッシュ",
+        "hi": "स्टेनलेस स्टील मेश",
+        "es": "Malla de acero inoxidable"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · SUS 메시",
+      "base": "수분·오일·온도 조건을 고려해 메시 이송면을 검토합니다.",
+      "ko": "수분·오일·온도 조건을 고려해 메시 이송면을 검토합니다.",
+      "tr": {
+        "en": "Mesh conveying surface reviewed for moisture, oil and temperature conditions.",
+        "zh": "考虑水分、油和温度条件评估网带输送面。",
+        "ja": "水分・油・温度条件を考慮してメッシュ搬送面を検討します。",
+        "hi": "नमी, तेल और तापमान शर्तों के अनुसार मेश परिवहन सतह।",
+        "es": "Superficie de malla evaluada según humedad, aceite y temperatura."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · SUS 메시",
+      "base": "/assets/optimized/0cf8b339879a.webp",
+      "ko": "/assets/optimized/0cf8b339879a.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · SUS 메시",
+      "base": "탑체인 컨베이어",
+      "ko": "탑체인 컨베이어",
+      "tr": {
+        "en": "Top-chain conveyor",
+        "zh": "顶链输送机",
+        "ja": "トップチェーンコンベア",
+        "hi": "टॉप चेन कन्वेयर",
+        "es": "Transportador de cadena de tablillas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · SUS 메시",
+      "base": "CTO",
+      "ko": "CTO",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "탑체인",
+      "ko": "탑체인",
+      "tr": {
+        "en": "Top chain",
+        "zh": "顶链",
+        "ja": "トップチェーン",
+        "hi": "टॉप चेन",
+        "es": "Cadena de tablillas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 탑체인",
+      "base": "SUS 또는 플라스틱 플레이트를 사용하는 체인 구성입니다.",
+      "ko": "SUS 또는 플라스틱 플레이트를 사용하는 체인 구성입니다.",
+      "tr": {
+        "en": "Chain configuration with stainless steel or plastic plates.",
+        "zh": "使用不锈钢或塑料链板的链条配置。",
+        "ja": "SUSまたは樹脂プレートを用いるチェーン構成です。",
+        "hi": "स्टेनलेस स्टील या प्लास्टिक प्लेटों वाला चेन कॉन्फ़िगरेशन।",
+        "es": "Cadena con tablillas de acero inoxidable o plástico."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 탑체인",
+      "base": "/assets/legacy/0c5bb0353d28.jpeg",
+      "ko": "/assets/legacy/0c5bb0353d28.jpeg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 탑체인",
+      "base": "구동 롤러 컨베이어",
+      "ko": "구동 롤러 컨베이어",
+      "tr": {
+        "en": "Drive roller conveyor",
+        "zh": "驱动辊输送机",
+        "ja": "駆動ローラーコンベア",
+        "hi": "ड्राइव रोलर कन्वेयर",
+        "es": "Transportador de rodillos motrices"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 탑체인",
+      "base": "롤러 이송",
+      "ko": "롤러 이송",
+      "tr": {
+        "en": "Roller transport",
+        "zh": "滚筒输送",
+        "ja": "ローラー搬送",
+        "hi": "रोलर परिवहन",
+        "es": "Transporte por rodillos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 탑체인",
+      "base": "CRD",
+      "ko": "CRD",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "구동 롤러",
+      "ko": "구동 롤러",
+      "tr": {
+        "en": "Driven roller",
+        "zh": "驱动滚筒",
+        "ja": "駆動ローラー",
+        "hi": "चालित रोलर",
+        "es": "Rodillos motorizados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 구동 롤러",
+      "base": "롤러 구동 방식으로 이송과 적재 조건을 검토합니다.",
+      "ko": "롤러 구동 방식으로 이송과 적재 조건을 검토합니다.",
+      "tr": {
+        "en": "Roller-driven transport, reviewed for conveying and loading conditions.",
+        "zh": "以滚筒驱动方式评估输送和装载条件。",
+        "ja": "ローラー駆動方式で搬送と積載の条件を検討します。",
+        "hi": "रोलर ड्राइव द्वारा परिवहन, भार शर्तों के अनुसार मूल्यांकित।",
+        "es": "Transporte por rodillos accionados, evaluado según las condiciones de carga."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "상담 전에 준비할 이송 조건",
+      "ko": "상담 전에 준비할 이송 조건",
+      "tr": {
+        "en": "Transport conditions to prepare before a consultation",
+        "zh": "咨询前需准备的输送条件",
+        "ja": "ご相談前に準備いただく搬送条件",
+        "hi": "परामर्श से पहले तैयार करने योग्य परिवहन शर्तें",
+        "es": "Condiciones de transporte a preparar antes de la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 상담 전에 준비할 이송 조건",
+      "base": "이송물",
+      "ko": "이송물",
+      "tr": {
+        "en": "Items conveyed",
+        "zh": "输送物",
+        "ja": "搬送物",
+        "hi": "परिवहन की जाने वाली वस्तुएँ",
+        "es": "Objetos transportados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 상담 전에 준비할 이송 조건",
+      "base": "제품 크기·중량·바닥 형상과 재질",
+      "ko": "제품 크기·중량·바닥 형상과 재질",
+      "tr": {
+        "en": "Product size, weight, bottom shape and material",
+        "zh": "产品尺寸、重量、底部形状和材质",
+        "ja": "製品のサイズ・重量・底面形状と材質",
+        "hi": "उत्पाद का आकार, वज़न, तल का आकार और सामग्री",
+        "es": "Tamaño, peso, forma de la base y material del producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 상담 전에 준비할 이송 조건",
+      "base": "라인 조건",
+      "ko": "라인 조건",
+      "tr": {
+        "en": "Line conditions",
+        "zh": "产线条件",
+        "ja": "ライン条件",
+        "hi": "लाइन शर्तें",
+        "es": "Condiciones de línea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 상담 전에 준비할 이송 조건",
+      "base": "폭·길이·높이·속도·구간 연결 방식",
+      "ko": "폭·길이·높이·속도·구간 연결 방식",
+      "tr": {
+        "en": "Width, length, height, speed and how sections connect",
+        "zh": "宽度、长度、高度、速度、区段连接方式",
+        "ja": "幅・長さ・高さ・速度・区間の接続方法",
+        "hi": "चौड़ाई, लंबाई, ऊँचाई, गति और खंडों का जुड़ाव",
+        "es": "Ancho, longitud, altura, velocidad y conexión entre tramos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 상담 전에 준비할 이송 조건",
+      "base": "설치 환경",
+      "ko": "설치 환경",
+      "tr": {
+        "en": "Installation environment",
+        "zh": "安装环境",
+        "ja": "設置環境",
+        "hi": "स्थापना वातावरण",
+        "es": "Entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 상담 전에 준비할 이송 조건",
+      "base": "구동부 간섭·작업 공간·온도·수분·오일",
+      "ko": "구동부 간섭·작업 공간·온도·수분·오일",
+      "tr": {
+        "en": "Drive interference, workspace, temperature, moisture, oil",
+        "zh": "驱动部干涉、作业空间、温度、水分、油",
+        "ja": "駆動部の干渉・作業スペース・温度・水分・油",
+        "hi": "ड्राइव हस्तक्षेप, कार्यस्थान, तापमान, नमी, तेल",
+        "es": "Interferencias del accionamiento, espacio de trabajo, temperatura, humedad, aceite"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 상담 전에 준비할 이송 조건",
+      "base": "추가 구성",
+      "ko": "추가 구성",
+      "tr": {
+        "en": "Additional components",
+        "zh": "附加配置",
+        "ja": "追加構成",
+        "hi": "अतिरिक्त घटक",
+        "es": "Componentes adicionales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 상담 전에 준비할 이송 조건",
+      "base": "가이드·작업대·캐스터·캐리어 등",
+      "ko": "가이드·작업대·캐스터·캐리어 등",
+      "tr": {
+        "en": "Guides, work tables, casters, carriers, etc.",
+        "zh": "导向件、作业台、脚轮、挡板等",
+        "ja": "ガイド・作業台・キャスター・桟など",
+        "hi": "गाइड, कार्य टेबल, कैस्टर, कैरियर आदि",
+        "es": "Guías, mesas de trabajo, ruedas, tacos, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 상담 전에 준비할 이송 조건",
+      "base": "형식별 사진은 리트젠 회사소개서와 오성유니콘 공식 카탈로그 기준입니다. 실제 제작 범위와 상세 사양은 상담을 통해 확인해 주세요.",
+      "ko": "형식별 사진은 리트젠 회사소개서와 오성유니콘 공식 카탈로그 기준입니다. 실제 제작 범위와 상세 사양은 상담을 통해 확인해 주세요.",
+      "tr": {
+        "en": "Photos by type are taken from the LICHTZEN company profile and the official Ohsung Unicon catalogue. Please confirm the actual scope and detailed specifications with us.",
+        "zh": "各型号照片来自LICHTZEN公司介绍和Ohsung Unicon官方目录。实际制造范围和详细规格请通过咨询确认。",
+        "ja": "形式別の写真はLICHTZEN会社案内とOhsung Unicon公式カタログによるものです。実際の製作範囲と詳細仕様はご相談の上ご確認ください。",
+        "hi": "प्रकार अनुसार फ़ोटो LICHTZEN कंपनी प्रोफ़ाइल और Ohsung Unicon के आधिकारिक कैटलॉग से हैं। वास्तविक दायरा और विस्तृत विनिर्देश परामर्श में पुष्टि करें।",
+        "es": "Las fotos por tipo provienen de la presentación de LICHTZEN y del catálogo oficial de Ohsung Unicon. Confirme el alcance real y las especificaciones en la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "오성유니콘 컨베이어 영상 더보기",
+      "ko": "오성유니콘 컨베이어 영상 더보기",
+      "tr": {
+        "en": "More Ohsung Unicon conveyor videos",
+        "zh": "更多Ohsung Unicon输送机视频",
+        "ja": "Ohsung Uniconコンベア動画をもっと見る",
+        "hi": "Ohsung Unicon कन्वेयर के और वीडियो",
+        "es": "Más vídeos de transportadores Ohsung Unicon"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/ojMoMYT-V9E.webp",
+      "ko": "/assets/media/yt/ojMoMYT-V9E.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "탑 롤러 체인 컨베이어",
+      "ko": "탑 롤러 체인 컨베이어",
+      "tr": {
+        "en": "Top roller chain conveyor",
+        "zh": "顶辊链式输送机",
+        "ja": "トップローラーチェーンコンベア",
+        "hi": "टॉप रोलर चेन कन्वेयर",
+        "es": "Transportador de cadena con rodillos superiores"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/-IS_U5IsFdA.webp",
+      "ko": "/assets/media/yt/-IS_U5IsFdA.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "매탑 체인 컨베이어",
+      "ko": "매탑 체인 컨베이어",
+      "tr": {
+        "en": "Mat-top chain conveyor",
+        "zh": "板链输送机",
+        "ja": "マットトップチェーンコンベア",
+        "hi": "मैट-टॉप चेन कन्वेयर",
+        "es": "Transportador de cadena mat-top"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/AY9bbfSeSMk.webp",
+      "ko": "/assets/media/yt/AY9bbfSeSMk.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "타이밍 벨트 트윈 컨베이어",
+      "ko": "타이밍 벨트 트윈 컨베이어",
+      "tr": {
+        "en": "Timing belt twin conveyor",
+        "zh": "同步带双带输送机",
+        "ja": "タイミングベルトツインコンベア",
+        "hi": "टाइमिंग बेल्ट ट्विन कन्वेयर",
+        "es": "Transportador doble de correa dentada"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/m_O8l46XFK0.webp",
+      "ko": "/assets/media/yt/m_O8l46XFK0.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "SUS 탑 체인 컨베이어",
+      "ko": "SUS 탑 체인 컨베이어",
+      "tr": {
+        "en": "Stainless top chain conveyor",
+        "zh": "SUS顶链输送机",
+        "ja": "SUSトップチェーンコンベア",
+        "hi": "स्टेनलेस टॉप चेन कन्वेयर",
+        "es": "Transportador de cadena superior inox"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/bwN9TGsYDVQ.webp",
+      "ko": "/assets/media/yt/bwN9TGsYDVQ.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "PIC 체인 컨베이어",
+      "ko": "PIC 체인 컨베이어",
+      "tr": {
+        "en": "PIC chain conveyor",
+        "zh": "PIC链式输送机",
+        "ja": "PICチェーンコンベア",
+        "hi": "PIC चेन कन्वेयर",
+        "es": "Transportador de cadena PIC"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/JohyoZN-NHY.webp",
+      "ko": "/assets/media/yt/JohyoZN-NHY.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "트윈 링 벨트 컨베이어",
+      "ko": "트윈 링 벨트 컨베이어",
+      "tr": {
+        "en": "Twin ring belt conveyor",
+        "zh": "双环带输送机",
+        "ja": "ツインリングベルトコンベア",
+        "hi": "ट्विन रिंग बेल्ट कन्वेयर",
+        "es": "Transportador doble de banda en anillo"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/kAb-qlXPU9s.webp",
+      "ko": "/assets/media/yt/kAb-qlXPU9s.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "슬라이드 트윈 컨베이어",
+      "ko": "슬라이드 트윈 컨베이어",
+      "tr": {
+        "en": "Slide twin conveyor",
+        "zh": "滑动双带输送机",
+        "ja": "スライドツインコンベア",
+        "hi": "स्लाइड ट्विन कन्वेयर",
+        "es": "Transportador doble deslizante"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/womg7SEuVYg.webp",
+      "ko": "/assets/media/yt/womg7SEuVYg.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "SUS 구동 롤러 컨베이어",
+      "ko": "SUS 구동 롤러 컨베이어",
+      "tr": {
+        "en": "Stainless drive roller conveyor",
+        "zh": "SUS驱动辊输送机",
+        "ja": "SUS駆動ローラーコンベア",
+        "hi": "स्टेनलेस ड्राइव रोलर कन्वेयर",
+        "es": "Transportador de rodillos motrices inox"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/GYNafncTFWc.webp",
+      "ko": "/assets/media/yt/GYNafncTFWc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "사이드 월 컨베이어",
+      "ko": "사이드 월 컨베이어",
+      "tr": {
+        "en": "Side-wall conveyor",
+        "zh": "侧挡边输送机",
+        "ja": "サイドウォールコンベア",
+        "hi": "साइड-वॉल कन्वेयर",
+        "es": "Transportador de paredes laterales"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/uhTKJWAfLj0.webp",
+      "ko": "/assets/media/yt/uhTKJWAfLj0.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "구동 롤러 + 수평 벨트 컨베이어",
+      "ko": "구동 롤러 + 수평 벨트 컨베이어",
+      "tr": {
+        "en": "Drive roller + horizontal belt conveyor",
+        "zh": "驱动辊 + 水平带式输送机",
+        "ja": "駆動ローラー＋水平ベルトコンベア",
+        "hi": "ड्राइव रोलर + क्षैतिज बेल्ट कन्वेयर",
+        "es": "Rodillos motrices + transportador de banda horizontal"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/Z8l7eT4u674.webp",
+      "ko": "/assets/media/yt/Z8l7eT4u674.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "SUS 중간구동 매탑 컨베이어",
+      "ko": "SUS 중간구동 매탑 컨베이어",
+      "tr": {
+        "en": "Stainless center-drive mat-top conveyor",
+        "zh": "SUS中间驱动板链输送机",
+        "ja": "SUS中間駆動マットトップコンベア",
+        "hi": "स्टेनलेस सेंटर-ड्राइव मैट-टॉप कन्वेयर",
+        "es": "Transportador mat-top inox de accionamiento central"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/WDxPz_TIdv8.webp",
+      "ko": "/assets/media/yt/WDxPz_TIdv8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "9C형 수평 벨트 컨베이어",
+      "ko": "9C형 수평 벨트 컨베이어",
+      "tr": {
+        "en": "9C horizontal belt conveyor",
+        "zh": "9C型水平带式输送机",
+        "ja": "9C型水平ベルトコンベア",
+        "hi": "9C क्षैतिज बेल्ट कन्वेयर",
+        "es": "Transportador de banda horizontal 9C"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/GknusP655Kc.webp",
+      "ko": "/assets/media/yt/GknusP655Kc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "8C형 벨트 컨베이어",
+      "ko": "8C형 벨트 컨베이어",
+      "tr": {
+        "en": "8C belt conveyor",
+        "zh": "8C型带式输送机",
+        "ja": "8C型ベルトコンベア",
+        "hi": "8C बेल्ट कन्वेयर",
+        "es": "Transportador de banda 8C"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "/assets/media/yt/oe3rTUgSA-M.webp",
+      "ko": "/assets/media/yt/oe3rTUgSA-M.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "9CC 나이프엣지 중간구동 컨베이어",
+      "ko": "9CC 나이프엣지 중간구동 컨베이어",
+      "tr": {
+        "en": "9CC knife-edge center-drive conveyor",
+        "zh": "9CC刀口中间驱动输送机",
+        "ja": "9CCナイフエッジ中間駆動コンベア",
+        "hi": "9CC नाइफ-एज सेंटर-ड्राइव कन्वेयर",
+        "es": "Transportador 9CC de canto de cuchilla y accionamiento central"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 오성유니콘 컨베이어 영상 더보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

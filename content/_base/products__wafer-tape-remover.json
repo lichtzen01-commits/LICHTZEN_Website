@@ -1,0 +1,326 @@
+{
+  "tr": {
+    "WAFER TAPE REMOVER UV 시스템 | 리트젠 LICHTZEN": {
+      "en": "WAFER TAPE REMOVER UV System | LICHTZEN",
+      "zh": "WAFER TAPE REMOVER UV系统 | LICHTZEN",
+      "ja": "WAFER TAPE REMOVER UVシステム | LICHTZEN",
+      "hi": "WAFER TAPE REMOVER UV सिस्टम | LICHTZEN",
+      "es": "Sistema UV WAFER TAPE REMOVER | LICHTZEN"
+    },
+    "WAFER TAPE REMOVER UV 시스템. 웨이퍼 테이프의 안정적인 박리를 위한 UV 경화기로 인치별 제작과 질소(N₂) 퍼지 적용이 가능합니다.": {
+      "en": "WAFER TAPE REMOVER UV system. A UV curing unit for stable removal of wafer tape, built per wafer size with optional nitrogen (N₂) purging.",
+      "zh": "WAFER TAPE REMOVER UV系统。用于稳定剥离晶圆胶带的UV固化机，可按英寸尺寸制作并适用氮气（N₂）吹扫。",
+      "ja": "WAFER TAPE REMOVER UVシステム。ウェハーテープを安定して剥離するためのUV硬化装置で、インチ別の製作と窒素（N₂）パージに対応します。",
+      "hi": "WAFER TAPE REMOVER UV सिस्टम: वेफ़र टेप को स्थिरता से हटाने के लिए UV क्योरिंग यूनिट, इंच आकार के अनुसार निर्मित, वैकल्पिक नाइट्रोजन (N₂) पर्ज के साथ।",
+      "es": "Sistema UV WAFER TAPE REMOVER: unidad de curado para despegar de forma estable la cinta de obleas, fabricada por tamaño en pulgadas y con purga de nitrógeno (N₂) opcional."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV 경화 시스템": {
+      "en": "Products / UV curing systems",
+      "zh": "产品 / UV固化系统",
+      "ja": "製品 / UV硬化システム",
+      "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+      "es": "Productos / Sistemas de curado UV"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WAFER TAPE REMOVER UV 시스템": {
+      "en": "WAFER TAPE REMOVER UV system",
+      "zh": "WAFER TAPE REMOVER UV系统",
+      "ja": "WAFER TAPE REMOVER UVシステム",
+      "hi": "WAFER TAPE REMOVER UV सिस्टम",
+      "es": "Sistema UV WAFER TAPE REMOVER"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "특징": {
+      "en": "Features",
+      "zh": "特点",
+      "ja": "特長",
+      "hi": "विशेषताएँ",
+      "es": "Características"
+    },
+    "Wafer Tape Remover용 UV 경화기": {
+      "en": "UV curing unit for wafer tape removal",
+      "zh": "Wafer Tape Remover用UV固化机",
+      "ja": "ウェハーテープリムーバー用UV硬化装置",
+      "hi": "वेफ़र टेप हटाने के लिए UV क्योरिंग यूनिट",
+      "es": "Unidad de curado UV para retirar cinta de obleas"
+    },
+    "Tape의 안정적인 제거를 목적으로 한 장비로서 인치 별 제작이 가능": {
+      "en": "Designed for stable tape removal and built per wafer size in inches",
+      "zh": "以稳定去除胶带为目的的设备，可按英寸尺寸制作",
+      "ja": "テープの安定した除去を目的とした装置で、インチ別に製作可能",
+      "hi": "टेप को स्थिरता से हटाने के लिए, वेफ़र आकार (इंच) के अनुसार निर्मित",
+      "es": "Diseñada para retirar la cinta de forma estable, fabricada según el tamaño de oblea en pulgadas"
+    },
+    "램프의 높낮이를 간단하게 조절할 수 있는 장치(Up/Down Unit) 기본 탑재": {
+      "en": "Lamp height adjuster (up/down unit) as standard",
+      "zh": "标配可简单调节灯高度的装置（升降装置）",
+      "ja": "ランプの高さを簡単に調整できる装置（昇降ユニット）を標準搭載",
+      "hi": "लैंप ऊँचाई समायोजक (अप/डाउन यूनिट) मानक रूप से",
+      "es": "Unidad de ajuste de altura de lámpara de serie"
+    },
+    "N2 Purge System 적용 가능": {
+      "en": "N₂ purge system available",
+      "zh": "可适用N2吹扫系统",
+      "ja": "N2パージシステム適用可能",
+      "hi": "N₂ पर्ज सिस्टम उपलब्ध",
+      "es": "Sistema de purga de N₂ disponible"
+    },
+    "특수 석영관 사용으로 획기적인 열 감소": {
+      "en": "Special quartz tube dramatically reduces heat",
+      "zh": "使用特殊石英管，大幅减少热量",
+      "ja": "特殊石英管の使用で熱を大幅に低減",
+      "hi": "विशेष क्वार्ट्ज़ ट्यूब से गर्मी में भारी कमी",
+      "es": "El tubo de cuarzo especial reduce drásticamente el calor"
+    },
+    "각 종 Indicator 설치로 시스템 상태 디스플레이": {
+      "en": "Indicators display system status",
+      "zh": "安装各种指示灯，显示系统状态",
+      "ja": "各種インジケーターでシステム状態を表示",
+      "hi": "संकेतक सिस्टम की स्थिति दिखाते हैं",
+      "es": "Indicadores que muestran el estado del sistema"
+    },
+    "설치 및 조작이 간편": {
+      "en": "Easy to install and operate",
+      "zh": "安装和操作简便",
+      "ja": "設置と操作が簡単",
+      "hi": "स्थापित करने और चलाने में आसान",
+      "es": "Fácil de instalar y manejar"
+    },
+    "사이즈": {
+      "en": "Size",
+      "zh": "尺寸",
+      "ja": "サイズ",
+      "hi": "आकार",
+      "es": "Tamaño"
+    },
+    "분류": {
+      "en": "Category",
+      "zh": "分类",
+      "ja": "分類",
+      "hi": "श्रेणी",
+      "es": "Categoría"
+    },
+    "내용": {
+      "en": "Message",
+      "zh": "内容",
+      "ja": "内容",
+      "hi": "संदेश",
+      "es": "Mensaje"
+    },
+    "Length of Conveyor": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1,200~2,000mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Width of Conveyor": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "200~600mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV Lamp Q'ty": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2 (Mercury, Metal Halide)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "※ 반사갓의 높낮이 조절이 간편하며, 내부청소가 간편하다. (선택사양)": {
+      "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+      "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+      "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+      "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+      "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

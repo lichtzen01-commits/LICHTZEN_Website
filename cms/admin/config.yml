@@ -1,0 +1,348 @@
+# 리트젠 홈페이지 관리 화면 (Decap CMS) 설정 — 안내: cms/README.md
+backend:
+  name: github
+  repo: lichtzen01-commits/LICHTZEN_Website
+  branch: main
+  # 로그인 중계 서버 (cms/oauth-worker). Cloudflare에 올린 뒤 주소를 여기에 적습니다.
+  base_url: https://ltz-cms-auth.CHANGE-ME.workers.dev
+  auth_endpoint: auth
+  auth_scope: public_repo
+  commit_messages:
+    create: "CMS: {{collection}} 새 글 {{slug}}"
+    update: "CMS: {{collection}} {{slug}} 수정"
+    delete: "CMS: {{collection}} {{slug}} 삭제"
+    uploadMedia: "CMS: 사진 올림 {{path}}"
+    deleteMedia: "CMS: 사진 삭제 {{path}}"
+
+# 저장하면 바로 게시되지 않고 "검토" 단계를 거칩니다 (작성 중 → 검토 중 → 게시 준비 → 게시).
+publish_mode: editorial_workflow
+# 이 컴퓨터에서 시험할 때만 쓰입니다 (npx decap-server). 실제 사이트에서는 무시됩니다.
+local_backend: true
+
+locale: ko
+site_url: https://lichtzen01-commits.github.io/LICHTZEN_Website/
+display_url: https://lichtzen01-commits.github.io/LICHTZEN_Website/
+logo_url: https://lichtzen01-commits.github.io/LICHTZEN_Website/assets/legacy/a60690006a79.webp
+
+media_folder: deploy/site/assets/media/cms
+public_folder: /assets/media/cms
+
+collections:
+  # ------------------------------------------------------------------ 모든 페이지의 문구·사진
+  - name: pages
+    label: 페이지 문구·사진
+    label_singular: 페이지
+    description: >-
+      홈페이지 각 화면의 글과 사진을 고칩니다. 레이아웃(배치·디자인)은 바뀌지 않습니다.
+      한국어를 고치면 아래 "외국어 번역"도 함께 고쳐 주세요. 번역을 고치지 않으면 외국어 페이지에는 고친 한국어가 그대로 보이고,
+      게시 전 검사 결과에 "번역 필요"로 표시됩니다.
+    folder: content/pages
+    extension: json
+    format: json
+    create: false
+    delete: false
+    identifier_field: title
+    summary: "{{title}}"
+    sortable_fields: ["title"]
+    editor:
+      preview: false
+    fields:
+      - { name: title, label: 페이지, widget: hidden }
+      - { name: url, label: 주소, widget: hidden }
+      - name: items
+        label: 문구·사진
+        label_singular: 항목
+        widget: list
+        collapsed: true
+        allow_add: false
+        allow_remove: false
+        allow_reorder: false
+        typeKey: type
+        types:
+          - name: text
+            label: 문구
+            widget: object
+            summary: "{{fields.where}} │ {{fields.ko}}"
+            fields:
+              - { name: where, label: 위치, widget: hidden }
+              - { name: base, label: 원래 문구, widget: hidden }
+              - { name: seo, label: 검색용, widget: hidden, required: false }
+              - { name: ko, label: 한국어, widget: text, required: false, hint: "비우면 화면에서 이 문구가 사라집니다." }
+              - name: tr
+                label: 외국어 번역
+                widget: object
+                collapsed: false
+                required: false
+                fields:
+                  - { name: en, label: English, widget: text, required: false }
+                  - { name: zh, label: 中文, widget: text, required: false }
+                  - { name: ja, label: 日本語, widget: text, required: false }
+                  - { name: hi, label: हिन्दी, widget: text, required: false }
+                  - { name: es, label: Español, widget: text, required: false }
+          - name: image
+            label: 사진
+            widget: object
+            summary: "{{fields.where}} │ {{fields.ko}}"
+            fields:
+              - { name: where, label: 위치, widget: hidden }
+              - { name: base, label: 원래 사진, widget: hidden }
+              - { name: ko, label: 사진, widget: image, choose_url: false, hint: "새 사진을 올리면 이 자리의 사진이 바뀝니다. 가로 1600px 이하 JPG·PNG·WebP를 권장합니다." }
+      - { name: orphans, label: 보관된 수정, widget: hidden, required: false }
+
+  # ------------------------------------------------------------------ 소식 (새 글 쓰기)
+  - name: news
+    label: 소식
+    label_singular: 소식 글
+    description: 소식 목록과 글 페이지를 만듭니다. 사실로 확인된 내용만 올려 주세요.
+    folder: content/news
+    extension: json
+    format: json
+    create: true
+    delete: true
+    slug: "{{year}}{{month}}{{day}}-{{hour}}{{minute}}{{second}}"
+    identifier_field: title
+    summary: "{{date}} · {{title}}"
+    sortable_fields: ["date", "title"]
+    editor:
+      preview: false
+    fields:
+      - { name: title, label: 제목, widget: string }
+      - name: slug
+        label: 주소
+        widget: string
+        hint: "영문 소문자·숫자·하이픈(-)만. 예: drupa-2028 → 홈페이지 주소가 /news/drupa-2028/ 이 됩니다. 게시 후에는 바꾸지 마세요."
+        pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "영문 소문자, 숫자, 하이픈(-)만 쓸 수 있습니다."]
+      - { name: date, label: 날짜, widget: datetime, format: "YYYY-MM-DD", date_format: "YYYY-MM-DD", time_format: false }
+      - { name: category, label: 분류, widget: select, options: ["소식", "수상", "전시회", "신제품", "제품 자료"], default: "소식" }
+      - { name: summary, label: 요약 (검색 결과·목록에 보이는 설명), widget: text, hint: "80~150자 정도" }
+      - { name: cover, label: 대표 사진, widget: image, choose_url: false }
+      - { name: cover_alt, label: 대표 사진 설명 (사진을 볼 수 없는 사람·검색용), widget: string }
+      - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+      - name: body
+        label: 본문
+        widget: markdown
+        buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"]
+        editor_components: ["image"]
+        modes: ["rich_text", "raw"]
+        hint: "문단은 빈 줄로 나눕니다. 사진을 넣을 때 '제목(title)' 칸에 적은 글이 사진 아래 설명이 됩니다."
+      - { name: source_name, label: 출처 (기사 인용 시), widget: string, required: false }
+      - { name: source_url, label: 출처 주소, widget: string, required: false, pattern: ['^https?://', "http:// 또는 https:// 로 시작해야 합니다."] }
+      - name: tr
+        label: 외국어 번역
+        widget: object
+        collapsed: true
+        required: false
+        hint: "본문 번역은 한국어 본문과 문단 수·사진 수를 똑같이 맞춰 주세요."
+        fields:
+          - name: en
+            label: English
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { name: title, label: 제목, widget: string, required: false }
+              - { name: summary, label: 요약, widget: text, required: false }
+              - { name: cover_alt, label: 대표 사진 설명, widget: string, required: false }
+              - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+              - { name: body, label: 본문, widget: markdown, required: false, buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"], editor_components: ["image"], modes: ["rich_text", "raw"] }
+              - { name: source_name, label: 출처, widget: string, required: false }
+          - name: zh
+            label: 中文
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { name: title, label: 제목, widget: string, required: false }
+              - { name: summary, label: 요약, widget: text, required: false }
+              - { name: cover_alt, label: 대표 사진 설명, widget: string, required: false }
+              - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+              - { name: body, label: 본문, widget: markdown, required: false, buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"], editor_components: ["image"], modes: ["rich_text", "raw"] }
+              - { name: source_name, label: 출처, widget: string, required: false }
+          - name: ja
+            label: 日本語
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { name: title, label: 제목, widget: string, required: false }
+              - { name: summary, label: 요약, widget: text, required: false }
+              - { name: cover_alt, label: 대표 사진 설명, widget: string, required: false }
+              - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+              - { name: body, label: 본문, widget: markdown, required: false, buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"], editor_components: ["image"], modes: ["rich_text", "raw"] }
+              - { name: source_name, label: 출처, widget: string, required: false }
+          - name: hi
+            label: हिन्दी
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { name: title, label: 제목, widget: string, required: false }
+              - { name: summary, label: 요약, widget: text, required: false }
+              - { name: cover_alt, label: 대표 사진 설명, widget: string, required: false }
+              - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+              - { name: body, label: 본문, widget: markdown, required: false, buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"], editor_components: ["image"], modes: ["rich_text", "raw"] }
+              - { name: source_name, label: 출처, widget: string, required: false }
+          - name: es
+            label: Español
+            widget: object
+            collapsed: true
+            required: false
+            fields:
+              - { name: title, label: 제목, widget: string, required: false }
+              - { name: summary, label: 요약, widget: text, required: false }
+              - { name: cover_alt, label: 대표 사진 설명, widget: string, required: false }
+              - { name: cover_caption, label: 사진 아래 글, widget: string, required: false }
+              - { name: body, label: 본문, widget: markdown, required: false, buttons: ["bold", "link", "heading-two", "heading-three", "bulleted-list", "quote"], editor_components: ["image"], modes: ["rich_text", "raw"] }
+              - { name: source_name, label: 출처, widget: string, required: false }
+
+  # ------------------------------------------------------------------ 전시회 목록
+  - name: exhibitions
+    label: 전시회 목록
+    description: 전시회 페이지의 목록·강조 카드와 메인 화면의 전시회 띠를 고칩니다.
+    editor:
+      preview: false
+    files:
+      - name: exhibitions
+        label: 전시회 목록
+        file: content/exhibitions.json
+        fields:
+          - name: shows
+            label: 전시회
+            label_singular: 전시회
+            widget: list
+            collapsed: true
+            summary: "{{fields.year}} · {{fields.name}} ({{fields.role}})"
+            hint: "같은 해 안에서는 목록 순서대로 보입니다. 연도는 최신순으로 자동 정렬됩니다."
+            fields:
+              - { name: year, label: 연도, widget: string, required: false, hint: "비워 두면 '그 밖의 전시회'에 들어갑니다." }
+              - { name: name, label: 전시회 이름, widget: string }
+              - { name: country, label: 나라, widget: string }
+              - { name: city, label: 도시·장소, widget: string, required: false, hint: "확실할 때만 적어 주세요." }
+              - { name: role, label: 참가 형태, widget: select, options: ["참가", "참관", "미정"], default: "미정", hint: "참가 = 부스를 열고 전시, 참관 = 방문" }
+              - { name: field, label: 분야, widget: string }
+              - { name: photo, label: 사진 (선택), widget: image, required: false, choose_url: false, hint: "저작권 문제가 없는 사진만 올려 주세요." }
+              - name: tr
+                label: 외국어 번역
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - name: en
+                    label: English
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: name, label: 전시회 이름, widget: string, required: false, hint: "영문 이름이면 비워 두세요." }
+                      - { name: country, label: 나라, widget: string, required: false }
+                      - { name: city, label: 도시·장소, widget: string, required: false }
+                      - { name: field, label: 분야, widget: string, required: false }
+                  - name: zh
+                    label: 中文
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: name, label: 전시회 이름, widget: string, required: false, hint: "영문 이름이면 비워 두세요." }
+                      - { name: country, label: 나라, widget: string, required: false }
+                      - { name: city, label: 도시·장소, widget: string, required: false }
+                      - { name: field, label: 분야, widget: string, required: false }
+                  - name: ja
+                    label: 日本語
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: name, label: 전시회 이름, widget: string, required: false, hint: "영문 이름이면 비워 두세요." }
+                      - { name: country, label: 나라, widget: string, required: false }
+                      - { name: city, label: 도시·장소, widget: string, required: false }
+                      - { name: field, label: 분야, widget: string, required: false }
+                  - name: hi
+                    label: हिन्दी
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: name, label: 전시회 이름, widget: string, required: false, hint: "영문 이름이면 비워 두세요." }
+                      - { name: country, label: 나라, widget: string, required: false }
+                      - { name: city, label: 도시·장소, widget: string, required: false }
+                      - { name: field, label: 분야, widget: string, required: false }
+                  - name: es
+                    label: Español
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: name, label: 전시회 이름, widget: string, required: false, hint: "영문 이름이면 비워 두세요." }
+                      - { name: country, label: 나라, widget: string, required: false }
+                      - { name: city, label: 도시·장소, widget: string, required: false }
+                      - { name: field, label: 분야, widget: string, required: false }
+          - name: features
+            label: 강조 카드 (페이지 위쪽 3개)
+            label_singular: 카드
+            widget: list
+            collapsed: true
+            summary: "{{fields.tag}} · {{fields.title}}"
+            fields:
+              - { name: photo, label: 사진, widget: image, required: false, choose_url: false }
+              - { name: alt, label: 사진 설명, widget: string, required: false }
+              - { name: tag, label: 작은 표시 (예 2025 · 스페인), widget: string }
+              - { name: title, label: 제목, widget: string }
+              - { name: text, label: 설명, widget: text }
+              - { name: link, label: 연결 주소 (선택), widget: string, required: false, hint: "예: /news/icck-business-awards-2026/" }
+              - name: tr
+                label: 외국어 번역
+                widget: object
+                collapsed: true
+                required: false
+                fields:
+                  - name: en
+                    label: English
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: alt, label: 사진 설명, widget: string, required: false }
+                      - { name: tag, label: 작은 표시, widget: string, required: false }
+                      - { name: title, label: 제목, widget: string, required: false }
+                      - { name: text, label: 설명, widget: text, required: false }
+                  - name: zh
+                    label: 中文
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: alt, label: 사진 설명, widget: string, required: false }
+                      - { name: tag, label: 작은 표시, widget: string, required: false }
+                      - { name: title, label: 제목, widget: string, required: false }
+                      - { name: text, label: 설명, widget: text, required: false }
+                  - name: ja
+                    label: 日本語
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: alt, label: 사진 설명, widget: string, required: false }
+                      - { name: tag, label: 작은 표시, widget: string, required: false }
+                      - { name: title, label: 제목, widget: string, required: false }
+                      - { name: text, label: 설명, widget: text, required: false }
+                  - name: hi
+                    label: हिन्दी
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: alt, label: 사진 설명, widget: string, required: false }
+                      - { name: tag, label: 작은 표시, widget: string, required: false }
+                      - { name: title, label: 제목, widget: string, required: false }
+                      - { name: text, label: 설명, widget: text, required: false }
+                  - name: es
+                    label: Español
+                    widget: object
+                    collapsed: true
+                    required: false
+                    fields:
+                      - { name: alt, label: 사진 설명, widget: string, required: false }
+                      - { name: tag, label: 작은 표시, widget: string, required: false }
+                      - { name: title, label: 제목, widget: string, required: false }
+                      - { name: text, label: 설명, widget: text, required: false }

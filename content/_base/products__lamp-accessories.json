@@ -1,0 +1,543 @@
+{
+  "tr": {
+    "램프 액세서리 | 리트젠 LICHTZEN": {
+      "en": "Lamp Accessories | LICHTZEN",
+      "zh": "灯配件 | LICHTZEN",
+      "ja": "ランプアクセサリー | LICHTZEN",
+      "hi": "लैंप सहायक उपकरण | LICHTZEN",
+      "es": "Accesorios para lámparas | LICHTZEN"
+    },
+    "UV 램프 액세서리. 세라믹 베이스와 금속 베이스의 규격표를 확인하고, 표준 외 사양은 사용 용도에 맞춰 제작합니다.": {
+      "en": "UV lamp accessories. See the specification tables for ceramic and metal bases; non-standard specifications are made to suit your use.",
+      "zh": "UV灯配件。请查看陶瓷灯座和金属灯座规格表，非标规格可按用途定制。",
+      "ja": "UVランプアクセサリー。セラミックベースと金属ベースの規格表をご確認ください。標準外の仕様は用途に合わせて製作します。",
+      "hi": "UV लैंप सहायक उपकरण: सिरेमिक और धातु बेस की विनिर्देश तालिकाएँ; गैर-मानक विनिर्देश उपयोग के अनुसार बनाए जाते हैं।",
+      "es": "Accesorios para lámparas UV: tablas de casquillos cerámicos y metálicos; las especificaciones no estándar se fabrican según el uso."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV·IR 램프": {
+      "en": "Products / UV·IR lamps",
+      "zh": "产品 / UV·IR灯管",
+      "ja": "製品 / UV・IRランプ",
+      "hi": "उत्पाद / UV·IR लैंप",
+      "es": "Productos / Lámparas UV·IR"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 액세서리": {
+      "en": "Lamp accessories",
+      "zh": "灯管配件",
+      "ja": "ランプアクセサリー",
+      "hi": "लैंप सहायक उपकरण",
+      "es": "Accesorios para lámparas"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR 램프": {
+      "en": "UV·IR lamps",
+      "zh": "UV·IR灯管",
+      "ja": "UV・IRランプ",
+      "hi": "UV·IR लैंप",
+      "es": "Lámparas UV·IR"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "세라믹 베이스 (Specification for Ceramic Bases)": {
+      "en": "Ceramic bases (Specification for Ceramic Bases)",
+      "zh": "陶瓷灯座（Specification for Ceramic Bases）",
+      "ja": "セラミックベース（Specification for Ceramic Bases）",
+      "hi": "सिरेमिक बेस (Specification for Ceramic Bases)",
+      "es": "Casquillos cerámicos (Specification for Ceramic Bases)"
+    },
+    "베이스형번": {
+      "en": "Base type",
+      "zh": "灯座型号",
+      "ja": "ベース型番",
+      "hi": "बेस प्रकार",
+      "es": "Tipo de casquillo"
+    },
+    "A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "B": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "D": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "E": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "F": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "G": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "I": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "J": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "K": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Remark": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "D1(mm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "15": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "14": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "16": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "19": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "18": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "D2(mm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "22": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "25": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "L1(mm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "28": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "23": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "31": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "L2(mm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "5": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "20": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "6": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "7": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "8": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "4": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "37": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "L3(mm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Remark : 상기 사양 이외의 제품에 대하여도, 사용자의 용도에 맞게 제작 가능합니다.": {
+      "en": "Remark: products other than the above specifications can also be made to suit the user's application.",
+      "zh": "备注：上述规格以外的产品也可按用户用途定制。",
+      "ja": "備考：上記仕様以外の製品も、用途に合わせて製作できます。",
+      "hi": "टिप्पणी: ऊपर के अलावा अन्य विनिर्देशों के उत्पाद भी उपयोगकर्ता के अनुप्रयोग के अनुसार बनाए जा सकते हैं।",
+      "es": "Nota: también se fabrican productos fuera de estas especificaciones según la aplicación del usuario."
+    },
+    "금속 베이스 (Specification for Metal Bases)": {
+      "en": "Metal bases (Specification for Metal Bases)",
+      "zh": "金属灯座（Specification for Metal Bases）",
+      "ja": "金属ベース（Specification for Metal Bases）",
+      "hi": "धातु बेस (Specification for Metal Bases)",
+      "es": "Casquillos metálicos (Specification for Metal Bases)"
+    },
+    "금속 베이스 도면": {
+      "en": "Metal base drawing",
+      "zh": "金属灯座图纸",
+      "ja": "金属ベース図面",
+      "hi": "धातु बेस ड्रॉइंग",
+      "es": "Plano del casquillo metálico"
+    },
+    "O": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "P": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Q": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "9": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "10": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "17": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "자동 셔터 UV 램프 하우징": {
+      "en": "UV lamp housing with automatic shutters",
+      "zh": "带自动快门的UV灯罩",
+      "ja": "自動シャッター付きUVランプハウジング",
+      "hi": "स्वचालित शटर वाला UV लैंप हाउसिंग",
+      "es": "Carcasa de lámpara UV con obturadores automáticos"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

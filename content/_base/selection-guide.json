@@ -1,0 +1,1047 @@
+{
+  "tr": {
+    "제품 선정 가이드 | 리트젠 LICHTZEN": {
+      "en": "Product Selection Guide | LICHTZEN",
+      "zh": "产品选型指南 | LICHTZEN",
+      "ja": "製品選定ガイド | LICHTZEN",
+      "hi": "उत्पाद चयन गाइड | LICHTZEN",
+      "es": "Guía de selección de productos | LICHTZEN"
+    },
+    "제품군·파장(365~405nm)·냉각 방식을 고르면 맞는 리트젠 제품 후보를 보여 줍니다. 소재·조사 폭·설치 조건을 함께 준비하면 상담이 빨라집니다.": {
+      "en": "Pick a product family, wavelength (365–405 nm) and cooling method to see matching LICHTZEN products. Material and irradiation width speed up a consultation.",
+      "zh": "选择产品系列、波长（365~405nm）和冷却方式即可查看合适的LICHTZEN候选产品。准备材料·照射宽度·安装条件可加快咨询。",
+      "ja": "製品群・波長（365〜405nm）・冷却方式を選ぶと、合うLICHTZEN製品の候補を表示します。材料・照射幅・設置条件を準備すると相談がスムーズです。",
+      "hi": "उत्पाद श्रृंखला, तरंगदैर्ध्य (365–405 nm) और कूलिंग चुनें और उपयुक्त LICHTZEN उत्पाद देखें। सामग्री और विकिरण चौड़ाई तैयार रखने से परामर्श तेज़ होता है।",
+      "es": "Elija familia, longitud de onda (365–405 nm) y refrigeración para ver productos LICHTZEN adecuados. Preparar material y ancho de irradiación agiliza la consulta."
+    },
+    "PRODUCT SELECTION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공정에 맞는 조건부터 선택하세요.": {
+      "en": "Start with the conditions of your process.",
+      "zh": "从符合工艺的条件开始选择。",
+      "ja": "工程に合った条件から選んでください。",
+      "hi": "अपनी प्रक्रिया की शर्तों से शुरुआत करें।",
+      "es": "Empiece por las condiciones de su proceso."
+    },
+    "질문 세 개에 답하면 맞는 제품이 바로 아래에 좁혀집니다. 파장이나 냉각 방식을 몰라도 괜찮습니다.": {
+      "en": "Answer three questions and the matching products narrow down right below. You don't need to know the wavelength or cooling type.",
+      "zh": "回答三个问题，下方即可筛选出合适的产品。不了解波长或冷却方式也没关系。",
+      "ja": "3つの質問に答えると、すぐ下に合う製品が絞り込まれます。波長や冷却方式がわからなくても大丈夫です。",
+      "hi": "तीन सवालों के जवाब दें और नीचे उपयुक्त उत्पाद तुरंत छँट जाएँगे। तरंगदैर्ध्य या कूलिंग प्रकार न पता हो तो भी ठीक है।",
+      "es": "Responda tres preguntas y los productos adecuados se filtrarán justo debajo. No necesita conocer la longitud de onda ni el tipo de refrigeración."
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "무엇을 하려고 하세요?": {
+      "en": "What do you need to do?",
+      "zh": "您想做什么？",
+      "ja": "何をしたいですか？",
+      "hi": "आप क्या करना चाहते हैं?",
+      "es": "¿Qué necesita hacer?"
+    },
+    "경화": {
+      "en": "Curing",
+      "zh": "固化",
+      "ja": "硬化",
+      "hi": "क्योरिंग",
+      "es": "Curado"
+    },
+    "UV로 잉크·코팅·접착제 굳히기": {
+      "en": "Cure inks, coatings and adhesives with UV",
+      "zh": "用UV固化油墨、涂层和胶粘剂",
+      "ja": "UVでインク・コーティング・接着剤を硬化",
+      "hi": "UV से स्याही, कोटिंग और चिपकने वाले पदार्थ क्योर करना",
+      "es": "Curar tintas, recubrimientos y adhesivos con UV"
+    },
+    "건조·가열": {
+      "en": "Drying & heating",
+      "zh": "干燥·加热",
+      "ja": "乾燥・加熱",
+      "hi": "सुखाना व गर्म करना",
+      "es": "Secado y calentamiento"
+    },
+    "적외선으로 도료·소재 말리기": {
+      "en": "Dry paints and materials with infrared",
+      "zh": "用红外线干燥涂料和材料",
+      "ja": "赤外線で塗料・素材を乾燥",
+      "hi": "इन्फ्रारेड से पेंट और सामग्री सुखाना",
+      "es": "Secar pinturas y materiales con infrarrojos"
+    },
+    "살균·세정": {
+      "en": "Disinfection & cleaning",
+      "zh": "杀菌·清洗",
+      "ja": "殺菌・洗浄",
+      "hi": "कीटाणुशोधन व सफ़ाई",
+      "es": "Desinfección y limpieza"
+    },
+    "UV-C로 물·공기·표면 처리": {
+      "en": "Treat water, air and surfaces with UV-C",
+      "zh": "用UV-C处理水、空气和表面",
+      "ja": "UV-Cで水・空気・表面を処理",
+      "hi": "UV-C से पानी, हवा और सतह का उपचार",
+      "es": "Tratar agua, aire y superficies con UV-C"
+    },
+    "램프·부품 교체": {
+      "en": "Lamp & component replacement",
+      "zh": "灯管与部件更换",
+      "ja": "ランプ・部品交換",
+      "hi": "लैंप और पुर्जों का प्रतिस्थापन",
+      "es": "Sustitución de lámparas y piezas"
+    },
+    "쓰던 램프·전원·반사갓 바꾸기": {
+      "en": "Replace lamps, power supplies or reflectors",
+      "zh": "更换灯管、电源或反射罩",
+      "ja": "ランプ・電源・反射板を交換",
+      "hi": "लैंप, पावर सप्लाई या रिफ़्लेक्टर बदलना",
+      "es": "Cambiar lámparas, fuentes o reflectores"
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "어떤 소재·제품인가요?": {
+      "en": "What material or product?",
+      "zh": "是什么材料或产品？",
+      "ja": "どんな素材・製品ですか？",
+      "hi": "कौन सी सामग्री या उत्पाद?",
+      "es": "¿Qué material o producto?"
+    },
+    "필름·인쇄·코팅": {
+      "en": "Film·printing·coating",
+      "zh": "薄膜·印刷·涂布",
+      "ja": "フィルム・印刷・コーティング",
+      "hi": "फ़िल्म·प्रिंटिंग·कोटिंग",
+      "es": "Película·impresión·recubrimiento"
+    },
+    "PCB·전자·반도체": {
+      "en": "PCB, electronics & semiconductors",
+      "zh": "PCB·电子·半导体",
+      "ja": "PCB・電子・半導体",
+      "hi": "PCB, इलेक्ट्रॉनिक्स व सेमीकंडक्टर",
+      "es": "PCB, electrónica y semiconductores"
+    },
+    "접착·본딩·디스플레이": {
+      "en": "Adhesives, bonding & displays",
+      "zh": "粘接·键合·显示屏",
+      "ja": "接着・ボンディング・ディスプレイ",
+      "hi": "चिपकाना, बॉन्डिंग व डिस्प्ले",
+      "es": "Adhesivos, unión y pantallas"
+    },
+    "기타·성형품": {
+      "en": "Other & molded parts",
+      "zh": "其他·成型品",
+      "ja": "その他・成形品",
+      "hi": "अन्य व मोल्डेड पार्ट्स",
+      "es": "Otros y piezas moldeadas"
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "라인은 어떤 형태인가요?": {
+      "en": "What kind of line is it?",
+      "zh": "是什么类型的产线？",
+      "ja": "ラインはどのような形態ですか？",
+      "hi": "आपकी लाइन किस प्रकार की है?",
+      "es": "¿Qué tipo de línea tiene?"
+    },
+    "컨베이어 라인": {
+      "en": "Conveyor line",
+      "zh": "输送带产线",
+      "ja": "コンベアライン",
+      "hi": "कन्वेयर लाइन",
+      "es": "Línea con transportador"
+    },
+    "롤·연속 라인": {
+      "en": "Roll / continuous line",
+      "zh": "卷对卷·连续产线",
+      "ja": "ロール・連続ライン",
+      "hi": "रोल / निरंतर लाइन",
+      "es": "Línea de rollo / continua"
+    },
+    "스팟·국소 조사": {
+      "en": "Spot / local exposure",
+      "zh": "点光源·局部照射",
+      "ja": "スポット・局所照射",
+      "hi": "स्पॉट / स्थानीय एक्सपोज़र",
+      "es": "Exposición puntual / local"
+    },
+    "실험·소량 생산": {
+      "en": "Lab / small batches",
+      "zh": "实验·小批量生产",
+      "ja": "実験・少量生産",
+      "hi": "लैब / छोटे बैच",
+      "es": "Laboratorio / lotes pequeños"
+    },
+    "파장·냉각 방식을 알면 더 좁히기": {
+      "en": "Narrow further by wavelength or cooling",
+      "zh": "已知波长·冷却方式可进一步筛选",
+      "ja": "波長・冷却方式がわかればさらに絞り込む",
+      "hi": "तरंगदैर्ध्य या कूलिंग से और छाँटें",
+      "es": "Acotar por longitud de onda o refrigeración"
+    },
+    "파장": {
+      "en": "Wavelength",
+      "zh": "波长",
+      "ja": "波長",
+      "hi": "तरंगदैर्ध्य",
+      "es": "Longitud de onda"
+    },
+    "365 nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "385 nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "395 nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "405 nm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "냉각 방식": {
+      "en": "Cooling",
+      "zh": "冷却方式",
+      "ja": "冷却方式",
+      "hi": "शीतलन",
+      "es": "Refrigeración"
+    },
+    "공랭식": {
+      "en": "Air cooled",
+      "zh": "风冷",
+      "ja": "空冷",
+      "hi": "वायु शीतित",
+      "es": "Refrigerado por aire"
+    },
+    "수랭식": {
+      "en": "Water cooled",
+      "zh": "水冷",
+      "ja": "水冷",
+      "hi": "जल शीतित",
+      "es": "Refrigerado por agua"
+    },
+    "자연 냉각": {
+      "en": "Natural cooling",
+      "zh": "自然冷却",
+      "ja": "自然冷却",
+      "hi": "प्राकृतिक कूलिंग",
+      "es": "Refrigeración natural"
+    },
+    "처음부터 다시 고르기": {
+      "en": "Start over",
+      "zh": "重新选择",
+      "ja": "最初から選び直す",
+      "hi": "फिर से शुरू करें",
+      "es": "Empezar de nuevo"
+    },
+    "후보 제품 보기": {
+      "en": "View matches",
+      "zh": "查看候选产品",
+      "ja": "候補製品を見る",
+      "hi": "उपयुक्त उत्पाद देखें",
+      "es": "Ver productos"
+    },
+    "0": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "개 제품 · 질문에 답하면 후보가 좁혀집니다": {
+      "en": " products · answer the questions to narrow them down",
+      "zh": " 款产品 · 回答问题即可缩小范围",
+      "ja": " 製品 · 質問に答えると候補が絞り込まれます",
+      "hi": " उत्पाद · सवालों के जवाब देकर विकल्प कम करें",
+      "es": " productos · responda a las preguntas para acotar"
+    },
+    "조건에 딱 맞는 제품이 없어 가까운 제품을 보여 드립니다.": {
+      "en": "No exact match, so we are showing the closest products.",
+      "zh": "没有完全符合的产品，为您显示相近的产品。",
+      "ja": "条件に完全に合う製品がないため、近い製品を表示しています。",
+      "hi": "पूरी तरह मेल खाने वाला उत्पाद नहीं मिला, इसलिए नज़दीकी उत्पाद दिखा रहे हैं।",
+      "es": "No hay coincidencia exacta; mostramos los productos más cercanos."
+    },
+    "UV 모듈 시스템": {
+      "en": "UV module system",
+      "zh": "UV模块系统",
+      "ja": "UVモジュールシステム",
+      "hi": "UV मॉड्यूल सिस्टम",
+      "es": "Sistema de módulos UV"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "광학필름·인쇄·코팅 공정에 적용하는 모듈형 UV 경화 시스템입니다. 조사장치와 전원장치의 조합을 검토할 수 있습니다.": {
+      "en": "Modular UV curing system for optical film, printing and coating processes. Lamp head and power supply combinations can be reviewed.",
+      "zh": "适用于光学膜、印刷、涂布工艺的模块化UV固化系统，可评估照射装置与电源装置的组合。",
+      "ja": "光学フィルム・印刷・コーティング工程向けのモジュール型UV硬化システムです。照射装置と電源装置の組み合わせを検討できます。",
+      "hi": "ऑप्टिकल फ़िल्म, प्रिंटिंग और कोटिंग प्रक्रियाओं के लिए मॉड्यूलर UV क्योरिंग सिस्टम। लैंप हेड और पावर सप्लाई के संयोजन की समीक्षा संभव है।",
+      "es": "Sistema modular de curado UV para película óptica, impresión y recubrimiento. Se pueden revisar combinaciones de cabezal y fuente de alimentación."
+    },
+    "ROLL-TO-ROLL UV 시스템": {
+      "en": "ROLL-TO-ROLL UV system",
+      "zh": "ROLL-TO-ROLL UV系统",
+      "ja": "ROLL-TO-ROLL UVシステム",
+      "hi": "ROLL-TO-ROLL UV सिस्टम",
+      "es": "Sistema UV ROLL-TO-ROLL"
+    },
+    "필름 및 TSP 분야를 위한 Roll-to-Roll UV 경화 시스템입니다. 경화 폭과 코터 모듈 등 공정 조건에 맞춰 검토합니다.": {
+      "en": "Roll-to-Roll UV curing system for film and TSP applications, reviewed for curing width and coater modules to fit your process.",
+      "zh": "面向薄膜和TSP领域的卷对卷UV固化系统，按固化宽度和涂布模块等工艺条件进行评估。",
+      "ja": "フィルム・TSP分野向けのロール・ツー・ロールUV硬化システムです。硬化幅やコーターモジュールなど工程条件に合わせて検討します。",
+      "hi": "फ़िल्म और TSP के लिए रोल-टू-रोल UV क्योरिंग सिस्टम, क्योरिंग चौड़ाई और कोटर मॉड्यूल के अनुसार समीक्षा।",
+      "es": "Sistema de curado UV roll-to-roll para película y TSP, revisado según ancho de curado y módulos de recubrimiento."
+    },
+    "PCB 인쇄·코팅 UV 시스템": {
+      "en": "PCB printing & coating UV system",
+      "zh": "PCB印刷·涂布UV系统",
+      "ja": "PCB印刷・コーティングUVシステム",
+      "hi": "PCB प्रिंटिंग व कोटिंग UV सिस्टम",
+      "es": "Sistema UV para impresión y recubrimiento de PCB"
+    },
+    "PCB 스크린 인쇄·코팅 공정에 적용하는 컨베이어 방식의 UV 경화 시스템입니다.": {
+      "en": "Conveyor-type UV curing system for PCB screen printing and coating.",
+      "zh": "适用于PCB丝网印刷·涂布工艺的输送式UV固化系统。",
+      "ja": "PCBのスクリーン印刷・コーティング工程向けコンベア式UV硬化システムです。",
+      "hi": "PCB स्क्रीन प्रिंटिंग और कोटिंग के लिए कन्वेयर प्रकार का UV क्योरिंग सिस्टम।",
+      "es": "Sistema de curado UV con transportador para serigrafía y recubrimiento de PCB."
+    },
+    "초저온 UV 시스템": {
+      "en": "Ultra-low-temperature UV system",
+      "zh": "超低温UV系统",
+      "ja": "超低温UVシステム",
+      "hi": "अति-निम्न तापमान UV सिस्टम",
+      "es": "Sistema UV de temperatura ultrabaja"
+    },
+    "초저온 UV 시스템. 프린터·복사기 롤 부품의 표면 개질 전용으로 균일한 내부 온도를 유지하며 생산량에 따라 3~20등으로 제작합니다.": {
+      "en": "Ultra-low-temperature UV system for surface modification of printer and copier rollers, with uniform internal temperature and 3 to 20 lamps.",
+      "zh": "超低温UV系统。专用于打印机·复印机辊部件表面改性，保持均匀的内部温度，可根据产量配置3~20支灯。",
+      "ja": "超低温UVシステム。プリンター・複写機のロール部品の表面改質専用で、内部温度を均一に保ち、生産量に応じて3〜20灯で製作します。",
+      "hi": "प्रिंटर और कॉपियर रोलर की सतह संशोधन के लिए अति-निम्न तापमान UV सिस्टम, समान आंतरिक तापमान और 3 से 20 लैंप के साथ।",
+      "es": "Sistema UV de temperatura ultrabaja para modificar la superficie de rodillos de impresoras y fotocopiadoras, con temperatura interna uniforme y de 3 a 20 lámparas."
+    },
+    "소형 다목적 UV 시스템": {
+      "en": "Compact multi-purpose UV system",
+      "zh": "小型多用途UV系统",
+      "ja": "小型多目的UVシステム",
+      "hi": "कॉम्पैक्ट बहुउद्देशीय UV सिस्टम",
+      "es": "Sistema UV compacto multiuso"
+    },
+    "소형 다목적 UV 시스템. 설치 공간을 줄이고 조사 거리·컨베이어 속도·램프 높이를 조절해 전자부품·수지·휴대폰 모듈 시험과 생산에 씁니다.": {
+      "en": "Compact multi-purpose UV system with adjustable distance, conveyor speed and lamp height for testing and producing electronic parts, resins and phone modules.",
+      "zh": "小型多用途UV系统。节省安装空间，可调节照射距离·输送速度·灯高度，用于电子零件·树脂·手机模组的试验和生产。",
+      "ja": "小型多目的UVシステム。設置スペースを抑え、照射距離・コンベア速度・ランプ高さを調整して電子部品・樹脂・携帯電話モジュールの試験と生産に使用します。",
+      "hi": "कॉम्पैक्ट बहुउद्देशीय UV सिस्टम: समायोज्य दूरी, कन्वेयर गति और लैंप ऊँचाई के साथ इलेक्ट्रॉनिक पुर्ज़ों, रेज़िन और फ़ोन मॉड्यूल के परीक्षण व उत्पादन के लिए।",
+      "es": "Sistema UV compacto multiuso con distancia, velocidad de transportador y altura de lámpara ajustables para ensayos y producción de componentes, resinas y módulos de móviles."
+    },
+    "MIR 건조 시스템": {
+      "en": "MIR drying system",
+      "zh": "MIR干燥系统",
+      "ja": "MIR乾燥システム",
+      "hi": "MIR ड्रायिंग सिस्टम",
+      "es": "Sistema de secado MIR"
+    },
+    "IR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "중적외선(MIR)을 활용하는 건조 시스템입니다. 적용 소재와 코팅·가열 조건에 따른 시스템 구성을 확인할 수 있습니다.": {
+      "en": "Drying system using medium-wave infrared (MIR). See system configurations for your material and coating or heating conditions.",
+      "zh": "利用中波红外(MIR)的干燥系统，可确认适合材料及涂布·加热条件的系统配置。",
+      "ja": "中赤外線(MIR)を利用した乾燥システムです。材料とコーティング・加熱条件に応じたシステム構成を確認できます。",
+      "hi": "मध्यम तरंग इन्फ्रारेड (MIR) आधारित ड्रायिंग सिस्टम। सामग्री और कोटिंग·हीटिंग शर्तों के अनुसार विन्यास देखें।",
+      "es": "Sistema de secado por infrarrojo de onda media (MIR). Consulte configuraciones según material y condiciones de recubrimiento o calentamiento."
+    },
+    "OLED·AMOLED 패널 UV 시스템": {
+      "en": "OLED & AMOLED panel UV system",
+      "zh": "OLED·AMOLED面板UV系统",
+      "ja": "OLED・AMOLEDパネルUVシステム",
+      "hi": "OLED व AMOLED पैनल UV सिस्टम",
+      "es": "Sistema UV para paneles OLED y AMOLED"
+    },
+    "OLED·AMOLED 패널 UV 시스템. 커버 글라스와 터치 패널의 OCR·OCA 접합을 60℃ 이하 저온으로 경화하고 좌우 편차 10% 이내 균일도를 유지합니다.": {
+      "en": "OLED/AMOLED panel UV system curing OCR/OCA bonds of cover glass and touch panels below 60 °C with left-right variation within 10%.",
+      "zh": "OLED·AMOLED面板UV系统。在60℃以下低温固化盖板玻璃与触摸面板的OCR·OCA粘接，左右偏差保持在10%以内。",
+      "ja": "OLED・AMOLEDパネルUVシステム。カバーガラスとタッチパネルのOCR・OCA貼合を60℃以下の低温で硬化し、左右の偏差を10%以内に保ちます。",
+      "hi": "OLED/AMOLED पैनल UV सिस्टम कवर ग्लास और टच पैनल के OCR/OCA बॉन्ड को 60 °C से कम पर क्योर करता है, बाएँ-दाएँ भिन्नता 10% के भीतर।",
+      "es": "Sistema UV para paneles OLED/AMOLED que cura uniones OCR/OCA de vidrio de cubierta y paneles táctiles por debajo de 60 °C, con variación izquierda-derecha dentro del 10%."
+    },
+    "접착용 UV 시스템": {
+      "en": "UV system for bonding",
+      "zh": "粘接用UV系统",
+      "ja": "接着用UVシステム",
+      "hi": "बॉन्डिंग के लिए UV सिस्टम",
+      "es": "Sistema UV para adhesión"
+    },
+    "질소(N₂) 퍼지 접착용 UV 시스템. 산소 유입을 막아 경화 품질을 높이고 PET 필름·유리·종이·PVD 박막의 코팅·인쇄에 적용합니다.": {
+      "en": "Nitrogen (N₂) purged UV system for bonding. Blocking oxygen improves curing quality; used for coating and printing on PET film, glass, paper and PVD thin films.",
+      "zh": "氮气（N₂）吹扫粘接用UV系统。阻隔氧气提高固化品质，适用于PET薄膜·玻璃·纸·PVD薄膜的涂布·印刷。",
+      "ja": "窒素（N₂）パージ接着用UVシステム。酸素の流入を防いで硬化品質を高め、PETフィルム・ガラス・紙・PVD薄膜のコーティング・印刷に適用します。",
+      "hi": "नाइट्रोजन (N₂) पर्ज वाला बॉन्डिंग UV सिस्टम। ऑक्सीजन रोककर क्योरिंग गुणवत्ता बढ़ाता है; PET फ़िल्म, काँच, काग़ज़ और PVD फ़िल्मों पर कोटिंग व प्रिंटिंग के लिए।",
+      "es": "Sistema UV con purga de nitrógeno (N₂) para adhesión. Bloquea el oxígeno para mejorar el curado; para recubrimiento e impresión en película PET, vidrio, papel y películas PVD."
+    },
+    "서랍식 SOLAR CELL UV 시스템": {
+      "en": "Drawer-type SOLAR CELL UV system",
+      "zh": "抽屉式SOLAR CELL UV系统",
+      "ja": "引き出し式SOLAR CELL UVシステム",
+      "hi": "ड्रॉअर-टाइप SOLAR CELL UV सिस्टम",
+      "es": "Sistema UV SOLAR CELL tipo cajón"
+    },
+    "서랍식 SOLAR CELL UV 시스템. 가열과 UV 경화를 결합한 태양전지 공정 개발용 LAB 장비로 조사 시간·높이·광출력(80~120W/cm)을 설정합니다.": {
+      "en": "Drawer-type lab UV system for solar cell process development, combining heating and UV curing with settable time, height and output (80–120 W/cm).",
+      "zh": "抽屉式SOLAR CELL UV系统。结合加热与UV固化的太阳能电池工艺开发用实验室设备，可设定照射时间·高度·光输出（80~120W/cm）。",
+      "ja": "引き出し式SOLAR CELL UVシステム。加熱とUV硬化を組み合わせた太陽電池工程開発用のラボ装置で、照射時間・高さ・光出力（80〜120W/cm）を設定できます。",
+      "hi": "सोलर सेल प्रक्रिया विकास के लिए ड्रॉअर-प्रकार लैब UV सिस्टम, हीटिंग और UV क्योरिंग के साथ, समय, ऊँचाई और आउटपुट (80–120 W/cm) सेट करने योग्य।",
+      "es": "Sistema UV de laboratorio tipo cajón para desarrollo de procesos de células solares, que combina calentamiento y curado UV con tiempo, altura y salida (80–120 W/cm) ajustables."
+    },
+    "롤 코터식 UV 시스템": {
+      "en": "Roll coater UV system",
+      "zh": "辊涂式UV系统",
+      "ja": "ロールコーター式UVシステム",
+      "hi": "रोल कोटर UV सिस्टम",
+      "es": "Sistema UV con recubridor de rodillo"
+    },
+    "롤 코터식 UV 시스템. 롤 코팅 생산라인에 맞춰 UV·IR 방식을 선택하고 도막 두께와 롤러 재질·크기를 주문 사양으로 제작합니다.": {
+      "en": "Roll coater UV system. UV or IR is chosen to suit the roll coating line, and coating thickness and roller material and size are built to order.",
+      "zh": "辊涂式UV系统。根据辊涂生产线选择UV·IR方式，涂膜厚度和辊材质·尺寸按订单规格制作。",
+      "ja": "ロールコーター式UVシステム。ロールコーティングの生産ラインに合わせてUV・IR方式を選び、塗膜厚とローラーの材質・サイズを受注仕様で製作します。",
+      "hi": "रोल कोटर UV सिस्टम: लाइन के अनुसार UV या IR चुना जाता है, और कोटिंग मोटाई व रोलर की सामग्री और आकार ऑर्डर पर बनाए जाते हैं।",
+      "es": "Sistema UV con recubridor de rodillos: se elige UV o IR según la línea y el espesor del recubrimiento y el material y tamaño de los rodillos se fabrican a medida."
+    },
+    "필름·PMMA·PC·PET 인쇄·코팅 UV 시스템": {
+      "en": "Film, PMMA, PC & PET printing and coating UV system",
+      "zh": "薄膜·PMMA·PC·PET印刷·涂布UV系统",
+      "ja": "フィルム・PMMA・PC・PET印刷・コーティングUVシステム",
+      "hi": "फ़िल्म, PMMA, PC व PET प्रिंटिंग·कोटिंग UV सिस्टम",
+      "es": "Sistema UV para impresión y recubrimiento de película, PMMA, PC y PET"
+    },
+    "필름·PMMA·PC·PET 인쇄·코팅 UV 시스템. BLU·도광판 생산용으로 이온 블로어와 이오나이저로 정전기와 이물을 줄입니다.": {
+      "en": "Film, PMMA, PC and PET printing and coating UV system for BLU and light guide plate production, with an ion blower and ionizer to reduce static and particles.",
+      "zh": "薄膜·PMMA·PC·PET印刷·涂布UV系统。用于BLU·导光板生产，配备离子风机和离子发生器以减少静电和异物。",
+      "ja": "フィルム・PMMA・PC・PET印刷・コーティングUVシステム。BLU・導光板生産用で、イオンブロワーとイオナイザーにより静電気と異物を低減します。",
+      "hi": "BLU और लाइट गाइड प्लेट उत्पादन के लिए फ़िल्म, PMMA, PC और PET प्रिंटिंग व कोटिंग UV सिस्टम, आयन ब्लोअर और आयोनाइज़र से स्थैतिक बिजली और कण कम करता है।",
+      "es": "Sistema UV de impresión y recubrimiento de película, PMMA, PC y PET para BLU y placas guía de luz, con soplador e ionizador que reducen la estática y las partículas."
+    },
+    "LCD·디스플레이 인쇄 UV 시스템": {
+      "en": "LCD & display printing UV system",
+      "zh": "LCD·显示屏印刷UV系统",
+      "ja": "LCD・ディスプレイ印刷UVシステム",
+      "hi": "LCD व डिस्प्ले प्रिंटिंग UV सिस्टम",
+      "es": "Sistema UV para impresión de LCD y pantallas"
+    },
+    "LCD·디스플레이 인쇄 UV 시스템. 이물 없는 특수 벨트와 흡착 시스템, 디지털 온도·속도 제어로 디스플레이 소재 인쇄·코팅을 경화합니다.": {
+      "en": "LCD and display printing UV system with a particle-free belt, suction system and digital temperature and speed control for curing display materials.",
+      "zh": "LCD·显示屏印刷UV系统。采用无异物特殊皮带、吸附系统和数字温度·速度控制，固化显示屏材料的印刷·涂布。",
+      "ja": "LCD・ディスプレイ印刷UVシステム。異物の出ない特殊ベルトと吸着システム、デジタル温度・速度制御でディスプレイ材料の印刷・コーティングを硬化します。",
+      "hi": "कण-रहित बेल्ट, सक्शन सिस्टम और डिजिटल तापमान व गति नियंत्रण वाला LCD और डिस्प्ले प्रिंटिंग UV सिस्टम।",
+      "es": "Sistema UV para impresión de LCD y pantallas con banda especial sin partículas, sistema de succión y control digital de temperatura y velocidad."
+    },
+    "카메라 모듈·LCD 본딩 UV 시스템": {
+      "en": "Camera module & LCD bonding UV system",
+      "zh": "摄像头模组·LCD粘接UV系统",
+      "ja": "カメラモジュール・LCD接着UVシステム",
+      "hi": "कैमरा मॉड्यूल व LCD बॉन्डिंग UV सिस्टम",
+      "es": "Sistema UV para unión de módulos de cámara y LCD"
+    },
+    "카메라 모듈·LCD 본딩 UV 시스템. 60℃ 이하 저온 경화로 열에 약한 PCB·전자부품·반도체 접합에 적용하는 컴팩트 컨베이어형 경화기입니다.": {
+      "en": "Compact conveyor UV system for camera module and LCD bonding, curing below 60 °C for heat-sensitive PCBs, electronic parts and semiconductors.",
+      "zh": "摄像头模组·LCD粘接UV系统。60℃以下低温固化的紧凑型输送式固化机，适用于不耐热的PCB·电子零件·半导体粘接。",
+      "ja": "カメラモジュール・LCD接着UVシステム。60℃以下の低温硬化で、熱に弱いPCB・電子部品・半導体の接着に用いるコンパクトなコンベア式硬化装置です。",
+      "hi": "कैमरा मॉड्यूल और LCD बॉन्डिंग के लिए कॉम्पैक्ट कन्वेयर UV सिस्टम, 60 °C से कम पर क्योरिंग, ताप-संवेदनशील PCB, इलेक्ट्रॉनिक पुर्ज़ों और सेमीकंडक्टर के लिए।",
+      "es": "Sistema UV compacto con transportador para unión de módulos de cámara y LCD, con curado por debajo de 60 °C para PCB, componentes y semiconductores sensibles al calor."
+    },
+    "WAFER TAPE REMOVER UV 시스템": {
+      "en": "WAFER TAPE REMOVER UV system",
+      "zh": "WAFER TAPE REMOVER UV系统",
+      "ja": "WAFER TAPE REMOVER UVシステム",
+      "hi": "WAFER TAPE REMOVER UV सिस्टम",
+      "es": "Sistema UV WAFER TAPE REMOVER"
+    },
+    "WAFER TAPE REMOVER UV 시스템. 웨이퍼 테이프의 안정적인 박리를 위한 UV 경화기로 인치별 제작과 질소(N₂) 퍼지 적용이 가능합니다.": {
+      "en": "WAFER TAPE REMOVER UV system. A UV curing unit for stable removal of wafer tape, built per wafer size with optional nitrogen (N₂) purging.",
+      "zh": "WAFER TAPE REMOVER UV系统。用于稳定剥离晶圆胶带的UV固化机，可按英寸尺寸制作并适用氮气（N₂）吹扫。",
+      "ja": "WAFER TAPE REMOVER UVシステム。ウェハーテープを安定して剥離するためのUV硬化装置で、インチ別の製作と窒素（N₂）パージに対応します。",
+      "hi": "WAFER TAPE REMOVER UV सिस्टम: वेफ़र टेप को स्थिरता से हटाने के लिए UV क्योरिंग यूनिट, इंच आकार के अनुसार निर्मित, वैकल्पिक नाइट्रोजन (N₂) पर्ज के साथ।",
+      "es": "Sistema UV WAFER TAPE REMOVER: unidad de curado para despegar de forma estable la cinta de obleas, fabricada por tamaño en pulgadas y con purga de nitrógeno (N₂) opcional."
+    },
+    "롤 표면처리 UV 시스템": {
+      "en": "Roll surface treatment UV system",
+      "zh": "辊表面处理UV系统",
+      "ja": "ロール表面処理UVシステム",
+      "hi": "रोल सतह उपचार UV सिस्टम",
+      "es": "Sistema UV de tratamiento superficial de rodillos"
+    },
+    "롤 표면처리 UV 시스템. 필름·PMMA·PC·PET 저온 경화용으로 정전력 피드백 제어와 클린 챔버, 흡착 시스템을 적용합니다.": {
+      "en": "Roll surface treatment UV system for low-temperature curing of film, PMMA, PC and PET, with constant-power feedback, clean chamber and suction.",
+      "zh": "辊表面处理UV系统。用于薄膜·PMMA·PC·PET低温固化，采用恒功率反馈控制、洁净腔室和吸附系统。",
+      "ja": "ロール表面処理UVシステム。フィルム・PMMA・PC・PETの低温硬化用で、定電力フィードバック制御とクリーンチャンバー、吸着システムを採用しています。",
+      "hi": "फ़िल्म, PMMA, PC और PET की कम-तापमान क्योरिंग के लिए रोल सतह उपचार UV सिस्टम, स्थिर-शक्ति फ़ीडबैक, क्लीन चैम्बर और सक्शन के साथ।",
+      "es": "Sistema UV de tratamiento superficial de rodillos para curado a baja temperatura de película, PMMA, PC y PET, con control de potencia constante, cámara limpia y succión."
+    },
+    "특수 곡면(3D) UV 시스템": {
+      "en": "Special curved-surface (3D) UV system",
+      "zh": "特殊曲面(3D) UV系统",
+      "ja": "特殊曲面(3D) UVシステム",
+      "hi": "विशेष वक्र-सतह (3D) UV सिस्टम",
+      "es": "Sistema UV para superficies curvas (3D)"
+    },
+    "특수 곡면(3D) UV 시스템. 튜브·화장품 용기 등 곡면 제품의 측면과 상면을 동시에 균일하게 경화하며 제품 크기에 맞춰 제작합니다.": {
+      "en": "3D curved-surface UV system curing the sides and top of tubes, cosmetic containers and other curved products evenly at once, built to product size.",
+      "zh": "特殊曲面（3D）UV系统。同时均匀固化管材·化妆品容器等曲面产品的侧面和顶面，按产品尺寸制作。",
+      "ja": "特殊曲面（3D）UVシステム。チューブや化粧品容器などの曲面製品の側面と上面を同時に均一に硬化し、製品サイズに合わせて製作します。",
+      "hi": "विशेष वक्र-सतह (3D) UV सिस्टम: ट्यूब, कॉस्मेटिक कंटेनर जैसे वक्र उत्पादों के किनारे और ऊपरी भाग को एक साथ समान रूप से क्योर करता है, उत्पाद आकार के अनुसार निर्मित।",
+      "es": "Sistema UV para superficies curvas (3D): cura de forma uniforme y simultánea los laterales y la parte superior de tubos, envases cosméticos y otros productos curvos."
+    },
+    "양면 PCB 경화 UV 시스템": {
+      "en": "Double-sided PCB curing UV system",
+      "zh": "双面PCB固化UV系统",
+      "ja": "両面PCB硬化UVシステム",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम",
+      "es": "Sistema UV de curado de PCB por ambas caras"
+    },
+    "양면 PCB 경화 UV 시스템. 롤러형·밸류형으로 상하 UV 광량 편차 ±5% 이하를 유지하며 수은·메탈할라이드·오존리스 램프를 적용합니다.": {
+      "en": "Double-sided PCB curing UV system. Roller and value types keep top/bottom UV intensity variation within ±5%, using mercury, metal halide or ozone-free lamps.",
+      "zh": "双面PCB固化UV系统。滚轮型·输送型保持上下UV光量偏差±5%以内，适用汞灯·金属卤化物灯·无臭氧灯。",
+      "ja": "両面PCB硬化UVシステム。ローラー型・バリュー型で上下のUV光量偏差を±5%以下に保ち、水銀・メタルハライド・オゾンレスランプを使用します。",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम: ऊपर/नीचे UV भिन्नता ±5% के भीतर, मर्करी, मेटल हैलाइड या ओज़ोन-रहित लैंप के साथ।",
+      "es": "Sistema UV de curado de PCB de doble cara que mantiene la variación UV superior/inferior dentro de ±5%, con lámparas de mercurio, halogenuros metálicos o sin ozono."
+    },
+    "초소형·실험실용 UV 시스템": {
+      "en": "Ultra-compact & laboratory UV system",
+      "zh": "超小型·实验室用UV系统",
+      "ja": "超小型・実験室用UVシステム",
+      "hi": "अल्ट्रा-कॉम्पैक्ट व प्रयोगशाला UV सिस्टम",
+      "es": "Sistema UV ultracompacto y de laboratorio"
+    },
+    "초소형·실험실용 UV 시스템. 탁상형 LAB 경화기로 수은·메탈할라이드·오존리스 램프를 적용하고 밴드패스 필터를 선택할 수 있습니다.": {
+      "en": "Ultra-compact and laboratory UV system. A benchtop lab curing unit using mercury, metal halide or ozone-free lamps, with an optional band-pass filter.",
+      "zh": "超小型·实验室用UV系统。台式实验室固化机，可使用汞灯·金属卤化物灯·无臭氧灯，可选带通滤光片。",
+      "ja": "超小型・実験室用UVシステム。卓上型のラボ用硬化装置で、水銀・メタルハライド・オゾンレスランプを使用でき、バンドパスフィルターも選べます。",
+      "hi": "अति-कॉम्पैक्ट और प्रयोगशाला UV सिस्टम: मर्करी, मेटल हैलाइड या ओज़ोन-रहित लैंप वाली बेंचटॉप यूनिट, वैकल्पिक बैंड-पास फ़िल्टर के साथ।",
+      "es": "Sistema UV ultracompacto y de laboratorio: unidad de sobremesa con lámparas de mercurio, halogenuros metálicos o sin ozono y filtro pasabanda opcional."
+    },
+    "핸드형 UV 경화기": {
+      "en": "Handheld UV curing unit",
+      "zh": "手持式UV固化机",
+      "ja": "ハンディ型UV硬化機",
+      "hi": "हैंडहेल्ड UV क्योरिंग यूनिट",
+      "es": "Unidad de curado UV portátil"
+    },
+    "핸드형 UV 경화기. 파라볼릭 반사갓으로 넓은 면적을 균일하게 조사해 PCB 보호 코팅, UV 수지·접착제 경화, 유리·플라스틱·금속 접합에 씁니다.": {
+      "en": "Handheld UV curing unit with a parabolic reflector for even wide-area curing of PCB coatings, UV resins and adhesives, and glass, plastic and metal bonding.",
+      "zh": "手持式UV固化机。抛物面反射罩均匀照射大面积，用于PCB保护涂层、UV树脂·粘合剂固化及玻璃·塑料·金属粘接。",
+      "ja": "ハンディ型UV硬化装置。パラボリック反射板で広い面積を均一に照射し、PCB保護コーティング、UV樹脂・接着剤の硬化、ガラス・プラスチック・金属の接着に使用します。",
+      "hi": "पैराबोलिक रिफ़्लेक्टर वाली हैंडहेल्ड UV क्योरिंग यूनिट: बड़े क्षेत्र की समान क्योरिंग, PCB कोटिंग, UV रेज़िन व चिपकने वाले पदार्थ, और काँच, प्लास्टिक व धातु बॉन्डिंग।",
+      "es": "Unidad de curado UV portátil con reflector parabólico para curar de forma uniforme grandes áreas: recubrimientos de PCB, resinas y adhesivos UV, y unión de vidrio, plástico y metal."
+    },
+    "SPOT UV 경화기": {
+      "en": "SPOT UV curing unit",
+      "zh": "SPOT UV固化机",
+      "ja": "SPOT UV硬化機",
+      "hi": "SPOT UV क्योरिंग यूनिट",
+      "es": "Unidad de curado SPOT UV"
+    },
+    "SPOT UV 경화기. 라이트가이드로 특정 부위에 UV를 집중해 두꺼운 접착제를 빠르게 경화하며 PLC 연동과 풋 스위치 셔터 제어를 지원합니다.": {
+      "en": "SPOT UV curing unit. A light guide concentrates UV on a specific area to cure thick adhesives quickly, with PLC integration and foot-switch shutter control.",
+      "zh": "SPOT UV固化机。通过光导将UV集中于特定部位，快速固化厚粘合剂，支持PLC联动和脚踏开关快门控制。",
+      "ja": "SPOT UV硬化装置。ライトガイドで特定部位にUVを集中させ厚い接着剤をすばやく硬化し、PLC連動とフットスイッチによるシャッター制御に対応します。",
+      "hi": "SPOT UV क्योरिंग यूनिट: लाइट गाइड UV को विशिष्ट क्षेत्र पर केंद्रित कर मोटे चिपकने वाले पदार्थ जल्दी क्योर करता है, PLC और फ़ुट-स्विच शटर नियंत्रण के साथ।",
+      "es": "Unidad de curado SPOT UV: una guía de luz concentra la UV en una zona concreta para curar rápido adhesivos gruesos, con conexión PLC y control del obturador por pedal."
+    },
+    "Linear Type UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "선형 조사 영역을 위한 UV LED 제품군입니다. 모델별 유효 조사 영역·파장·냉각 방식을 확인할 수 있습니다.": {
+      "en": "UV LED family for linear irradiation. Compare effective irradiation area, wavelength and cooling per model.",
+      "zh": "用于线形照射区域的UV LED产品系列，可确认各型号的有效照射区域、波长和冷却方式。",
+      "ja": "ライン照射用のUV LED製品群です。型番ごとの有効照射領域・波長・冷却方式を確認できます。",
+      "hi": "रैखिक विकिरण के लिए UV LED श्रृंखला। मॉडल के अनुसार प्रभावी क्षेत्र, तरंगदैर्ध्य और कूलिंग की तुलना करें।",
+      "es": "Familia UV LED para irradiación lineal. Compare área efectiva, longitud de onda y refrigeración por modelo."
+    },
+    "Area Type UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "면형 조사 영역을 위한 UV LED 제품군입니다. 모델별 파장·조도·냉각 방식을 비교할 수 있습니다.": {
+      "en": "UV LED family for area irradiation. Compare wavelength, irradiance and cooling per model.",
+      "zh": "用于面形照射区域的UV LED产品系列，可比较各型号的波长、照度和冷却方式。",
+      "ja": "エリア照射用のUV LED製品群です。型番ごとの波長・照度・冷却方式を比較できます。",
+      "hi": "क्षेत्र विकिरण के लिए UV LED श्रृंखला। मॉडल के अनुसार तरंगदैर्ध्य, तीव्रता और कूलिंग की तुलना करें।",
+      "es": "Familia UV LED para irradiación de área. Compare longitud de onda, irradiancia y refrigeración por modelo."
+    },
+    "SPOT UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Spot UV LED LS4. 365~405nm, 웜업 없이 즉시 점등하고 IR 없이 저온 경화합니다. 수은·오존이 없는 소형 스팟 경화 장치입니다.": {
+      "en": "Spot UV LED LS4. 365–405 nm, instant on without warm-up and low-temperature curing without IR. A compact spot curing unit with no mercury or ozone.",
+      "zh": "Spot UV LED LS4。365~405nm，无需预热即时点亮，无IR低温固化。无汞·无臭氧的小型点式固化装置。",
+      "ja": "Spot UV LED LS4。365〜405nm、ウォームアップ不要で即時点灯し、IRなしで低温硬化します。水銀・オゾンを出さない小型スポット硬化装置です。",
+      "hi": "Spot UV LED LS4: 365–405 nm, बिना वार्म-अप तुरंत चालू, बिना IR कम-तापमान क्योरिंग। पारा और ओज़ोन-रहित कॉम्पैक्ट स्पॉट क्योरिंग यूनिट।",
+      "es": "Spot UV LED LS4: 365–405 nm, encendido instantáneo sin calentamiento y curado a baja temperatura sin IR. Unidad de curado puntual compacta, sin mercurio ni ozono."
+    },
+    "Spot Type LED 응용 제품": {
+      "en": "Spot-type LED products",
+      "zh": "点状LED应用产品",
+      "ja": "スポット型LED応用製品",
+      "hi": "स्पॉट-टाइप LED उत्पाद",
+      "es": "Productos LED tipo puntual"
+    },
+    "Spot Type LED 응용 제품. UVC부터 IR까지 265~1,020nm 파장을 적용할 수 있고 10~100% 디밍·PLC 연동 컨트롤러로 정밀 접합·검사 공정에 맞춥니다.": {
+      "en": "Spot Type LEDs from 265 to 1,020 nm (UVC to IR) with a 10–100% dimming, PLC-ready controller for precision bonding and inspection.",
+      "zh": "Spot Type LED应用产品。可应用从UVC到IR的265~1,020nm波长，配备10~100%调光·PLC联动控制器，适合精密粘接·检测工艺。",
+      "ja": "Spot Type LED応用製品。UVCからIRまで265〜1,020nmの波長に対応し、10〜100%調光・PLC連動のコントローラーで精密接着・検査工程に合わせます。",
+      "hi": "265 से 1,020 nm (UVC से IR) तक Spot Type LED, 10–100% डिमिंग और PLC-सक्षम नियंत्रक के साथ सटीक बॉन्डिंग और निरीक्षण के लिए।",
+      "es": "LED Spot Type de 265 a 1.020 nm (de UVC a IR) con controlador de atenuación del 10 al 100% y conexión PLC para unión de precisión e inspección."
+    },
+    "수은(Hg) 램프": {
+      "en": "Mercury (Hg) lamp",
+      "zh": "汞(Hg)灯",
+      "ja": "水銀(Hg)ランプ",
+      "hi": "पारा (Hg) लैंप",
+      "es": "Lámpara de mercurio (Hg)"
+    },
+    "UV·IR 램프": {
+      "en": "UV·IR lamps",
+      "zh": "UV·IR灯管",
+      "ja": "UV・IRランプ",
+      "hi": "UV·IR लैंप",
+      "es": "Lámparas UV·IR"
+    },
+    "고압 수은(Hg) UV 램프. 365nm 자외선을 풍부하게 방사하며 50~200W/cm로 주문 제작합니다. 15μm 이하 코팅·건조·경화·인쇄 공정용 모델별 사양표를 확인하세요.": {
+      "en": "High-pressure mercury (Hg) UV lamps rich in 365 nm, made to order at 50–200 W/cm for coating, curing and printing under 15 μm. Specs by model.",
+      "zh": "高压汞（Hg）UV灯。丰富辐射365nm紫外线，可按50~200W/cm定制。请查看用于15μm以下涂布·干燥·固化·印刷工艺的各型号规格表。",
+      "ja": "高圧水銀（Hg）UVランプ。365nmの紫外線を豊富に放射し、50〜200W/cmで受注製作します。15μm以下のコーティング・乾燥・硬化・印刷工程用のモデル別仕様表をご確認ください。",
+      "hi": "365 nm से भरपूर उच्च-दाब मर्करी (Hg) UV लैंप, 15 μm से कम कोटिंग, क्योरिंग और प्रिंटिंग के लिए 50–200 W/cm पर ऑर्डर अनुसार। मॉडल अनुसार विनिर्देश।",
+      "es": "Lámparas UV de mercurio (Hg) de alta presión ricas en 365 nm, fabricadas a medida de 50–200 W/cm para recubrimiento, curado e impresión de menos de 15 μm."
+    },
+    "메탈(Fe) 램프": {
+      "en": "Metal halide (Fe) lamp",
+      "zh": "金属卤化物(Fe)灯",
+      "ja": "メタルハライド(Fe)ランプ",
+      "hi": "मेटल हैलाइड (Fe) लैंप",
+      "es": "Lámpara de halogenuros metálicos (Fe)"
+    },
+    "메탈할라이드(Fe) UV 램프. 265~420nm에서 365nm 중심으로 방사하며 50~200W/cm로 주문 제작합니다. 두꺼운 도료 코팅과 유색 인쇄 경화용입니다.": {
+      "en": "Metal halide (Fe) UV lamp. Emits from 265 to 420 nm centred on 365 nm, made to order from 50 to 200 W/cm. For thick paint coatings and colored printing.",
+      "zh": "金属卤化物（Fe）UV灯。在265~420nm范围内以365nm为中心辐射，可按50~200W/cm定制。用于厚涂层和彩色印刷固化。",
+      "ja": "メタルハライド（Fe）UVランプ。265〜420nmで365nmを中心に放射し、50〜200W/cmで受注製作します。厚い塗膜や有色印刷の硬化用です。",
+      "hi": "मेटल हैलाइड (Fe) UV लैंप: 365 nm केंद्रित 265–420 nm उत्सर्जन, 50–200 W/cm पर ऑर्डर अनुसार, मोटी कोटिंग और रंगीन प्रिंटिंग के लिए।",
+      "es": "Lámparas UV de halogenuros metálicos (Fe): emisión de 265–420 nm centrada en 365 nm, a medida de 50–200 W/cm, para recubrimientos gruesos e impresión en color."
+    },
+    "갈륨(Ga) 램프": {
+      "en": "Gallium (Ga) lamp",
+      "zh": "镓(Ga)灯",
+      "ja": "ガリウム(Ga)ランプ",
+      "hi": "गैलियम (Ga) लैंप",
+      "es": "Lámpara de galio (Ga)"
+    },
+    "갈륨(Ga) UV 램프. 400~450nm 장파장(420nm 중심)을 방사해 30μm 이상 두껍게 착색된 도료·코팅액 경화에 적합합니다. 모델별 사양표를 확인하세요.": {
+      "en": "Gallium (Ga) UV lamps emit 400–450 nm (peak 420 nm) for curing heavily pigmented paints and coatings over 30 μm. See specifications by model.",
+      "zh": "镓（Ga）UV灯。辐射以420nm为中心的400~450nm长波，适合固化30μm以上厚着色涂料·涂液。请查看各型号规格表。",
+      "ja": "ガリウム（Ga）UVランプ。420nmを中心とする400〜450nmの長波長を放射し、30μm以上の厚く着色された塗料・コーティング液の硬化に適しています。モデル別仕様表をご確認ください。",
+      "hi": "गैलियम (Ga) UV लैंप 400–450 nm (शिखर 420 nm) उत्सर्जित करते हैं, 30 μm से मोटे गहरे रंगीन पेंट और कोटिंग की क्योरिंग के लिए। मॉडल अनुसार विनिर्देश देखें।",
+      "es": "Lámparas UV de galio (Ga): emiten 400–450 nm (pico 420 nm) para curar pinturas y recubrimientos muy pigmentados de más de 30 μm. Vea las especificaciones por modelo."
+    },
+    "노광용 LMX·LGX 램프": {
+      "en": "LMX & LGX exposure lamps",
+      "zh": "曝光用LMX·LGX灯",
+      "ja": "露光用LMX・LGXランプ",
+      "hi": "एक्सपोज़र के लिए LMX व LGX लैंप",
+      "es": "Lámparas de exposición LMX y LGX"
+    },
+    "노광용 LMX(메탈할라이드)·LGX(갈륨) 램프. 265~420nm 연속 방사, 200~600W/cm로 제작하며 표준 사양 외 규격도 공급합니다.": {
+      "en": "LMX (metal halide) and LGX (gallium) exposure lamps: continuous 265–420 nm emission, 200–600 W/cm, with non-standard sizes available.",
+      "zh": "曝光用LMX（金属卤化物）·LGX（镓）灯。265~420nm连续辐射，可制作200~600W/cm，也供应标准规格以外的规格。",
+      "ja": "露光用LMX（メタルハライド）・LGX（ガリウム）ランプ。265〜420nmの連続放射、200〜600W/cmで製作し、標準仕様外の規格も供給します。",
+      "hi": "LMX (मेटल हैलाइड) और LGX (गैलियम) एक्सपोज़र लैंप: 265–420 nm निरंतर उत्सर्जन, 200–600 W/cm, गैर-मानक आकार भी उपलब्ध।",
+      "es": "Lámparas de exposición LMX (halogenuros metálicos) y LGX (galio): emisión continua de 265–420 nm, 200–600 W/cm, también en tamaños no estándar."
+    },
+    "초고압 모세관·GL 램프": {
+      "en": "Ultra-high-pressure capillary & GL lamps",
+      "zh": "超高压毛细管·GL灯",
+      "ja": "超高圧キャピラリー・GLランプ",
+      "hi": "अल्ट्रा-हाई-प्रेशर कैपिलरी व GL लैंप",
+      "es": "Lámparas capilares de ultra alta presión y GL"
+    },
+    "초고압 모세관 램프와 GL 순간 점등 램프. 노광·제판 작업에서 짧은 시간에 많은 UV를 조사해 생산 시간을 줄입니다. 규격 외 제작 가능.": {
+      "en": "Ultra-high-pressure capillary and GL instant-start lamps deliver high UV in a short time for exposure and plate-making. Non-standard sizes available.",
+      "zh": "超高压毛细管灯和GL瞬时点亮灯。在曝光·制版作业中短时间照射大量UV，缩短生产时间。可定制非标规格。",
+      "ja": "超高圧キャピラリーランプとGL瞬時点灯ランプ。露光・製版作業で短時間に多くのUVを照射し、生産時間を短縮します。規格外の製作も可能です。",
+      "hi": "अल्ट्रा-हाई-प्रेशर कैपिलरी लैंप और GL तुरंत-चालू लैंप: एक्सपोज़र और प्लेट-मेकिंग के लिए कम समय में अधिक UV। गैर-मानक आकार उपलब्ध।",
+      "es": "Lámparas capilares de ultra alta presión y lámparas GL de encendido instantáneo: mucha UV en poco tiempo para exposición y fotograbado. Tamaños especiales disponibles."
+    },
+    "수처리·해수처리 램프": {
+      "en": "Water & seawater treatment lamps",
+      "zh": "水处理·海水处理灯",
+      "ja": "水処理・海水処理ランプ",
+      "hi": "जल व समुद्री जल उपचार लैंप",
+      "es": "Lámparas para tratamiento de agua y agua de mar"
+    },
+    "UV-C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "수처리·해수처리용 저압 UV 램프. 253.7nm 살균 파장으로 하수·공업용수·정수, 선박평형수(BWTS), 공조 공기 정화에 적용합니다.": {
+      "en": "Low-pressure 253.7 nm germicidal UV lamps for wastewater, industrial and drinking water, ballast water (BWTS) and HVAC air purification.",
+      "zh": "水处理·海水处理用低压UV灯。以253.7nm杀菌波长用于污水·工业用水·净水、船舶压载水（BWTS）及空调空气净化。",
+      "ja": "水処理・海水処理用低圧UVランプ。253.7nmの殺菌波長で下水・工業用水・浄水、バラスト水（BWTS）、空調の空気浄化に適用します。",
+      "hi": "अपशिष्ट जल, औद्योगिक व पेयजल, बैलास्ट जल (BWTS) और HVAC वायु शुद्धिकरण के लिए 253.7 nm कीटाणुनाशक निम्न-दाब UV लैंप।",
+      "es": "Lámparas UV germicidas de baja presión de 253,7 nm para aguas residuales, industriales y potables, agua de lastre (BWTS) y purificación de aire en climatización."
+    },
+    "UV 세정 램프": {
+      "en": "UV cleaning lamp",
+      "zh": "UV清洗灯",
+      "ja": "UV洗浄ランプ",
+      "hi": "UV क्लीनिंग लैंप",
+      "es": "Lámpara de limpieza UV"
+    },
+    "UV 세정 램프. 반도체·OLED·광학 유리·리드 프레임 표면의 수백 Å 이하 유기 오염막을 제거하고 표면을 개질합니다. 공랭식·수랭식.": {
+      "en": "UV cleaning lamps remove organic films under a few hundred Å from semiconductor, OLED, optical glass and lead frame surfaces. Air or water cooled.",
+      "zh": "UV清洗灯。去除半导体·OLED·光学玻璃·引线框架表面数百Å以下的有机污染膜并改性表面。风冷·水冷。",
+      "ja": "UV洗浄ランプ。半導体・OLED・光学ガラス・リードフレーム表面の数百Å以下の有機汚染膜を除去し、表面を改質します。空冷・水冷。",
+      "hi": "UV क्लीनिंग लैंप सेमीकंडक्टर, OLED, ऑप्टिकल ग्लास और लीड फ़्रेम की सतहों से कुछ सौ Å से पतली कार्बनिक परतें हटाते हैं। एयर या वॉटर कूलिंग।",
+      "es": "Lámparas de limpieza UV: eliminan películas orgánicas de menos de unos cientos de Å en semiconductores, OLED, vidrio óptico y marcos de conexión. Refrigeración por aire o agua."
+    },
+    "램프 액세서리": {
+      "en": "Lamp accessories",
+      "zh": "灯管配件",
+      "ja": "ランプアクセサリー",
+      "hi": "लैंप सहायक उपकरण",
+      "es": "Accesorios para lámparas"
+    },
+    "UV 램프 액세서리. 세라믹 베이스와 금속 베이스의 규격표를 확인하고, 표준 외 사양은 사용 용도에 맞춰 제작합니다.": {
+      "en": "UV lamp accessories. See the specification tables for ceramic and metal bases; non-standard specifications are made to suit your use.",
+      "zh": "UV灯配件。请查看陶瓷灯座和金属灯座规格表，非标规格可按用途定制。",
+      "ja": "UVランプアクセサリー。セラミックベースと金属ベースの規格表をご確認ください。標準外の仕様は用途に合わせて製作します。",
+      "hi": "UV लैंप सहायक उपकरण: सिरेमिक और धातु बेस की विनिर्देश तालिकाएँ; गैर-मानक विनिर्देश उपयोग के अनुसार बनाए जाते हैं।",
+      "es": "Accesorios para lámparas UV: tablas de casquillos cerámicos y metálicos; las especificaciones no estándar se fabrican según el uso."
+    },
+    "MIR 램프": {
+      "en": "MIR lamp",
+      "zh": "MIR灯管",
+      "ja": "MIRランプ",
+      "hi": "MIR लैंप",
+      "es": "Lámpara MIR"
+    },
+    "MIR(중적외선) 램프. 2~6μm 파장으로 자동차 수용성 도료, 플라스틱 가열, 유리 코팅 건조에 쓰며 300~2,000mm 길이로 제작합니다.": {
+      "en": "MIR lamps (2–6 μm) for drying automotive water-based paints, heating plastics and drying glass coatings, made in lengths of 300–2,000 mm.",
+      "zh": "MIR（中红外）灯。2~6μm波长，用于汽车水性涂料干燥、塑料加热、玻璃涂层干燥，长度可制作300~2,000mm。",
+      "ja": "MIR（中赤外線）ランプ。2〜6μmの波長で自動車の水性塗料、プラスチックの加熱、ガラスコーティングの乾燥に使用し、長さ300〜2,000mmで製作します。",
+      "hi": "MIR लैंप (2–6 μm) ऑटोमोटिव जल-आधारित पेंट सुखाने, प्लास्टिक गर्म करने और काँच कोटिंग सुखाने के लिए, 300–2,000 mm लंबाई में।",
+      "es": "Lámparas MIR (2–6 μm) para secar pinturas al agua de automoción, calentar plásticos y secar recubrimientos de vidrio, en longitudes de 300–2.000 mm."
+    },
+    "NIR 램프": {
+      "en": "NIR lamp",
+      "zh": "NIR灯管",
+      "ja": "NIRランプ",
+      "hi": "NIR लैंप",
+      "es": "Lámpara NIR"
+    },
+    "NIR(근적외선) 램프. 0.8~1.5μm 단파장으로 공기층을 투과해 물체에 직접 열을 전달하는 고속 가열·건조용 램프입니다. 300~2,000mm.": {
+      "en": "NIR (near-infrared) lamps. Short 0.8–1.5 μm wavelengths pass through the air and transfer heat directly to the object for fast heating and drying. 300–2,000 mm.",
+      "zh": "NIR（近红外）灯。0.8~1.5μm短波穿透空气层，将热量直接传递给物体，用于高速加热·干燥。300~2,000mm。",
+      "ja": "NIR（近赤外線）ランプ。0.8〜1.5μmの短波長が空気層を透過して物体に直接熱を伝える、高速加熱・乾燥用ランプです。300〜2,000mm。",
+      "hi": "NIR (निकट-इन्फ्रारेड) लैंप: 0.8–1.5 μm की लघु तरंगें हवा से गुज़रकर सीधे वस्तु को गर्म करती हैं, तेज़ हीटिंग और ड्रायिंग के लिए। 300–2,000 mm।",
+      "es": "Lámparas NIR (infrarrojo cercano): ondas cortas de 0,8–1,5 μm que atraviesan el aire y transmiten calor directamente al objeto para calentar y secar rápido. 300–2.000 mm."
+    },
+    "UV 전원공급장치": {
+      "en": "UV power supply",
+      "zh": "UV电源装置",
+      "ja": "UV電源装置",
+      "hi": "UV पावर सप्लाई",
+      "es": "Fuente de alimentación UV"
+    },
+    "PARTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "컨베이어·부품": {
+      "en": "Conveyors & components",
+      "zh": "输送机与部件",
+      "ja": "コンベア・部品",
+      "hi": "कन्वेयर और पुर्जे",
+      "es": "Transportadores y componentes"
+    },
+    "UV 전원공급장치. 수은·메탈할라이드 램프용 전자식 안정기(정전류·정전력, 육상·해상)와 콘덴서·초크형 트랜스포머, 이그나이터를 공급합니다.": {
+      "en": "UV power supplies: electronic ballasts (constant current/power, onshore and marine), capacitor and choke transformers, and igniters for UV lamps.",
+      "zh": "UV电源装置。供应汞灯·金属卤化物灯用电子镇流器（恒流·恒功率，陆用·船用）、电容·扼流式变压器和点火器。",
+      "ja": "UV電源装置。水銀・メタルハライドランプ用の電子安定器（定電流・定電力、陸上・船舶用）、コンデンサー・チョーク型トランス、イグナイターを供給します。",
+      "hi": "UV पावर सप्लाई: इलेक्ट्रॉनिक बैलास्ट (स्थिर धारा/शक्ति, थल और समुद्री), कैपेसिटर और चोक ट्रांसफ़ॉर्मर, और UV लैंप के लिए इग्नाइटर।",
+      "es": "Fuentes de alimentación UV: balastos electrónicos (corriente/potencia constante, uso terrestre y naval), transformadores de condensador y bobina, e ignitores."
+    },
+    "UV 반사갓": {
+      "en": "UV reflector",
+      "zh": "UV反射罩",
+      "ja": "UV反射板",
+      "hi": "UV रिफ़्लेक्टर",
+      "es": "Reflector UV"
+    },
+    "UV 반사갓. 집광형·평행광형·분산광형 구조를 공정에 맞춰 선택합니다. 인쇄 경화, 반도체 본딩·접착용 반사갓 형태를 비교하세요.": {
+      "en": "UV reflectors. Choose focusing, parallel or diffuse construction to suit the process. Compare reflector shapes for print curing and semiconductor bonding.",
+      "zh": "UV反射罩。根据工艺选择聚光型·平行光型·漫射型结构。比较印刷固化及半导体粘接用反射罩形态。",
+      "ja": "UV反射板。集光型・平行光型・拡散型の構造を工程に合わせて選びます。印刷硬化用と半導体接着用の反射板形状を比較してください。",
+      "hi": "UV रिफ़्लेक्टर: प्रक्रिया के अनुसार फ़ोकसिंग, समानांतर या विसरित संरचना चुनें। प्रिंट क्योरिंग और सेमीकंडक्टर बॉन्डिंग के रिफ़्लेक्टर आकारों की तुलना करें।",
+      "es": "Reflectores UV: elija la construcción focalizadora, paralela o difusa según el proceso. Compare las formas para curado de impresión y unión de semiconductores."
+    },
+    "UV 필터": {
+      "en": "UV filter",
+      "zh": "UV滤光片",
+      "ja": "UVフィルター",
+      "hi": "UV फ़िल्टर",
+      "es": "Filtro UV"
+    },
+    "UV 필터(Cold Mirror·Hot Mirror). 램프 열(적외선)을 외부로 내보내고 자외선 반사를 높여 열에 약한 제품의 변형 없이 경화합니다.": {
+      "en": "UV filters (cold mirror and hot mirror). They release lamp heat (infrared) and increase UV reflection, curing heat-sensitive products without deformation.",
+      "zh": "UV滤光片（冷镜·热镜）。将灯的热量（红外线）排出，提高紫外线反射，使不耐热产品无变形地固化。",
+      "ja": "UVフィルター（コールドミラー・ホットミラー）。ランプの熱（赤外線）を外に逃がし紫外線の反射を高め、熱に弱い製品を変形させずに硬化します。",
+      "hi": "UV फ़िल्टर (कोल्ड मिरर और हॉट मिरर): लैंप की गर्मी (इन्फ्रारेड) बाहर निकालते हैं और UV परावर्तन बढ़ाते हैं, ताकि ताप-संवेदनशील उत्पाद बिना विरूपण के क्योर हों।",
+      "es": "Filtros UV (espejo frío y espejo caliente): evacuan el calor (infrarrojo) de la lámpara y aumentan la reflexión UV para curar productos sensibles al calor sin deformarlos."
+    },
+    "Wonder-Ray® 254nm UV-C 소독기": {
+      "en": "Wonder-Ray® 254 nm UV-C disinfector",
+      "zh": "Wonder-Ray® 254nm UV-C 消毒器",
+      "ja": "Wonder-Ray® 254nm UV-C消毒器",
+      "hi": "Wonder-Ray® 254 nm UV-C डिसइन्फेक्टर",
+      "es": "Desinfectante UV-C Wonder-Ray® de 254 nm"
+    },
+    "UV-C 자외선 소독기": {
+      "en": "UV-C disinfection device",
+      "zh": "UV-C 紫外线消毒器",
+      "ja": "UV-C紫外線消毒器",
+      "hi": "UV-C पराबैंगनी कीटाणुशोधक",
+      "es": "Equipo de desinfección UV-C"
+    },
+    "사람이 잠시 비운 병실·중환자실을 빠르게 소독하는 이동형 UV-C 소독기입니다. 99.999% 이상 살균력과 360° 모션 감지를 갖췄습니다.": {
+      "en": "A mobile UV-C disinfector that quickly disinfects briefly vacated patient rooms and ICUs, with 99.999%+ efficacy and 360° motion detection.",
+      "zh": "快速消毒暂时无人的病房·重症监护室的移动式UV-C消毒器，具备99.999%以上杀菌力和360°动作感应。",
+      "ja": "人が一時的に空けた病室・集中治療室をすばやく消毒する移動式UV-C消毒器です。99.999%以上の殺菌力と360°モーション検知を備えています。",
+      "hi": "थोड़ी देर ख़ाली मरीज़ कक्ष और ICU को तेज़ी से कीटाणुरहित करने वाला मोबाइल UV-C डिसइन्फेक्टर, 99.999%+ प्रभावकारिता और 360° मोशन डिटेक्शन के साथ।",
+      "es": "Desinfectante UV-C móvil que desinfecta rápidamente habitaciones y UCI vaciadas temporalmente, con eficacia del 99,999 % o más y detección de movimiento 360°."
+    },
+    "Far-UVC 222nm 자외선 소독기": {
+      "en": "Far-UVC 222 nm disinfection device",
+      "zh": "Far-UVC 222nm 紫外线消毒器",
+      "ja": "Far-UVC 222nm紫外線消毒器",
+      "hi": "Far-UVC 222 nm पराबैंगनी कीटाणुशोधक",
+      "es": "Equipo de desinfección Far-UVC de 222 nm"
+    },
+    "Far-UVC 자외선 소독기": {
+      "en": "Far-UVC disinfection device",
+      "zh": "Far-UVC 紫外线消毒器",
+      "ja": "Far-UVC紫外線消毒器",
+      "hi": "Far-UVC पराबैंगनी कीटाणुशोधक",
+      "es": "Equipo de desinfección Far-UVC"
+    },
+    "사람이 머무는 공간에서도 공기와 표면을 지속적으로 살균하는 222nm Far-UVC 모듈입니다. 타입 A·B·C로 공간 크기에 맞춥니다.": {
+      "en": "A 222 nm Far-UVC module that continuously disinfects air and surfaces in occupied spaces. Types A, B and C suit different room sizes.",
+      "zh": "在有人停留的空间也能持续对空气和表面杀菌的222nm Far-UVC模块。A·B·C型适配不同空间大小。",
+      "ja": "人がいる空間でも空気と表面を継続的に殺菌する222nm Far-UVCモジュールです。タイプA・B・Cで空間の大きさに合わせます。",
+      "hi": "लोगों वाले स्थानों में हवा और सतहों को लगातार कीटाणुरहित करने वाला 222 nm Far-UVC मॉड्यूल। टाइप A, B और C अलग-अलग कमरे के आकार के लिए हैं।",
+      "es": "Módulo Far-UVC de 222 nm que desinfecta de forma continua aire y superficies en espacios ocupados. Los tipos A, B y C se adaptan a distintos tamaños."
+    },
+    "FAR-UVC 램프": {
+      "en": "FAR-UVC lamp",
+      "zh": "FAR-UVC灯",
+      "ja": "FAR-UVCランプ",
+      "hi": "FAR-UVC लैंप",
+      "es": "Lámpara FAR-UVC"
+    },
+    "FAR-UVC 광원": {
+      "en": "FAR-UVC light sources",
+      "zh": "FAR-UVC光源",
+      "ja": "FAR-UVC光源",
+      "hi": "FAR-UVC प्रकाश स्रोत",
+      "es": "Fuentes de luz FAR-UVC"
+    },
+    "FAR-UVC 광원의 적용 분야와 제품 정보를 안내합니다. 도입 시 적용 환경과 노출 조건을 함께 검토해야 합니다.": {
+      "en": "Applications and product information for FAR-UVC light sources. Application environment and exposure conditions must be reviewed together.",
+      "zh": "介绍FAR-UVC光源的应用领域和产品信息。导入时需一并评估应用环境和照射条件。",
+      "ja": "FAR-UVC光源の用途分野と製品情報をご案内します。導入時は使用環境と照射条件をあわせて検討する必要があります。",
+      "hi": "FAR-UVC प्रकाश स्रोतों के अनुप्रयोग और उत्पाद जानकारी। उपयोग वातावरण और एक्सपोज़र शर्तों की साथ में समीक्षा आवश्यक है।",
+      "es": "Aplicaciones e información de producto de las fuentes FAR-UVC. Deben revisarse a la vez el entorno de uso y las condiciones de exposición."
+    },
+    "컨베이어": {
+      "en": "Conveyor",
+      "zh": "输送机",
+      "ja": "コンベア",
+      "hi": "कन्वेयर",
+      "es": "Transportador"
+    },
+    "작업 환경과 이송 조건에 맞춰 검토하는 벨트 컨베이어입니다. 프레임 구조와 구동 조건을 확인할 수 있습니다.": {
+      "en": "Belt conveyor reviewed for your working environment and conveying conditions. Check frame structure and drive options.",
+      "zh": "根据作业环境和输送条件评估的皮带输送机，可确认框架结构和驱动条件。",
+      "ja": "作業環境と搬送条件に合わせて検討するベルトコンベアです。フレーム構造と駆動条件を確認できます。",
+      "hi": "कार्य वातावरण और परिवहन शर्तों के अनुसार चुना जाने वाला बेल्ट कन्वेयर। फ़्रेम संरचना और ड्राइव विकल्प देखें।",
+      "es": "Transportador de banda revisado según su entorno de trabajo y condiciones de transporte. Consulte estructura y accionamiento."
+    },
+    "이 조건으로 상담받기": {
+      "en": "Get advice on these conditions",
+      "zh": "按此条件获取咨询",
+      "ja": "この条件で相談する",
+      "hi": "इन शर्तों पर सलाह लें",
+      "es": "Asesórese con estas condiciones"
+    },
+    "준비된 정보를 체크하면 문의서에 함께 넘겨 드립니다.": {
+      "en": "Tick what you already have and we will add it to your inquiry.",
+      "zh": "勾选已准备好的信息，将一并带入咨询表。",
+      "ja": "準備できた情報にチェックすると、問い合わせフォームに一緒に引き継ぎます。",
+      "hi": "जो जानकारी तैयार है उसे चुनें, हम उसे आपकी पूछताछ में जोड़ देंगे।",
+      "es": "Marque la información que ya tiene y la añadiremos a su consulta."
+    },
+    "적용 소재와 경화·건조 대상": {
+      "en": "Material and curing/drying target",
+      "zh": "应用材料及固化·干燥对象",
+      "ja": "適用材料と硬化・乾燥の対象",
+      "hi": "सामग्री और क्योरिंग/ड्रायिंग का लक्ष्य",
+      "es": "Material y objeto de curado o secado"
+    },
+    "조사 폭·면적과 이송 조건": {
+      "en": "Irradiation width or area and transport conditions",
+      "zh": "照射宽度·面积和输送条件",
+      "ja": "照射幅・面積と搬送条件",
+      "hi": "विकिरण चौड़ाई या क्षेत्र और परिवहन शर्तें",
+      "es": "Ancho o área de irradiación y condiciones de transporte"
+    },
+    "설치 공간과 냉각·전원 조건": {
+      "en": "Installation space, cooling and power conditions",
+      "zh": "安装空间及冷却·电源条件",
+      "ja": "設置スペースと冷却・電源条件",
+      "hi": "स्थापना स्थान, कूलिंग और बिजली की शर्तें",
+      "es": "Espacio de instalación y condiciones de refrigeración y alimentación"
+    },
+    "기존 장비·램프 모델명과 사진": {
+      "en": "Existing equipment or lamp model and photos",
+      "zh": "现有设备·灯的型号和照片",
+      "ja": "既存装置・ランプの型番と写真",
+      "hi": "मौजूदा उपकरण या लैंप का मॉडल और फ़ोटो",
+      "es": "Modelo y fotos del equipo o lámpara actual"
+    },
+    "이 조건으로 문의하기": {
+      "en": "Inquire with these conditions",
+      "zh": "按此条件咨询",
+      "ja": "この条件で問い合わせる",
+      "hi": "इन शर्तों के साथ पूछताछ करें",
+      "es": "Consultar con estas condiciones"
+    },
+    "결과는 제품군 단위입니다. 실제 모델의 사양과 조합은 상세 정보 또는 기술 상담에서 확인해 주세요.": {
+      "en": "Results are shown by product family. Please confirm exact model specifications and combinations on the detail pages or with our engineers.",
+      "zh": "结果以产品系列为单位。具体型号的规格与组合请在详细信息或技术咨询中确认。",
+      "ja": "結果は製品群単位です。実際のモデルの仕様と組み合わせは詳細情報または技術相談でご確認ください。",
+      "hi": "परिणाम उत्पाद श्रेणी के अनुसार हैं। सटीक मॉडल विनिर्देश और संयोजन विवरण पेज या तकनीकी परामर्श में पुष्टि करें।",
+      "es": "Los resultados se muestran por familia de productos. Confirme las especificaciones y combinaciones de cada modelo en la ficha o con nuestro equipo técnico."
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

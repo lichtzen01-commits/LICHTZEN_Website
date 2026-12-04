@@ -1,0 +1,1412 @@
+{
+  "title": "기술의 변화, 공정의 확장.  (/company/history/)",
+  "url": "/company/history/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "회사연혁 | 리트젠 LICHTZEN",
+      "ko": "회사연혁 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "History | LICHTZEN",
+        "zh": "公司沿革 | LICHTZEN",
+        "ja": "沿革 | LICHTZEN",
+        "hi": "इतिहास | LICHTZEN",
+        "es": "Historia | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "1995년 설립부터 Spot UV 경화기, MIR 건조 시스템, UV LED 경화 장치, 살균기 개발까지 리트젠 광원·장비 개발의 주요 연혁입니다.",
+      "ko": "1995년 설립부터 Spot UV 경화기, MIR 건조 시스템, UV LED 경화 장치, 살균기 개발까지 리트젠 광원·장비 개발의 주요 연혁입니다.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN history since 1995: spot UV curing units, MIR drying systems, UV LED curing units and disinfection devices.",
+        "zh": "从1995年成立到点式UV固化机、MIR干燥系统、UV LED固化装置及消毒设备开发，LICHTZEN光源·设备开发的主要沿革。",
+        "ja": "1995年の設立から、スポットUV硬化装置、MIR乾燥システム、UV LED硬化装置、殺菌装置の開発まで、LICHTZENの光源・装置開発の主な沿革です。",
+        "hi": "1995 से LICHTZEN का इतिहास: स्पॉट UV क्योरिंग यूनिट, MIR ड्रायिंग सिस्टम, UV LED क्योरिंग यूनिट और कीटाणुशोधन उपकरण।",
+        "es": "Historia de LICHTZEN desde 1995: unidades de curado UV puntual, sistemas de secado MIR, unidades de curado UV LED y equipos de desinfección."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 소개",
+      "ko": "리트젠 소개",
+      "tr": {
+        "en": "About LICHTZEN",
+        "zh": "LICHTZEN简介",
+        "ja": "LICHTZENについて",
+        "hi": "LICHTZEN के बारे में",
+        "es": "Acerca de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "인사말",
+      "ko": "인사말",
+      "tr": {
+        "en": "Greeting",
+        "zh": "致辞",
+        "ja": "ごあいさつ",
+        "hi": "अभिवादन",
+        "es": "Saludo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "연혁",
+      "ko": "연혁",
+      "tr": {
+        "en": "History",
+        "zh": "发展历程",
+        "ja": "沿革",
+        "hi": "इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "사업부·조직",
+      "ko": "사업부·조직",
+      "tr": {
+        "en": "Divisions & organization",
+        "zh": "事业部与组织",
+        "ja": "事業部・組織",
+        "hi": "विभाग और संगठन",
+        "es": "Divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "특허·인증",
+      "ko": "특허·인증",
+      "tr": {
+        "en": "Patents & certificates",
+        "zh": "专利与认证",
+        "ja": "特許・認証",
+        "hi": "पेटेंट और प्रमाणपत्र",
+        "es": "Patentes y certificados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "채용",
+      "ko": "채용",
+      "tr": {
+        "en": "Careers",
+        "zh": "招聘",
+        "ja": "採用情報",
+        "hi": "करियर",
+        "es": "Empleo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "오시는 길",
+      "ko": "오시는 길",
+      "tr": {
+        "en": "Location",
+        "zh": "交通指南",
+        "ja": "アクセス",
+        "hi": "स्थान",
+        "es": "Ubicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "OUR HISTORY",
+      "ko": "OUR HISTORY",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "기술의 변화, 공정의 확장.",
+      "ko": "기술의 변화, 공정의 확장.",
+      "tr": {
+        "en": "Changing technology, expanding processes.",
+        "zh": "技术的变化，工艺的拓展。",
+        "ja": "技術の変化、工程の拡張。",
+        "hi": "तकनीक में बदलाव, प्रक्रियाओं का विस्तार।",
+        "es": "Cambio tecnológico, procesos en expansión."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 기술의 변화, 공정의 확장.",
+      "base": "리트젠의 설립과 광원·장비 개발의 주요 기록입니다.",
+      "ko": "리트젠의 설립과 광원·장비 개발의 주요 기록입니다.",
+      "tr": {
+        "en": "Key milestones in LICHTZEN's founding and light source and equipment development.",
+        "zh": "LICHTZEN的创立及光源·设备开发的主要记录。",
+        "ja": "LICHTZENの設立と光源・装置開発の主な記録です。",
+        "hi": "LICHTZEN की स्थापना और प्रकाश स्रोत व उपकरण विकास के प्रमुख पड़ाव।",
+        "es": "Hitos clave de la fundación de LICHTZEN y del desarrollo de fuentes de luz y equipos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "1995 →",
+      "ko": "1995 →",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 1995 →",
+      "base": "광원에서 시스템까지",
+      "ko": "광원에서 시스템까지",
+      "tr": {
+        "en": "From light sources to systems,",
+        "zh": "从光源到系统",
+        "ja": "光源からシステムまで",
+        "hi": "प्रकाश स्रोत से सिस्टम तक",
+        "es": "De la fuente de luz al sistema"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 1995 →",
+      "base": "이어온 기술의 기록",
+      "ko": "이어온 기술의 기록",
+      "tr": {
+        "en": "a continuous record of technology",
+        "zh": "持续积累的技术记录",
+        "ja": "積み重ねてきた技術の記録",
+        "hi": "निरंतर तकनीकी रिकॉर्ड",
+        "es": "Un historial tecnológico continuo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 1995 →",
+      "base": "특허·인증 보기",
+      "ko": "특허·인증 보기",
+      "tr": {
+        "en": "View patents & certifications",
+        "zh": "查看专利·认证",
+        "ja": "特許・認証を見る",
+        "hi": "पेटेंट और प्रमाणन देखें",
+        "es": "Ver patentes y certificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2025",
+      "ko": "2025",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2025",
+      "base": "신임대표 취임",
+      "ko": "신임대표 취임",
+      "tr": {
+        "en": "New CEO appointed",
+        "zh": "新任代表就任",
+        "ja": "新代表就任",
+        "hi": "नए CEO की नियुक्ति",
+        "es": "Nombramiento del nuevo CEO"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2025",
+      "base": "국내 의료환경에 적합한 자외선 소독기 개발(국책과제) 완료 및 판매",
+      "ko": "국내 의료환경에 적합한 자외선 소독기 개발(국책과제) 완료 및 판매",
+      "tr": {
+        "en": "Completed (national R&D project) and launched a UV disinfection device suited to Korean healthcare settings",
+        "zh": "完成并销售适合韩国医疗环境的紫外线消毒设备（国家课题）",
+        "ja": "国内医療環境に適した紫外線消毒器の開発（国家プロジェクト）完了および販売",
+        "hi": "कोरियाई स्वास्थ्य सेवा परिवेश के अनुरूप UV कीटाणुशोधन उपकरण का विकास (राष्ट्रीय R&D परियोजना) पूरा और बिक्री शुरू",
+        "es": "Finalización (proyecto nacional de I+D) y lanzamiento de un desinfectante UV adaptado al entorno sanitario coreano"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2025",
+      "base": "UV LED관련 신규 특허 출원",
+      "ko": "UV LED관련 신규 특허 출원",
+      "tr": {
+        "en": "Filed new UV LED patents",
+        "zh": "申请UV LED相关新专利",
+        "ja": "UV LED関連の新規特許出願",
+        "hi": "UV LED संबंधी नए पेटेंट आवेदन",
+        "es": "Solicitud de nuevas patentes de UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2024",
+      "ko": "2024",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2024",
+      "base": "Far-UVC(222nm) 광원 개발",
+      "ko": "Far-UVC(222nm) 광원 개발",
+      "tr": {
+        "en": "Developed a Far-UVC (222 nm) light source",
+        "zh": "开发Far-UVC（222nm）光源",
+        "ja": "Far-UVC（222nm）光源の開発",
+        "hi": "Far-UVC (222 nm) प्रकाश स्रोत का विकास",
+        "es": "Desarrollo de una fuente de luz Far-UVC (222 nm)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2016",
+      "ko": "2016",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2016",
+      "base": "2016. 04",
+      "ko": "2016. 04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2016",
+      "base": "LED IR 경화기 개발 및 판매 진행",
+      "ko": "LED IR 경화기 개발 및 판매 진행",
+      "tr": {
+        "en": "Developed and began selling LED IR curing units",
+        "zh": "开发并销售LED IR固化设备",
+        "ja": "LED IR硬化装置の開発と販売",
+        "hi": "LED IR क्योरिंग उपकरण का विकास और बिक्री",
+        "es": "Desarrollo y venta de equipos de curado LED IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2015",
+      "ko": "2015",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2015",
+      "base": "2015. 02",
+      "ko": "2015. 02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2015",
+      "base": "LED MINI SPOT 출시",
+      "ko": "LED MINI SPOT 출시",
+      "tr": {
+        "en": "Launched LED MINI SPOT",
+        "zh": "推出LED MINI SPOT",
+        "ja": "LED MINI SPOT発売",
+        "hi": "LED MINI SPOT लॉन्च",
+        "es": "Lanzamiento de LED MINI SPOT"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2014",
+      "ko": "2014",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2014",
+      "base": "2014. 11",
+      "ko": "2014. 11",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2014",
+      "base": "LCD, OLED 라인 상면 측면 복합 경화기 공급 진행 중",
+      "ko": "LCD, OLED 라인 상면 측면 복합 경화기 공급 진행 중",
+      "tr": {
+        "en": "Supplying combined top/side curing units for LCD and OLED lines",
+        "zh": "正在供应LCD·OLED生产线顶面·侧面复合固化设备",
+        "ja": "LCD・OLEDライン向け上面・側面複合硬化装置を供給中",
+        "hi": "LCD और OLED लाइनों के लिए ऊपरी/पार्श्व संयुक्त क्योरिंग उपकरण की आपूर्ति जारी",
+        "es": "Suministro de equipos de curado combinado superior/lateral para líneas LCD y OLED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2013",
+      "ko": "2013",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2013",
+      "base": "2013. 09",
+      "ko": "2013. 09",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2013",
+      "base": "군포시 당정동 신축공장으로 이전",
+      "ko": "군포시 당정동 신축공장으로 이전",
+      "tr": {
+        "en": "Moved to a newly built factory in Dangjeong-dong, Gunpo",
+        "zh": "迁入军浦市堂井洞新建工厂",
+        "ja": "軍浦市堂井洞の新工場へ移転",
+        "hi": "गुनपो के दांगजोंग-दोंग में नए कारखाने में स्थानांतरण",
+        "es": "Traslado a la nueva fábrica en Dangjeong-dong, Gunpo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2013",
+      "base": "‘콜드미러를 이용한 자외선조사장치’ 특허 획득",
+      "ko": "‘콜드미러를 이용한 자외선조사장치’ 특허 획득",
+      "tr": {
+        "en": "Patent granted: 'UV irradiation device using a cold mirror'",
+        "zh": "获得“利用冷镜的紫外线照射装置”专利",
+        "ja": "「コールドミラーを用いた紫外線照射装置」特許取得",
+        "hi": "पेटेंट प्राप्त: 'कोल्ड मिरर का उपयोग करने वाला UV विकिरण उपकरण'",
+        "es": "Patente obtenida: 'Dispositivo de irradiación UV con espejo frío'"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2013",
+      "base": "2013. 08",
+      "ko": "2013. 08",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2013",
+      "base": "MIR 램프 CANADA 특허 획득",
+      "ko": "MIR 램프 CANADA 특허 획득",
+      "tr": {
+        "en": "MIR lamp patent granted in Canada",
+        "zh": "获得MIR灯加拿大专利",
+        "ja": "MIRランプ カナダ特許取得",
+        "hi": "MIR लैंप का कनाडा पेटेंट प्राप्त",
+        "es": "Patente de lámpara MIR obtenida en Canadá"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2012",
+      "ko": "2012",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2012",
+      "base": "2012. 11",
+      "ko": "2012. 11",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2012",
+      "base": "부품소재기술부문 국무총리상 수상",
+      "ko": "부품소재기술부문 국무총리상 수상",
+      "tr": {
+        "en": "Prime Minister's Award in parts and materials technology",
+        "zh": "荣获零部件材料技术领域国务总理奖",
+        "ja": "部品素材技術部門 国務総理賞受賞",
+        "hi": "पुर्ज़े और सामग्री तकनीक में प्रधानमंत्री पुरस्कार",
+        "es": "Premio del Primer Ministro en tecnología de piezas y materiales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2012",
+      "base": "2012. 03",
+      "ko": "2012. 03",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2012",
+      "base": "MIR 램프 U.S 특허 획득",
+      "ko": "MIR 램프 U.S 특허 획득",
+      "tr": {
+        "en": "MIR lamp patent granted in the U.S.",
+        "zh": "获得MIR灯美国专利",
+        "ja": "MIRランプ 米国特許取得",
+        "hi": "MIR लैंप का अमेरिकी पेटेंट प्राप्त",
+        "es": "Patente de lámpara MIR obtenida en EE. UU."
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2011",
+      "ko": "2011",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "2011. 12",
+      "ko": "2011. 12",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "‘반도체 표면처리용 UV 조사장치’ 특허 획득",
+      "ko": "‘반도체 표면처리용 UV 조사장치’ 특허 획득",
+      "tr": {
+        "en": "Patent granted: 'UV irradiation device for semiconductor surface treatment'",
+        "zh": "获得“半导体表面处理用UV照射装置”专利",
+        "ja": "「半導体表面処理用UV照射装置」特許取得",
+        "hi": "पेटेंट प्राप्त: 'सेमीकंडक्टर सतह उपचार के लिए UV विकिरण उपकरण'",
+        "es": "Patente obtenida: 'Dispositivo de irradiación UV para tratamiento de superficies de semiconductores'"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "2011. 09",
+      "ko": "2011. 09",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "‘중수소 램프하우징’에 대한 특허 2종 획득",
+      "ko": "‘중수소 램프하우징’에 대한 특허 2종 획득",
+      "tr": {
+        "en": "Two patents granted for a 'deuterium lamp housing'",
+        "zh": "获得“氘灯灯罩”相关专利2项",
+        "ja": "「重水素ランプハウジング」に関する特許2件取得",
+        "hi": "'ड्यूटेरियम लैंप हाउसिंग' के लिए दो पेटेंट प्राप्त",
+        "es": "Dos patentes obtenidas para una 'carcasa de lámpara de deuterio'"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "2011. 06",
+      "ko": "2011. 06",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "수출유망중소기업 선정",
+      "ko": "수출유망중소기업 선정",
+      "tr": {
+        "en": "Selected as a Promising Export SME",
+        "zh": "入选出口潜力中小企业",
+        "ja": "輸出有望中小企業に選定",
+        "hi": "संभावनाशील निर्यातक SME के रूप में चयन",
+        "es": "Seleccionada como pyme exportadora prometedora"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2011",
+      "base": "경기 E-프론티어 기업 선정",
+      "ko": "경기 E-프론티어 기업 선정",
+      "tr": {
+        "en": "Selected as a Gyeonggi E-Frontier company",
+        "zh": "入选京畿E-Frontier企业",
+        "ja": "京畿E-フロンティア企業に選定",
+        "hi": "ग्योंगगी E-फ्रंटियर कंपनी के रूप में चयन",
+        "es": "Seleccionada como empresa Gyeonggi E-Frontier"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2010",
+      "ko": "2010",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "2010. 10",
+      "ko": "2010. 10",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "MIR 램프 디자인 등록 완료",
+      "ko": "MIR 램프 디자인 등록 완료",
+      "tr": {
+        "en": "MIR lamp design registered",
+        "zh": "完成MIR灯外观设计注册",
+        "ja": "MIRランプ意匠登録完了",
+        "hi": "MIR लैंप डिज़ाइन पंजीकरण पूरा",
+        "es": "Registro de diseño de la lámpara MIR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "2010. 09",
+      "ko": "2010. 09",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "대만 TPCA 전시회 출품",
+      "ko": "대만 TPCA 전시회 출품",
+      "tr": {
+        "en": "Exhibited at TPCA Show, Taiwan",
+        "zh": "参展台湾TPCA展",
+        "ja": "台湾TPCA展に出展",
+        "hi": "ताइवान TPCA शो में प्रदर्शन",
+        "es": "Exposición en TPCA Show, Taiwán"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "2010. 04",
+      "ko": "2010. 04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "일본 Finetech 전시회 출품",
+      "ko": "일본 Finetech 전시회 출품",
+      "tr": {
+        "en": "Exhibited at Finetech Japan",
+        "zh": "参展日本Finetech展",
+        "ja": "日本ファインテック展に出展",
+        "hi": "फ़ाइनटेक जापान में प्रदर्शन",
+        "es": "Exposición en Finetech Japan"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "2010. 01",
+      "ko": "2010. 01",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2010",
+      "base": "UV LED 경화 시스템 출시",
+      "ko": "UV LED 경화 시스템 출시",
+      "tr": {
+        "en": "Launched UV LED curing systems",
+        "zh": "推出UV LED固化系统",
+        "ja": "UV LED硬化システム発売",
+        "hi": "UV LED क्योरिंग सिस्टम लॉन्च",
+        "es": "Lanzamiento de sistemas de curado UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "2000–2009",
+      "ko": "2000–2009",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2009. 09",
+      "ko": "2009. 09",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "중적외선 램프 제조기술 특허 등록",
+      "ko": "중적외선 램프 제조기술 특허 등록",
+      "tr": {
+        "en": "Patent registered for mid-infrared lamp manufacturing technology",
+        "zh": "中红外灯制造技术专利注册",
+        "ja": "中赤外線ランプ製造技術の特許登録",
+        "hi": "मध्य-इन्फ्रारेड लैंप निर्माण तकनीक का पेटेंट पंजीकरण",
+        "es": "Patente de tecnología de fabricación de lámparas de infrarrojo medio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2009. 04",
+      "ko": "2009. 04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "분석기용 UV 램프 개발",
+      "ko": "분석기용 UV 램프 개발",
+      "tr": {
+        "en": "Developed UV lamps for analytical instruments",
+        "zh": "开发分析仪用UV灯",
+        "ja": "分析装置用UVランプの開発",
+        "hi": "विश्लेषण उपकरणों के लिए UV लैंप का विकास",
+        "es": "Desarrollo de lámparas UV para instrumentos analíticos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "특수 노광 램프 개발",
+      "ko": "특수 노광 램프 개발",
+      "tr": {
+        "en": "Developed special exposure lamps",
+        "zh": "开发特殊曝光灯",
+        "ja": "特殊露光ランプの開発",
+        "hi": "विशेष एक्सपोज़र लैंप का विकास",
+        "es": "Desarrollo de lámparas de exposición especiales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2008. 06",
+      "ko": "2008. 06",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "MIR 건조 시스템 개발",
+      "ko": "MIR 건조 시스템 개발",
+      "tr": {
+        "en": "Developed MIR drying systems",
+        "zh": "开发MIR干燥系统",
+        "ja": "MIR乾燥システムの開発",
+        "hi": "MIR ड्रायिंग सिस्टम का विकास",
+        "es": "Desarrollo de sistemas de secado MIR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "질소 퍼지형 UV 경화 시스템 국내 최초 개발·양산",
+      "ko": "질소 퍼지형 UV 경화 시스템 국내 최초 개발·양산",
+      "tr": {
+        "en": "First in Korea to develop and mass-produce nitrogen-purged UV curing systems",
+        "zh": "韩国首家开发并量产氮气吹扫型UV固化系统",
+        "ja": "窒素パージ型UV硬化システムを韓国で初めて開発・量産",
+        "hi": "नाइट्रोजन-पर्ज UV क्योरिंग सिस्टम का कोरिया में पहला विकास और बड़े पैमाने पर उत्पादन",
+        "es": "Primera en Corea en desarrollar y producir en serie sistemas de curado UV con purga de nitrógeno"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2007. 12",
+      "ko": "2007. 12",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "SPOT UV 조사기 CE 마크 인증 획득",
+      "ko": "SPOT UV 조사기 CE 마크 인증 획득",
+      "tr": {
+        "en": "CE mark obtained for SPOT UV irradiator",
+        "zh": "SPOT UV照射器获得CE认证",
+        "ja": "SPOT UV照射器 CEマーク取得",
+        "hi": "SPOT UV इरेडिएटर के लिए CE मार्क प्राप्त",
+        "es": "Marcado CE del irradiador SPOT UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2007. 11",
+      "ko": "2007. 11",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "구매조건부 신제품 개발 사업 과제 선정",
+      "ko": "구매조건부 신제품 개발 사업 과제 선정",
+      "tr": {
+        "en": "Selected for a purchase-conditional new product development project",
+        "zh": "入选采购条件型新产品开发项目",
+        "ja": "購買条件付き新製品開発事業に選定",
+        "hi": "क्रय-शर्त आधारित नए उत्पाद विकास परियोजना में चयन",
+        "es": "Seleccionada para un proyecto de desarrollo de nuevos productos con compra condicionada"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2007. 02",
+      "ko": "2007. 02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "자외선 조사장치 특허 등록",
+      "ko": "자외선 조사장치 특허 등록",
+      "tr": {
+        "en": "Patent registered for UV irradiation device",
+        "zh": "紫外线照射装置专利注册",
+        "ja": "紫外線照射装置の特許登録",
+        "hi": "UV विकिरण उपकरण का पेटेंट पंजीकरण",
+        "es": "Patente de dispositivo de irradiación UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006. 11",
+      "ko": "2006. 11",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006 수출의 날 수상 (제63726호)",
+      "ko": "2006 수출의 날 수상 (제63726호)",
+      "tr": {
+        "en": "2006 Trade Day award (No. 63726)",
+        "zh": "荣获2006年贸易日奖（第63726号）",
+        "ja": "2006年 貿易の日受賞（第63726号）",
+        "hi": "2006 व्यापार दिवस पुरस्कार (सं. 63726)",
+        "es": "Premio del Día del Comercio 2006 (n.º 63726)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "ISO 14001 환경경영시스템 인증 획득 (ISCEM-0434)",
+      "ko": "ISO 14001 환경경영시스템 인증 획득 (ISCEM-0434)",
+      "tr": {
+        "en": "ISO 14001 environmental management system certified (ISCEM-0434)",
+        "zh": "获得ISO 14001环境管理体系认证（ISCEM-0434）",
+        "ja": "ISO 14001環境マネジメントシステム認証取得（ISCEM-0434）",
+        "hi": "ISO 14001 पर्यावरण प्रबंधन प्रणाली प्रमाणन (ISCEM-0434)",
+        "es": "Certificación ISO 14001 de gestión ambiental (ISCEM-0434)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006. 10",
+      "ko": "2006. 10",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006 벤처기업상 수상 (제225호)",
+      "ko": "2006 벤처기업상 수상 (제225호)",
+      "tr": {
+        "en": "2006 Venture Company Award (No. 225)",
+        "zh": "荣获2006年风险企业奖（第225号）",
+        "ja": "2006年 ベンチャー企業賞受賞（第225号）",
+        "hi": "2006 वेंचर कंपनी पुरस्कार (सं. 225)",
+        "es": "Premio a la Empresa de Riesgo 2006 (n.º 225)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006. 08",
+      "ko": "2006. 08",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2006 경영혁신기업 선정 (060516-00029)",
+      "ko": "2006 경영혁신기업 선정 (060516-00029)",
+      "tr": {
+        "en": "Selected as a 2006 Management Innovation Company (060516-00029)",
+        "zh": "入选2006年经营创新企业（060516-00029）",
+        "ja": "2006年 経営革新企業に選定（060516-00029）",
+        "hi": "2006 प्रबंधन नवाचार कंपनी के रूप में चयन (060516-00029)",
+        "es": "Seleccionada como Empresa de Innovación en Gestión 2006 (060516-00029)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2005. 11",
+      "ko": "2005. 11",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "스포트 자외선 경화기 특허 등록",
+      "ko": "스포트 자외선 경화기 특허 등록",
+      "tr": {
+        "en": "Patent registered for spot UV curing unit",
+        "zh": "点式紫外线固化机专利注册",
+        "ja": "スポット紫外線硬化装置の特許登録",
+        "hi": "स्पॉट UV क्योरिंग यूनिट का पेटेंट पंजीकरण",
+        "es": "Patente de unidad de curado UV puntual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2005. 07",
+      "ko": "2005. 07",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "사명 변경 : ㈜제일UV → ㈜리트젠",
+      "ko": "사명 변경 : ㈜제일UV → ㈜리트젠",
+      "tr": {
+        "en": "Company renamed: Jeil UV Co., Ltd. → LICHTZEN Co., Ltd.",
+        "zh": "公司更名：Jeil UV Co., Ltd. → LICHTZEN Co., Ltd.",
+        "ja": "社名変更：Jeil UV Co., Ltd. → LICHTZEN Co., Ltd.",
+        "hi": "नाम परिवर्तन: Jeil UV Co., Ltd. → LICHTZEN Co., Ltd.",
+        "es": "Cambio de nombre: Jeil UV Co., Ltd. → LICHTZEN Co., Ltd."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004. 08",
+      "ko": "2004. 08",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004 수출유망중소기업 선정 (07경기-82)",
+      "ko": "2004 수출유망중소기업 선정 (07경기-82)",
+      "tr": {
+        "en": "Selected as a 2004 Promising Export SME (07Gyeonggi-82)",
+        "zh": "入选2004年出口潜力中小企业（07京畿-82）",
+        "ja": "2004年 輸出有望中小企業に選定（07京畿-82）",
+        "hi": "2004 संभावनाशील निर्यातक SME के रूप में चयन (07Gyeonggi-82)",
+        "es": "Seleccionada como pyme exportadora prometedora 2004 (07Gyeonggi-82)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004. 07",
+      "ko": "2004. 07",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004 경기유망중소기업 선정 (2004-129)",
+      "ko": "2004 경기유망중소기업 선정 (2004-129)",
+      "tr": {
+        "en": "Selected as a 2004 Promising Gyeonggi SME (2004-129)",
+        "zh": "入选2004年京畿潜力中小企业（2004-129）",
+        "ja": "2004年 京畿有望中小企業に選定（2004-129）",
+        "hi": "2004 संभावनाशील ग्योंगगी SME के रूप में चयन (2004-129)",
+        "es": "Seleccionada como pyme prometedora de Gyeonggi 2004 (2004-129)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004. 05",
+      "ko": "2004. 05",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2004 이노비즈 기업 선정 (r4061-00036)",
+      "ko": "2004 이노비즈 기업 선정 (r4061-00036)",
+      "tr": {
+        "en": "Certified as a 2004 INNOBIZ company (r4061-00036)",
+        "zh": "入选2004年INNOBIZ企业（r4061-00036）",
+        "ja": "2004年 INNOBIZ企業に選定（r4061-00036）",
+        "hi": "2004 INNOBIZ कंपनी के रूप में प्रमाणित (r4061-00036)",
+        "es": "Certificada como empresa INNOBIZ 2004 (r4061-00036)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2003. 08",
+      "ko": "2003. 08",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "SPOT UV 조사기 국내 최초 개발",
+      "ko": "SPOT UV 조사기 국내 최초 개발",
+      "tr": {
+        "en": "First in Korea to develop a SPOT UV irradiator",
+        "zh": "韩国首家开发SPOT UV照射器",
+        "ja": "SPOT UV照射器を韓国で初めて開発",
+        "hi": "SPOT UV इरेडिएटर का कोरिया में पहला विकास",
+        "es": "Primera en Corea en desarrollar un irradiador SPOT UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2002. 06",
+      "ko": "2002. 06",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "응용광기술연구소 설립",
+      "ko": "응용광기술연구소 설립",
+      "tr": {
+        "en": "Founded the Applied Light Technology Research Institute",
+        "zh": "成立应用光技术研究所",
+        "ja": "応用光技術研究所を設立",
+        "hi": "अनुप्रयुक्त प्रकाश प्रौद्योगिकी अनुसंधान संस्थान की स्थापना",
+        "es": "Fundación del Instituto de Investigación en Tecnología de Luz Aplicada"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2002. 05",
+      "ko": "2002. 05",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "벤처기업 지정 (제 2008010316호)",
+      "ko": "벤처기업 지정 (제 2008010316호)",
+      "tr": {
+        "en": "Certified as a venture company (No. 2008010316)",
+        "zh": "认定为风险企业（第2008010316号）",
+        "ja": "ベンチャー企業に指定（第2008010316号）",
+        "hi": "वेंचर कंपनी के रूप में प्रमाणित (सं. 2008010316)",
+        "es": "Certificada como empresa de riesgo (n.º 2008010316)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "2000. 01",
+      "ko": "2000. 01",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "㈜ 제일UV 법인 전환",
+      "ko": "㈜ 제일UV 법인 전환",
+      "tr": {
+        "en": "Incorporated as Jeil UV Co., Ltd.",
+        "zh": "改制为Jeil UV Co., Ltd.（法人）",
+        "ja": "Jeil UV Co., Ltd.として法人化",
+        "hi": "Jeil UV Co., Ltd. के रूप में निगमन",
+        "es": "Constitución como Jeil UV Co., Ltd."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 2000–2009",
+      "base": "ISO 9001 품질경영시스템 인증 획득 (제20080103616호)",
+      "ko": "ISO 9001 품질경영시스템 인증 획득 (제20080103616호)",
+      "tr": {
+        "en": "ISO 9001 quality management system certified (No. 20080103616)",
+        "zh": "获得ISO 9001质量管理体系认证（第20080103616号）",
+        "ja": "ISO 9001品質マネジメントシステム認証取得（第20080103616号）",
+        "hi": "ISO 9001 गुणवत्ता प्रबंधन प्रणाली प्रमाणन (सं. 20080103616)",
+        "es": "Certificación ISO 9001 de gestión de calidad (n.º 20080103616)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "1990s",
+      "ko": "1990s",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 1990s",
+      "base": "1995. 04",
+      "ko": "1995. 04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 1990s",
+      "base": "제일UV 설립 (대표 : 김용선)",
+      "ko": "제일UV 설립 (대표 : 김용선)",
+      "tr": {
+        "en": "Jeil UV founded (CEO: Kim Yong-seon)",
+        "zh": "Jeil UV成立（代表：Kim Yong-seon）",
+        "ja": "Jeil UV設立（代表：Kim Yong-seon）",
+        "hi": "Jeil UV की स्थापना (CEO: Kim Yong-seon)",
+        "es": "Fundación de Jeil UV (CEO: Kim Yong-seon)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 1990s",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

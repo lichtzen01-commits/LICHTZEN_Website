@@ -1,0 +1,60 @@
+{
+  "title": "UV Lamp 3D Configurator — 램프 사양 설계  (/lamp/)",
+  "url": "/lamp/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "UV Lamp 3D Configurator | 리트젠 LICHTZEN",
+      "ko": "UV Lamp 3D Configurator | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "UV Lamp 3D Configurator | LICHTZEN",
+        "zh": "UV灯3D配置器 | LICHTZEN",
+        "ja": "UVランプ3Dコンフィギュレーター | LICHTZEN",
+        "hi": "UV लैंप 3D कॉन्फ़िगरेटर | LICHTZEN",
+        "es": "Configurador 3D de lámparas UV | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "UV 램프 3D 설계 도구. 램프 규격과 베이스 종류, 전장·발광장 치수를 직접 선택하고 참고 도면(SVG·DXF)을 내려받아 견적·샘플 요청에 활용하세요.",
+      "ko": "UV 램프 3D 설계 도구. 램프 규격과 베이스 종류, 전장·발광장 치수를 직접 선택하고 참고 도면(SVG·DXF)을 내려받아 견적·샘플 요청에 활용하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "3D UV lamp design tool: choose lamp size, base type, overall and arc length, then download a reference drawing (SVG/DXF) for a quote or sample request.",
+        "zh": "UV灯3D设计工具：选择灯规格、灯座类型、全长·发光长度，下载参考图纸（SVG·DXF），用于报价或样品申请。",
+        "ja": "UVランプ3D設計ツール。ランプ規格、ベースの種類、全長・発光長を選び、参考図面（SVG・DXF）をダウンロードして見積・サンプル依頼に活用できます。",
+        "hi": "3D UV लैंप डिज़ाइन टूल: लैंप आकार, बेस प्रकार और लंबाई चुनें, फिर कोटेशन या सैंपल के लिए संदर्भ ड्रॉइंग (SVG/DXF) डाउनलोड करें।",
+        "es": "Herramienta 3D de diseño de lámparas UV: elija tamaño, casquillo y longitudes, y descargue un plano de referencia (SVG/DXF) para pedir presupuesto o muestras."
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "UV Lamp 3D Configurator — 램프 사양 설계",
+      "ko": "UV Lamp 3D Configurator — 램프 사양 설계",
+      "tr": {
+        "en": "UV Lamp 3D Configurator — lamp specification design",
+        "zh": "UV灯3D配置器 — 灯规格设计",
+        "ja": "UVランプ3Dコンフィギュレーター — ランプ仕様設計",
+        "hi": "UV लैंप 3D कॉन्फ़िगरेटर — लैंप विनिर्देश डिज़ाइन",
+        "es": "Configurador 3D de lámparas UV — diseño de especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV Lamp 3D Configurator ",
+      "base": "(function(){var f=document.querySelector(\".lamp-frame\"),l=(document.documentElement.getAttribute(\"data-static-lang\")||\"ko\").slice(0,2),u=f.getAttribute(\"src\");f.setAttribute(\"src\",u.split(\"?\")[0]+\"?lang=\"+l);document.addEventListener(\"click\",function(e){var x=e.target.closest&&e.target.closest(\"[data-lamp-close]\");if(!x)return;try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back();}}catch(err){}});})();",
+      "ko": "(function(){var f=document.querySelector(\".lamp-frame\"),l=(document.documentElement.getAttribute(\"data-static-lang\")||\"ko\").slice(0,2),u=f.getAttribute(\"src\");f.setAttribute(\"src\",u.split(\"?\")[0]+\"?lang=\"+l);document.addEventListener(\"click\",function(e){var x=e.target.closest&&e.target.closest(\"[data-lamp-close]\");if(!x)return;try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back();}}catch(err){}});})();",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    }
+  ]
+}

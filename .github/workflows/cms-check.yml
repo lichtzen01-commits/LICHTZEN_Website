@@ -1,0 +1,30 @@
+name: Check editor changes
+
+# Runs on the review branches the editor (/admin) makes (cms/...), before they are published.
+# It builds the site with the change and lists anything to fix on the run's summary page
+# (missing translations, photos not found, texts that are no longer on the page).
+on:
+  pull_request:
+    paths:
+      - "content/**"
+      - "deploy/site/assets/media/cms/**"
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install beautifulsoup4==4.15.0 pillow==12.3.0
+      - name: Build with the change
+        run: |
+          cp -r deploy/site _site
+          scripts/build_deploy.sh _site

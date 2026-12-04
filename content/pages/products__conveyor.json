@@ -1,0 +1,693 @@
+{
+  "title": "컨베이어  (/products/conveyor/)",
+  "url": "/products/conveyor/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "UNI-CON 알루미늄 프레임 컨베이어 | 리트젠 LICHTZEN",
+      "ko": "UNI-CON 알루미늄 프레임 컨베이어 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "UNI-CON Aluminium Frame Conveyor | LICHTZEN",
+        "zh": "UNI-CON铝框输送机 | LICHTZEN",
+        "ja": "UNI-CONアルミフレームコンベア | LICHTZEN",
+        "hi": "UNI-CON एल्युमिनियम फ़्रेम कन्वेयर | LICHTZEN",
+        "es": "Transportador con bastidor de aluminio UNI-CON | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "UNI-CON 알루미늄 압출 프레임 컨베이어. 아노다이징 처리로 내식성과 강도가 높고 T홈으로 센서·실린더·브래킷을 원하는 위치에 설치합니다.",
+      "ko": "UNI-CON 알루미늄 압출 프레임 컨베이어. 아노다이징 처리로 내식성과 강도가 높고 T홈으로 센서·실린더·브래킷을 원하는 위치에 설치합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "UNI-CON extruded aluminium frame conveyor: anodized for corrosion resistance and strength, with T-slots to mount sensors, cylinders and brackets anywhere.",
+        "zh": "UNI-CON铝挤压框架输送机。经阳极氧化处理，耐腐蚀性和强度高，可通过T形槽在所需位置安装传感器·气缸·支架。",
+        "ja": "UNI-CONアルミ押出フレームコンベア。アルマイト処理で耐食性と強度が高く、T溝でセンサー・シリンダー・ブラケットを好きな位置に取り付けられます。",
+        "hi": "UNI-CON एक्सट्रूडेड एल्युमिनियम फ़्रेम कन्वेयर: एनोडाइज़्ड होने से जंग-प्रतिरोधी और मज़बूत, T-स्लॉट से सेंसर, सिलेंडर और ब्रैकेट कहीं भी लगाए जा सकते हैं।",
+        "es": "Transportador UNI-CON de perfil de aluminio extruido: anodizado para resistencia a la corrosión y robustez, con ranuras en T para montar sensores, cilindros y soportes donde quiera."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / 컨베이어·부품",
+      "ko": "제품 / 컨베이어·부품",
+      "tr": {
+        "en": "Products / Conveyors·parts",
+        "zh": "产品 / 输送机·零部件",
+        "ja": "製品 / コンベア・部品",
+        "hi": "उत्पाद / कन्वेयर·पुर्ज़े",
+        "es": "Productos / Transportadores·piezas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "컨베이어",
+      "ko": "컨베이어",
+      "tr": {
+        "en": "Conveyor",
+        "zh": "输送机",
+        "ja": "コンベア",
+        "hi": "कन्वेयर",
+        "es": "Transportador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "작업 환경과 이송 조건에 맞춰 검토하는 벨트 컨베이어입니다. 프레임 구조와 구동 조건을 확인할 수 있습니다.",
+      "ko": "작업 환경과 이송 조건에 맞춰 검토하는 벨트 컨베이어입니다. 프레임 구조와 구동 조건을 확인할 수 있습니다.",
+      "tr": {
+        "en": "Belt conveyor reviewed for your working environment and conveying conditions. Check frame structure and drive options.",
+        "zh": "根据作业环境和输送条件评估的皮带输送机，可确认框架结构和驱动条件。",
+        "ja": "作業環境と搬送条件に合わせて検討するベルトコンベアです。フレーム構造と駆動条件を確認できます。",
+        "hi": "कार्य वातावरण और परिवहन शर्तों के अनुसार चुना जाने वाला बेल्ट कन्वेयर। फ़्रेम संरचना और ड्राइव विकल्प देखें।",
+        "es": "Transportador de banda revisado según su entorno de trabajo y condiciones de transporte. Consulte estructura y accionamiento."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 컨베이어",
+      "base": "/assets/optimized/be08f86da32c.webp",
+      "ko": "/assets/optimized/be08f86da32c.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 컨베이어",
+      "base": "PARTS",
+      "ko": "PARTS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 컨베이어",
+      "base": "컨베이어·부품",
+      "ko": "컨베이어·부품",
+      "tr": {
+        "en": "Conveyors & components",
+        "zh": "输送机与部件",
+        "ja": "コンベア・部品",
+        "hi": "कन्वेयर और पुर्जे",
+        "es": "Transportadores y componentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 컨베이어",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 컨베이어",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 컨베이어",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 컨베이어",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 컨베이어",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 컨베이어",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 컨베이어",
+      "base": "CLEAN화를 추구하는 작업환경에 최적인 디자인입니다.",
+      "ko": "CLEAN화를 추구하는 작업환경에 최적인 디자인입니다.",
+      "tr": {
+        "en": "A design ideal for clean working environments.",
+        "zh": "最适合追求洁净作业环境的设计。",
+        "ja": "クリーンな作業環境に最適なデザインです。",
+        "hi": "स्वच्छ कार्य वातावरण के लिए आदर्श डिज़ाइन।",
+        "es": "Un diseño ideal para entornos de trabajo limpios."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 컨베이어",
+      "base": "UNI-CON FRAME은 독특한 ALUMINUM 압출 PROFILE 구조로서 ANODIZING AND COATING 처리를 한 관계로\n\t\t\t      내식성은 물론 강도 면에서도 상당히 뛰어납니다. 측면 및 상부의 T홈은 사용자가 필요한 위치에\n\t\t\t      SENSOR, CYLINDER, 각종 BRACKET 등을 임의의 위치에 취부할 수 있게끔 사각 NUT, T-NUT, T-BOLT를\n\t\t\t      용이하게 삽입할 수 있도록 제작되어 있습니다.",
+      "ko": "UNI-CON FRAME은 독특한 ALUMINUM 압출 PROFILE 구조로서 ANODIZING AND COATING 처리를 한 관계로\n\t\t\t      내식성은 물론 강도 면에서도 상당히 뛰어납니다. 측면 및 상부의 T홈은 사용자가 필요한 위치에\n\t\t\t      SENSOR, CYLINDER, 각종 BRACKET 등을 임의의 위치에 취부할 수 있게끔 사각 NUT, T-NUT, T-BOLT를\n\t\t\t      용이하게 삽입할 수 있도록 제작되어 있습니다.",
+      "tr": {
+        "en": "The UNI-CON FRAME uses a distinctive extruded aluminium profile with anodizing and coating, giving it excellent corrosion resistance and strength. T-slots on the sides and top are designed so square nuts, T-nuts and T-bolts can easily be inserted to mount sensors, cylinders and brackets wherever needed.",
+        "zh": "UNI-CON FRAME采用独特的铝挤压型材结构，经阳极氧化及涂层处理，耐腐蚀性和强度都非常出色。侧面和顶部的T形槽便于插入方螺母、T形螺母、T形螺栓，用户可在所需位置安装传感器、气缸及各种支架。",
+        "ja": "UNI-CON FRAMEは独自のアルミ押出プロファイル構造で、アルマイトおよびコーティング処理により耐食性はもちろん強度にも優れています。側面と上面のT溝は、角ナット、Tナット、Tボルトを容易に挿入できるよう作られており、センサー、シリンダー、各種ブラケットを必要な位置に取り付けられます。",
+        "hi": "UNI-CON FRAME एक विशिष्ट एक्सट्रूडेड एल्युमिनियम प्रोफ़ाइल है जिस पर एनोडाइज़िंग और कोटिंग की गई है, इसलिए यह जंग-प्रतिरोध और मज़बूती दोनों में उत्कृष्ट है। किनारों और ऊपर के T-स्लॉट में चौकोर नट, T-नट और T-बोल्ट आसानी से डाले जा सकते हैं ताकि सेंसर, सिलेंडर और ब्रैकेट ज़रूरत की जगह लगाए जा सकें।",
+        "es": "El UNI-CON FRAME utiliza un perfil de aluminio extruido con anodizado y recubrimiento, lo que le da excelente resistencia a la corrosión y robustez. Las ranuras en T laterales y superiores permiten insertar fácilmente tuercas cuadradas, tuercas en T y tornillos en T para montar sensores, cilindros y soportes donde se necesiten."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 컨베이어",
+      "base": "돌출부위, CHAIN COVER, S/W CONTROL부는 진행 방향의 좌우 어느 쪽도 취부할 수 있습니다\n\t\t\t      (표준은 사진과 같이 진행 방향의 좌측). MOTOR AND CONTROL부는 소음 방지를 위하여 밀폐형으로 되어\n\t\t\t      있습니다. BELT 표면 오염 방지 대책을 고려한 CLEAN CONVEYOR이며, BELT 폭 50~120mm까지는\n\t\t\t      기성화된 제품으로 단납기 대응이 가능합니다. (발주 후, 시운전 설치까지 약 2~3일 내)",
+      "ko": "돌출부위, CHAIN COVER, S/W CONTROL부는 진행 방향의 좌우 어느 쪽도 취부할 수 있습니다\n\t\t\t      (표준은 사진과 같이 진행 방향의 좌측). MOTOR AND CONTROL부는 소음 방지를 위하여 밀폐형으로 되어\n\t\t\t      있습니다. BELT 표면 오염 방지 대책을 고려한 CLEAN CONVEYOR이며, BELT 폭 50~120mm까지는\n\t\t\t      기성화된 제품으로 단납기 대응이 가능합니다. (발주 후, 시운전 설치까지 약 2~3일 내)",
+      "tr": {
+        "en": "Protrusions, chain cover and switch control can be mounted on either side of the travel direction (standard is the left side, as shown). The motor and control unit are enclosed to reduce noise. It is a clean conveyor designed to prevent belt surface contamination, and belt widths of 50–120 mm are stock models with short lead times (about 2–3 days from order to installation and trial run).",
+        "zh": "突出部、链条罩、开关控制部可安装在行进方向的左右任一侧（标准为如图所示的行进方向左侧）。电机和控制部为防噪音的密闭式。这是考虑了防止皮带表面污染的洁净输送机，皮带宽50~120mm为现成产品，可短交期应对（下单后约2~3天内完成安装试运行）。",
+        "ja": "突起部、チェーンカバー、スイッチ制御部は進行方向の左右どちらにも取り付けられます（標準は写真のとおり進行方向の左側）。モーターと制御部は騒音防止のため密閉型です。ベルト表面の汚れ防止を考慮したクリーンコンベアで、ベルト幅50〜120mmまでは既製品として短納期に対応できます（発注後、設置・試運転まで約2〜3日）。",
+        "hi": "उभरे भाग, चेन कवर और स्विच नियंत्रण यात्रा दिशा के किसी भी ओर लगाए जा सकते हैं (मानक बाईं ओर, जैसा फ़ोटो में है)। शोर कम करने के लिए मोटर और नियंत्रण भाग बंद हैं। यह बेल्ट सतह को दूषित होने से बचाने वाला स्वच्छ कन्वेयर है, और 50–120 mm बेल्ट चौड़ाई के मॉडल स्टॉक में हैं जिनका डिलीवरी समय कम है (ऑर्डर से स्थापना व परीक्षण तक लगभग 2–3 दिन)।",
+        "es": "Los salientes, la cubierta de cadena y el control pueden montarse a cualquier lado del sentido de avance (el estándar es el lado izquierdo, como en la foto). El motor y el control están cerrados para reducir el ruido. Es un transportador limpio diseñado para evitar la contaminación de la banda; los anchos de 50–120 mm son modelos de stock con plazos cortos (unos 2–3 días desde el pedido hasta la instalación y la prueba)."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "MAINTENANCE",
+      "ko": "MAINTENANCE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "USER의 입장에서 보다 간단하게 보수 교환할 수 있도록 제작되었습니다. 모든 부분이 BOLT로 조립되어 있어\n\t\t\t    간단하게 분해·조립이 가능하며, 모든 부품의 규격화로 품질의 균일함은 물론 당사의 모든 CONVEYOR와도\n\t\t\t    호환성이 있습니다.",
+      "ko": "USER의 입장에서 보다 간단하게 보수 교환할 수 있도록 제작되었습니다. 모든 부분이 BOLT로 조립되어 있어\n\t\t\t    간단하게 분해·조립이 가능하며, 모든 부품의 규격화로 품질의 균일함은 물론 당사의 모든 CONVEYOR와도\n\t\t\t    호환성이 있습니다.",
+      "tr": {
+        "en": "Designed so users can maintain and replace parts easily. Everything is bolted together for simple disassembly and assembly, and standardized parts give uniform quality and compatibility with all our conveyors.",
+        "zh": "为方便用户维修更换而设计。所有部分均以螺栓组装，可简单拆装；所有零件规格化，不仅品质均一，还与本公司所有输送机通用。",
+        "ja": "ユーザーが簡単に保守・交換できるよう作られています。すべての部分がボルトで組み立てられているため分解・組立が簡単で、全部品の規格化により品質が均一なうえ、当社のすべてのコンベアとも互換性があります。",
+        "hi": "उपयोगकर्ता आसानी से रखरखाव और पुर्ज़े बदल सकें, इस हिसाब से डिज़ाइन किया गया है। सब कुछ बोल्ट से जुड़ा है, इसलिए खोलना-जोड़ना आसान है, और मानकीकृत पुर्ज़े एकसमान गुणवत्ता और हमारे सभी कन्वेयर के साथ अनुकूलता देते हैं।",
+        "es": "Diseñado para que el usuario realice el mantenimiento y el cambio de piezas con facilidad. Todo va atornillado, por lo que se desmonta y monta con sencillez, y las piezas estandarizadas aseguran calidad uniforme y compatibilidad con todos nuestros transportadores."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "UNI-CON BELT CONVEYOR",
+      "ko": "UNI-CON BELT CONVEYOR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 컨베이어",
+      "base": "/assets/legacy/1ff5258210b9.jpg",
+      "ko": "/assets/legacy/1ff5258210b9.jpg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 컨베이어",
+      "base": "UNI-CON Belt Conveyor 제품 이미지",
+      "ko": "UNI-CON Belt Conveyor 제품 이미지",
+      "tr": {
+        "en": "UNI-CON belt conveyor product image",
+        "zh": "UNI-CON皮带输送机产品图片",
+        "ja": "UNI-CONベルトコンベア製品画像",
+        "hi": "UNI-CON बेल्ट कन्वेयर उत्पाद चित्र",
+        "es": "Imagen del transportador de banda UNI-CON"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "UNI-CON은 인간존중을 최우선으로 하여 제작하였습니다. 사용자가 좀 더 편리하도록 보다 가볍고 깨끗하며,\n\t\t\t    보다 미려하고 COMPACT한 구조를 기본 설계의 원칙으로 하였습니다.",
+      "ko": "UNI-CON은 인간존중을 최우선으로 하여 제작하였습니다. 사용자가 좀 더 편리하도록 보다 가볍고 깨끗하며,\n\t\t\t    보다 미려하고 COMPACT한 구조를 기본 설계의 원칙으로 하였습니다.",
+      "tr": {
+        "en": "UNI-CON was built with people first. Lighter, cleaner, better-looking and more compact construction for easier use was the basic design principle.",
+        "zh": "UNI-CON以尊重人为首要原则制造。为让用户使用更方便，以更轻、更洁净、更美观、更紧凑的结构作为基本设计原则。",
+        "ja": "UNI-CONは人間尊重を最優先に製作しました。より使いやすいよう、より軽く清潔で、より美しくコンパクトな構造を基本設計の原則としています。",
+        "hi": "UNI-CON को लोगों को सबसे पहले रखकर बनाया गया है। आसान उपयोग के लिए हल्की, स्वच्छ, सुंदर और कॉम्पैक्ट संरचना इसका मूल डिज़ाइन सिद्धांत था।",
+        "es": "UNI-CON se diseñó pensando primero en las personas. Una construcción más ligera, limpia, estética y compacta para un uso más cómodo fue el principio básico de diseño."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "BELT 폭 50~120mm, 기종 0.7m~20m, 운반 중량 단위 5~50kg/M까지 풍부한 기종을 표준화하여, USER가\n\t\t\t    최적의 기종을 선정할 수 있도록 선택의 폭을 넓혀 놓았습니다.",
+      "ko": "BELT 폭 50~120mm, 기종 0.7m~20m, 운반 중량 단위 5~50kg/M까지 풍부한 기종을 표준화하여, USER가\n\t\t\t    최적의 기종을 선정할 수 있도록 선택의 폭을 넓혀 놓았습니다.",
+      "tr": {
+        "en": "A wide range of standardized models — belt widths of 50–120 mm, lengths of 0.7–20 m and loads of 5–50 kg/m — lets users choose the best model.",
+        "zh": "皮带宽50~120mm、机长0.7m~20m、输送重量5~50kg/m，标准化了丰富的机型，扩大了用户选择最佳机型的范围。",
+        "ja": "ベルト幅50〜120mm、機長0.7〜20m、搬送重量5〜50kg/mまで豊富な機種を標準化し、ユーザーが最適な機種を選べるよう選択肢を広げました。",
+        "hi": "50–120 mm बेल्ट चौड़ाई, 0.7–20 m लंबाई और 5–50 kg/m भार वाले अनेक मानकीकृत मॉडल उपयोगकर्ता को सबसे उपयुक्त मॉडल चुनने देते हैं।",
+        "es": "Una amplia gama de modelos estandarizados —anchos de banda de 50–120 mm, longitudes de 0,7–20 m y cargas de 5–50 kg/m— permite elegir el modelo óptimo."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 컨베이어",
+      "base": "적용",
+      "ko": "적용",
+      "tr": {
+        "en": "Applications",
+        "zh": "应用",
+        "ja": "用途",
+        "hi": "अनुप्रयोग",
+        "es": "Aplicaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "다양한 용도에 사용할 수 있도록 풍부한 기종을 표준화하였습니다. 기판, 전기·전자 부품 및 CLEAN ROOM의\n\t\t\t    제조 LINE, 조립·검사·포장 LINE, 과자류·육류·야채·어류 등의 운반, 공장 내 각종 제조·가공·검사·조립 LINE,\n\t\t\t    PLASTIC 성형에서의 취출 및 자동화 LINE 간 이송, 천정 배치를 이용한 LINE 수분 건조, 분말·미립체 이송 등\n\t\t\t    여러 가지 소형 경량 이송용으로 적용 가능합니다.",
+      "ko": "다양한 용도에 사용할 수 있도록 풍부한 기종을 표준화하였습니다. 기판, 전기·전자 부품 및 CLEAN ROOM의\n\t\t\t    제조 LINE, 조립·검사·포장 LINE, 과자류·육류·야채·어류 등의 운반, 공장 내 각종 제조·가공·검사·조립 LINE,\n\t\t\t    PLASTIC 성형에서의 취출 및 자동화 LINE 간 이송, 천정 배치를 이용한 LINE 수분 건조, 분말·미립체 이송 등\n\t\t\t    여러 가지 소형 경량 이송용으로 적용 가능합니다.",
+      "tr": {
+        "en": "Many models are standardized for a wide range of uses: manufacturing lines for boards, electrical and electronic parts and clean rooms; assembly, inspection and packaging lines; conveying confectionery, meat, vegetables and fish; manufacturing, processing, inspection and assembly lines in factories; take-out from plastic molding and transfer between automated lines; overhead lines for drying; and conveying powders and fine particles — suitable for many small, light-load applications.",
+        "zh": "为适用于多种用途，标准化了丰富的机型。可用于基板、电气·电子零件及洁净室的生产线，组装·检验·包装线，糕点·肉类·蔬菜·鱼类等的输送，工厂内各种制造·加工·检验·组装线，塑料成型的取出及自动化线间的移送，利用顶棚布置的线体水分干燥，粉末·微粒输送等多种小型轻载输送。",
+        "ja": "さまざまな用途に使えるよう豊富な機種を標準化しました。基板、電気・電子部品、クリーンルームの製造ライン、組立・検査・包装ライン、菓子・肉・野菜・魚などの搬送、工場内の各種製造・加工・検査・組立ライン、プラスチック成形品の取り出しと自動化ライン間の移送、天井配置を利用したラインでの水分乾燥、粉体・微粒子の搬送など、さまざまな小型軽量搬送に適用できます。",
+        "hi": "विविध उपयोगों के लिए अनेक मॉडल मानकीकृत हैं: बोर्ड, विद्युत व इलेक्ट्रॉनिक पुर्ज़ों और क्लीन रूम की निर्माण लाइनें; असेंबली, निरीक्षण और पैकेजिंग लाइनें; मिठाई, मांस, सब्ज़ियाँ और मछली का परिवहन; कारख़ानों में निर्माण, प्रसंस्करण, निरीक्षण और असेंबली लाइनें; प्लास्टिक मोल्डिंग से निकासी और स्वचालित लाइनों के बीच स्थानांतरण; ऊपरी लाइनों में सुखाना; और पाउडर व महीन कणों का परिवहन — अनेक छोटे, हल्के भार वाले अनुप्रयोगों के लिए उपयुक्त।",
+        "es": "Hay muchos modelos estandarizados para usos muy diversos: líneas de fabricación de placas, componentes eléctricos y electrónicos y salas limpias; líneas de montaje, inspección y embalaje; transporte de dulces, carne, verduras y pescado; líneas de fabricación, procesamiento, inspección y montaje en fábrica; extracción de piezas de moldeo de plástico y transferencia entre líneas automatizadas; secado en líneas elevadas; y transporte de polvos y partículas finas, entre otras aplicaciones ligeras."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 컨베이어",
+      "base": "/assets/optimized/d93bec643eb7.webp",
+      "ko": "/assets/optimized/d93bec643eb7.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 컨베이어",
+      "base": "이미지명",
+      "ko": "이미지명",
+      "tr": {
+        "en": "Image name",
+        "zh": "图片名称",
+        "ja": "画像名",
+        "hi": "चित्र का नाम",
+        "es": "Nombre de la imagen"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 컨베이어",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "오성유니콘 컨베이어 영상",
+      "ko": "오성유니콘 컨베이어 영상",
+      "tr": {
+        "en": "Ohsung Unicon conveyor videos",
+        "zh": "Ohsung Unicon输送机视频",
+        "ja": "Ohsung Uniconコンベア動画",
+        "hi": "Ohsung Unicon कन्वेयर वीडियो",
+        "es": "Vídeos de transportadores Ohsung Unicon"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 오성유니콘 컨베이어 영상",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상",
+      "base": "/assets/media/yt/nu1Qoe3wMtM.webp",
+      "ko": "/assets/media/yt/nu1Qoe3wMtM.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상",
+      "base": "7C형 수평 벨트 컨베이어",
+      "ko": "7C형 수평 벨트 컨베이어",
+      "tr": {
+        "en": "7C horizontal belt conveyor",
+        "zh": "7C型水平带式输送机",
+        "ja": "7C型水平ベルトコンベア",
+        "hi": "7C क्षैतिज बेल्ट कन्वेयर",
+        "es": "Transportador de banda horizontal 7C"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상",
+      "base": "/assets/media/yt/35-3sQHoGSU.webp",
+      "ko": "/assets/media/yt/35-3sQHoGSU.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상",
+      "base": "슬란트(경사) 컨베이어",
+      "ko": "슬란트(경사) 컨베이어",
+      "tr": {
+        "en": "Slant (incline) conveyor",
+        "zh": "倾斜输送机",
+        "ja": "スラント（傾斜）コンベア",
+        "hi": "स्लैंट (ढलान) कन्वेयर",
+        "es": "Transportador inclinado"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상",
+      "base": "/assets/media/yt/F1OAB2viMIw.webp",
+      "ko": "/assets/media/yt/F1OAB2viMIw.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상",
+      "base": "벨트 컨베이어 (수평형·경사형)",
+      "ko": "벨트 컨베이어 (수평형·경사형)",
+      "tr": {
+        "en": "Belt conveyor (horizontal and incline)",
+        "zh": "带式输送机（水平型·倾斜型）",
+        "ja": "ベルトコンベア（水平型・傾斜型）",
+        "hi": "बेल्ट कन्वेयर (क्षैतिज और ढलान)",
+        "es": "Transportador de banda (horizontal e inclinado)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상",
+      "base": "/assets/media/yt/Wt-tM-dFeoo.webp",
+      "ko": "/assets/media/yt/Wt-tM-dFeoo.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상",
+      "base": "SUS 매쉬 컨베이어",
+      "ko": "SUS 매쉬 컨베이어",
+      "tr": {
+        "en": "Stainless mesh conveyor",
+        "zh": "SUS网带输送机",
+        "ja": "SUSメッシュコンベア",
+        "hi": "स्टेनलेस मेश कन्वेयर",
+        "es": "Transportador de malla inox"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 오성유니콘 컨베이어 영상",
+      "base": "/assets/media/yt/jwcLBUZf9ro.webp",
+      "ko": "/assets/media/yt/jwcLBUZf9ro.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 오성유니콘 컨베이어 영상",
+      "base": "구동 롤러 컨베이어",
+      "ko": "구동 롤러 컨베이어",
+      "tr": {
+        "en": "Drive roller conveyor",
+        "zh": "驱动辊输送机",
+        "ja": "駆動ローラーコンベア",
+        "hi": "ड्राइव रोलर कन्वेयर",
+        "es": "Transportador de rodillos motrices"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 오성유니콘 컨베이어 영상",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

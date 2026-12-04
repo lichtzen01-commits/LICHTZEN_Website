@@ -1,0 +1,305 @@
+{
+  "tr": {
+    "PCB·인쇄·코팅 | 리트젠 LICHTZEN": {
+      "en": "PCB, Printing & Coating | LICHTZEN",
+      "zh": "PCB·印刷·涂布 | LICHTZEN",
+      "ja": "PCB・印刷・コーティング | LICHTZEN",
+      "hi": "PCB, प्रिंटिंग और कोटिंग | LICHTZEN",
+      "es": "PCB, impresión y recubrimiento | LICHTZEN"
+    },
+    "PCB 스크린 인쇄·코팅 후 UV 경화 공정에서 검토할 기판 폭·길이·반송 조건과 리트젠 PCB 인쇄·코팅 UV 시스템, 양면 경화 장비를 확인하세요.": {
+      "en": "UV curing after PCB screen printing and coating: board width, length and transport conditions, plus LICHTZEN PCB and double-sided curing systems.",
+      "zh": "PCB丝网印刷·涂布后的UV固化：需评估的基板宽度·长度·输送条件，以及LICHTZEN PCB印刷·涂布UV系统和双面固化设备。",
+      "ja": "PCBスクリーン印刷・コーティング後のUV硬化：検討すべき基板幅・長さ・搬送条件と、LICHTZENのPCB印刷・コーティングUVシステム、両面硬化装置。",
+      "hi": "PCB स्क्रीन प्रिंटिंग और कोटिंग के बाद UV क्योरिंग: बोर्ड की चौड़ाई, लंबाई और परिवहन, LICHTZEN PCB और दो-तरफ़ा क्योरिंग सिस्टम के साथ।",
+      "es": "Curado UV tras serigrafía y recubrimiento de PCB: ancho, longitud y transporte de placas, con los sistemas UV de LICHTZEN para PCB y curado a doble cara."
+    },
+    "← 전체 적용 분야": {
+      "en": "← All applications",
+      "zh": "← 全部应用领域",
+      "ja": "← すべての用途分野",
+      "hi": "← सभी अनुप्रयोग",
+      "es": "← Todas las aplicaciones"
+    },
+    "PCB & PRINTING": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "PCB·인쇄·코팅": {
+      "en": "PCB, printing & coating",
+      "zh": "PCB、印刷与涂布",
+      "ja": "PCB・印刷・塗工",
+      "hi": "PCB, प्रिंटिंग और कोटिंग",
+      "es": "PCB, impresión y recubrimiento"
+    },
+    "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
+      "en": "From process conditions to related light sources and equipment, check what is needed for the review.",
+      "zh": "从工艺条件到相关光源与设备，确认评估所需的项目。",
+      "ja": "工程条件から関連する光源・設備まで、検討に必要な項目をご確認ください。",
+      "hi": "प्रक्रिया शर्तों से लेकर संबंधित प्रकाश स्रोत व उपकरण तक, समीक्षा के लिए आवश्यक बातें देखें।",
+      "es": "Desde las condiciones del proceso hasta las fuentes de luz y equipos relacionados, revise lo necesario para la evaluación."
+    },
+    "PCB·인쇄 기재": {
+      "en": "PCBs & printed substrates",
+      "zh": "PCB·印刷基材",
+      "ja": "PCB・印刷基材",
+      "hi": "PCB और प्रिंटेड सब्सट्रेट",
+      "es": "PCB y sustratos impresos"
+    },
+    "인쇄·코팅 후 UV 경화": {
+      "en": "UV curing after printing & coating",
+      "zh": "印刷·涂布后的UV固化",
+      "ja": "印刷・コーティング後のUV硬化",
+      "hi": "प्रिंटिंग और कोटिंग के बाद UV क्योरिंग",
+      "es": "Curado UV tras impresión y recubrimiento"
+    },
+    "이 공정으로 기술 상담": {
+      "en": "Technical consultation for this process",
+      "zh": "就此工艺进行技术咨询",
+      "ja": "この工程で技術相談",
+      "hi": "इस प्रक्रिया के लिए तकनीकी परामर्श",
+      "es": "Consulta técnica para este proceso"
+    },
+    "PCB·인쇄·코팅 적용 장비": {
+      "en": "PCB, printing & coating equipment",
+      "zh": "PCB·印刷·涂布应用设备",
+      "ja": "PCB・印刷・コーティングの適用装置",
+      "hi": "PCB, प्रिंटिंग व कोटिंग उपकरण",
+      "es": "Equipo para PCB, impresión y recubrimiento"
+    },
+    "PROCESS REQUIREMENTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "먼저 확인할 공정 조건": {
+      "en": "Process conditions to check first",
+      "zh": "需要先确认的工艺条件",
+      "ja": "まず確認する工程条件",
+      "hi": "पहले जाँचने वाली प्रक्रिया शर्तें",
+      "es": "Condiciones del proceso a revisar primero"
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "기판·잉크·코팅제 등 대상 정보": {
+      "en": "Board, ink and coating material information",
+      "zh": "基板·油墨·涂层剂等对象信息",
+      "ja": "基板・インク・コーティング剤などの対象情報",
+      "hi": "बोर्ड, स्याही और कोटिंग सामग्री की जानकारी",
+      "es": "Información de placa, tinta y recubrimiento"
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "기판 폭·길이와 조사·이송 조건": {
+      "en": "Board width and length, irradiation and transport conditions",
+      "zh": "基板宽度·长度和照射·输送条件",
+      "ja": "基板の幅・長さと照射・搬送条件",
+      "hi": "बोर्ड की चौड़ाई और लंबाई, विकिरण और परिवहन शर्तें",
+      "es": "Ancho y longitud de placa y condiciones de irradiación y transporte"
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 구성과 장비 설치 공간": {
+      "en": "Lamp configuration and installation space",
+      "zh": "灯配置和设备安装空间",
+      "ja": "ランプ構成と装置の設置スペース",
+      "hi": "लैंप कॉन्फ़िगरेशन और स्थापना स्थान",
+      "es": "Configuración de lámparas y espacio de instalación"
+    },
+    "RELATED SYSTEMS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "관련 광원·시스템": {
+      "en": "Related light sources & systems",
+      "zh": "相关光源·系统",
+      "ja": "関連する光源・システム",
+      "hi": "संबंधित प्रकाश स्रोत व सिस्टम",
+      "es": "Fuentes de luz y sistemas relacionados"
+    },
+    "제품별 상세 사양과 적용 조건을 확인하세요.": {
+      "en": "Check detailed specifications and application conditions by product.",
+      "zh": "查看各产品的详细规格与适用条件。",
+      "ja": "製品ごとの詳細仕様と適用条件をご確認ください。",
+      "hi": "प्रत्येक उत्पाद के विस्तृत विनिर्देश व अनुप्रयोग शर्तें देखें।",
+      "es": "Consulte las especificaciones y condiciones de aplicación de cada producto."
+    },
+    "PCB 인쇄·코팅 UV 시스템": {
+      "en": "PCB printing & coating UV system",
+      "zh": "PCB印刷·涂布UV系统",
+      "ja": "PCB印刷・コーティングUVシステム",
+      "hi": "PCB प्रिंटिंग व कोटिंग UV सिस्टम",
+      "es": "Sistema UV para impresión y recubrimiento de PCB"
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "PCB 스크린 인쇄·코팅 공정에 적용하는 컨베이어 방식의 UV 경화 시스템입니다.": {
+      "en": "Conveyor-type UV curing system for PCB screen printing and coating.",
+      "zh": "适用于PCB丝网印刷·涂布工艺的输送式UV固化系统。",
+      "ja": "PCBのスクリーン印刷・コーティング工程向けコンベア式UV硬化システムです。",
+      "hi": "PCB स्क्रीन प्रिंटिंग और कोटिंग के लिए कन्वेयर प्रकार का UV क्योरिंग सिस्टम।",
+      "es": "Sistema de curado UV con transportador para serigrafía y recubrimiento de PCB."
+    },
+    "사양 확인": {
+      "en": "View specifications",
+      "zh": "查看规格",
+      "ja": "仕様を見る",
+      "hi": "विनिर्देश देखें",
+      "es": "Ver especificaciones"
+    },
+    "양면 PCB 경화 UV 시스템": {
+      "en": "Double-sided PCB curing UV system",
+      "zh": "双面PCB固化UV系统",
+      "ja": "両面PCB硬化UVシステム",
+      "hi": "दो-तरफ़ा PCB क्योरिंग UV सिस्टम",
+      "es": "Sistema UV de curado de PCB por ambas caras"
+    },
+    "Linear Type UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "선형 조사 영역을 위한 UV LED 제품군입니다. 모델별 유효 조사 영역·파장·냉각 방식을 확인할 수 있습니다.": {
+      "en": "UV LED family for linear irradiation. Compare effective irradiation area, wavelength and cooling per model.",
+      "zh": "用于线形照射区域的UV LED产品系列，可确认各型号的有效照射区域、波长和冷却方式。",
+      "ja": "ライン照射用のUV LED製品群です。型番ごとの有効照射領域・波長・冷却方式を確認できます。",
+      "hi": "रैखिक विकिरण के लिए UV LED श्रृंखला। मॉडल के अनुसार प्रभावी क्षेत्र, तरंगदैर्ध्य और कूलिंग की तुलना करें।",
+      "es": "Familia UV LED para irradiación lineal. Compare área efectiva, longitud de onda y refrigeración por modelo."
+    },
+    "TALK TO OUR ENGINEERING TEAM": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "검토 자료를 준비하셨나요?": {
+      "en": "Have your review materials ready?",
+      "zh": "评估资料准备好了吗？",
+      "ja": "検討資料のご準備はできましたか？",
+      "hi": "क्या समीक्षा सामग्री तैयार है?",
+      "es": "¿Tiene listo el material para la evaluación?"
+    },
+    "소재·공정 조건, 장비 사진과 도면 또는 기존 모델명을 함께 보내주세요.": {
+      "en": "Please send material and process conditions, photos and drawings of the equipment, or the existing model name.",
+      "zh": "请一并发送材料·工艺条件、设备照片与图纸或现有型号。",
+      "ja": "材料・工程条件、装置の写真や図面、または既存の型番をお送りください。",
+      "hi": "सामग्री व प्रक्रिया शर्तें, उपकरण की फ़ोटो व ड्रॉइंग, या मौजूदा मॉडल नाम भेजें।",
+      "es": "Envíenos las condiciones de material y proceso, fotos y planos del equipo o el modelo actual."
+    },
+    "공정 조건 전달하기": {
+      "en": "Send your process conditions",
+      "zh": "提交工艺条件",
+      "ja": "工程条件を送る",
+      "hi": "प्रक्रिया शर्तें भेजें",
+      "es": "Enviar condiciones del proceso"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "화장품 용기 UV LED 시스템": {
+      "en": "UV LED system for cosmetic containers",
+      "zh": "化妆品容器UV LED系统",
+      "ja": "化粧品容器用UV LEDシステム",
+      "hi": "कॉस्मेटिक कंटेनरों के लिए UV LED सिस्टम",
+      "es": "Sistema UV LED para envases cosméticos"
+    },
+    "PCB 포팅용 UV LED 365nm 컨베이어": {
+      "en": "365nm UV LED conveyor for PCB potting",
+      "zh": "PCB灌封用UV LED 365nm输送机",
+      "ja": "PCBポッティング用UV LED 365nmコンベア",
+      "hi": "PCB पॉटिंग के लिए 365nm UV LED कन्वेयर",
+      "es": "Transportador UV LED de 365 nm para encapsulado de PCB"
+    },
+    "금속판 스크린 인쇄 UV LED 경화": {
+      "en": "UV LED curing of screen printing on metal plate",
+      "zh": "金属板丝网印刷UV LED固化",
+      "ja": "金属板スクリーン印刷のUV LED硬化",
+      "hi": "धातु प्लेट पर स्क्रीन प्रिंटिंग की UV LED क्योरिंग",
+      "es": "Curado UV LED de serigrafía sobre placa metálica"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

@@ -1,0 +1,655 @@
+{
+  "tr": {
+    "UV 세정 램프 | 리트젠 LICHTZEN": {
+      "en": "UV Cleaning Lamps | LICHTZEN",
+      "zh": "UV清洗灯 | LICHTZEN",
+      "ja": "UV洗浄ランプ | LICHTZEN",
+      "hi": "UV क्लीनिंग लैंप | LICHTZEN",
+      "es": "Lámparas de limpieza UV | LICHTZEN"
+    },
+    "UV 세정 램프. 반도체·OLED·광학 유리·리드 프레임 표면의 수백 Å 이하 유기 오염막을 제거하고 표면을 개질합니다. 공랭식·수랭식.": {
+      "en": "UV cleaning lamps remove organic films under a few hundred Å from semiconductor, OLED, optical glass and lead frame surfaces. Air or water cooled.",
+      "zh": "UV清洗灯。去除半导体·OLED·光学玻璃·引线框架表面数百Å以下的有机污染膜并改性表面。风冷·水冷。",
+      "ja": "UV洗浄ランプ。半導体・OLED・光学ガラス・リードフレーム表面の数百Å以下の有機汚染膜を除去し、表面を改質します。空冷・水冷。",
+      "hi": "UV क्लीनिंग लैंप सेमीकंडक्टर, OLED, ऑप्टिकल ग्लास और लीड फ़्रेम की सतहों से कुछ सौ Å से पतली कार्बनिक परतें हटाते हैं। एयर या वॉटर कूलिंग।",
+      "es": "Lámparas de limpieza UV: eliminan películas orgánicas de menos de unos cientos de Å en semiconductores, OLED, vidrio óptico y marcos de conexión. Refrigeración por aire o agua."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV·IR 램프": {
+      "en": "Products / UV·IR lamps",
+      "zh": "产品 / UV·IR灯管",
+      "ja": "製品 / UV・IRランプ",
+      "hi": "उत्पाद / UV·IR लैंप",
+      "es": "Productos / Lámparas UV·IR"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 세정 램프": {
+      "en": "UV cleaning lamp",
+      "zh": "UV清洗灯",
+      "ja": "UV洗浄ランプ",
+      "hi": "UV क्लीनिंग लैंप",
+      "es": "Lámpara de limpieza UV"
+    },
+    "UV-C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR 램프": {
+      "en": "UV·IR lamps",
+      "zh": "UV·IR灯管",
+      "ja": "UV・IRランプ",
+      "hi": "UV·IR लैंप",
+      "es": "Lámparas UV·IR"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "냉각 방식": {
+      "en": "Cooling",
+      "zh": "冷却方式",
+      "ja": "冷却方式",
+      "hi": "शीतलन",
+      "es": "Refrigeración"
+    },
+    "공랭식 · 수랭식": {
+      "en": "Air-cooled · water-cooled",
+      "zh": "风冷 · 水冷",
+      "ja": "空冷・水冷",
+      "hi": "एयर-कूल्ड · वॉटर-कूल्ड",
+      "es": "Refrigeración por aire · por agua"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "UV 세정 램프는": {
+      "en": "UV cleaning lamps",
+      "zh": "UV清洗灯",
+      "ja": "UV洗浄ランプは",
+      "hi": "UV क्लीनिंग लैंप",
+      "es": "Las lámparas de limpieza UV"
+    },
+    "반도체, LCD, OLED, 광학, 리드 프레임의 표면에는 여러가지 유기 불순물의 얇은 오염막이\n\t\t\t        덮여 있어 제품에 결정적으로 악영향을 줄 수 있으므로 반드시 제거해야 한다.": {
+      "en": "Surfaces of semiconductors, LCDs, OLEDs, optics and lead frames carry thin films of various organic contaminants that can seriously harm products, so they must be removed.",
+      "zh": "半导体、LCD、OLED、光学元件、引线框架表面附着有各种有机杂质的薄污染膜，可能对产品造成严重不良影响，必须去除。",
+      "ja": "半導体、LCD、OLED、光学部品、リードフレームの表面にはさまざまな有機不純物の薄い汚染膜が付着しており、製品に決定的な悪影響を与えるおそれがあるため、必ず除去する必要があります。",
+      "hi": "सेमीकंडक्टर, LCD, OLED, ऑप्टिक्स और लीड फ़्रेम की सतहों पर विभिन्न कार्बनिक अशुद्धियों की पतली परतें होती हैं जो उत्पादों को गंभीर नुकसान पहुँचा सकती हैं, इसलिए इन्हें हटाना ज़रूरी है।",
+      "es": "Las superficies de semiconductores, LCD, OLED, componentes ópticos y marcos de conexión tienen finas películas de diversos contaminantes orgánicos que pueden dañar seriamente el producto, por lo que deben eliminarse."
+    },
+    "막두께가 수백 Å 이하의 유기오염막은 세정용 Lamp를 사용하면 효과적으로 제거할 수 있다.": {
+      "en": "Organic contamination films thinner than a few hundred Å can be removed effectively with cleaning lamps.",
+      "zh": "膜厚数百Å以下的有机污染膜，使用清洗灯可有效去除。",
+      "ja": "膜厚が数百Å以下の有機汚染膜は、洗浄用ランプを使うと効果的に除去できます。",
+      "hi": "कुछ सौ Å से पतली कार्बनिक संदूषण परतें क्लीनिंग लैंप से प्रभावी रूप से हटाई जा सकती हैं।",
+      "es": "Las películas orgánicas de menos de unos cientos de Å se eliminan eficazmente con lámparas de limpieza."
+    },
+    "세정/개질용 UV Lamp의 용도": {
+      "en": "Uses of UV lamps for cleaning and surface modification",
+      "zh": "清洗/表面改性用UV灯的用途",
+      "ja": "洗浄・表面改質用UVランプの用途",
+      "hi": "सफ़ाई और सतह संशोधन के लिए UV लैंप के उपयोग",
+      "es": "Usos de las lámparas UV de limpieza y modificación superficial"
+    },
+    "LCD, PDP, OLED, Wafer 표면 세정과 표면 개질": {
+      "en": "Surface cleaning and modification of LCDs, PDPs, OLEDs and wafers",
+      "zh": "LCD、PDP、OLED、晶圆表面清洗与表面改性",
+      "ja": "LCD、PDP、OLED、ウェハー表面の洗浄と表面改質",
+      "hi": "LCD, PDP, OLED और वेफ़र की सतह सफ़ाई और संशोधन",
+      "es": "Limpieza y modificación superficial de LCD, PDP, OLED y obleas"
+    },
+    "광학 유리, 리드 프레임": {
+      "en": "Optical glass, lead frames",
+      "zh": "光学玻璃、引线框架",
+      "ja": "光学ガラス、リードフレーム",
+      "hi": "ऑप्टिकल ग्लास, लीड फ़्रेम",
+      "es": "Vidrio óptico, marcos de conexión"
+    },
+    "아크릴, PP, PE 필름": {
+      "en": "Acrylic, PP and PE films",
+      "zh": "亚克力、PP、PE薄膜",
+      "ja": "アクリル、PP、PEフィルム",
+      "hi": "ऐक्रेलिक, PP और PE फ़िल्में",
+      "es": "Películas de acrílico, PP y PE"
+    },
+    "기능성 플라스틱, 신소재": {
+      "en": "Functional plastics and new materials",
+      "zh": "功能性塑料、新材料",
+      "ja": "機能性プラスチック、新素材",
+      "hi": "कार्यात्मक प्लास्टिक और नई सामग्री",
+      "es": "Plásticos funcionales y nuevos materiales"
+    },
+    "(D)Shape": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Shape": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Overall Length": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Arc Length": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wattage": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 20DB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "216mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "140mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "20": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 40DB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "530mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "330mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "40": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 90DB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1030mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "880mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "90": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 110DB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1250mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1100mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "110": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 200DB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1650mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1600mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "200": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "(U)Shape": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 40UB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "270mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "200mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 90UB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "630mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "453mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 110UB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "840mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "663mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 200UB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "820mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "760mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "(N)Shape": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 90NB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "290mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "255mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 110NB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "380mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "300mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "WUV 200NB": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "640mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "488mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "(M)Shape": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "227mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "390mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "340mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "* Cooling system is a forced air - cooled or water cooled": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Contact Angle Reduction": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Spectral Energy & UV Radiation": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

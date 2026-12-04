@@ -1,0 +1,648 @@
+{
+  "tr": {
+    "엔지니어링 · 설계·해석·제작·검증 | 리트젠 LICHTZEN": {
+      "en": "Engineering · design, analysis, manufacturing, verification | LICHTZEN",
+      "zh": "工程 · 设计·分析·制造·验证 | LICHTZEN",
+      "ja": "エンジニアリング · 設計・解析・製作・検証 | LICHTZEN",
+      "hi": "इंजीनियरिंग · डिज़ाइन, विश्लेषण, निर्माण, सत्यापन | LICHTZEN",
+      "es": "Ingeniería · diseño, análisis, fabricación, verificación | LICHTZEN"
+    },
+    "리트젠 엔지니어링: 소재와 공정 조건에 맞춰 UV·IR 광원과 경화·건조 장비를 설계·해석·제작·검증합니다. 광측정 장비 22대, 15m 조립 라인, 램프 길이 최대 2,500mm.": {
+      "en": "LICHTZEN engineering: we design, analyse, build and verify UV/IR light sources and curing and drying equipment for your materials and process. 22 light-measuring instruments, a 15 m assembly line and lamps up to 2,500 mm.",
+      "zh": "力特珍工程：根据材料与工艺条件设计、分析、制造、验证UV·IR光源及固化·干燥设备。22台光测量设备、15m装配线、灯管长度最长2,500mm。",
+      "ja": "リトゼンのエンジニアリング：素材と工程条件に合わせてUV・IR光源と硬化・乾燥装置を設計・解析・製作・検証します。光測定機器22台、15m組立ライン、ランプ長さ最大2,500mm。",
+      "hi": "LICHTZEN इंजीनियरिंग: हम आपकी सामग्री और प्रक्रिया के अनुसार UV/IR प्रकाश स्रोत और क्योरिंग व ड्राइंग उपकरण डिज़ाइन, विश्लेषण, निर्माण और सत्यापन करते हैं। 22 प्रकाश मापन उपकरण, 15 मीटर असेंबली लाइन और 2,500 मिमी तक के लैंप।",
+      "es": "Ingeniería LICHTZEN: diseñamos, analizamos, fabricamos y verificamos fuentes de luz UV/IR y equipos de curado y secado para sus materiales y procesos. 22 equipos de medición de luz, línea de montaje de 15 m y lámparas de hasta 2.500 mm."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "엔지니어링": {
+      "en": "Engineering",
+      "zh": "工程",
+      "ja": "エンジニアリング",
+      "hi": "इंजीनियरिंग",
+      "es": "Ingeniería"
+    },
+    "ENGINEERING": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "설계부터 검증까지,": {
+      "en": "From design to verification:",
+      "zh": "从设计到验证，",
+      "ja": "設計から検証まで、",
+      "hi": "डिज़ाइन से सत्यापन तक:",
+      "es": "Del diseño a la verificación:"
+    },
+    "공정에 맞춘 광원 엔지니어링": {
+      "en": "light-source engineering for your process",
+      "zh": "契合工艺的光源工程",
+      "ja": "工程に合わせた光源エンジニアリング",
+      "hi": "आपकी प्रक्रिया के लिए प्रकाश-स्रोत इंजीनियरिंग",
+      "es": "ingeniería de fuentes de luz para su proceso"
+    },
+    "리트젠은 UV·IR 광원과 경화·건조 장비를 직접 설계하고 만듭니다. 고객의 소재와 공정 조건을 받아 설계, 해석, 제작, 검증을 한 회사 안에서 진행합니다.": {
+      "en": "LICHTZEN designs and builds UV/IR light sources and curing and drying equipment in-house. Starting from your materials and process conditions, we handle design, analysis, manufacturing and verification under one roof.",
+      "zh": "力特珍自主设计并制造UV·IR光源及固化·干燥设备。根据客户的材料与工艺条件，在公司内部完成设计、分析、制造和验证。",
+      "ja": "リトゼンはUV・IR光源と硬化・乾燥装置を自社で設計・製作します。お客様の素材と工程条件をもとに、設計・解析・製作・検証を社内で一貫して行います。",
+      "hi": "LICHTZEN UV/IR प्रकाश स्रोत और क्योरिंग व ड्राइंग उपकरण स्वयं डिज़ाइन और निर्मित करता है। आपकी सामग्री और प्रक्रिया शर्तों से शुरू करके हम डिज़ाइन, विश्लेषण, निर्माण और सत्यापन एक ही छत के नीचे करते हैं।",
+      "es": "LICHTZEN diseña y fabrica internamente fuentes de luz UV/IR y equipos de curado y secado. A partir de sus materiales y condiciones de proceso, realizamos diseño, análisis, fabricación y verificación bajo un mismo techo."
+    },
+    "장비 제어반을 확인하는 리트젠 엔지니어": {
+      "en": "LICHTZEN engineer checking an equipment control panel",
+      "zh": "检查设备控制面板的力特珍工程师",
+      "ja": "装置の制御盤を確認するリトゼンのエンジニア",
+      "hi": "उपकरण कंट्रोल पैनल जाँचता LICHTZEN इंजीनियर",
+      "es": "Ingeniero de LICHTZEN revisando el panel de control de un equipo"
+    },
+    "1995": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "설립 이후 광원·장비 제조": {
+      "en": "Founded, making light sources and equipment ever since",
+      "zh": "成立以来制造光源与设备",
+      "ja": "設立以来の光源・装置製造",
+      "hi": "स्थापना वर्ष, तब से प्रकाश स्रोत और उपकरण निर्माण",
+      "es": "Fundación; desde entonces fabricamos fuentes de luz y equipos"
+    },
+    "22대": {
+      "en": "22 units",
+      "zh": "22台",
+      "ja": "22台",
+      "hi": "22 उपकरण",
+      "es": "22 equipos"
+    },
+    "광측정 장비": {
+      "en": "Light-measuring instruments",
+      "zh": "光测量设备",
+      "ja": "光測定機器",
+      "hi": "प्रकाश मापन उपकरण",
+      "es": "Equipos de medición de luz"
+    },
+    "14%": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "연구개발 인력 비율": {
+      "en": "of staff in R&D",
+      "zh": "研发人员比例",
+      "ja": "研究開発人員の比率",
+      "hi": "कर्मचारी R&D में",
+      "es": "de la plantilla en I+D"
+    },
+    "18건": {
+      "en": "18",
+      "zh": "18项",
+      "ja": "18件",
+      "hi": "18",
+      "es": "18"
+    },
+    "등록 특허": {
+      "en": "Registered patents",
+      "zh": "注册专利",
+      "ja": "登録特許",
+      "hi": "पंजीकृत पेटेंट",
+      "es": "Patentes registradas"
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "설계": {
+      "en": "Design",
+      "zh": "设计",
+      "ja": "設計",
+      "hi": "डिज़ाइन",
+      "es": "Diseño"
+    },
+    "DESIGN": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "해석": {
+      "en": "Analysis",
+      "zh": "分析",
+      "ja": "解析",
+      "hi": "विश्लेषण",
+      "es": "Análisis"
+    },
+    "ANALYSIS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제작": {
+      "en": "Manufacturing",
+      "zh": "制造",
+      "ja": "製作",
+      "hi": "निर्माण",
+      "es": "Fabricación"
+    },
+    "MANUFACTURING": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "04": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "검증": {
+      "en": "Verification",
+      "zh": "验证",
+      "ja": "検証",
+      "hi": "सत्यापन",
+      "es": "Verificación"
+    },
+    "VERIFICATION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "4단계 엔지니어링": {
+      "en": "Engineering in four steps",
+      "zh": "四步工程流程",
+      "ja": "4ステップのエンジニアリング",
+      "hi": "चार चरणों में इंजीनियरिंग",
+      "es": "Ingeniería en cuatro pasos"
+    },
+    "각 단계의 결과를 다음 단계의 기준으로 넘겨, 처음 정한 공정 조건이 장비까지 이어지게 합니다.": {
+      "en": "Each step's results become the reference for the next, so the process conditions agreed at the start carry through to the finished equipment.",
+      "zh": "每个阶段的结果都作为下一阶段的基准，使最初确定的工艺条件一直延续到设备上。",
+      "ja": "各ステップの結果を次のステップの基準として引き継ぎ、最初に決めた工程条件を装置まで反映します。",
+      "hi": "हर चरण का परिणाम अगले चरण का आधार बनता है, ताकि शुरुआत में तय प्रक्रिया शर्तें तैयार उपकरण तक बनी रहें।",
+      "es": "Los resultados de cada paso son la referencia del siguiente, para que las condiciones de proceso acordadas al inicio lleguen hasta el equipo terminado."
+    },
+    "3D 설계 화면을 보며 장비 구조를 검토하는 엔지니어": {
+      "en": "Engineer reviewing an equipment structure on a 3D design screen",
+      "zh": "工程师通过3D设计画面审查设备结构",
+      "ja": "3D設計画面で装置構造を検討するエンジニア",
+      "hi": "3D डिज़ाइन स्क्रीन पर उपकरण संरचना की समीक्षा करता इंजीनियर",
+      "es": "Ingeniero revisando la estructura de un equipo en una pantalla de diseño 3D"
+    },
+    "소재와 공정 조건에서 광원과 장비 구성을 정합니다.": {
+      "en": "We set the light source and equipment configuration from your material and process conditions.",
+      "zh": "根据材料和工艺条件确定光源与设备配置。",
+      "ja": "素材と工程条件から光源と装置構成を決めます。",
+      "hi": "हम आपकी सामग्री और प्रक्रिया शर्तों से प्रकाश स्रोत और उपकरण कॉन्फ़िगरेशन तय करते हैं।",
+      "es": "Definimos la fuente de luz y la configuración del equipo a partir del material y las condiciones del proceso."
+    },
+    "소재·조사 폭·이송 속도·설치 공간 조건 검토": {
+      "en": "Review of material, irradiation width, conveyor speed and installation space",
+      "zh": "评估材料·照射宽度·输送速度·安装空间条件",
+      "ja": "素材・照射幅・搬送速度・設置スペース条件の検討",
+      "hi": "सामग्री, विकिरण चौड़ाई, कन्वेयर गति और स्थापना स्थान की समीक्षा",
+      "es": "Revisión de material, ancho de irradiación, velocidad de transporte y espacio de instalación"
+    },
+    "AutoCAD·Inventor·SolidWorks로 기구와 장비 설계": {
+      "en": "Mechanical and equipment design in AutoCAD, Inventor and SolidWorks",
+      "zh": "使用AutoCAD·Inventor·SolidWorks进行机构与设备设计",
+      "ja": "AutoCAD・Inventor・SolidWorksで機構と装置を設計",
+      "hi": "AutoCAD, Inventor और SolidWorks में मैकेनिकल और उपकरण डिज़ाइन",
+      "es": "Diseño mecánico y de equipos en AutoCAD, Inventor y SolidWorks"
+    },
+    "램프 길이 최대 2,500mm까지 맞춤 사양 설계": {
+      "en": "Custom lamp specifications up to 2,500 mm long",
+      "zh": "灯管长度最长2,500mm的定制规格设计",
+      "ja": "ランプ長さ最大2,500mmまでのカスタム仕様設計",
+      "hi": "2,500 मिमी तक लंबे कस्टम लैंप विनिर्देश",
+      "es": "Especificaciones de lámpara a medida de hasta 2.500 mm de longitud"
+    },
+    "웹에서 램프 사양을 3D로 그려 보는 설계 도구 제공": {
+      "en": "An online tool to draw lamp specifications in 3D",
+      "zh": "提供在线以3D绘制灯管规格的设计工具",
+      "ja": "Webでランプ仕様を3Dで描ける設計ツールを提供",
+      "hi": "लैंप विनिर्देश 3D में बनाने का ऑनलाइन टूल",
+      "es": "Herramienta en línea para dibujar especificaciones de lámparas en 3D"
+    },
+    "램프 사양 3D 설계 열기": {
+      "en": "Open the 3D lamp designer",
+      "zh": "打开灯管规格3D设计",
+      "ja": "ランプ仕様3D設計を開く",
+      "hi": "3D लैंप डिज़ाइनर खोलें",
+      "es": "Abrir el diseñador de lámparas 3D"
+    },
+    "광학 시뮬레이션으로 조사 폭 안의 조도 분포를 미리 확인합니다. (설명용 그림)": {
+      "en": "Optical simulation shows the irradiance profile across the irradiation width in advance. (Illustration)",
+      "zh": "通过光学仿真预先确认照射宽度内的照度分布。（示意图）",
+      "ja": "光学シミュレーションで照射幅内の照度分布を事前に確認します。（説明用の図）",
+      "hi": "ऑप्टिकल सिमुलेशन विकिरण चौड़ाई में इर्रेडियंस प्रोफ़ाइल पहले से दिखाता है। (उदाहरण चित्र)",
+      "es": "La simulación óptica muestra de antemano el perfil de irradiancia en el ancho de irradiación. (Ilustración)"
+    },
+    "광학·열·기류를 미리 계산해 시행착오를 줄입니다.": {
+      "en": "We calculate optics, heat and airflow in advance to cut trial and error.",
+      "zh": "预先计算光学、热与气流，减少试错。",
+      "ja": "光学・熱・気流を事前に計算し、試行錯誤を減らします。",
+      "hi": "हम ऑप्टिक्स, गर्मी और एयरफ़्लो की पहले से गणना करके ट्रायल-एंड-एरर कम करते हैं।",
+      "es": "Calculamos de antemano la óptica, el calor y el flujo de aire para reducir el ensayo y error."
+    },
+    "광학 시뮬레이션: 원형·선형·링·듀얼 빔 조사 분포": {
+      "en": "Optical simulation: circular, linear, ring and dual-beam irradiation profiles",
+      "zh": "光学仿真：圆形·线形·环形·双光束照射分布",
+      "ja": "光学シミュレーション：円形・線形・リング・デュアルビームの照射分布",
+      "hi": "ऑप्टिकल सिमुलेशन: गोलाकार, रैखिक, रिंग और ड्यूल-बीम विकिरण प्रोफ़ाइल",
+      "es": "Simulación óptica: perfiles de irradiación circular, lineal, en anillo y de doble haz"
+    },
+    "방열 설계: 유로를 개선해 팬 수와 LED 온도를 낮춤": {
+      "en": "Thermal design: improved flow paths cut fan count and LED temperature",
+      "zh": "散热设计：改进流道，减少风扇数量并降低LED温度",
+      "ja": "放熱設計：流路を改善しファン数とLED温度を低減",
+      "hi": "थर्मल डिज़ाइन: बेहतर फ़्लो पाथ से पंखों की संख्या और LED तापमान कम",
+      "es": "Diseño térmico: mejores circuitos de flujo reducen ventiladores y temperatura del LED"
+    },
+    "질소 챔버의 기류와 냉각 해석": {
+      "en": "Airflow and cooling analysis of nitrogen chambers",
+      "zh": "氮气腔的气流与冷却分析",
+      "ja": "窒素チャンバーの気流と冷却の解析",
+      "hi": "नाइट्रोजन चैंबर का एयरफ़्लो और कूलिंग विश्लेषण",
+      "es": "Análisis de flujo de aire y refrigeración de cámaras de nitrógeno"
+    },
+    "조사 거리·광량 조건을 같은 기준으로 비교": {
+      "en": "Irradiation distance and dose compared on the same basis",
+      "zh": "以相同标准比较照射距离·光量条件",
+      "ja": "照射距離・光量条件を同じ基準で比較",
+      "hi": "विकिरण दूरी और डोज़ की समान आधार पर तुलना",
+      "es": "Distancia de irradiación y dosis comparadas con el mismo criterio"
+    },
+    "광원별 검토 기준 보기": {
+      "en": "See review criteria by light source",
+      "zh": "查看各光源评估标准",
+      "ja": "光源別の検討基準を見る",
+      "hi": "प्रकाश स्रोत के अनुसार मानदंड देखें",
+      "es": "Ver criterios por fuente de luz"
+    },
+    "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.": {
+      "en": "From lamps to equipment, we make everything at our Gunpo head office and factory.",
+      "zh": "从灯管到设备，均在军浦总部和工厂自主制造。",
+      "ja": "ランプから装置まで、軍浦の本社と工場で自社製作します。",
+      "hi": "लैंप से उपकरण तक, सब कुछ हम अपने गुनपो मुख्यालय और कारखाने में बनाते हैं।",
+      "es": "De las lámparas a los equipos, lo fabricamos todo en nuestra sede y planta de Gunpo."
+    },
+    "장비 조립: 15m 조립 라인, 2.8톤 호이스트": {
+      "en": "Equipment assembly: 15 m assembly line, 2.8 t hoist",
+      "zh": "设备装配：15m装配线、2.8吨起重机",
+      "ja": "装置組立：15m組立ライン、2.8トンホイスト",
+      "hi": "उपकरण असेंबली: 15 मीटर असेंबली लाइन, 2.8 टन होइस्ट",
+      "es": "Montaje de equipos: línea de 15 m, polipasto de 2,8 t"
+    },
+    "판금 가공: 밀링기 14대": {
+      "en": "Sheet-metal work: 14 milling machines",
+      "zh": "钣金加工：14台铣床",
+      "ja": "板金加工：フライス盤14台",
+      "hi": "शीट-मेटल कार्य: 14 मिलिंग मशीनें",
+      "es": "Chapistería: 14 fresadoras"
+    },
+    "램프 제조: 진공 배기 시스템 11대": {
+      "en": "Lamp making: 11 vacuum exhaust systems",
+      "zh": "灯管制造：11套真空排气系统",
+      "ja": "ランプ製造：真空排気システム11台",
+      "hi": "लैंप निर्माण: 11 वैक्यूम एग्ज़ॉस्ट सिस्टम",
+      "es": "Fabricación de lámparas: 11 sistemas de vacío"
+    },
+    "컨베이어: 관계사 오성유니콘, 40m 생산 라인 조립 가능": {
+      "en": "Conveyors: affiliate Osung Unicorn, can assemble 40 m production lines",
+      "zh": "输送机：关联公司五星独角兽，可装配40m生产线",
+      "ja": "コンベア：関係会社オソンユニコーン、40m生産ライン組立可能",
+      "hi": "कन्वेयर: सहयोगी कंपनी ओसुंग यूनिकॉर्न, 40 मीटर उत्पादन लाइन असेंबल कर सकती है",
+      "es": "Transportadores: la filial Osung Unicorn puede montar líneas de 40 m"
+    },
+    "제조시설 보기": {
+      "en": "See our facilities",
+      "zh": "查看制造设施",
+      "ja": "製造設備を見る",
+      "hi": "हमारी सुविधाएँ देखें",
+      "es": "Ver nuestras instalaciones"
+    },
+    "광량과 경화 상태를 측정해 조건이 맞는지 확인합니다.": {
+      "en": "We measure light output and the cure state to confirm the conditions are met.",
+      "zh": "测量光量与固化状态，确认条件是否满足。",
+      "ja": "光量と硬化状態を測定し、条件が合っているか確認します。",
+      "hi": "हम प्रकाश आउटपुट और क्योरिंग की स्थिति मापकर पुष्टि करते हैं कि शर्तें पूरी हैं।",
+      "es": "Medimos la luz y el estado de curado para confirmar que se cumplen las condiciones."
+    },
+    "광측정 장비 22대로 조도·광량 측정": {
+      "en": "Irradiance and dose measured with 22 light-measuring instruments",
+      "zh": "用22台光测量设备测量照度与光量",
+      "ja": "22台の光測定機器で照度・光量を測定",
+      "hi": "22 प्रकाश मापन उपकरणों से इर्रेडियंस और डोज़ मापन",
+      "es": "Irradiancia y dosis medidas con 22 equipos de medición de luz"
+    },
+    "무료 샘플 테스트로 경화·건조 조건 확인": {
+      "en": "Free sample tests to confirm curing and drying conditions",
+      "zh": "通过免费样品测试确认固化·干燥条件",
+      "ja": "無料サンプルテストで硬化・乾燥条件を確認",
+      "hi": "मुफ़्त सैंपल परीक्षण से क्योरिंग और ड्राइंग शर्तों की पुष्टि",
+      "es": "Pruebas de muestras gratuitas para confirmar las condiciones de curado y secado"
+    },
+    "ISO 9001 품질경영·ISO 14001 환경경영": {
+      "en": "ISO 9001 quality and ISO 14001 environmental management",
+      "zh": "ISO 9001质量管理·ISO 14001环境管理",
+      "ja": "ISO 9001品質マネジメント・ISO 14001環境マネジメント",
+      "hi": "ISO 9001 गुणवत्ता और ISO 14001 पर्यावरण प्रबंधन",
+      "es": "Gestión de calidad ISO 9001 y ambiental ISO 14001"
+    },
+    "ERP로 부품 단위 이력 추적": {
+      "en": "Part-level traceability with ERP",
+      "zh": "通过ERP按零部件追溯履历",
+      "ja": "ERPによる部品単位のトレーサビリティ",
+      "hi": "ERP से पुर्ज़ा-स्तर की ट्रेसबिलिटी",
+      "es": "Trazabilidad por pieza con ERP"
+    },
+    "샘플 테스트 문의": {
+      "en": "Ask about a sample test",
+      "zh": "咨询样品测试",
+      "ja": "サンプルテストのお問い合わせ",
+      "hi": "सैंपल परीक्षण के बारे में पूछें",
+      "es": "Consultar una prueba de muestra"
+    },
+    "PROJECTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "엔지니어링으로 만든 장비": {
+      "en": "Equipment built through engineering",
+      "zh": "通过工程打造的设备",
+      "ja": "エンジニアリングでつくった装置",
+      "hi": "इंजीनियरिंग से बने उपकरण",
+      "es": "Equipos creados con ingeniería"
+    },
+    "디스플레이·반도체·배터리·자동차 공정에 맞춰 수행한 장비 사례입니다.": {
+      "en": "Equipment built for display, semiconductor, battery and automotive processes.",
+      "zh": "为显示器、半导体、电池、汽车工艺打造的设备案例。",
+      "ja": "ディスプレイ・半導体・バッテリー・自動車の工程に合わせた装置実績です。",
+      "hi": "डिस्प्ले, सेमीकंडक्टर, बैटरी और ऑटोमोटिव प्रक्रियाओं के लिए बनाए गए उपकरण।",
+      "es": "Equipos construidos para procesos de pantallas, semiconductores, baterías y automoción."
+    },
+    "디스플레이": {
+      "en": "Display",
+      "zh": "显示器",
+      "ja": "ディスプレイ",
+      "hi": "डिस्प्ले",
+      "es": "Pantallas"
+    },
+    "UTG+TSP OCA/OCR UV LED 경화 시스템": {
+      "en": "UV LED curing system for UTG + TSP OCA/OCR",
+      "zh": "UTG+TSP OCA/OCR UV LED固化系统",
+      "ja": "UTG+TSP OCA/OCR UV LED硬化システム",
+      "hi": "UTG + TSP OCA/OCR के लिए UV LED क्योरिंग सिस्टम",
+      "es": "Sistema de curado UV LED para OCA/OCR de UTG + TSP"
+    },
+    "12채널 · 400×180mm": {
+      "en": "12 channels · 400×180 mm",
+      "zh": "12通道 · 400×180mm",
+      "ja": "12チャンネル · 400×180mm",
+      "hi": "12 चैनल · 400×180mm",
+      "es": "12 canales · 400×180 mm"
+    },
+    "반도체": {
+      "en": "Semiconductor",
+      "zh": "半导体",
+      "ja": "半導体",
+      "hi": "सेमीकंडक्टर",
+      "es": "Semiconductores"
+    },
+    "다이싱 테이프 UV 경화 (질소 퍼지)": {
+      "en": "Dicing tape UV curing (nitrogen purge)",
+      "zh": "切割胶带UV固化（氮气吹扫）",
+      "ja": "ダイシングテープUV硬化（窒素パージ）",
+      "hi": "डाइसिंग टेप UV क्योरिंग (नाइट्रोजन पर्ज)",
+      "es": "Curado UV de cinta de corte (purga de nitrógeno)"
+    },
+    "4.2kW 고압 수은 램프": {
+      "en": "4.2 kW high-pressure mercury lamp",
+      "zh": "4.2kW高压汞灯",
+      "ja": "4.2kW高圧水銀ランプ",
+      "hi": "4.2kW हाई-प्रेशर मर्करी लैंप",
+      "es": "Lámpara de mercurio de alta presión de 4,2 kW"
+    },
+    "EV 배터리": {
+      "en": "EV battery",
+      "zh": "电动车电池",
+      "ja": "EVバッテリー",
+      "hi": "EV बैटरी",
+      "es": "Batería de VE"
+    },
+    "CTP 모듈 NIR+열풍 인라인 오븐": {
+      "en": "NIR + hot-air in-line oven for CTP modules",
+      "zh": "CTP模组NIR+热风在线烘箱",
+      "ja": "CTPモジュール用NIR+熱風インラインオーブン",
+      "hi": "CTP मॉड्यूल के लिए NIR + हॉट-एयर इन-लाइन ओवन",
+      "es": "Horno en línea NIR + aire caliente para módulos CTP"
+    },
+    "80°C · 5분": {
+      "en": "80 °C · 5 min",
+      "zh": "80°C · 5分钟",
+      "ja": "80°C · 5分",
+      "hi": "80°C · 5 मिनट",
+      "es": "80 °C · 5 min"
+    },
+    "프로젝트 전체 보기": {
+      "en": "See all projects",
+      "zh": "查看全部项目",
+      "ja": "すべてのプロジェクトを見る",
+      "hi": "सभी परियोजनाएँ देखें",
+      "es": "Ver todos los proyectos"
+    },
+    "RESOURCES": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "설계 전에 먼저 확인해 보세요": {
+      "en": "Check these before you design",
+      "zh": "设计前请先查看",
+      "ja": "設計の前に確認してください",
+      "hi": "डिज़ाइन से पहले इन्हें देखें",
+      "es": "Consulte esto antes de diseñar"
+    },
+    "광원 기술 자료": {
+      "en": "Light-source technology",
+      "zh": "光源技术资料",
+      "ja": "光源技術資料",
+      "hi": "प्रकाश-स्रोत तकनीक",
+      "es": "Tecnología de fuentes de luz"
+    },
+    "UV 램프·UV LED·IR 광원의 특징과 검토 기준": {
+      "en": "Features and review criteria of UV lamps, UV LEDs and IR sources",
+      "zh": "UV灯·UV LED·IR光源的特点与评估标准",
+      "ja": "UVランプ・UV LED・IR光源の特徴と検討基準",
+      "hi": "UV लैंप, UV LED और IR स्रोतों की विशेषताएँ और मूल्यांकन मानदंड",
+      "es": "Características y criterios de evaluación de lámparas UV, UV LED y fuentes IR"
+    },
+    "램프 사양 3D 설계": {
+      "en": "3D lamp specification",
+      "zh": "灯管规格3D设计",
+      "ja": "ランプ仕様3D設計",
+      "hi": "3D लैंप विनिर्देश",
+      "es": "Especificación de lámpara en 3D"
+    },
+    "길이·베이스·코팅을 골라 바로 그려 보기": {
+      "en": "Pick length, base and coating and see it drawn",
+      "zh": "选择长度·灯座·涂层即可绘制",
+      "ja": "長さ・ベース・コーティングを選んですぐ描画",
+      "hi": "लंबाई, बेस और कोटिंग चुनें और तुरंत ड्रॉइंग देखें",
+      "es": "Elija longitud, casquillo y recubrimiento y véalo dibujado"
+    },
+    "제품 선정 가이드": {
+      "en": "Product selection guide",
+      "zh": "产品选型指南",
+      "ja": "製品選定ガイド",
+      "hi": "उत्पाद चयन गाइड",
+      "es": "Guía de selección de productos"
+    },
+    "공정 조건으로 맞는 광원 고르기": {
+      "en": "Choose a light source by process conditions",
+      "zh": "按工艺条件选择合适的光源",
+      "ja": "工程条件で光源を選ぶ",
+      "hi": "प्रक्रिया शर्तों से सही प्रकाश स्रोत चुनें",
+      "es": "Elija la fuente de luz según las condiciones del proceso"
+    },
+    "공정 조건을 알려 주세요": {
+      "en": "Tell us your process conditions",
+      "zh": "请告诉我们您的工艺条件",
+      "ja": "工程条件をお知らせください",
+      "hi": "अपनी प्रक्रिया शर्तें बताइए",
+      "es": "Cuéntenos las condiciones de su proceso"
+    },
+    "소재, 조사 폭, 이송 속도, 설치 공간을 알려 주시면 엔지니어가 맞는 구성을 검토합니다.": {
+      "en": "Tell us the material, irradiation width, conveyor speed and installation space, and an engineer will review the right configuration.",
+      "zh": "告诉我们材料、照射宽度、输送速度和安装空间，工程师将评估合适的配置。",
+      "ja": "素材・照射幅・搬送速度・設置スペースをお知らせいただければ、エンジニアが最適な構成を検討します。",
+      "hi": "सामग्री, विकिरण चौड़ाई, कन्वेयर गति और स्थापना स्थान बताइए, एक इंजीनियर सही कॉन्फ़िगरेशन की समीक्षा करेगा।",
+      "es": "Indíquenos el material, el ancho de irradiación, la velocidad de transporte y el espacio de instalación, y un ingeniero revisará la configuración adecuada."
+    },
+    "엔지니어 상담 요청": {
+      "en": "Talk to an engineer",
+      "zh": "预约工程师咨询",
+      "ja": "エンジニアに相談する",
+      "hi": "इंजीनियर से बात करें",
+      "es": "Hablar con un ingeniero"
+    },
+    "엔지니어링 현장 영상": {
+      "en": "Engineering on video",
+      "zh": "工程现场视频",
+      "ja": "エンジニアリング現場の動画",
+      "hi": "इंजीनियरिंग के वीडियो",
+      "es": "La ingeniería en vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "UV 램프 제작 과정": {
+      "en": "How we make UV lamps",
+      "zh": "UV灯管制作过程",
+      "ja": "UVランプの製作工程",
+      "hi": "UV लैंप निर्माण प्रक्रिया",
+      "es": "Fabricación de lámparas UV"
+    },
+    "고출력 UV/IR LED 시스템": {
+      "en": "High-power UV/IR LED system",
+      "zh": "高功率UV/IR LED系统",
+      "ja": "高出力UV/IR LEDシステム",
+      "hi": "हाई-पावर UV/IR LED सिस्टम",
+      "es": "Sistema UV/IR LED de alta potencia"
+    },
+    "자동화 설비": {
+      "en": "Automation equipment",
+      "zh": "自动化设备",
+      "ja": "自動化設備",
+      "hi": "ऑटोमेशन उपकरण",
+      "es": "Equipos de automatización"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

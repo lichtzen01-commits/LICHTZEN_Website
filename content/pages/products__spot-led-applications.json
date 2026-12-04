@@ -1,0 +1,1218 @@
+{
+  "title": "Spot Type LED 응용 제품  (/products/spot-led-applications/)",
+  "url": "/products/spot-led-applications/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "Spot Type LED 응용 제품 | 리트젠 LICHTZEN",
+      "ko": "Spot Type LED 응용 제품 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Spot Type LED Applications | LICHTZEN",
+        "zh": "Spot Type LED应用产品 | LICHTZEN",
+        "ja": "Spot Type LED応用製品 | LICHTZEN",
+        "hi": "Spot Type LED अनुप्रयोग | LICHTZEN",
+        "es": "Aplicaciones Spot Type LED | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "Spot Type LED 응용 제품. UVC부터 IR까지 265~1,020nm 파장을 적용할 수 있고 10~100% 디밍·PLC 연동 컨트롤러로 정밀 접합·검사 공정에 맞춥니다.",
+      "ko": "Spot Type LED 응용 제품. UVC부터 IR까지 265~1,020nm 파장을 적용할 수 있고 10~100% 디밍·PLC 연동 컨트롤러로 정밀 접합·검사 공정에 맞춥니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Spot Type LEDs from 265 to 1,020 nm (UVC to IR) with a 10–100% dimming, PLC-ready controller for precision bonding and inspection.",
+        "zh": "Spot Type LED应用产品。可应用从UVC到IR的265~1,020nm波长，配备10~100%调光·PLC联动控制器，适合精密粘接·检测工艺。",
+        "ja": "Spot Type LED応用製品。UVCからIRまで265〜1,020nmの波長に対応し、10〜100%調光・PLC連動のコントローラーで精密接着・検査工程に合わせます。",
+        "hi": "265 से 1,020 nm (UVC से IR) तक Spot Type LED, 10–100% डिमिंग और PLC-सक्षम नियंत्रक के साथ सटीक बॉन्डिंग और निरीक्षण के लिए।",
+        "es": "LED Spot Type de 265 a 1.020 nm (de UVC a IR) con controlador de atenuación del 10 al 100% y conexión PLC para unión de precisión e inspección."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV·IR LED",
+      "ko": "제품 / UV·IR LED",
+      "tr": {
+        "en": "Products / UV·IR LEDs",
+        "zh": "产品 / UV·IR LED",
+        "ja": "製品 / UV・IR LED",
+        "hi": "उत्पाद / UV·IR LED",
+        "es": "Productos / LED UV·IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "Spot Type LED 응용 제품",
+      "ko": "Spot Type LED 응용 제품",
+      "tr": {
+        "en": "Spot-type LED products",
+        "zh": "点状LED应用产品",
+        "ja": "スポット型LED応用製品",
+        "hi": "स्पॉट-टाइप LED उत्पाद",
+        "es": "Productos LED tipo puntual"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/6d7b00ed553b.gif",
+      "ko": "/assets/legacy/6d7b00ed553b.gif"
+    },
+    {
+      "type": "text",
+      "where": "문구 · Spot Type LED 응용 제품",
+      "base": "LED",
+      "ko": "LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Spot Type LED 응용 제품",
+      "base": "UV·IR LED",
+      "ko": "UV·IR LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Spot Type LED 응용 제품",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Spot Type LED 응용 제품",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "파장",
+      "ko": "파장",
+      "tr": {
+        "en": "Wavelength",
+        "zh": "波长",
+        "ja": "波長",
+        "hi": "तरंगदैर्ध्य",
+        "es": "Longitud de onda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Spot Type LED 응용 제품",
+      "base": "365 nm · 385 nm · 395 nm · 405 nm",
+      "ko": "365 nm · 385 nm · 395 nm · 405 nm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "조사 방식",
+      "ko": "조사 방식",
+      "tr": {
+        "en": "Irradiation format",
+        "zh": "照射形式",
+        "ja": "照射形式",
+        "hi": "विकिरण स्वरूप",
+        "es": "Formato de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Spot Type LED 응용 제품",
+      "base": "스팟",
+      "ko": "스팟",
+      "tr": {
+        "en": "Spot",
+        "zh": "点光源",
+        "ja": "スポット",
+        "hi": "स्पॉट",
+        "es": "Puntual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Spot Type LED 응용 제품",
+      "base": "냉각 방식",
+      "ko": "냉각 방식",
+      "tr": {
+        "en": "Cooling",
+        "zh": "冷却方式",
+        "ja": "冷却方式",
+        "hi": "शीतलन",
+        "es": "Refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Spot Type LED 응용 제품",
+      "base": "공랭식 · 수랭식",
+      "ko": "공랭식 · 수랭식",
+      "tr": {
+        "en": "Air-cooled · water-cooled",
+        "zh": "风冷 · 水冷",
+        "ja": "空冷・水冷",
+        "hi": "एयर-कूल्ड · वॉटर-कूल्ड",
+        "es": "Refrigeración por aire · por agua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Spot Type LED 응용 제품",
+      "base": "적용 가능한 LED 파장 (UV, IR LED 등)",
+      "ko": "적용 가능한 LED 파장 (UV, IR LED 등)",
+      "tr": {
+        "en": "Available LED wavelengths (UV, IR LEDs, etc.)",
+        "zh": "可应用的LED波长（UV、IR LED等）",
+        "ja": "適用可能なLED波長（UV、IR LEDなど）",
+        "hi": "उपलब्ध LED तरंगदैर्ध्य (UV, IR LED आदि)",
+        "es": "Longitudes de onda LED disponibles (UV, IR, etc.)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "UVC, UVB, UVA, UVV, Green, RED, IR  \n\t\t\t      (265nm, 275nm, 310nm, 340nm, 365nm, 385nm, 395nm, 405nm,  \n\t\t\t      450nm, 515~530nm, 620~640nm, 730nm, 850nm, 940nm, 1020nm)",
+      "ko": "UVC, UVB, UVA, UVV, Green, RED, IR  \n\t\t\t      (265nm, 275nm, 310nm, 340nm, 365nm, 385nm, 395nm, 405nm,  \n\t\t\t      450nm, 515~530nm, 620~640nm, 730nm, 850nm, 940nm, 1020nm)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Spot Type LED 응용 제품",
+      "base": "UV LED 컨트롤러 주요 기능",
+      "ko": "UV LED 컨트롤러 주요 기능",
+      "tr": {
+        "en": "Main functions of the UV LED controller",
+        "zh": "UV LED控制器主要功能",
+        "ja": "UV LEDコントローラーの主な機能",
+        "hi": "UV LED नियंत्रक के मुख्य कार्य",
+        "es": "Funciones principales del controlador UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "Dimming 제어 가능 (10% ~ 100%)",
+      "ko": "Dimming 제어 가능 (10% ~ 100%)",
+      "tr": {
+        "en": "Dimming control (10%–100%)",
+        "zh": "可调光控制（10%~100%）",
+        "ja": "調光制御が可能（10%〜100%）",
+        "hi": "डिमिंग नियंत्रण (10%–100%)",
+        "es": "Control de atenuación (10%–100%)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "PLC 외부 제어 가능 (I/O 제어)",
+      "ko": "PLC 외부 제어 가능 (I/O 제어)",
+      "tr": {
+        "en": "External PLC control (I/O control)",
+        "zh": "可PLC外部控制（I/O控制）",
+        "ja": "PLC外部制御が可能（I/O制御）",
+        "hi": "बाहरी PLC नियंत्रण (I/O नियंत्रण)",
+        "es": "Control externo por PLC (control de E/S)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "RS-232C 또는 RS-485 통신 기능",
+      "ko": "RS-232C 또는 RS-485 통신 기능",
+      "tr": {
+        "en": "RS-232C or RS-485 communication",
+        "zh": "RS-232C或RS-485通信功能",
+        "ja": "RS-232CまたはRS-485通信機能",
+        "hi": "RS-232C या RS-485 संचार",
+        "es": "Comunicación RS-232C o RS-485"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "Timer 기능",
+      "ko": "Timer 기능",
+      "tr": {
+        "en": "Timer function",
+        "zh": "定时功能",
+        "ja": "タイマー機能",
+        "hi": "टाइमर कार्य",
+        "es": "Función de temporizador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "보호기능 (온도, 누수, 전류 알람 기능)",
+      "ko": "보호기능 (온도, 누수, 전류 알람 기능)",
+      "tr": {
+        "en": "Protection (temperature, leak and current alarms)",
+        "zh": "保护功能（温度、漏水、电流报警功能）",
+        "ja": "保護機能（温度、漏水、電流アラーム機能）",
+        "hi": "सुरक्षा (तापमान, रिसाव और करंट अलार्म)",
+        "es": "Protección (alarmas de temperatura, fugas y corriente)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · Spot Type LED 응용 제품",
+      "base": "Model",
+      "ko": "Model",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · Spot Type LED 응용 제품",
+      "base": "LZL-EL-D-IR",
+      "ko": "LZL-EL-D-IR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "유효조사영역",
+      "ko": "유효조사영역",
+      "tr": {
+        "en": "Effective irradiation area",
+        "zh": "有效照射区域",
+        "ja": "有効照射領域",
+        "hi": "प्रभावी विकिरण क्षेत्र",
+        "es": "Área de irradiación efectiva"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "150×320mm",
+      "ko": "150×320mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "조도",
+      "ko": "조도",
+      "tr": {
+        "en": "Irradiance",
+        "zh": "照度",
+        "ja": "照度",
+        "hi": "विकिरण तीव्रता",
+        "es": "Irradiancia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "3800 mW/cm²",
+      "ko": "3800 mW/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "IR LED",
+      "ko": "IR LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "수랭식",
+      "ko": "수랭식",
+      "tr": {
+        "en": "Water cooled",
+        "zh": "水冷",
+        "ja": "水冷",
+        "hi": "जल शीतित",
+        "es": "Refrigerado por agua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "시뮬레이션 Data",
+      "ko": "시뮬레이션 Data",
+      "tr": {
+        "en": "Simulation data",
+        "zh": "模拟数据",
+        "ja": "シミュレーションデータ",
+        "hi": "सिमुलेशन डेटा",
+        "es": "Datos de simulación"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/1e7c40a426cf.jpg",
+      "ko": "/assets/legacy/1e7c40a426cf.jpg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "Simulation Data",
+      "ko": "Simulation Data",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/optimized/2d1f425e7a6b.webp",
+      "ko": "/assets/optimized/2d1f425e7a6b.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "LZL-FL-115115-C",
+      "ko": "LZL-FL-115115-C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "조사영역",
+      "ko": "조사영역",
+      "tr": {
+        "en": "Irradiation area",
+        "zh": "照射区域",
+        "ja": "照射領域",
+        "hi": "विकिरण क्षेत्र",
+        "es": "Área de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "100×100mm (유효 영역 : WD=30) /  \n\t\t\t        150×150mm (전체 영역)",
+      "ko": "100×100mm (유효 영역 : WD=30) /  \n\t\t\t        150×150mm (전체 영역)",
+      "tr": {
+        "en": "100×100 mm (effective area: WD=30) / 150×150 mm (full area)",
+        "zh": "100×100mm（有效区域：WD=30）/ 150×150mm（全区域）",
+        "ja": "100×100mm（有効領域：WD=30）/ 150×150mm（全領域）",
+        "hi": "100×100 mm (प्रभावी क्षेत्र: WD=30) / 150×150 mm (कुल क्षेत्र)",
+        "es": "100×100 mm (área efectiva: WD=30) / 150×150 mm (área total)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "500 ~ 1,000mW/cm² (조사거리마다 달라짐)",
+      "ko": "500 ~ 1,000mW/cm² (조사거리마다 달라짐)",
+      "tr": {
+        "en": "500–1,000 mW/cm² (varies with irradiation distance)",
+        "zh": "500~1,000mW/cm²（随照射距离变化）",
+        "ja": "500〜1,000mW/cm²（照射距離により異なる）",
+        "hi": "500–1,000 mW/cm² (विकिरण दूरी के अनुसार)",
+        "es": "500–1.000 mW/cm² (según la distancia de irradiación)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "365, 385, 395, 405nm (선택)",
+      "ko": "365, 385, 395, 405nm (선택)",
+      "tr": {
+        "en": "365, 385, 395, 405 nm (selectable)",
+        "zh": "365、385、395、405nm（可选）",
+        "ja": "365、385、395、405nm（選択）",
+        "hi": "365, 385, 395, 405 nm (चयन योग्य)",
+        "es": "365, 385, 395, 405 nm (a elegir)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "공랭식 (Fan)",
+      "ko": "공랭식 (Fan)",
+      "tr": {
+        "en": "Air-cooled (fan)",
+        "zh": "风冷（风扇）",
+        "ja": "空冷（ファン）",
+        "hi": "एयर-कूल्ड (फ़ैन)",
+        "es": "Refrigeración por aire (ventilador)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/optimized/37feac909e82.webp",
+      "ko": "/assets/optimized/37feac909e82.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "Simulation",
+      "ko": "Simulation",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "주요기능",
+      "ko": "주요기능",
+      "tr": {
+        "en": "Main functions",
+        "zh": "主要功能",
+        "ja": "主な機能",
+        "hi": "मुख्य कार्य",
+        "es": "Funciones principales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* 소형 챔버 타입 (Flood type)",
+      "ko": "* 소형 챔버 타입 (Flood type)",
+      "tr": {
+        "en": "* Small chamber type (flood type)",
+        "zh": "* 小型腔体式（Flood type）",
+        "ja": "* 小型チャンバータイプ（Flood type）",
+        "hi": "* छोटा चैंबर प्रकार (फ़्लड टाइप)",
+        "es": "* Tipo cámara pequeña (flood type)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* Dimming 기능 (출력 조절) : 10% ~ 100%",
+      "ko": "* Dimming 기능 (출력 조절) : 10% ~ 100%",
+      "tr": {
+        "en": "* Dimming (output control): 10%–100%",
+        "zh": "* 调光功能（输出调节）：10%~100%",
+        "ja": "* 調光機能（出力調整）：10%〜100%",
+        "hi": "* डिमिंग (आउटपुट नियंत्रण): 10%–100%",
+        "es": "* Atenuación (control de salida): 10%–100%"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* 조사거리 조절 가능 : 0 ~ 50mm",
+      "ko": "* 조사거리 조절 가능 : 0 ~ 50mm",
+      "tr": {
+        "en": "* Adjustable irradiation distance: 0–50 mm",
+        "zh": "* 照射距离可调：0~50mm",
+        "ja": "* 照射距離の調整が可能：0〜50mm",
+        "hi": "* समायोज्य विकिरण दूरी: 0–50 mm",
+        "es": "* Distancia de irradiación ajustable: 0–50 mm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* 타이머 기능 : On/Off delay time",
+      "ko": "* 타이머 기능 : On/Off delay time",
+      "tr": {
+        "en": "* Timer: on/off delay time",
+        "zh": "* 定时功能：开/关延迟时间",
+        "ja": "* タイマー機能：On/Off遅延時間",
+        "hi": "* टाइमर: On/Off विलंब समय",
+        "es": "* Temporizador: retardo de encendido/apagado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* RS-232C 통신 기능",
+      "ko": "* RS-232C 통신 기능",
+      "tr": {
+        "en": "* RS-232C communication",
+        "zh": "* RS-232C通信功能",
+        "ja": "* RS-232C通信機能",
+        "hi": "* RS-232C संचार",
+        "es": "* Comunicación RS-232C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "* Foot switch로 On/Off 제어",
+      "ko": "* Foot switch로 On/Off 제어",
+      "tr": {
+        "en": "* On/off control with foot switch",
+        "zh": "* 通过脚踏开关控制开/关",
+        "ja": "* フットスイッチでOn/Off制御",
+        "hi": "* फ़ुट स्विच से On/Off नियंत्रण",
+        "es": "* Control de encendido/apagado con pedal"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/optimized/3fc813382db5.webp",
+      "ko": "/assets/optimized/3fc813382db5.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "LZL-FL-220220-B",
+      "ko": "LZL-FL-220220-B",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "PLC 외부 제어 기능 (I/O 제어)",
+      "ko": "PLC 외부 제어 기능 (I/O 제어)",
+      "tr": {
+        "en": "External PLC control (I/O control)",
+        "zh": "PLC外部控制功能（I/O控制）",
+        "ja": "PLC外部制御機能（I/O制御）",
+        "hi": "बाहरी PLC नियंत्रण (I/O नियंत्रण)",
+        "es": "Control externo por PLC (control de E/S)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "200×200mm",
+      "ko": "200×200mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "300 ~ 2,000 mW/cm2",
+      "ko": "300 ~ 2,000 mW/cm2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "IR LED (선택)",
+      "ko": "IR LED (선택)",
+      "tr": {
+        "en": "IR LED (option)",
+        "zh": "IR LED（可选）",
+        "ja": "IR LED（選択）",
+        "hi": "IR LED (वैकल्पिक)",
+        "es": "LED IR (opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "공랭식(FAN, CDA)",
+      "ko": "공랭식(FAN, CDA)",
+      "tr": {
+        "en": "Air-cooled (fan, CDA)",
+        "zh": "风冷（风扇、CDA）",
+        "ja": "空冷（ファン、CDA）",
+        "hi": "एयर-कूल्ड (फ़ैन, CDA)",
+        "es": "Refrigeración por aire (ventilador, CDA)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "수냉식 (선택)",
+      "ko": "수냉식 (선택)",
+      "tr": {
+        "en": "Water-cooled (option)",
+        "zh": "水冷式（选配）",
+        "ja": "水冷式（オプション）",
+        "hi": "वॉटर-कूल्ड (वैकल्पिक)",
+        "es": "Refrigeración por agua (opcional)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/8cb6a466e5b6.jpg",
+      "ko": "/assets/legacy/8cb6a466e5b6.jpg"
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/optimized/ed146c4f2561.webp",
+      "ko": "/assets/optimized/ed146c4f2561.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "LZL-EL-2525",
+      "ko": "LZL-EL-2525",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "UVC, UVB, UVA, UVV, Green, RED, IR\n\t\t\t      (265nm, 275nm, 310nm, 340nm, 365nm, 385nm, 395nm, 405nm,\n\t\t\t      450nm, 515~530nm, 620~640nm, 730nm, 850nm, 940nm, 1020nm)",
+      "ko": "UVC, UVB, UVA, UVV, Green, RED, IR\n\t\t\t      (265nm, 275nm, 310nm, 340nm, 365nm, 385nm, 395nm, 405nm,\n\t\t\t      450nm, 515~530nm, 620~640nm, 730nm, 850nm, 940nm, 1020nm)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "Φ100",
+      "ko": "Φ100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "1,000 ~ 4,000 mW/cm2",
+      "ko": "1,000 ~ 4,000 mW/cm2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/5a886b9597c1.jpg",
+      "ko": "/assets/legacy/5a886b9597c1.jpg"
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/optimized/02bc4341eaee.webp",
+      "ko": "/assets/optimized/02bc4341eaee.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "LZL-LL-470-CV",
+      "ko": "LZL-LL-470-CV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "410×16mm",
+      "ko": "410×16mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Spot Type LED 응용 제품",
+      "base": "1,000 ~ 6,000 mW/cm2",
+      "ko": "1,000 ~ 6,000 mW/cm2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/711932400812.jpg",
+      "ko": "/assets/legacy/711932400812.jpg"
+    },
+    {
+      "type": "image",
+      "where": "사진 · Spot Type LED 응용 제품",
+      "base": "/assets/legacy/967c775c2373.gif",
+      "ko": "/assets/legacy/967c775c2373.gif"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Spot Type LED 응용 제품",
+      "base": "Controller System",
+      "ko": "Controller System",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "LCD 디스플레이",
+      "ko": "LCD 디스플레이",
+      "tr": {
+        "en": "LCD display",
+        "zh": "LCD显示屏",
+        "ja": "LCDディスプレイ",
+        "hi": "LCD डिस्प्ले",
+        "es": "Pantalla LCD"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "채널별 개별 구동",
+      "ko": "채널별 개별 구동",
+      "tr": {
+        "en": "Individual drive per channel",
+        "zh": "各通道独立驱动",
+        "ja": "チャンネルごとの個別駆動",
+        "hi": "प्रति चैनल अलग ड्राइव",
+        "es": "Accionamiento individual por canal"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "모든 채널 동시 구동",
+      "ko": "모든 채널 동시 구동",
+      "tr": {
+        "en": "Simultaneous drive of all channels",
+        "zh": "所有通道同时驱动",
+        "ja": "全チャンネル同時駆動",
+        "hi": "सभी चैनलों की एक साथ ड्राइव",
+        "es": "Accionamiento simultáneo de todos los canales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "Dimming 제어 기능 (10% ~ 100%)",
+      "ko": "Dimming 제어 기능 (10% ~ 100%)",
+      "tr": {
+        "en": "Dimming control (10%–100%)",
+        "zh": "调光控制功能（10%~100%）",
+        "ja": "調光制御機能（10%〜100%）",
+        "hi": "डिमिंग नियंत्रण (10%–100%)",
+        "es": "Control de atenuación (10%–100%)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "RS-232C 또는 RS-485 통신기능",
+      "ko": "RS-232C 또는 RS-485 통신기능",
+      "tr": {
+        "en": "RS-232C or RS-485 communication",
+        "zh": "RS-232C或RS-485通信功能",
+        "ja": "RS-232CまたはRS-485通信機能",
+        "hi": "RS-232C या RS-485 संचार",
+        "es": "Comunicación RS-232C o RS-485"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "타이머 기능 (옵션)",
+      "ko": "타이머 기능 (옵션)",
+      "tr": {
+        "en": "Timer function (option)",
+        "zh": "定时功能（选配）",
+        "ja": "タイマー機能（オプション）",
+        "hi": "टाइमर कार्य (वैकल्पिक)",
+        "es": "Función de temporizador (opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · Spot Type LED 응용 제품",
+      "base": "보호기능 (온도, 누수, 전류 알람)",
+      "ko": "보호기능 (온도, 누수, 전류 알람)",
+      "tr": {
+        "en": "Protection (temperature, leak and current alarms)",
+        "zh": "保护功能（温度、漏水、电流报警）",
+        "ja": "保護機能（温度、漏水、電流アラーム）",
+        "hi": "सुरक्षा (तापमान, रिसाव और करंट अलार्म)",
+        "es": "Protección (alarmas de temperatura, fugas y corriente)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Spot Type LED 응용 제품",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · Spot Type LED 응용 제품",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Spot Type LED 응용 제품",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Spot Type LED 응용 제품",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Spot Type LED 응용 제품",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Spot Type LED 응용 제품",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

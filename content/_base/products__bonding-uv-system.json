@@ -1,0 +1,368 @@
+{
+  "tr": {
+    "접착용 UV 시스템 | 리트젠 LICHTZEN": {
+      "en": "UV System for Bonding | LICHTZEN",
+      "zh": "粘接用UV系统 | LICHTZEN",
+      "ja": "接着用UVシステム | LICHTZEN",
+      "hi": "बॉन्डिंग के लिए UV सिस्टम | LICHTZEN",
+      "es": "Sistema UV para adhesión | LICHTZEN"
+    },
+    "질소(N₂) 퍼지 접착용 UV 시스템. 산소 유입을 막아 경화 품질을 높이고 PET 필름·유리·종이·PVD 박막의 코팅·인쇄에 적용합니다.": {
+      "en": "Nitrogen (N₂) purged UV system for bonding. Blocking oxygen improves curing quality; used for coating and printing on PET film, glass, paper and PVD thin films.",
+      "zh": "氮气（N₂）吹扫粘接用UV系统。阻隔氧气提高固化品质，适用于PET薄膜·玻璃·纸·PVD薄膜的涂布·印刷。",
+      "ja": "窒素（N₂）パージ接着用UVシステム。酸素の流入を防いで硬化品質を高め、PETフィルム・ガラス・紙・PVD薄膜のコーティング・印刷に適用します。",
+      "hi": "नाइट्रोजन (N₂) पर्ज वाला बॉन्डिंग UV सिस्टम। ऑक्सीजन रोककर क्योरिंग गुणवत्ता बढ़ाता है; PET फ़िल्म, काँच, काग़ज़ और PVD फ़िल्मों पर कोटिंग व प्रिंटिंग के लिए।",
+      "es": "Sistema UV con purga de nitrógeno (N₂) para adhesión. Bloquea el oxígeno para mejorar el curado; para recubrimiento e impresión en película PET, vidrio, papel y películas PVD."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV 경화 시스템": {
+      "en": "Products / UV curing systems",
+      "zh": "产品 / UV固化系统",
+      "ja": "製品 / UV硬化システム",
+      "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+      "es": "Productos / Sistemas de curado UV"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "접착용 UV 시스템": {
+      "en": "UV system for bonding",
+      "zh": "粘接用UV系统",
+      "ja": "接着用UVシステム",
+      "hi": "बॉन्डिंग के लिए UV सिस्टम",
+      "es": "Sistema UV para adhesión"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 경화 시스템": {
+      "en": "UV curing systems",
+      "zh": "UV固化系统",
+      "ja": "UV硬化システム",
+      "hi": "UV क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "냉각 방식": {
+      "en": "Cooling",
+      "zh": "冷却方式",
+      "ja": "冷却方式",
+      "hi": "शीतलन",
+      "es": "Refrigeración"
+    },
+    "공랭식": {
+      "en": "Air cooled",
+      "zh": "风冷",
+      "ja": "空冷",
+      "hi": "वायु शीतित",
+      "es": "Refrigerado por aire"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "특징": {
+      "en": "Features",
+      "zh": "特点",
+      "ja": "特長",
+      "hi": "विशेषताएँ",
+      "es": "Características"
+    },
+    "PET Film, Glass, Paper, PVD 박막재 코팅 및 인쇄분야": {
+      "en": "Coating and printing on PET film, glass, paper and PVD thin films",
+      "zh": "PET薄膜、玻璃、纸、PVD薄膜材料的涂布及印刷领域",
+      "ja": "PETフィルム、ガラス、紙、PVD薄膜材のコーティングおよび印刷分野",
+      "hi": "PET फ़िल्म, काँच, काग़ज़ और PVD पतली फ़िल्मों पर कोटिंग और प्रिंटिंग",
+      "es": "Recubrimiento e impresión en película PET, vidrio, papel y películas delgadas PVD"
+    },
+    "질소(N₂) 퍼지에 의한 UV 경화 품질 향상": {
+      "en": "Better UV curing quality with nitrogen (N₂) purging",
+      "zh": "通过氮气（N₂）吹扫提高UV固化品质",
+      "ja": "窒素（N₂）パージによるUV硬化品質の向上",
+      "hi": "नाइट्रोजन (N₂) पर्जिंग से बेहतर UV क्योरिंग गुणवत्ता",
+      "es": "Mejor calidad de curado UV con purga de nitrógeno (N₂)"
+    },
+    "외부로부터 산소 유입 방지 (제품 표면 산화방지)": {
+      "en": "Blocks oxygen from outside (prevents surface oxidation)",
+      "zh": "防止外部氧气进入（防止产品表面氧化）",
+      "ja": "外部からの酸素流入を防止（製品表面の酸化防止）",
+      "hi": "बाहरी ऑक्सीजन को रोकता है (सतह ऑक्सीकरण से बचाव)",
+      "es": "Impide la entrada de oxígeno exterior (evita la oxidación superficial)"
+    },
+    "특수 Quartz Window 사용": {
+      "en": "Special quartz window",
+      "zh": "使用特殊石英窗",
+      "ja": "特殊石英ウィンドウを使用",
+      "hi": "विशेष क्वार्ट्ज़ विंडो",
+      "es": "Ventana de cuarzo especial"
+    },
+    "램프와 반사갓 오염방지로 수명 연장 및 UV 에너지 손실 방지": {
+      "en": "Prevents contamination of lamp and reflector, extending life and avoiding UV energy loss",
+      "zh": "防止灯和反射罩污染，延长寿命并防止UV能量损失",
+      "ja": "ランプと反射板の汚れを防ぎ、寿命延長とUVエネルギー損失を防止",
+      "hi": "लैंप और रिफ़्लेक्टर को दूषित होने से बचाकर जीवनकाल बढ़ाता है और UV ऊर्जा हानि रोकता है",
+      "es": "Evita la contaminación de la lámpara y el reflector, prolongando su vida y evitando pérdidas de energía UV"
+    },
+    "적은 질소 사용으로 원가 절감 효과": {
+      "en": "Low nitrogen consumption reduces cost",
+      "zh": "氮气用量少，降低成本",
+      "ja": "窒素使用量が少なくコスト削減",
+      "hi": "कम नाइट्रोजन खपत से लागत में कमी",
+      "es": "Bajo consumo de nitrógeno que reduce costes"
+    },
+    "Sliding Type의 Lamp Housing 적용으로 Lamp 교체 용이": {
+      "en": "Sliding lamp housing for easy lamp replacement",
+      "zh": "采用滑动式灯罩，便于更换灯管",
+      "ja": "スライド式ランプハウジングでランプ交換が容易",
+      "hi": "स्लाइडिंग लैंप हाउसिंग से लैंप बदलना आसान",
+      "es": "Carcasa deslizante para cambiar la lámpara fácilmente"
+    },
+    "Cold Mirror & Hot Mirror 적용": {
+      "en": "Cold mirror & hot mirror",
+      "zh": "采用冷光镜与热光镜",
+      "ja": "コールドミラー・ホットミラー採用",
+      "hi": "कोल्ड मिरर व हॉट मिरर",
+      "es": "Espejo frío y espejo caliente"
+    },
+    "수은 램프 & 메탈할라이드 램프 겸용 (3~16KW)": {
+      "en": "Works with both mercury and metal halide lamps (3–16 kW)",
+      "zh": "汞灯与金属卤化物灯通用（3~16KW）",
+      "ja": "水銀ランプ・メタルハライドランプ兼用（3〜16kW）",
+      "hi": "मर्करी और मेटल हैलाइड दोनों लैंप के साथ (3–16 kW)",
+      "es": "Compatible con lámparas de mercurio y de halogenuros metálicos (3–16 kW)"
+    },
+    "강제 공냉식 냉각방식": {
+      "en": "Forced air cooling",
+      "zh": "强制风冷冷却方式",
+      "ja": "強制空冷方式",
+      "hi": "फ़ोर्स्ड एयर कूलिंग",
+      "es": "Refrigeración forzada por aire"
+    },
+    "경화 폭 : 200~1,500mm": {
+      "en": "Curing width: 200–1,500 mm",
+      "zh": "固化宽度：200~1,500mm",
+      "ja": "硬化幅：200〜1,500mm",
+      "hi": "क्योरिंग चौड़ाई: 200–1,500 mm",
+      "es": "Ancho de curado: 200–1.500 mm"
+    },
+    "사이즈": {
+      "en": "Size",
+      "zh": "尺寸",
+      "ja": "サイズ",
+      "hi": "आकार",
+      "es": "Tamaño"
+    },
+    "분류": {
+      "en": "Category",
+      "zh": "分类",
+      "ja": "分類",
+      "hi": "श्रेणी",
+      "es": "Categoría"
+    },
+    "내용": {
+      "en": "Message",
+      "zh": "内容",
+      "ja": "内容",
+      "hi": "संदेश",
+      "es": "Mensaje"
+    },
+    "Length of Conveyor": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2,000~4,000mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Width of Conveyor": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "200~1,500mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV Lamp Q'ty": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2~4 (Mercury, Metal Halide)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "※ 반사갓의 높이 조절이 간편하며, 내부 청소가 간편하다. (선택사양)": {
+      "en": "※ The reflector height is easy to adjust and the interior is easy to clean. (Option)",
+      "zh": "※ 反射罩高度调节简便，内部清洁方便。（选配）",
+      "ja": "※ 反射板の高さ調整が簡単で、内部の清掃も簡単です。（オプション）",
+      "hi": "※ रिफ़्लेक्टर की ऊँचाई आसानी से समायोज्य है और अंदर की सफ़ाई आसान है। (वैकल्पिक)",
+      "es": "※ La altura del reflector se ajusta fácilmente y el interior es fácil de limpiar. (Opcional)"
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

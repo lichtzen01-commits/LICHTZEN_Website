@@ -1,0 +1,2174 @@
+{
+  "tr": {
+    "MIR 건조 시스템 | 리트젠 LICHTZEN": {
+      "en": "MIR Drying System | LICHTZEN",
+      "zh": "MIR干燥系统 | LICHTZEN",
+      "ja": "MIR乾燥システム | LICHTZEN",
+      "hi": "MIR ड्रायिंग सिस्टम | LICHTZEN",
+      "es": "Sistema de secado MIR | LICHTZEN"
+    },
+    "MIR 건조 시스템. 2~6μm 중적외선으로 수성 도료·고분자 수지 코팅을 빠르게 건조하는 고효율 장비로 2차전지·자동차 라인에 적용합니다.": {
+      "en": "MIR drying systems use 2–6 μm medium-wave infrared to dry water-based paints and polymer coatings fast, on battery and automotive lines.",
+      "zh": "MIR干燥系统。以2~6μm中红外线快速干燥水性涂料·高分子树脂涂层的高效设备，应用于二次电池·汽车生产线。",
+      "ja": "MIR乾燥システム。2〜6μmの中赤外線で水性塗料・高分子樹脂コーティングをすばやく乾燥する高効率装置で、二次電池・自動車ラインに適用します。",
+      "hi": "MIR ड्रायिंग सिस्टम 2–6 μm मध्यम-तरंग इन्फ्रारेड से जल-आधारित पेंट और पॉलिमर कोटिंग को तेज़ी से सुखाते हैं, बैटरी और ऑटोमोटिव लाइनों पर।",
+      "es": "Sistemas de secado MIR: infrarrojo de onda media de 2–6 μm para secar rápidamente pinturas al agua y recubrimientos poliméricos en líneas de baterías y automoción."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / MIR 건조 시스템": {
+      "en": "Products / MIR drying systems",
+      "zh": "产品 / MIR干燥系统",
+      "ja": "製品 / MIR乾燥システム",
+      "hi": "उत्पाद / MIR ड्रायिंग सिस्टम",
+      "es": "Productos / Sistemas de secado MIR"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MIR 건조 시스템": {
+      "en": "MIR drying system",
+      "zh": "MIR干燥系统",
+      "ja": "MIR乾燥システム",
+      "hi": "MIR ड्रायिंग सिस्टम",
+      "es": "Sistema de secado MIR"
+    },
+    "중적외선(MIR)을 활용하는 건조 시스템입니다. 적용 소재와 코팅·가열 조건에 따른 시스템 구성을 확인할 수 있습니다.": {
+      "en": "Drying system using medium-wave infrared (MIR). See system configurations for your material and coating or heating conditions.",
+      "zh": "利用中波红外(MIR)的干燥系统，可确认适合材料及涂布·加热条件的系统配置。",
+      "ja": "中赤外線(MIR)を利用した乾燥システムです。材料とコーティング・加熱条件に応じたシステム構成を確認できます。",
+      "hi": "मध्यम तरंग इन्फ्रारेड (MIR) आधारित ड्रायिंग सिस्टम। सामग्री और कोटिंग·हीटिंग शर्तों के अनुसार विन्यास देखें।",
+      "es": "Sistema de secado por infrarrojo de onda media (MIR). Consulte configuraciones según material y condiciones de recubrimiento o calentamiento."
+    },
+    "IR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "냉각 방식": {
+      "en": "Cooling",
+      "zh": "冷却方式",
+      "ja": "冷却方式",
+      "hi": "शीतलन",
+      "es": "Refrigeración"
+    },
+    "공랭식": {
+      "en": "Air cooled",
+      "zh": "风冷",
+      "ja": "空冷",
+      "hi": "वायु शीतित",
+      "es": "Refrigerado por aire"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "고효율 MIR 건조기술의 소개": {
+      "en": "High-efficiency MIR drying technology",
+      "zh": "高效MIR干燥技术介绍",
+      "ja": "高効率MIR乾燥技術のご紹介",
+      "hi": "उच्च-दक्षता MIR ड्रायिंग तकनीक",
+      "es": "Tecnología de secado MIR de alta eficiencia"
+    },
+    "파장영역 2.0 ~ 6.0 μm 범위의 전자기파이며, 중적외선(Medium wave Infra Red)이라고 함.": {
+      "en": "Electromagnetic waves in the 2.0–6.0 μm wavelength range, called medium-wave infrared (MIR).",
+      "zh": "波长范围为2.0~6.0μm的电磁波，称为中红外线（Medium wave Infra Red）。",
+      "ja": "波長域2.0〜6.0μmの電磁波で、中赤外線（Medium wave Infra Red）と呼ばれます。",
+      "hi": "2.0–6.0 μm तरंगदैर्ध्य श्रेणी की विद्युतचुंबकीय तरंगें, जिन्हें मध्यम-तरंग इन्फ्रारेड (MIR) कहते हैं।",
+      "es": "Ondas electromagnéticas en el rango de 2,0–6,0 μm, llamadas infrarrojo de onda media (MIR)."
+    },
+    "열복사란 물질을 구성하는 원자의 집단이 열에 의하여 들뜨게 되어, 그 결과 전자기파를 복사하는 현상을 말하며, 온도복사 혹은 열방사라고도 함.": {
+      "en": "Thermal radiation is the emission of electromagnetic waves when groups of atoms in a material are excited by heat; it is also called temperature radiation.",
+      "zh": "热辐射是指构成物质的原子团因热而被激发，从而辐射电磁波的现象，也称温度辐射。",
+      "ja": "熱放射とは、物質を構成する原子の集団が熱によって励起され、その結果電磁波を放射する現象で、温度放射ともいいます。",
+      "hi": "ऊष्मीय विकिरण वह घटना है जिसमें पदार्थ के परमाणुओं के समूह गर्मी से उत्तेजित होकर विद्युतचुंबकीय तरंगें उत्सर्जित करते हैं; इसे तापमान विकिरण भी कहते हैं।",
+      "es": "La radiación térmica es la emisión de ondas electromagnéticas cuando los grupos de átomos de un material se excitan por el calor; también se llama radiación de temperatura."
+    },
+    "MIR 에너지는 코팅된 금속이나, 비금속 계열의 제품건조에 가장 적합한 파장대역을 가지고 있으며, 특히 수성 도료, 고분자수지(플라스틱), 유리 등의 건조에 탁월한 고효율 특성을 가짐.": {
+      "en": "MIR energy has the wavelength band best suited to drying coated metal and non-metal products, and is particularly efficient for drying water-based paints, polymer resins (plastics) and glass.",
+      "zh": "MIR能量具有最适合干燥涂层金属或非金属产品的波段，尤其在干燥水性涂料、高分子树脂（塑料）、玻璃等方面具有出色的高效特性。",
+      "ja": "MIRエネルギーはコーティングされた金属や非金属製品の乾燥にもっとも適した波長帯を持ち、特に水性塗料、高分子樹脂（プラスチック）、ガラスなどの乾燥に優れた高効率特性があります。",
+      "hi": "MIR ऊर्जा की तरंग बैंड कोटेड धातु और अधातु उत्पादों को सुखाने के लिए सबसे उपयुक्त है, और विशेष रूप से जल-आधारित पेंट, पॉलिमर रेज़िन (प्लास्टिक) और काँच को सुखाने में अत्यधिक दक्ष है।",
+      "es": "La energía MIR tiene la banda más adecuada para secar productos metálicos y no metálicos recubiertos, y es especialmente eficiente para secar pinturas al agua, resinas poliméricas (plásticos) y vidrio."
+    },
+    "기존 IR 건조시스템과 유사하며, IR 방출파장 중 실제 건조에 가장 영향을 주는 파장대역에 해당함.": {
+      "en": "Similar to conventional IR drying systems, it covers the part of the IR emission that actually affects drying most.",
+      "zh": "与传统IR干燥系统类似，属于IR辐射波长中对实际干燥影响最大的波段。",
+      "ja": "従来のIR乾燥システムと同様で、IR放射波長のうち実際の乾燥にもっとも影響する波長帯に当たります。",
+      "hi": "पारंपरिक IR ड्रायिंग सिस्टम के समान, यह IR उत्सर्जन के उस भाग को कवर करता है जो सुखाने पर सबसे अधिक प्रभाव डालता है।",
+      "es": "Similar a los sistemas de secado IR convencionales, cubre la parte de la emisión IR que más influye en el secado."
+    },
+    "MIR 영역 전자기파 스펙트럼": {
+      "en": "Electromagnetic spectrum of the MIR range",
+      "zh": "MIR区域电磁波谱",
+      "ja": "MIR領域の電磁波スペクトル",
+      "hi": "MIR श्रेणी का विद्युतचुंबकीय स्पेक्ट्रम",
+      "es": "Espectro electromagnético del rango MIR"
+    },
+    "전자기파 방사 스펙트럼 (MIR 영역: 약 2~6 μm)": {
+      "en": "Electromagnetic radiation spectrum (MIR range: about 2–6 μm)",
+      "zh": "电磁辐射光谱（MIR区域：约2~6μm）",
+      "ja": "電磁波放射スペクトル（MIR領域：約2〜6μm）",
+      "hi": "विद्युतचुंबकीय विकिरण स्पेक्ट्रम (MIR श्रेणी: लगभग 2–6 μm)",
+      "es": "Espectro de radiación electromagnética (rango MIR: aprox. 2–6 μm)"
+    },
+    "MIR 건조시스템의 이점": {
+      "en": "Advantages of MIR drying systems",
+      "zh": "MIR干燥系统的优点",
+      "ja": "MIR乾燥システムの利点",
+      "hi": "MIR ड्रायिंग सिस्टम के लाभ",
+      "es": "Ventajas de los sistemas de secado MIR"
+    },
+    "컴팩트한 구조의 MIR 조사시스템과 전원장치로 이루어져 적용 및 설치가 용이함.": {
+      "en": "Easy to apply and install, consisting of a compact MIR irradiation system and power supply.",
+      "zh": "由紧凑的MIR照射系统和电源装置组成，便于应用和安装。",
+      "ja": "コンパクトなMIR照射システムと電源装置で構成され、適用・設置が容易です。",
+      "hi": "कॉम्पैक्ट MIR विकिरण सिस्टम और पावर सप्लाई से बना, लगाने और स्थापित करने में आसान।",
+      "es": "Fáciles de aplicar e instalar: un sistema de irradiación MIR compacto y una fuente de alimentación."
+    },
+    "다양한 구조와 용량에 대하여 모듈장치가 표준화되어 있어 응용시스템을 쉽게 구축할 수 있음.": {
+      "en": "Standardized modules in various structures and capacities make it easy to build application systems.",
+      "zh": "针对多种结构和容量的模块装置已标准化，可轻松构建应用系统。",
+      "ja": "さまざまな構造と容量のモジュールが標準化されており、応用システムを簡単に構築できます。",
+      "hi": "विभिन्न संरचनाओं और क्षमताओं के मानकीकृत मॉड्यूल अनुप्रयोग सिस्टम बनाना आसान बनाते हैं।",
+      "es": "Módulos estandarizados de distintas estructuras y capacidades que facilitan crear sistemas de aplicación."
+    },
+    "인쇄장비제조, 코팅설비제조, FPD 생산라인 등의 MIR 건조에 대한 기본지식이 없는 분야에서도 모듈화된 시스템을 이용하여 간편하게 MIR 건조시스템을 구성이 가능함.": {
+      "en": "Even without background in MIR drying — in printing equipment, coating equipment or FPD production lines — modular systems make it simple to configure an MIR drying system.",
+      "zh": "即使在印刷设备制造、涂布设备制造、FPD生产线等缺乏MIR干燥基础知识的领域，也可利用模块化系统轻松构建MIR干燥系统。",
+      "ja": "印刷装置製造、コーティング設備製造、FPD生産ラインなど、MIR乾燥の基礎知識がない分野でも、モジュール化されたシステムで簡単にMIR乾燥システムを構成できます。",
+      "hi": "MIR ड्रायिंग का अनुभव न होने पर भी — प्रिंटिंग उपकरण, कोटिंग उपकरण या FPD उत्पादन लाइनों में — मॉड्यूलर सिस्टम से MIR ड्रायिंग सिस्टम आसानी से बनाया जा सकता है।",
+      "es": "Incluso sin experiencia en secado MIR —en equipos de impresión, de recubrimiento o líneas FPD— los sistemas modulares permiten configurar fácilmente un secado MIR."
+    },
+    "필요한 모듈과 전원장치만 선택적으로 사용할 수 있어 설비 제조원가를 절감할 수 있음.": {
+      "en": "Only the modules and power supplies you need are used, reducing equipment cost.",
+      "zh": "可只选用所需的模块和电源装置，降低设备制造成本。",
+      "ja": "必要なモジュールと電源装置だけを選んで使えるため、設備の製造コストを削減できます。",
+      "hi": "केवल आवश्यक मॉड्यूल और पावर सप्लाई उपयोग होते हैं, जिससे उपकरण लागत घटती है।",
+      "es": "Solo se usan los módulos y fuentes necesarios, reduciendo el coste del equipo."
+    },
+    "다양한 입출력 신호를 지원하므로 주변 장비와의 인터페이스가 용이함.": {
+      "en": "Supports various input/output signals for easy interfacing with peripheral equipment.",
+      "zh": "支持多种输入输出信号，便于与周边设备连接。",
+      "ja": "さまざまな入出力信号に対応しており、周辺装置とのインターフェースが容易です。",
+      "hi": "विभिन्न इनपुट/आउटपुट संकेतों का समर्थन, आसपास के उपकरणों से आसान इंटरफ़ेस।",
+      "es": "Admite diversas señales de entrada y salida para una fácil conexión con otros equipos."
+    },
+    "시스템 외관": {
+      "en": "System appearance",
+      "zh": "系统外观",
+      "ja": "システム外観",
+      "hi": "सिस्टम का रूप",
+      "es": "Aspecto del sistema"
+    },
+    "MIR 건조 시스템 외관": {
+      "en": "MIR drying system exterior",
+      "zh": "MIR干燥系统外观",
+      "ja": "MIR乾燥システムの外観",
+      "hi": "MIR ड्रायिंग सिस्टम का रूप",
+      "es": "Aspecto del sistema de secado MIR"
+    },
+    "시스템 구성 방법": {
+      "en": "System configuration",
+      "zh": "系统配置方法",
+      "ja": "システム構成方法",
+      "hi": "सिस्टम कॉन्फ़िगरेशन",
+      "es": "Configuración del sistema"
+    },
+    "시스템 사양": {
+      "en": "System specifications",
+      "zh": "系统规格",
+      "ja": "システム仕様",
+      "hi": "सिस्टम विनिर्देश",
+      "es": "Especificaciones del sistema"
+    },
+    "MD 타입 (더블 어레이)": {
+      "en": "MD type (double array)",
+      "zh": "MD型（双排）",
+      "ja": "MDタイプ（ダブルアレイ）",
+      "hi": "MD प्रकार (डबल ऐरे)",
+      "es": "Tipo MD (doble fila)"
+    },
+    "MD 더블 어레이 이미지": {
+      "en": "MD double array image",
+      "zh": "MD双排图片",
+      "ja": "MDダブルアレイ画像",
+      "hi": "MD डबल ऐरे चित्र",
+      "es": "Imagen de doble fila MD"
+    },
+    "항목": {
+      "en": "Item",
+      "zh": "项目",
+      "ja": "項目",
+      "hi": "मद",
+      "es": "Concepto"
+    },
+    "MS4-8": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS3-6": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS6-13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS9-19": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS12-13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS21-25": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 하우징": {
+      "en": "Module housing",
+      "zh": "模块外壳",
+      "ja": "モジュールハウジング",
+      "hi": "मॉड्यूल हाउसिंग",
+      "es": "Carcasa del módulo"
+    },
+    "(Module Housing)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1070": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "200": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "400": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "900": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "460": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "350": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 배열방식": {
+      "en": "Lamp arrangement",
+      "zh": "灯排列方式",
+      "ja": "ランプ配列方式",
+      "hi": "लैंप व्यवस्था",
+      "es": "Disposición de lámparas"
+    },
+    "(컨베이어 방향기준)": {
+      "en": "(relative to conveyor direction)",
+      "zh": "（以输送方向为准）",
+      "ja": "（コンベア方向基準）",
+      "hi": "(कन्वेयर दिशा के सापेक्ष)",
+      "es": "(respecto al sentido del transportador)"
+    },
+    "횡": {
+      "en": "Transverse",
+      "zh": "横向",
+      "ja": "横",
+      "hi": "अनुप्रस्थ",
+      "es": "Transversal"
+    },
+    "종": {
+      "en": "Longitudinal",
+      "zh": "纵向",
+      "ja": "縦",
+      "hi": "अनुदैर्ध्य",
+      "es": "Longitudinal"
+    },
+    "사": {
+      "en": "Diagonal",
+      "zh": "斜向",
+      "ja": "斜め",
+      "hi": "तिरछा",
+      "es": "Diagonal"
+    },
+    "하우징 재질": {
+      "en": "Housing material",
+      "zh": "外壳材质",
+      "ja": "ハウジング材質",
+      "hi": "हाउसिंग सामग्री",
+      "es": "Material de la carcasa"
+    },
+    "(SUS / Steel)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "유효 건조폭 (mm)": {
+      "en": "Effective drying width (mm)",
+      "zh": "有效干燥宽度（mm）",
+      "ja": "有効乾燥幅（mm）",
+      "hi": "प्रभावी ड्रायिंग चौड़ाई (mm)",
+      "es": "Ancho efectivo de secado (mm)"
+    },
+    "600": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "800": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "발광장 (mm)": {
+      "en": "Arc length (mm)",
+      "zh": "发光长度（mm）",
+      "ja": "発光長（mm）",
+      "hi": "आर्क लंबाई (mm)",
+      "es": "Longitud del arco (mm)"
+    },
+    "700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "전장 (mm)": {
+      "en": "Overall length (mm)",
+      "zh": "全长（mm）",
+      "ja": "全長（mm）",
+      "hi": "कुल लंबाई (mm)",
+      "es": "Longitud total (mm)"
+    },
+    "850": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 용량 (W)": {
+      "en": "Lamp power (W)",
+      "zh": "灯功率（W）",
+      "ja": "ランプ容量（W）",
+      "hi": "लैंप शक्ति (W)",
+      "es": "Potencia de la lámpara (W)"
+    },
+    "2100": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1050": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wattage / Cm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "(W/Cm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "30 W/Cm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 전압 (V)": {
+      "en": "Lamp voltage (V)",
+      "zh": "灯电压（V）",
+      "ja": "ランプ電圧（V）",
+      "hi": "लैंप वोल्टेज (V)",
+      "es": "Tensión de la lámpara (V)"
+    },
+    "110": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "55": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 수량 (EA)": {
+      "en": "Number of lamps (EA)",
+      "zh": "灯数量（EA）",
+      "ja": "ランプ数量（EA）",
+      "hi": "लैंप संख्या (EA)",
+      "es": "Número de lámparas (ud.)"
+    },
+    "4": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "6": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "9": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "12": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "24": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 용량": {
+      "en": "Module capacity",
+      "zh": "模块容量",
+      "ja": "モジュール容量",
+      "hi": "मॉड्यूल क्षमता",
+      "es": "Capacidad del módulo"
+    },
+    "8.4": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "6.3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "12.6": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "18.9": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "25.2": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "입력 전원": {
+      "en": "Input power",
+      "zh": "输入电源",
+      "ja": "入力電源",
+      "hi": "इनपुट पावर",
+      "es": "Alimentación de entrada"
+    },
+    "220V, 1P": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "220V, 3P": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "냉각방식 (공냉식)": {
+      "en": "Cooling (air-cooled)",
+      "zh": "冷却方式（风冷）",
+      "ja": "冷却方式（空冷）",
+      "hi": "कूलिंग (एयर-कूल्ड)",
+      "es": "Refrigeración (por aire)"
+    },
+    "리플렉터 (스테인레스 / 알루미늄)": {
+      "en": "Reflector (stainless steel / aluminium)",
+      "zh": "反射罩（不锈钢 / 铝）",
+      "ja": "反射板（ステンレス / アルミ）",
+      "hi": "रिफ़्लेक्टर (स्टेनलेस स्टील / एल्युमिनियम)",
+      "es": "Reflector (acero inoxidable / aluminio)"
+    },
+    "방폭구조 (선택사양)": {
+      "en": "Explosion-proof construction (option)",
+      "zh": "防爆结构（选配）",
+      "ja": "防爆構造（オプション）",
+      "hi": "विस्फोट-रोधी निर्माण (वैकल्पिक)",
+      "es": "Construcción antideflagrante (opcional)"
+    },
+    "협의": {
+      "en": "On request",
+      "zh": "可协商",
+      "ja": "応相談",
+      "hi": "अनुरोध पर",
+      "es": "Bajo consulta"
+    },
+    "※ 비고": {
+      "en": "※ Remarks",
+      "zh": "※ 备注",
+      "ja": "※ 備考",
+      "hi": "※ टिप्पणियाँ",
+      "es": "※ Observaciones"
+    },
+    "1. MIR 램프의 구성이나 배열방법은 고객의 요청에 따라 상기와는 별도로 구성할 수 있습니다.": {
+      "en": "1. MIR lamp configuration and arrangement can be customized at the customer's request.",
+      "zh": "1. MIR灯的配置和排列方法可根据客户要求另行配置。",
+      "ja": "1. MIRランプの構成や配列方法は、お客様のご要望に応じて上記とは別に構成できます。",
+      "hi": "1. MIR लैंप का कॉन्फ़िगरेशन और व्यवस्था ग्राहक के अनुरोध पर अलग से तय की जा सकती है।",
+      "es": "1. La configuración y disposición de las lámparas MIR pueden adaptarse a petición del cliente."
+    },
+    "2. 모듈길이 = 램프전장 + 220 mm, 모듈 폭 = 가변 / 높이는 동일함.": {
+      "en": "2. Module length = lamp overall length + 220 mm; module width = variable; height is the same.",
+      "zh": "2. 模块长度 = 灯全长 + 220 mm，模块宽度 = 可变 / 高度相同。",
+      "ja": "2. モジュール長 = ランプ全長 + 220 mm、モジュール幅 = 可変 / 高さは同一。",
+      "hi": "2. मॉड्यूल लंबाई = लैंप की कुल लंबाई + 220 mm; मॉड्यूल चौड़ाई = परिवर्तनीय; ऊँचाई समान।",
+      "es": "2. Longitud del módulo = longitud total de la lámpara + 220 mm; ancho = variable; altura igual."
+    },
+    "전원공급장치 (Power Supply)": {
+      "en": "Power supply",
+      "zh": "电源装置（Power Supply）",
+      "ja": "電源装置（Power Supply）",
+      "hi": "पावर सप्लाई",
+      "es": "Fuente de alimentación"
+    },
+    "AC220V, 1P/3P, 60 Hz": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "SCR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모델": {
+      "en": "Model",
+      "zh": "型号",
+      "ja": "モデル",
+      "hi": "मॉडल",
+      "es": "Modelo"
+    },
+    "LT-2050A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LT-2030A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LT-2075A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "용량 (A)": {
+      "en": "Capacity (A)",
+      "zh": "容量（A）",
+      "ja": "容量（A）",
+      "hi": "क्षमता (A)",
+      "es": "Capacidad (A)"
+    },
+    "50A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "30A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "75A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "30A / 30A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "50A / 50A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "구간 제어": {
+      "en": "Zone control",
+      "zh": "区段控制",
+      "ja": "区間制御",
+      "hi": "ज़ोन नियंत्रण",
+      "es": "Control por zonas"
+    },
+    "PLC 및 자동제어시스템을 위한 리모트(외부) 제어 및 감시 신호 (5 ~ 24V 접점)": {
+      "en": "Remote (external) control and monitoring signals for PLC and automation systems (5–24 V contacts)",
+      "zh": "用于PLC及自动控制系统的远程（外部）控制和监控信号（5~24V触点）",
+      "ja": "PLCおよび自動制御システム用のリモート（外部）制御・監視信号（5〜24V接点）",
+      "hi": "PLC और स्वचालन प्रणालियों के लिए रिमोट (बाहरी) नियंत्रण और निगरानी संकेत (5–24 V संपर्क)",
+      "es": "Señales de control y supervisión remotas (externas) para PLC y sistemas de automatización (contactos de 5–24 V)"
+    },
+    "제어 인터페이스": {
+      "en": "Control interface",
+      "zh": "控制接口",
+      "ja": "制御インターフェース",
+      "hi": "नियंत्रण इंटरफ़ेस",
+      "es": "Interfaz de control"
+    },
+    "제어신호": {
+      "en": "Control signal",
+      "zh": "控制信号",
+      "ja": "制御信号",
+      "hi": "नियंत्रण सिग्नल",
+      "es": "Señal de control"
+    },
+    "(External → Unit)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 On 신호": {
+      "en": "Lamp On signal",
+      "zh": "灯开信号",
+      "ja": "ランプON信号",
+      "hi": "लैंप ऑन संकेत",
+      "es": "Señal de lámpara encendida"
+    },
+    "램프 Off 신호": {
+      "en": "Lamp Off signal",
+      "zh": "灯关信号",
+      "ja": "ランプOFF信号",
+      "hi": "लैंप ऑफ़ संकेत",
+      "es": "Señal de lámpara apagada"
+    },
+    "출력 제어 신호 (0 ~ 100%)": {
+      "en": "Output control signal (0–100%)",
+      "zh": "输出控制信号（0~100%）",
+      "ja": "出力制御信号（0〜100%）",
+      "hi": "आउटपुट नियंत्रण संकेत (0–100%)",
+      "es": "Señal de control de salida (0–100%)"
+    },
+    "상태신호": {
+      "en": "Status signals",
+      "zh": "状态信号",
+      "ja": "状態信号",
+      "hi": "स्थिति संकेत",
+      "es": "Señales de estado"
+    },
+    "(Unit → External)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 점등 신호": {
+      "en": "Lamp on signal",
+      "zh": "灯点亮信号",
+      "ja": "ランプ点灯信号",
+      "hi": "लैंप चालू संकेत",
+      "es": "Señal de lámpara encendida"
+    },
+    "램프 점등실패 신호": {
+      "en": "Lamp ignition failure signal",
+      "zh": "灯点亮失败信号",
+      "ja": "ランプ点灯失敗信号",
+      "hi": "लैंप प्रज्वलन विफलता संकेत",
+      "es": "Señal de fallo de encendido"
+    },
+    "냉각팬 에러 신호": {
+      "en": "Cooling fan error signal",
+      "zh": "冷却风扇错误信号",
+      "ja": "冷却ファンエラー信号",
+      "hi": "कूलिंग फ़ैन त्रुटि संकेत",
+      "es": "Señal de error del ventilador"
+    },
+    "과열 경보 신호": {
+      "en": "Overheat alarm signal",
+      "zh": "过热报警信号",
+      "ja": "過熱警報信号",
+      "hi": "अति-ताप अलार्म संकेत",
+      "es": "Señal de alarma de sobrecalentamiento"
+    },
+    "과전류 신호": {
+      "en": "Overcurrent signal",
+      "zh": "过电流信号",
+      "ja": "過電流信号",
+      "hi": "अति-धारा संकेत",
+      "es": "Señal de sobrecorriente"
+    },
+    "운용 모드": {
+      "en": "Operating mode",
+      "zh": "运行模式",
+      "ja": "運転モード",
+      "hi": "संचालन मोड",
+      "es": "Modo de operación"
+    },
+    "자동 / 수동": {
+      "en": "Auto / manual",
+      "zh": "自动 / 手动",
+      "ja": "自動 / 手動",
+      "hi": "स्वचालित / मैनुअल",
+      "es": "Automático / manual"
+    },
+    "HMI": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "(Human Machine Interface)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "터치 스크린 (선택사양)": {
+      "en": "Touch screen (option)",
+      "zh": "触摸屏（选配）",
+      "ja": "タッチスクリーン（オプション）",
+      "hi": "टच स्क्रीन (वैकल्पिक)",
+      "es": "Pantalla táctil (opcional)"
+    },
+    "사이즈": {
+      "en": "Size",
+      "zh": "尺寸",
+      "ja": "サイズ",
+      "hi": "आकार",
+      "es": "Tamaño"
+    },
+    "전원박스 재질": {
+      "en": "Power box material",
+      "zh": "电源箱材质",
+      "ja": "電源ボックス材質",
+      "hi": "पावर बॉक्स सामग्री",
+      "es": "Material de la caja de alimentación"
+    },
+    "스테인레스 스틸 / 스틸": {
+      "en": "Stainless steel / steel",
+      "zh": "不锈钢 / 钢",
+      "ja": "ステンレス / スチール",
+      "hi": "स्टेनलेस स्टील / स्टील",
+      "es": "Acero inoxidable / acero"
+    },
+    "중량 (kg)": {
+      "en": "Weight (kg)",
+      "zh": "重量（kg）",
+      "ja": "重量（kg）",
+      "hi": "वज़न (kg)",
+      "es": "Peso (kg)"
+    },
+    "방폭 구조 (선택사양)": {
+      "en": "Explosion-proof construction (option)",
+      "zh": "防爆结构（选配）",
+      "ja": "防爆構造（オプション）",
+      "hi": "विस्फोट-रोधी निर्माण (वैकल्पिक)",
+      "es": "Construcción antideflagrante (opcional)"
+    },
+    "1. 상기 사양은 제품의 성능향상이나 품질개선을 위하여, 예고 없이 변경될 수 있습니다.": {
+      "en": "1. Specifications are subject to change without notice for performance or quality improvement.",
+      "zh": "1. 为提升产品性能或改进品质，上述规格可能不经预告而变更。",
+      "ja": "1. 上記仕様は性能向上や品質改善のため、予告なく変更される場合があります。",
+      "hi": "1. प्रदर्शन या गुणवत्ता सुधार के लिए विनिर्देश बिना सूचना बदल सकते हैं।",
+      "es": "1. Las especificaciones pueden cambiar sin previo aviso para mejorar el rendimiento o la calidad."
+    },
+    "2. 상기 사양 이외의 제품에 대하여도, 사용자의 용도에 맞게 제작 가능합니다.": {
+      "en": "2. Products other than the above specifications can also be made to suit the user's application.",
+      "zh": "2. 上述规格以外的产品也可按用户用途定制。",
+      "ja": "2. 上記仕様以外の製品も、用途に合わせて製作できます。",
+      "hi": "2. ऊपर के अलावा अन्य विनिर्देशों के उत्पाद भी उपयोगकर्ता के अनुप्रयोग के अनुसार बनाए जा सकते हैं।",
+      "es": "2. También se fabrican productos fuera de estas especificaciones según la aplicación del usuario."
+    },
+    "모 델 (라인수 & 용량)": {
+      "en": "Model (lines & capacity)",
+      "zh": "型号（线数 & 容量）",
+      "ja": "モデル（ライン数 & 容量）",
+      "hi": "मॉडल (लाइनें और क्षमता)",
+      "es": "Modelo (líneas y capacidad)"
+    },
+    "MD4-13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MD3-11": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MD6-19": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MD3-13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MD6-25": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 하우징 (Module Housing)": {
+      "en": "Module housing",
+      "zh": "模块外壳（Module Housing）",
+      "ja": "モジュールハウジング（Module Housing）",
+      "hi": "मॉड्यूल हाउसिंग",
+      "es": "Carcasa del módulo"
+    },
+    "길이 (L)": {
+      "en": "Length (L)",
+      "zh": "长度（L）",
+      "ja": "長さ（L）",
+      "hi": "लंबाई (L)",
+      "es": "Longitud (L)"
+    },
+    "1470": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1820": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 사이즈 폭 (W)": {
+      "en": "Module width (W)",
+      "zh": "模块宽度（W）",
+      "ja": "モジュール幅（W）",
+      "hi": "मॉड्यूल चौड़ाई (W)",
+      "es": "Ancho del módulo (W)"
+    },
+    "300": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "높이 (H)": {
+      "en": "Height (H)",
+      "zh": "高度（H）",
+      "ja": "高さ（H）",
+      "hi": "ऊँचाई (H)",
+      "es": "Altura (H)"
+    },
+    "하우징 재질 (SUS / Steel)": {
+      "en": "Housing material (SUS / steel)",
+      "zh": "外壳材质（SUS / Steel）",
+      "ja": "ハウジング材質（SUS / Steel）",
+      "hi": "हाउसिंग सामग्री (SUS / स्टील)",
+      "es": "Material de la carcasa (SUS / acero)"
+    },
+    "950": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1300": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "500": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MIR 램프 용량 (W)": {
+      "en": "MIR lamp power (W)",
+      "zh": "MIR灯功率（W）",
+      "ja": "MIRランプ容量（W）",
+      "hi": "MIR लैंप शक्ति (W)",
+      "es": "Potencia de la lámpara MIR (W)"
+    },
+    "Wattage / Cm (W/Cm)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프수량 (EA)": {
+      "en": "Number of lamps (EA)",
+      "zh": "灯数量（EA）",
+      "ja": "ランプ数量（EA）",
+      "hi": "लैंप संख्या (EA)",
+      "es": "Número de lámparas (ud.)"
+    },
+    "모듈 용량 (kW)": {
+      "en": "Module capacity (kW)",
+      "zh": "模块容量（kW）",
+      "ja": "モジュール容量（kW）",
+      "hi": "मॉड्यूल क्षमता (kW)",
+      "es": "Capacidad del módulo (kW)"
+    },
+    "4.2": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2. 모듈길이 = (램프전장 × 개수) + 220 mm, 모듈 폭 = 가변 / 높이는 동일함.": {
+      "en": "2. Module length = (lamp overall length × number of lamps) + 220 mm; module width = variable; height is the same.",
+      "zh": "2. 模块长度 = （灯全长 × 个数）+ 220 mm，模块宽度 = 可变 / 高度相同。",
+      "ja": "2. モジュール長 = （ランプ全長 × 本数）+ 220 mm、モジュール幅 = 可変 / 高さは同一。",
+      "hi": "2. मॉड्यूल लंबाई = (लैंप की कुल लंबाई × लैंप संख्या) + 220 mm; चौड़ाई = परिवर्तनीय; ऊँचाई समान।",
+      "es": "2. Longitud del módulo = (longitud total de lámpara × número de lámparas) + 220 mm; ancho = variable; altura igual."
+    },
+    "모델명": {
+      "en": "Model",
+      "zh": "型号",
+      "ja": "型番",
+      "hi": "मॉडल",
+      "es": "Modelo"
+    },
+    "LT-2100A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "100A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1 Zone": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제어신호 (External → Unit)": {
+      "en": "Control signals (external → unit)",
+      "zh": "控制信号（外部 → 设备）",
+      "ja": "制御信号（外部 → 装置）",
+      "hi": "नियंत्रण संकेत (बाहरी → यूनिट)",
+      "es": "Señales de control (externo → unidad)"
+    },
+    "PLC 혹은 자동제어시스템을 위한 원격(외부) 제어 및 감시신호 (5~24V 접점)": {
+      "en": "Remote (external) control and monitoring signals for PLC or automation systems (5–24 V contacts)",
+      "zh": "用于PLC或自动控制系统的远程（外部）控制和监控信号（5~24V触点）",
+      "ja": "PLCまたは自動制御システム用のリモート（外部）制御・監視信号（5〜24V接点）",
+      "hi": "PLC या स्वचालन प्रणालियों के लिए रिमोट (बाहरी) नियंत्रण और निगरानी संकेत (5–24 V संपर्क)",
+      "es": "Señales de control y supervisión remotas (externas) para PLC o automatización (contactos de 5–24 V)"
+    },
+    "출력 제어 신호 (0~100%)": {
+      "en": "Output control signal (0–100%)",
+      "zh": "输出控制信号（0~100%）",
+      "ja": "出力制御信号（0〜100%）",
+      "hi": "आउटपुट नियंत्रण संकेत (0–100%)",
+      "es": "Señal de control de salida (0–100%)"
+    },
+    "감시신호 (Unit → External)": {
+      "en": "Monitoring signals (unit → external)",
+      "zh": "监控信号（设备 → 外部）",
+      "ja": "監視信号（装置 → 外部）",
+      "hi": "निगरानी संकेत (यूनिट → बाहरी)",
+      "es": "Señales de supervisión (unidad → externo)"
+    },
+    "HMI (Human Machine Interface)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT03-10": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT6-19": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT9-28": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT3-13": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT6-25": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT9-38": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT3-19": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MT6-38": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1520": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1800": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1870": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2570": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "폭 (W)": {
+      "en": "Width (W)",
+      "zh": "宽度（W）",
+      "ja": "幅（W）",
+      "hi": "चौड़ाई (W)",
+      "es": "Ancho (W)"
+    },
+    "램프 배열방식 (컨베이어 방향기준)": {
+      "en": "Lamp arrangement (relative to conveyor direction)",
+      "zh": "灯排列方式（以输送方向为准）",
+      "ja": "ランプ配列方式（コンベア方向基準）",
+      "hi": "लैंप व्यवस्था (कन्वेयर दिशा के सापेक्ष)",
+      "es": "Disposición de lámparas (respecto al transportador)"
+    },
+    "2000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MIR 램프": {
+      "en": "MIR lamp",
+      "zh": "MIR灯管",
+      "ja": "MIRランプ",
+      "hi": "MIR लैंप",
+      "es": "Lámpara MIR"
+    },
+    "18": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "27": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "용량 (kW)": {
+      "en": "Capacity (kW)",
+      "zh": "容量（kW）",
+      "ja": "容量（kW）",
+      "hi": "क्षमता (kW)",
+      "es": "Capacidad (kW)"
+    },
+    "16.3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "19.8": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "37.8": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈용량 (kW)": {
+      "en": "Module capacity (kW)",
+      "zh": "模块容量（kW）",
+      "ja": "モジュール容量（kW）",
+      "hi": "मॉड्यूल क्षमता (kW)",
+      "es": "Capacidad del módulo (kW)"
+    },
+    "29.7": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2. 모듈길이 = (램프전장 + 200) + 220 mm, 모듈 폭 = 가변 / 높이는 동일함.": {
+      "en": "2. Module length = (lamp overall length + 200) + 220 mm; module width = variable; height is the same.",
+      "zh": "2. 模块长度 = （灯全长 + 200）+ 220 mm，模块宽度 = 可变 / 高度相同。",
+      "ja": "2. モジュール長 = （ランプ全長 + 200）+ 220 mm、モジュール幅 = 可変 / 高さは同一。",
+      "hi": "2. मॉड्यूल लंबाई = (लैंप की कुल लंबाई + 200) + 220 mm; चौड़ाई = परिवर्तनीय; ऊँचाई समान।",
+      "es": "2. Longitud del módulo = (longitud total de lámpara + 200) + 220 mm; ancho = variable; altura igual."
+    },
+    "75A - 2": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "3 Zone": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "PLC 혹은 자동제어시스템을 위한 원격(외부) 제어 및 감시신호 (5 ~ 24V 접점)": {
+      "en": "Remote (external) control and monitoring signals for PLC or automation systems (5–24 V contacts)",
+      "zh": "用于PLC或自动控制系统的远程（外部）控制和监控信号（5~24V触点）",
+      "ja": "PLCまたは自動制御システム用のリモート（外部）制御・監視信号（5〜24V接点）",
+      "hi": "PLC या स्वचालन प्रणालियों के लिए रिमोट (बाहरी) नियंत्रण और निगरानी संकेत (5–24 V संपर्क)",
+      "es": "Señales de control y supervisión remotas (externas) para PLC o automatización (contactos de 5–24 V)"
+    },
+    "감시신호": {
+      "en": "Monitoring signal",
+      "zh": "监视信号",
+      "ja": "監視信号",
+      "hi": "निगरानी सिग्नल",
+      "es": "Señal de supervisión"
+    },
+    "Stainless Steel or Steel (Optional)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MIR Dryer System": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "시스템 구성방법": {
+      "en": "System configuration",
+      "zh": "系统配置方法",
+      "ja": "システム構成方法",
+      "hi": "सिस्टम कॉन्फ़िगरेशन",
+      "es": "Configuración del sistema"
+    },
+    "시스템 구성방법 전체 이미지": {
+      "en": "Overall system configuration image",
+      "zh": "系统配置方法整体图片",
+      "ja": "システム構成方法の全体画像",
+      "hi": "सिस्टम कॉन्फ़िगरेशन का समग्र चित्र",
+      "es": "Imagen general de la configuración del sistema"
+    },
+    "시스템 사양 및 모델 선정": {
+      "en": "System specifications and model selection",
+      "zh": "系统规格及型号选型",
+      "ja": "システム仕様とモデル選定",
+      "hi": "सिस्टम विनिर्देश और मॉडल चयन",
+      "es": "Especificaciones del sistema y selección de modelo"
+    },
+    "모 델 (사이즈)": {
+      "en": "Model (size)",
+      "zh": "型号（尺寸）",
+      "ja": "モデル（サイズ）",
+      "hi": "मॉडल (आकार)",
+      "es": "Modelo (tamaño)"
+    },
+    "비고": {
+      "en": "Remarks",
+      "zh": "备注",
+      "ja": "備考",
+      "hi": "टिप्पणी",
+      "es": "Observaciones"
+    },
+    "MS 3054 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 6053 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 9108 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 12063 C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 21063 C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "길이 (L) mm": {
+      "en": "Length (L) mm",
+      "zh": "长度（L）mm",
+      "ja": "長さ（L）mm",
+      "hi": "लंबाई (L) mm",
+      "es": "Longitud (L) mm"
+    },
+    "5000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "10000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "6000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "9000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈형 기준": {
+      "en": "Module type",
+      "zh": "模块型",
+      "ja": "モジュール型",
+      "hi": "मॉड्यूल प्रकार",
+      "es": "Tipo modular"
+    },
+    "폭 (W) mm": {
+      "en": "Width (W) mm",
+      "zh": "宽度（W）mm",
+      "ja": "幅（W）mm",
+      "hi": "चौड़ाई (W) mm",
+      "es": "Ancho (W) mm"
+    },
+    "높이 (H) mm": {
+      "en": "Height (H) mm",
+      "zh": "高度（H）mm",
+      "ja": "高さ（H）mm",
+      "hi": "ऊँचाई (H) mm",
+      "es": "Altura (H) mm"
+    },
+    "1350": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "컨베이어 높이 (Hc) mm": {
+      "en": "Conveyor height (Hc) mm",
+      "zh": "输送机高度（Hc）mm",
+      "ja": "コンベア高さ（Hc）mm",
+      "hi": "कन्वेयर ऊँचाई (Hc) mm",
+      "es": "Altura del transportador (Hc) mm"
+    },
+    "모듈 높이 조절장치": {
+      "en": "Module height adjuster",
+      "zh": "模块高度调节装置",
+      "ja": "モジュール高さ調整装置",
+      "hi": "मॉड्यूल ऊँचाई समायोजक",
+      "es": "Ajuste de altura del módulo"
+    },
+    "선택사양": {
+      "en": "Options",
+      "zh": "选配",
+      "ja": "オプション",
+      "hi": "विकल्प",
+      "es": "Opciones"
+    },
+    "컨베이어 속도 (m/min)": {
+      "en": "Conveyor speed (m/min)",
+      "zh": "输送速度（m/min）",
+      "ja": "コンベア速度（m/min）",
+      "hi": "कन्वेयर गति (m/min)",
+      "es": "Velocidad del transportador (m/min)"
+    },
+    "0 ~ 5": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "컨베이어 재질": {
+      "en": "Conveyor material",
+      "zh": "输送机材质",
+      "ja": "コンベア材質",
+      "hi": "कन्वेयर सामग्री",
+      "es": "Material del transportador"
+    },
+    "테프론 / SUS": {
+      "en": "Teflon / SUS",
+      "zh": "特氟龙 / SUS",
+      "ja": "テフロン / SUS",
+      "hi": "टेफ़्लॉन / SUS",
+      "es": "Teflón / SUS"
+    },
+    "메쉬 벨트": {
+      "en": "Mesh belt",
+      "zh": "网带",
+      "ja": "メッシュベルト",
+      "hi": "मेश बेल्ट",
+      "es": "Banda de malla"
+    },
+    "컨베이어 센터 조절장치": {
+      "en": "Conveyor centering device",
+      "zh": "输送机居中调节装置",
+      "ja": "コンベアセンター調整装置",
+      "hi": "कन्वेयर सेंटरिंग उपकरण",
+      "es": "Centrador del transportador"
+    },
+    "흡착 시스템": {
+      "en": "Suction system",
+      "zh": "吸附系统",
+      "ja": "吸着システム",
+      "hi": "सक्शन सिस्टम",
+      "es": "Sistema de succión"
+    },
+    "정전기 제거장치": {
+      "en": "Static eliminator",
+      "zh": "静电消除装置",
+      "ja": "静電気除去装置",
+      "hi": "स्थैतिक बिजली निवारक",
+      "es": "Eliminador de estática"
+    },
+    "모듈 수량": {
+      "en": "Number of modules",
+      "zh": "模块数量",
+      "ja": "モジュール数量",
+      "hi": "मॉड्यूल संख्या",
+      "es": "Número de módulos"
+    },
+    "8": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "램프 배열 방법": {
+      "en": "Lamp arrangement",
+      "zh": "灯排列方法",
+      "ja": "ランプ配列方法",
+      "hi": "लैंप व्यवस्था",
+      "es": "Disposición de lámparas"
+    },
+    "모듈 중량 (kg)": {
+      "en": "Module weight (kg)",
+      "zh": "模块重量（kg）",
+      "ja": "モジュール重量（kg）",
+      "hi": "मॉड्यूल वज़न (kg)",
+      "es": "Peso del módulo (kg)"
+    },
+    "118": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "103": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "168": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "204": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "배기": {
+      "en": "Exhaust",
+      "zh": "排气",
+      "ja": "排気",
+      "hi": "एग्ज़ॉस्ट",
+      "es": "Extracción"
+    },
+    "N/A": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "냉각 (공냉)": {
+      "en": "Cooling (air-cooled)",
+      "zh": "冷却（风冷）",
+      "ja": "冷却（空冷）",
+      "hi": "कूलिंग (एयर-कूल्ड)",
+      "es": "Refrigeración (por aire)"
+    },
+    "리플렉터 (SUS / 알루미늄)": {
+      "en": "Reflector (SUS / aluminium)",
+      "zh": "反射罩（SUS / 铝）",
+      "ja": "反射板（SUS / アルミ）",
+      "hi": "रिफ़्लेक्टर (SUS / एल्युमिनियम)",
+      "es": "Reflector (SUS / aluminio)"
+    },
+    "2. 건조로 길이 = 가변, 건조로 폭 : (챔버형 = 모듈길이 + 300mm), (모듈형 = 모듈길이), 건조로 높이 = 800mm + 가변.": {
+      "en": "2. Oven length = variable; oven width = module length + 300 mm (chamber type) or module length (module type); oven height = 800 mm + variable.",
+      "zh": "2. 干燥炉长度 = 可变，干燥炉宽度：（腔室型 = 模块长度 + 300mm），（模块型 = 模块长度），干燥炉高度 = 800mm + 可变。",
+      "ja": "2. 乾燥炉長さ = 可変、乾燥炉幅：（チャンバー型 = モジュール長 + 300mm）、（モジュール型 = モジュール長）、乾燥炉高さ = 800mm + 可変。",
+      "hi": "2. ओवन लंबाई = परिवर्तनीय; चौड़ाई = मॉड्यूल लंबाई + 300 mm (चैम्बर प्रकार) या मॉड्यूल लंबाई (मॉड्यूल प्रकार); ऊँचाई = 800 mm + परिवर्तनीय।",
+      "es": "2. Longitud del horno = variable; ancho = longitud del módulo + 300 mm (tipo cámara) o longitud del módulo (tipo modular); altura = 800 mm + variable."
+    },
+    "수량 (Ea)": {
+      "en": "Quantity (EA)",
+      "zh": "数量（EA）",
+      "ja": "数量（EA）",
+      "hi": "मात्रा (EA)",
+      "es": "Cantidad (ud.)"
+    },
+    "3/3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 존 제어": {
+      "en": "Module zone control",
+      "zh": "模块区控制",
+      "ja": "モジュールゾーン制御",
+      "hi": "मॉड्यूल ज़ोन नियंत्रण",
+      "es": "Control por zona de módulo"
+    },
+    "가열 존 제어": {
+      "en": "Heating zone control",
+      "zh": "加热区控制",
+      "ja": "加熱ゾーン制御",
+      "hi": "हीटिंग ज़ोन नियंत्रण",
+      "es": "Control por zona de calentamiento"
+    },
+    "제어": {
+      "en": "Control",
+      "zh": "控制",
+      "ja": "制御",
+      "hi": "नियंत्रण",
+      "es": "Control"
+    },
+    "인터페이스": {
+      "en": "Interface",
+      "zh": "接口",
+      "ja": "インターフェース",
+      "hi": "इंटरफ़ेस",
+      "es": "Interfaz"
+    },
+    "PLC 및 자동제어시스템을 위한 리모트 (외부) 제어 및 감시 신호 (5 ~ 24V 접점)": {
+      "en": "Remote (external) control and monitoring signals for PLC and automation systems (5–24 V contacts)",
+      "zh": "用于PLC及自动控制系统的远程（外部）控制和监控信号（5~24V触点）",
+      "ja": "PLCおよび自動制御システム用のリモート（外部）制御・監視信号（5〜24V接点）",
+      "hi": "PLC और स्वचालन प्रणालियों के लिए रिमोट (बाहरी) नियंत्रण और निगरानी संकेत (5–24 V संपर्क)",
+      "es": "Señales de control y supervisión remotas (externas) para PLC y automatización (contactos de 5–24 V)"
+    },
+    "터치스크린": {
+      "en": "Touch screen",
+      "zh": "触摸屏",
+      "ja": "タッチスクリーン",
+      "hi": "टच स्क्रीन",
+      "es": "Pantalla táctil"
+    },
+    "외함 재질": {
+      "en": "Enclosure material",
+      "zh": "外壳材质",
+      "ja": "外装材質",
+      "hi": "आवरण सामग्री",
+      "es": "Material del armario"
+    },
+    "Stainless Steel or Steel": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "중량": {
+      "en": "Weight",
+      "zh": "重量",
+      "ja": "重量",
+      "hi": "वज़न",
+      "es": "Peso"
+    },
+    "하이브리드 MIR 건조시스템 및 모델선정": {
+      "en": "Hybrid MIR drying systems and model selection",
+      "zh": "混合式MIR干燥系统及型号选型",
+      "ja": "ハイブリッドMIR乾燥システムとモデル選定",
+      "hi": "हाइब्रिड MIR ड्रायिंग सिस्टम और मॉडल चयन",
+      "es": "Sistemas de secado MIR híbridos y selección de modelo"
+    },
+    "Remark": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 9158 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MD 6158 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 12103 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "MS 24156 H": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "시스템 (System)": {
+      "en": "System",
+      "zh": "系统",
+      "ja": "システム",
+      "hi": "सिस्टम",
+      "es": "Sistema"
+    },
+    "15000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "13000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "챔버형 기준": {
+      "en": "Chamber type",
+      "zh": "腔室型",
+      "ja": "チャンバー型",
+      "hi": "चैम्बर प्रकार",
+      "es": "Tipo cámara"
+    },
+    "1370": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2120": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 높이 조절 장치": {
+      "en": "Module height adjuster",
+      "zh": "模块高度调节装置",
+      "ja": "モジュール高さ調整装置",
+      "hi": "मॉड्यूल ऊँचाई समायोजक",
+      "es": "Ajuste de altura del módulo"
+    },
+    "메쉬 타입": {
+      "en": "Mesh type",
+      "zh": "网带型",
+      "ja": "メッシュタイプ",
+      "hi": "मेश प्रकार",
+      "es": "Tipo malla"
+    },
+    "컨베이어 센터 조정장치": {
+      "en": "Conveyor centering device",
+      "zh": "输送机居中调整装置",
+      "ja": "コンベアセンター調整装置",
+      "hi": "कन्वेयर सेंटरिंग उपकरण",
+      "es": "Centrador del transportador"
+    },
+    "MIR 건조존 (MIR Drying Zone)": {
+      "en": "MIR drying zone",
+      "zh": "MIR干燥区（MIR Drying Zone）",
+      "ja": "MIR乾燥ゾーン（MIR Drying Zone）",
+      "hi": "MIR ड्रायिंग ज़ोन",
+      "es": "Zona de secado MIR"
+    },
+    "건조존 길이 (LM) mm": {
+      "en": "Drying zone length (LM) mm",
+      "zh": "干燥区长度（LM）mm",
+      "ja": "乾燥ゾーン長さ（LM）mm",
+      "hi": "ड्रायिंग ज़ोन लंबाई (LM) mm",
+      "es": "Longitud de la zona de secado (LM) mm"
+    },
+    "8000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈": {
+      "en": "Module",
+      "zh": "模块",
+      "ja": "モジュール",
+      "hi": "मॉड्यूल",
+      "es": "Módulo"
+    },
+    "MS24-25": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "2. 건조존 길이 = 가변, 건조존 폭 : (챔버형 = 모듈길이 + 300 mm), (모듈형 = 모듈길이), 건조존 높이 = 800 mm + 가변.": {
+      "en": "2. Drying zone length = variable; drying zone width = module length + 300 mm (chamber type) or module length (module type); drying zone height = 800 mm + variable.",
+      "zh": "2. 干燥区长度 = 可变，干燥区宽度：（腔室型 = 模块长度 + 300 mm），（模块型 = 模块长度），干燥区高度 = 800 mm + 可变。",
+      "ja": "2. 乾燥ゾーン長さ = 可変、乾燥ゾーン幅：（チャンバー型 = モジュール長 + 300 mm）、（モジュール型 = モジュール長）、乾燥ゾーン高さ = 800 mm + 可変。",
+      "hi": "2. ड्रायिंग ज़ोन लंबाई = परिवर्तनीय; चौड़ाई = मॉड्यूल लंबाई + 300 mm (चैम्बर प्रकार) या मॉड्यूल लंबाई (मॉड्यूल प्रकार); ऊँचाई = 800 mm + परिवर्तनीय।",
+      "es": "2. Longitud de la zona de secado = variable; ancho = longitud del módulo + 300 mm (tipo cámara) o longitud del módulo (tipo modular); altura = 800 mm + variable."
+    },
+    "예열 존 (Pre-Heating Zone)": {
+      "en": "Pre-heating zone",
+      "zh": "预热区（Pre-Heating Zone）",
+      "ja": "予熱ゾーン（Pre-Heating Zone）",
+      "hi": "प्री-हीटिंग ज़ोन",
+      "es": "Zona de precalentamiento"
+    },
+    "예열 존 길이 (LP) mm": {
+      "en": "Pre-heating zone length (LP) mm",
+      "zh": "预热区长度（LP）mm",
+      "ja": "予熱ゾーン長さ（LP）mm",
+      "hi": "प्री-हीटिंग ज़ोन लंबाई (LP) mm",
+      "es": "Longitud de la zona de precalentamiento (LP) mm"
+    },
+    "히터 타입 (MIR / Hot Air)": {
+      "en": "Heater type (MIR / hot air)",
+      "zh": "加热器类型（MIR / 热风）",
+      "ja": "ヒータータイプ（MIR / 熱風）",
+      "hi": "हीटर प्रकार (MIR / गर्म हवा)",
+      "es": "Tipo de calentador (MIR / aire caliente)"
+    },
+    "목표 온도": {
+      "en": "Target temperature",
+      "zh": "目标温度",
+      "ja": "目標温度",
+      "hi": "लक्ष्य तापमान",
+      "es": "Temperatura objetivo"
+    },
+    "80 ℃": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Adjustable": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "냉각 존 (Cooling Zone)": {
+      "en": "Cooling zone",
+      "zh": "冷却区（Cooling Zone）",
+      "ja": "冷却ゾーン（Cooling Zone）",
+      "hi": "कूलिंग ज़ोन",
+      "es": "Zona de enfriamiento"
+    },
+    "냉각 존 길이 (LC) mm": {
+      "en": "Cooling zone length (LC) mm",
+      "zh": "冷却区长度（LC）mm",
+      "ja": "冷却ゾーン長さ（LC）mm",
+      "hi": "कूलिंग ज़ोन लंबाई (LC) mm",
+      "es": "Longitud de la zona de enfriamiento (LC) mm"
+    },
+    "3000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Air / Cooled Air": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "40 ℃": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "16": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "모듈 존별 제어": {
+      "en": "Control by module zone",
+      "zh": "按模块区控制",
+      "ja": "モジュールゾーン別制御",
+      "hi": "मॉड्यूल ज़ोन अनुसार नियंत्रण",
+      "es": "Control por zona de módulo"
+    },
+    "8 Zone": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "6 Zone": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "UV & IR LED 경화·건조 복합 시스템": {
+      "en": "Combined UV & IR LED curing and drying system",
+      "zh": "UV & IR LED固化·干燥复合系统",
+      "ja": "UV & IR LED硬化・乾燥複合システム",
+      "hi": "UV और IR LED क्योरिंग-ड्रायिंग संयुक्त सिस्टम",
+      "es": "Sistema combinado UV e IR LED de curado y secado"
+    },
+    "IR 적외선 건조 시스템": {
+      "en": "IR drying system",
+      "zh": "IR红外干燥系统",
+      "ja": "IR赤外線乾燥システム",
+      "hi": "IR ड्रायिंग सिस्टम",
+      "es": "Sistema de secado IR"
+    },
+    "IR 적외선 모듈 장치": {
+      "en": "IR module unit",
+      "zh": "IR红外模块装置",
+      "ja": "IR赤外線モジュール装置",
+      "hi": "IR मॉड्यूल यूनिट",
+      "es": "Módulo IR"
+    },
+    "박스 오븐": {
+      "en": "Box oven",
+      "zh": "箱式烘箱",
+      "ja": "ボックスオーブン",
+      "hi": "बॉक्स ओवन",
+      "es": "Horno de caja"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

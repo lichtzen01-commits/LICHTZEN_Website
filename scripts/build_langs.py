@@ -276,7 +276,7 @@ def main(site):
                 d = s.find("meta", attrs={"name": "description"})
                 listing.append((path, (s.title.string or path).strip() if s.title else path, d.get("content", "").strip() if d else ""))
         total[lang] = len(missing)
-        miss_file = os.path.join(site, "..", "..", "docs", "i18n", lang + "_missing.json")
+        miss_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "i18n", lang + "_missing.json")
         if missing:
             json.dump(sorted(missing), open(miss_file, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         elif os.path.exists(miss_file):

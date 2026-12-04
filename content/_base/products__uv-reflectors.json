@@ -1,0 +1,305 @@
+{
+  "tr": {
+    "UV 반사갓 | 리트젠 LICHTZEN": {
+      "en": "UV Reflectors | LICHTZEN",
+      "zh": "UV反射罩 | LICHTZEN",
+      "ja": "UV反射板 | LICHTZEN",
+      "hi": "UV रिफ़्लेक्टर | LICHTZEN",
+      "es": "Reflectores UV | LICHTZEN"
+    },
+    "UV 반사갓. 집광형·평행광형·분산광형 구조를 공정에 맞춰 선택합니다. 인쇄 경화, 반도체 본딩·접착용 반사갓 형태를 비교하세요.": {
+      "en": "UV reflectors. Choose focusing, parallel or diffuse construction to suit the process. Compare reflector shapes for print curing and semiconductor bonding.",
+      "zh": "UV反射罩。根据工艺选择聚光型·平行光型·漫射型结构。比较印刷固化及半导体粘接用反射罩形态。",
+      "ja": "UV反射板。集光型・平行光型・拡散型の構造を工程に合わせて選びます。印刷硬化用と半導体接着用の反射板形状を比較してください。",
+      "hi": "UV रिफ़्लेक्टर: प्रक्रिया के अनुसार फ़ोकसिंग, समानांतर या विसरित संरचना चुनें। प्रिंट क्योरिंग और सेमीकंडक्टर बॉन्डिंग के रिफ़्लेक्टर आकारों की तुलना करें।",
+      "es": "Reflectores UV: elija la construcción focalizadora, paralela o difusa según el proceso. Compare las formas para curado de impresión y unión de semiconductores."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / 컨베이어·부품": {
+      "en": "Products / Conveyors·parts",
+      "zh": "产品 / 输送机·零部件",
+      "ja": "製品 / コンベア・部品",
+      "hi": "उत्पाद / कन्वेयर·पुर्ज़े",
+      "es": "Productos / Transportadores·piezas"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 반사갓": {
+      "en": "UV reflector",
+      "zh": "UV反射罩",
+      "ja": "UV反射板",
+      "hi": "UV रिफ़्लेक्टर",
+      "es": "Reflector UV"
+    },
+    "PARTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "컨베이어·부품": {
+      "en": "Conveyors & components",
+      "zh": "输送机与部件",
+      "ja": "コンベア・部品",
+      "hi": "कन्वेयर और पुर्जे",
+      "es": "Transportadores y componentes"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "● 집광형 (Elliptical Focus Type : Fig.1)": {
+      "en": "● Elliptical focus type (Fig. 1)",
+      "zh": "● 聚光型（Elliptical Focus Type：Fig.1）",
+      "ja": "● 集光型（Elliptical Focus Type：Fig.1）",
+      "hi": "● दीर्घवृत्तीय फ़ोकस प्रकार (चित्र 1)",
+      "es": "● Tipo focal elíptico (Fig. 1)"
+    },
+    "UV 광을 한 곳으로 집중시키는 형태로서 UV 경화기에 가장 많이 사용 (인쇄 경화용, 스크린 인쇄)": {
+      "en": "Concentrates UV light at one point; the most common type in UV curing units (print curing, screen printing)",
+      "zh": "将UV光集中到一处的形式，在UV固化机中使用最多（印刷固化、丝网印刷）",
+      "ja": "UV光を一点に集める形式で、UV硬化装置でもっとも多く使われる（印刷硬化、スクリーン印刷）",
+      "hi": "UV प्रकाश को एक बिंदु पर केंद्रित करता है; UV क्योरिंग यूनिट में सबसे आम (प्रिंट क्योरिंग, स्क्रीन प्रिंटिंग)",
+      "es": "Concentra la luz UV en un punto; es el más usado en unidades de curado UV (curado de impresión, serigrafía)"
+    },
+    "Fig. 1": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "● 평행광형 (Paralleled Type : Fig.2)": {
+      "en": "● Parallel type (Fig. 2)",
+      "zh": "● 平行光型（Paralleled Type：Fig.2）",
+      "ja": "● 平行光型（Paralleled Type：Fig.2）",
+      "hi": "● समानांतर प्रकार (चित्र 2)",
+      "es": "● Tipo paralelo (Fig. 2)"
+    },
+    "UV 광을 평행으로 반사시키는 형태로서 UV 소형 경화기 등에 적합 (반도체 본딩 및 접착)": {
+      "en": "Reflects UV light in parallel; suited to small UV curing units (semiconductor bonding and adhesion)",
+      "zh": "将UV光平行反射的形式，适用于小型UV固化机等（半导体粘接）",
+      "ja": "UV光を平行に反射する形式で、小型UV硬化装置などに最適（半導体の接着）",
+      "hi": "UV प्रकाश को समानांतर परावर्तित करता है; छोटी UV क्योरिंग यूनिट के लिए उपयुक्त (सेमीकंडक्टर बॉन्डिंग)",
+      "es": "Refleja la luz UV en paralelo; adecuado para pequeñas unidades de curado (unión de semiconductores)"
+    },
+    "평행광형 이미지": {
+      "en": "Parallel type image",
+      "zh": "平行光型图片",
+      "ja": "平行光型 画像",
+      "hi": "समानांतर प्रकार चित्र",
+      "es": "Imagen del tipo paralelo"
+    },
+    "Fig. 2": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "● 분산광형 (Diffuse Type : Fig.3)": {
+      "en": "● Diffuse type (Fig. 3)",
+      "zh": "● 漫射型（Diffuse Type：Fig.3）",
+      "ja": "● 拡散型（Diffuse Type：Fig.3）",
+      "hi": "● विसरित प्रकार (चित्र 3)",
+      "es": "● Tipo difuso (Fig. 3)"
+    },
+    "UV 광을 확산시키는 반사갓 형태로서 손실이 많음.": {
+      "en": "A reflector that diffuses UV light, with high losses.",
+      "zh": "使UV光扩散的反射罩形式，损失较大。",
+      "ja": "UV光を拡散させる反射板で、損失が大きい。",
+      "hi": "UV प्रकाश को फैलाने वाला रिफ़्लेक्टर, अधिक हानि के साथ।",
+      "es": "Reflector que difunde la luz UV, con grandes pérdidas."
+    },
+    "UV 램프 발광량의 70%가 반사갓 쪽으로 방사되므로 반사갓을 선정할 때는 집광형 또는 평행광형을 사용하여 UV 효율을 높일 수 있다.": {
+      "en": "About 70% of a UV lamp's output is radiated toward the reflector, so choosing a focusing or parallel reflector raises UV efficiency.",
+      "zh": "UV灯发光量的70%辐射向反射罩一侧，因此选择反射罩时使用聚光型或平行光型可提高UV效率。",
+      "ja": "UVランプの発光量の70%は反射板側に放射されるため、反射板を選ぶ際は集光型または平行光型を使うとUV効率を高められます。",
+      "hi": "UV लैंप के उत्सर्जन का लगभग 70% रिफ़्लेक्टर की ओर जाता है, इसलिए फ़ोकसिंग या समानांतर रिफ़्लेक्टर चुनने से UV दक्षता बढ़ती है।",
+      "es": "Alrededor del 70% de la emisión de una lámpara UV va hacia el reflector, por lo que elegir uno focalizador o paralelo mejora la eficiencia UV."
+    },
+    "분산광형 이미지": {
+      "en": "Diffuse type image",
+      "zh": "漫射型图片",
+      "ja": "拡散型 画像",
+      "hi": "विसरित प्रकार चित्र",
+      "es": "Imagen del tipo difuso"
+    },
+    "Fig. 3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "자동 셔터 UV 램프 하우징": {
+      "en": "UV lamp housing with automatic shutters",
+      "zh": "带自动快门的UV灯罩",
+      "ja": "自動シャッター付きUVランプハウジング",
+      "hi": "स्वचालित शटर वाला UV लैंप हाउसिंग",
+      "es": "Carcasa de lámpara UV con obturadores automáticos"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

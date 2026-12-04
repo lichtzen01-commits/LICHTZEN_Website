@@ -1,0 +1,929 @@
+{
+  "title": "공정에 맞춘 광원 솔루션  (/solutions/)",
+  "url": "/solutions/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "적용 분야 | 리트젠 LICHTZEN",
+      "ko": "적용 분야 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Applications | LICHTZEN",
+        "zh": "应用领域 | LICHTZEN",
+        "ja": "用途分野 | LICHTZEN",
+        "hi": "अनुप्रयोग | LICHTZEN",
+        "es": "Aplicaciones | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "필름·인쇄·코팅, PCB·전자, 정밀 접합·본딩, IR 가열·건조 등 공정별로 검토할 조건과 리트젠 UV 경화·MIR 건조 시스템, 관련 제품을 확인하세요.",
+      "ko": "필름·인쇄·코팅, PCB·전자, 정밀 접합·본딩, IR 가열·건조 등 공정별로 검토할 조건과 리트젠 UV 경화·MIR 건조 시스템, 관련 제품을 확인하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "Process conditions for film, printing and coating, PCB and electronics, precision bonding, and IR heating and drying, with LICHTZEN UV curing and MIR systems.",
+        "zh": "薄膜·印刷·涂布、PCB·电子、精密粘接、IR加热·干燥等各工艺需评估的条件，以及LICHTZEN UV固化·MIR干燥系统和相关产品。",
+        "ja": "フィルム・印刷・コーティング、PCB・電子、精密接着、IR加熱・乾燥など工程別に検討すべき条件と、LICHTZENのUV硬化・MIR乾燥システム、関連製品。",
+        "hi": "फ़िल्म, प्रिंटिंग व कोटिंग, PCB, सटीक बॉन्डिंग और IR ड्रायिंग की प्रक्रिया शर्तें, LICHTZEN UV क्योरिंग और MIR सिस्टम के साथ।",
+        "es": "Condiciones de proceso para película, impresión y recubrimiento, PCB, unión de precisión y secado IR, con los sistemas de curado UV y MIR de LICHTZEN."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "APPLICATIONS",
+      "ko": "APPLICATIONS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "공정에 맞춘 광원 솔루션",
+      "ko": "공정에 맞춘 광원 솔루션",
+      "tr": {
+        "en": "Light source solutions matched to your process",
+        "zh": "匹配工艺的光源解决方案",
+        "ja": "工程に合わせた光源ソリューション",
+        "hi": "आपकी प्रक्रिया के अनुरूप प्रकाश स्रोत समाधान",
+        "es": "Soluciones de fuentes de luz adaptadas a su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정에 맞춘 광원 솔루션",
+      "base": "필름·인쇄·본딩·가열 공정에서 관련 설비와 검토 조건을 확인하세요.",
+      "ko": "필름·인쇄·본딩·가열 공정에서 관련 설비와 검토 조건을 확인하세요.",
+      "tr": {
+        "en": "See related equipment and review conditions for film, printing, bonding and heating processes.",
+        "zh": "查看薄膜·印刷·粘接·加热工艺的相关设备和评估条件。",
+        "ja": "フィルム・印刷・接着・加熱工程の関連設備と検討条件をご覧ください。",
+        "hi": "फ़िल्म, प्रिंटिंग, बॉन्डिंग और हीटिंग प्रक्रियाओं के लिए संबंधित उपकरण और मूल्यांकन शर्तें देखें।",
+        "es": "Vea los equipos relacionados y las condiciones de evaluación para procesos de película, impresión, unión y calentamiento."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 공정에 맞춘 광원 솔루션",
+      "base": "/assets/legacy/d103cbec0791.webp",
+      "ko": "/assets/legacy/d103cbec0791.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 공정에 맞춘 광원 솔루션",
+      "base": "필름·연속 생산 공정 적용 장비",
+      "ko": "필름·연속 생산 공정 적용 장비",
+      "tr": {
+        "en": "Film & continuous production equipment",
+        "zh": "薄膜·连续生产应用设备",
+        "ja": "フィルム・連続生産の適用装置",
+        "hi": "फ़िल्म व निरंतर उत्पादन उपकरण",
+        "es": "Equipo para película y producción continua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공정에 맞춘 광원 솔루션",
+      "base": "01 / FILM & ROLL-TO-ROLL",
+      "ko": "01 / FILM & ROLL-TO-ROLL",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "필름·연속 생산 공정",
+      "ko": "필름·연속 생산 공정",
+      "tr": {
+        "en": "Film & continuous production",
+        "zh": "薄膜·连续生产工艺",
+        "ja": "フィルム・連続生産工程",
+        "hi": "फ़िल्म व निरंतर उत्पादन",
+        "es": "Película y producción continua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 필름·연속 생산 공정",
+      "base": "필름과 광학 소재의 경화·코팅 공정에 적합한 시스템을 검토합니다.",
+      "ko": "필름과 광학 소재의 경화·코팅 공정에 적합한 시스템을 검토합니다.",
+      "tr": {
+        "en": "We review systems suited to curing and coating processes for film and optical materials.",
+        "zh": "评估适合薄膜和光学材料固化·涂布工艺的系统。",
+        "ja": "フィルムや光学材料の硬化・コーティング工程に適したシステムを検討します。",
+        "hi": "हम फ़िल्म और ऑप्टिकल सामग्री की क्योरिंग व कोटिंग प्रक्रियाओं के लिए उपयुक्त सिस्टम का मूल्यांकन करते हैं।",
+        "es": "Evaluamos sistemas adecuados para el curado y recubrimiento de películas y materiales ópticos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·연속 생산 공정",
+      "base": "필름·TSP 등 Roll-to-Roll 경화",
+      "ko": "필름·TSP 등 Roll-to-Roll 경화",
+      "tr": {
+        "en": "Roll-to-roll curing of film, TSP, etc.",
+        "zh": "薄膜·TSP等卷对卷固化",
+        "ja": "フィルム・TSPなどのロールツーロール硬化",
+        "hi": "फ़िल्म, TSP आदि की रोल-टू-रोल क्योरिंग",
+        "es": "Curado roll-to-roll de película, TSP, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 필름·연속 생산 공정",
+      "base": "경화 폭·코터 모듈·냉각 방식 확인",
+      "ko": "경화 폭·코터 모듈·냉각 방식 확인",
+      "tr": {
+        "en": "Check curing width, coater modules and cooling method",
+        "zh": "确认固化宽度·涂布模块·冷却方式",
+        "ja": "硬化幅・コーターモジュール・冷却方式の確認",
+        "hi": "क्योरिंग चौड़ाई, कोटर मॉड्यूल और कूलिंग विधि की जाँच",
+        "es": "Verificar ancho de curado, módulos de recubrimiento y refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 필름·연속 생산 공정",
+      "base": "공정·설비 검토 안내",
+      "ko": "공정·설비 검토 안내",
+      "tr": {
+        "en": "Process & equipment review",
+        "zh": "工艺·设备评估指南",
+        "ja": "工程・設備検討のご案内",
+        "hi": "प्रक्रिया और उपकरण मूल्यांकन",
+        "es": "Evaluación de procesos y equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 필름·연속 생산 공정",
+      "base": "공정 조건 상담",
+      "ko": "공정 조건 상담",
+      "tr": {
+        "en": "Consult on process conditions",
+        "zh": "工艺条件咨询",
+        "ja": "工程条件の相談",
+        "hi": "प्रक्रिया शर्तों पर परामर्श",
+        "es": "Consultar condiciones de proceso"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 필름·연속 생산 공정",
+      "base": "/assets/optimized/a23e62ee0e74.webp",
+      "ko": "/assets/optimized/a23e62ee0e74.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 필름·연속 생산 공정",
+      "base": "PCB·인쇄·코팅 적용 장비",
+      "ko": "PCB·인쇄·코팅 적용 장비",
+      "tr": {
+        "en": "PCB, printing & coating equipment",
+        "zh": "PCB·印刷·涂布应用设备",
+        "ja": "PCB・印刷・コーティングの適用装置",
+        "hi": "PCB, प्रिंटिंग व कोटिंग उपकरण",
+        "es": "Equipo para PCB, impresión y recubrimiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 필름·연속 생산 공정",
+      "base": "02 / PCB & PRINTING",
+      "ko": "02 / PCB & PRINTING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "PCB·인쇄·코팅",
+      "ko": "PCB·인쇄·코팅",
+      "tr": {
+        "en": "PCB, printing & coating",
+        "zh": "PCB、印刷与涂布",
+        "ja": "PCB・印刷・塗工",
+        "hi": "PCB, प्रिंटिंग और कोटिंग",
+        "es": "PCB, impresión y recubrimiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · PCB·인쇄·코팅",
+      "base": "인쇄회로기판과 인쇄·코팅 공정의 UV 경화 장비를 확인합니다.",
+      "ko": "인쇄회로기판과 인쇄·코팅 공정의 UV 경화 장비를 확인합니다.",
+      "tr": {
+        "en": "See UV curing equipment for printed circuit boards and printing and coating processes.",
+        "zh": "查看用于印刷电路板及印刷·涂布工艺的UV固化设备。",
+        "ja": "プリント基板と印刷・コーティング工程のUV硬化装置をご覧ください。",
+        "hi": "प्रिंटेड सर्किट बोर्ड और प्रिंटिंग व कोटिंग प्रक्रियाओं के UV क्योरिंग उपकरण देखें।",
+        "es": "Vea equipos de curado UV para placas de circuito impreso y procesos de impresión y recubrimiento."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·인쇄·코팅",
+      "base": "PCB 스크린 인쇄·코팅",
+      "ko": "PCB 스크린 인쇄·코팅",
+      "tr": {
+        "en": "PCB screen printing & coating",
+        "zh": "PCB丝网印刷·涂布",
+        "ja": "PCBスクリーン印刷・コーティング",
+        "hi": "PCB स्क्रीन प्रिंटिंग और कोटिंग",
+        "es": "Serigrafía y recubrimiento de PCB"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · PCB·인쇄·코팅",
+      "base": "컨베이어 폭·길이·UV 램프 구성 검토",
+      "ko": "컨베이어 폭·길이·UV 램프 구성 검토",
+      "tr": {
+        "en": "Review conveyor width, length and UV lamp configuration",
+        "zh": "评估输送机宽度·长度和UV灯配置",
+        "ja": "コンベア幅・長さ・UVランプ構成の検討",
+        "hi": "कन्वेयर की चौड़ाई, लंबाई और UV लैंप कॉन्फ़िगरेशन का मूल्यांकन",
+        "es": "Evaluar ancho y longitud del transportador y configuración de lámparas UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · PCB·인쇄·코팅",
+      "base": "/assets/optimized/a68c5ad53dfe.webp",
+      "ko": "/assets/optimized/a68c5ad53dfe.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · PCB·인쇄·코팅",
+      "base": "카메라 모듈·디스플레이 본딩 적용 장비",
+      "ko": "카메라 모듈·디스플레이 본딩 적용 장비",
+      "tr": {
+        "en": "Equipment for camera module & display bonding",
+        "zh": "摄像头模组·显示屏粘接应用设备",
+        "ja": "カメラモジュール・ディスプレイ接着向け装置",
+        "hi": "कैमरा मॉड्यूल और डिस्प्ले बॉन्डिंग के उपकरण",
+        "es": "Equipos para unión de módulos de cámara y pantallas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · PCB·인쇄·코팅",
+      "base": "03 / PRECISION BONDING",
+      "ko": "03 / PRECISION BONDING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "카메라 모듈·디스플레이 본딩",
+      "ko": "카메라 모듈·디스플레이 본딩",
+      "tr": {
+        "en": "Camera module & display bonding",
+        "zh": "摄像头模组·显示屏粘接",
+        "ja": "カメラモジュール・ディスプレイ接着",
+        "hi": "कैमरा मॉड्यूल और डिस्प्ले बॉन्डिंग",
+        "es": "Unión de módulos de cámara y pantallas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 카메라 모듈·디스플레이 본딩",
+      "base": "제품의 형상과 접착 부위에 맞는 조사 방식과 장비 구성을 검토합니다.",
+      "ko": "제품의 형상과 접착 부위에 맞는 조사 방식과 장비 구성을 검토합니다.",
+      "tr": {
+        "en": "We review irradiation methods and equipment configurations suited to product shape and bonding areas.",
+        "zh": "评估适合产品形状和粘接部位的照射方式和设备配置。",
+        "ja": "製品形状と接着部に合った照射方式と装置構成を検討します。",
+        "hi": "हम उत्पाद के आकार और बॉन्डिंग क्षेत्र के अनुसार विकिरण विधि और उपकरण कॉन्फ़िगरेशन का मूल्यांकन करते हैं।",
+        "es": "Evaluamos el método de irradiación y la configuración del equipo según la forma del producto y la zona de unión."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·디스플레이 본딩",
+      "base": "카메라 모듈·LCD 본딩",
+      "ko": "카메라 모듈·LCD 본딩",
+      "tr": {
+        "en": "Camera module & LCD bonding",
+        "zh": "摄像头模组·LCD粘接",
+        "ja": "カメラモジュール・LCD接着",
+        "hi": "कैमरा मॉड्यूल और LCD बॉन्डिंग",
+        "es": "Unión de módulos de cámara y LCD"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 카메라 모듈·디스플레이 본딩",
+      "base": "스팟·선형·면형 UV LED 검토",
+      "ko": "스팟·선형·면형 UV LED 검토",
+      "tr": {
+        "en": "Review spot, line and area UV LEDs",
+        "zh": "评估点状·线状·面状UV LED",
+        "ja": "スポット・ライン・エリアUV LEDの検討",
+        "hi": "स्पॉट, लाइन और एरिया UV LED का मूल्यांकन",
+        "es": "Evaluar UV LED puntuales, lineales y de área"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 카메라 모듈·디스플레이 본딩",
+      "base": "/assets/media/ir-drying-oven.webp",
+      "ko": "/assets/media/ir-drying-oven.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 카메라 모듈·디스플레이 본딩",
+      "base": "IR 가열·건조 적용 장비",
+      "ko": "IR 가열·건조 적용 장비",
+      "tr": {
+        "en": "IR heating & drying equipment",
+        "zh": "IR加热·干燥应用设备",
+        "ja": "IR加熱・乾燥の適用装置",
+        "hi": "IR हीटिंग·ड्रायिंग उपकरण",
+        "es": "Equipo de calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 카메라 모듈·디스플레이 본딩",
+      "base": "04 / HEATING & DRYING",
+      "ko": "04 / HEATING & DRYING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "IR 가열·건조",
+      "ko": "IR 가열·건조",
+      "tr": {
+        "en": "IR heating & drying",
+        "zh": "IR加热与干燥",
+        "ja": "IR加熱・乾燥",
+        "hi": "IR हीटिंग और सुखाना",
+        "es": "Calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · IR 가열·건조",
+      "base": "적용 소재와 도료, 가열·건조 조건에 따른 MIR 시스템을 확인합니다.",
+      "ko": "적용 소재와 도료, 가열·건조 조건에 따른 MIR 시스템을 확인합니다.",
+      "tr": {
+        "en": "See MIR systems for different materials, paints and heating/drying conditions.",
+        "zh": "查看适合应用材料、涂料及加热·干燥条件的MIR系统。",
+        "ja": "適用材料と塗料、加熱・乾燥条件に応じたMIRシステムをご覧ください。",
+        "hi": "सामग्री, पेंट और हीटिंग व ड्रायिंग शर्तों के अनुसार MIR सिस्टम देखें।",
+        "es": "Vea sistemas MIR según materiales, pinturas y condiciones de calentamiento y secado."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · IR 가열·건조",
+      "base": "코팅·수성 도료 등 적용 분야",
+      "ko": "코팅·수성 도료 등 적용 분야",
+      "tr": {
+        "en": "Applications such as coatings and water-based paints",
+        "zh": "涂层·水性涂料等应用领域",
+        "ja": "コーティング・水性塗料などの用途",
+        "hi": "कोटिंग और जल-आधारित पेंट जैसे अनुप्रयोग",
+        "es": "Aplicaciones como recubrimientos y pinturas al agua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · IR 가열·건조",
+      "base": "파장·설치 조건·열원 구성 검토",
+      "ko": "파장·설치 조건·열원 구성 검토",
+      "tr": {
+        "en": "Review wavelength, installation conditions and heat source configuration",
+        "zh": "评估波长·安装条件·热源配置",
+        "ja": "波長・設置条件・熱源構成の検討",
+        "hi": "तरंगदैर्ध्य, स्थापना शर्तें और ताप स्रोत कॉन्फ़िगरेशन का मूल्यांकन",
+        "es": "Evaluar longitud de onda, instalación y configuración de la fuente de calor"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "자주 묻는 질문",
+      "ko": "자주 묻는 질문",
+      "tr": {
+        "en": "FAQ",
+        "zh": "常见问题",
+        "ja": "よくある質問",
+        "hi": "अक्सर पूछे जाने वाले प्रश्न",
+        "es": "Preguntas frecuentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 자주 묻는 질문",
+      "base": "맞춤 설비 상담에는 어떤 정보가 필요한가요?",
+      "ko": "맞춤 설비 상담에는 어떤 정보가 필요한가요?",
+      "tr": {
+        "en": "What information is needed for a custom equipment consultation?",
+        "zh": "定制设备咨询需要哪些信息？",
+        "ja": "カスタム設備の相談にはどんな情報が必要ですか？",
+        "hi": "कस्टम उपकरण परामर्श के लिए कौन-सी जानकारी चाहिए?",
+        "es": "¿Qué información se necesita para consultar un equipo a medida?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 자주 묻는 질문",
+      "base": "적용 소재, 경화·건조 대상, 조사 폭과 이송 조건, 설치 공간을 알려주세요. 장비 사진·도면·사양서를 첨부하면 구체적인 검토에 도움이 됩니다.",
+      "ko": "적용 소재, 경화·건조 대상, 조사 폭과 이송 조건, 설치 공간을 알려주세요. 장비 사진·도면·사양서를 첨부하면 구체적인 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, curing/drying target, irradiation width, transport conditions and installation space. Attaching equipment photos, drawings or specifications helps a detailed review.",
+        "zh": "请告知应用材料、固化·干燥对象、照射宽度和输送条件以及安装空间。附上设备照片、图纸或规格书有助于具体评估。",
+        "ja": "適用材料、硬化・乾燥の対象、照射幅と搬送条件、設置スペースをお知らせください。装置の写真・図面・仕様書を添付いただくと、具体的な検討に役立ちます。",
+        "hi": "सामग्री, क्योरिंग/ड्रायिंग लक्ष्य, विकिरण चौड़ाई, परिवहन शर्तें और स्थापना स्थान बताएँ। उपकरण की फ़ोटो, ड्रॉइंग या विनिर्देश संलग्न करने से विस्तृत मूल्यांकन में मदद मिलती है।",
+        "es": "Indíquenos el material, el objeto de curado o secado, el ancho de irradiación, las condiciones de transporte y el espacio de instalación. Adjuntar fotos, planos o especificaciones ayuda a una evaluación detallada."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "적용 소재",
+      "ko": "적용 소재",
+      "tr": {
+        "en": "Material",
+        "zh": "适用材料",
+        "ja": "対象素材",
+        "hi": "सामग्री",
+        "es": "Material"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "경화·건조 대상",
+      "ko": "경화·건조 대상",
+      "tr": {
+        "en": "What to cure or dry",
+        "zh": "固化·干燥对象",
+        "ja": "硬化・乾燥対象",
+        "hi": "क्या क्योर/सुखाना है",
+        "es": "Qué curar o secar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "조사 폭",
+      "ko": "조사 폭",
+      "tr": {
+        "en": "Irradiation width",
+        "zh": "照射宽度",
+        "ja": "照射幅",
+        "hi": "विकिरण चौड़ाई",
+        "es": "Ancho de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "이송 조건",
+      "ko": "이송 조건",
+      "tr": {
+        "en": "Conveying conditions",
+        "zh": "输送条件",
+        "ja": "搬送条件",
+        "hi": "कन्वेइंग शर्तें",
+        "es": "Condiciones de transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "설치 공간",
+      "ko": "설치 공간",
+      "tr": {
+        "en": "Installation space",
+        "zh": "安装空间",
+        "ja": "設置スペース",
+        "hi": "स्थापना स्थान",
+        "es": "Espacio de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "사진·도면",
+      "ko": "사진·도면",
+      "tr": {
+        "en": "Photos & drawings",
+        "zh": "照片·图纸",
+        "ja": "写真・図面",
+        "hi": "फ़ोटो और ड्रॉइंग",
+        "es": "Fotos y planos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 자주 묻는 질문",
+      "base": "기존 램프나 부품의 교체도 문의할 수 있나요?",
+      "ko": "기존 램프나 부품의 교체도 문의할 수 있나요?",
+      "tr": {
+        "en": "Can I also ask about replacing existing lamps or parts?",
+        "zh": "也可以咨询现有灯或零部件的更换吗？",
+        "ja": "既存のランプや部品の交換についても問い合わせできますか？",
+        "hi": "क्या मैं मौजूदा लैंप या पुर्ज़ों के प्रतिस्थापन के बारे में भी पूछ सकता/सकती हूँ?",
+        "es": "¿Puedo consultar también el reemplazo de lámparas o piezas existentes?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 자주 묻는 질문",
+      "base": "기존 모델명, 규격, 사용 중인 장비와 광원의 사진을 함께 보내주세요. 제품 사양과 적용 조건을 확인해 상담합니다.",
+      "ko": "기존 모델명, 규격, 사용 중인 장비와 광원의 사진을 함께 보내주세요. 제품 사양과 적용 조건을 확인해 상담합니다.",
+      "tr": {
+        "en": "Yes. Send the existing model name, dimensions, and photos of the equipment and light source in use. We will check product specifications and application conditions with you.",
+        "zh": "请一并发送现有型号、规格以及正在使用的设备和光源照片。我们将确认产品规格和应用条件后为您提供咨询。",
+        "ja": "既存の型番、規格、使用中の装置と光源の写真を一緒にお送りください。製品仕様と適用条件を確認してご相談します。",
+        "hi": "हाँ। मौजूदा मॉडल, आयाम और उपयोग में उपकरण व प्रकाश स्रोत की फ़ोटो भेजें। हम आपके साथ विनिर्देश और अनुप्रयोग शर्तें जाँचेंगे।",
+        "es": "Sí. Envíe el modelo actual, las dimensiones y fotos del equipo y la fuente de luz en uso. Revisaremos con usted las especificaciones y condiciones de aplicación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "기존 모델명",
+      "ko": "기존 모델명",
+      "tr": {
+        "en": "Current model name",
+        "zh": "现有型号",
+        "ja": "現行モデル名",
+        "hi": "मौजूदा मॉडल नाम",
+        "es": "Modelo actual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "규격·치수",
+      "ko": "규격·치수",
+      "tr": {
+        "en": "Specs & dimensions",
+        "zh": "规格·尺寸",
+        "ja": "仕様・寸法",
+        "hi": "विनिर्देश और माप",
+        "es": "Especificaciones y medidas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "장비 사진",
+      "ko": "장비 사진",
+      "tr": {
+        "en": "Equipment photo",
+        "zh": "设备照片",
+        "ja": "装置の写真",
+        "hi": "उपकरण की फ़ोटो",
+        "es": "Foto del equipo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "광원 사진",
+      "ko": "광원 사진",
+      "tr": {
+        "en": "Light source photo",
+        "zh": "光源照片",
+        "ja": "光源の写真",
+        "hi": "प्रकाश स्रोत की फ़ोटो",
+        "es": "Foto de la fuente de luz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 자주 묻는 질문",
+      "base": "UV 램프와 UV LED 중 어떤 광원을 선택해야 하나요?",
+      "ko": "UV 램프와 UV LED 중 어떤 광원을 선택해야 하나요?",
+      "tr": {
+        "en": "Should I choose a UV lamp or UV LED?",
+        "zh": "应该选择UV灯管还是UV LED？",
+        "ja": "UVランプとUV LEDのどちらを選べばよいですか？",
+        "hi": "UV लैंप चुनें या UV LED?",
+        "es": "¿Conviene una lámpara UV o un UV LED?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 자주 묻는 질문",
+      "base": "잉크·접착제·코팅제의 경화 파장, 소재의 열 민감도, 생산 속도와 조사 면적에 따라 달라집니다. 사용 중인 재료와 공정 조건을 알려주시면 두 방식을 비교해 맞는 광원을 제안합니다.",
+      "ko": "잉크·접착제·코팅제의 경화 파장, 소재의 열 민감도, 생산 속도와 조사 면적에 따라 달라집니다. 사용 중인 재료와 공정 조건을 알려주시면 두 방식을 비교해 맞는 광원을 제안합니다.",
+      "tr": {
+        "en": "It depends on the curing wavelength of your ink, adhesive or coating, how heat-sensitive the material is, line speed and the area to cure. Tell us your materials and process conditions and we will compare both and suggest the right source.",
+        "zh": "取决于油墨、胶粘剂或涂层的固化波长、材料的耐热性、生产速度和照射面积。请告知所用材料和工艺条件，我们将比较两种方式并推荐合适的光源。",
+        "ja": "インク・接着剤・コーティング剤の硬化波長、素材の耐熱性、生産速度と照射面積によって異なります。使用中の材料と工程条件をお知らせいただければ、両方式を比較して最適な光源をご提案します。",
+        "hi": "यह आपकी स्याही, चिपकने वाले पदार्थ या कोटिंग की क्योरिंग वेवलेंथ, सामग्री की गर्मी-संवेदनशीलता, लाइन की गति और क्योर किए जाने वाले क्षेत्र पर निर्भर करता है। अपनी सामग्री और प्रक्रिया की शर्तें बताएं, हम दोनों की तुलना करके सही स्रोत सुझाएंगे।",
+        "es": "Depende de la longitud de onda de curado de la tinta, el adhesivo o el recubrimiento, de la sensibilidad al calor del material, de la velocidad de línea y del área a curar. Indíquenos sus materiales y condiciones de proceso y compararemos ambas opciones para proponerle la fuente adecuada."
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 자주 묻는 질문",
+      "base": "UV 램프",
+      "ko": "UV 램프",
+      "tr": {
+        "en": "UV lamps",
+        "zh": "UV灯",
+        "ja": "UVランプ",
+        "hi": "UV लैंप",
+        "es": "Lámparas UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 자주 묻는 질문",
+      "base": "넓은 파장대",
+      "ko": "넓은 파장대",
+      "tr": {
+        "en": "Broad spectrum",
+        "zh": "宽波段",
+        "ja": "広い波長域",
+        "hi": "विस्तृत स्पेक्ट्रम",
+        "es": "Espectro amplio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 자주 묻는 질문",
+      "base": "넓은 폭·고출력 공정",
+      "ko": "넓은 폭·고출력 공정",
+      "tr": {
+        "en": "Wide, high-output processes",
+        "zh": "宽幅·高功率工艺",
+        "ja": "広幅・高出力工程",
+        "hi": "चौड़ी, उच्च-आउटपुट प्रक्रियाएँ",
+        "es": "Procesos anchos y de alta potencia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 자주 묻는 질문",
+      "base": "UV LED",
+      "ko": "UV LED",
+      "tr": {
+        "en": "UV LED",
+        "zh": "UV LED",
+        "ja": "UV LED",
+        "hi": "UV LED",
+        "es": "UV LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 자주 묻는 질문",
+      "base": "특정 파장",
+      "ko": "특정 파장",
+      "tr": {
+        "en": "Specific wavelength",
+        "zh": "特定波长",
+        "ja": "特定波長",
+        "hi": "विशिष्ट वेवलेंथ",
+        "es": "Longitud de onda específica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 자주 묻는 질문",
+      "base": "열에 민감한 소재",
+      "ko": "열에 민감한 소재",
+      "tr": {
+        "en": "Heat-sensitive materials",
+        "zh": "热敏材料",
+        "ja": "熱に弱い素材",
+        "hi": "गर्मी-संवेदनशील सामग्री",
+        "es": "Materiales sensibles al calor"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 자주 묻는 질문",
+      "base": "샘플로 경화·건조 테스트를 먼저 해볼 수 있나요?",
+      "ko": "샘플로 경화·건조 테스트를 먼저 해볼 수 있나요?",
+      "tr": {
+        "en": "Can you test curing or drying on our samples first?",
+        "zh": "可以先用样品进行固化·干燥测试吗？",
+        "ja": "サンプルで先に硬化・乾燥テストはできますか？",
+        "hi": "क्या पहले हमारे नमूनों पर क्योरिंग या ड्रायिंग का परीक्षण हो सकता है?",
+        "es": "¿Pueden probar primero el curado o secado con nuestras muestras?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 자주 묻는 질문",
+      "base": "소재 샘플과 원하는 결과(경화 정도, 표면 상태, 온도 조건)를 알려주시면 테스트 가능 여부와 진행 방법을 검토해 안내합니다.",
+      "ko": "소재 샘플과 원하는 결과(경화 정도, 표면 상태, 온도 조건)를 알려주시면 테스트 가능 여부와 진행 방법을 검토해 안내합니다.",
+      "tr": {
+        "en": "Send us your material samples and the result you need (degree of cure, surface finish, temperature limits). We will check whether a test is possible and explain how it would run.",
+        "zh": "请告知材料样品和期望结果（固化程度、表面状态、温度条件），我们将评估能否测试并说明进行方式。",
+        "ja": "素材サンプルとご希望の結果（硬化度、表面状態、温度条件）をお知らせいただければ、テストの可否と進め方を確認してご案内します。",
+        "hi": "अपनी सामग्री के नमूने और ज़रूरी परिणाम (क्योर की मात्रा, सतह की स्थिति, तापमान सीमा) बताएं। हम परीक्षण की संभावना जाँचकर उसका तरीका बताएंगे।",
+        "es": "Envíenos muestras del material y el resultado que necesita (grado de curado, acabado superficial, límites de temperatura). Comprobaremos si la prueba es posible y le explicaremos cómo se realizaría."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "샘플 전달",
+      "ko": "샘플 전달",
+      "tr": {
+        "en": "Send samples",
+        "zh": "寄送样品",
+        "ja": "サンプル送付",
+        "hi": "नमूने भेजें",
+        "es": "Envío de muestras"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "조건 검토",
+      "ko": "조건 검토",
+      "tr": {
+        "en": "Review conditions",
+        "zh": "评估条件",
+        "ja": "条件の確認",
+        "hi": "शर्तों की समीक्षा",
+        "es": "Revisión de condiciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "테스트 안내",
+      "ko": "테스트 안내",
+      "tr": {
+        "en": "Test plan",
+        "zh": "测试说明",
+        "ja": "テストのご案内",
+        "hi": "परीक्षण योजना",
+        "es": "Plan de prueba"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 자주 묻는 질문",
+      "base": "기존 생산 라인에 설치할 수 있나요?",
+      "ko": "기존 생산 라인에 설치할 수 있나요?",
+      "tr": {
+        "en": "Can the equipment be added to our existing line?",
+        "zh": "可以安装在现有生产线上吗？",
+        "ja": "既存の生産ラインに設置できますか？",
+        "hi": "क्या उपकरण हमारी मौजूदा लाइन में लगाया जा सकता है?",
+        "es": "¿Se puede instalar en nuestra línea de producción actual?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 자주 묻는 질문",
+      "base": "컨베이어 폭과 이송 속도, 설치 공간, 전원·냉각 조건, 현장 사진을 알려주시면 기존 라인에 맞춰 장착할 수 있는 구성을 검토합니다.",
+      "ko": "컨베이어 폭과 이송 속도, 설치 공간, 전원·냉각 조건, 현장 사진을 알려주시면 기존 라인에 맞춰 장착할 수 있는 구성을 검토합니다.",
+      "tr": {
+        "en": "Share the conveyor width and speed, the space available, power and cooling conditions and photos of the site. We will review a configuration that fits your current line.",
+        "zh": "请提供输送带宽度和速度、安装空间、电源·冷却条件以及现场照片，我们将研究适合现有生产线的配置。",
+        "ja": "コンベア幅と搬送速度、設置スペース、電源・冷却条件、現場の写真をお知らせいただければ、既存ラインに合わせて取り付けられる構成を検討します。",
+        "hi": "कन्वेयर की चौड़ाई और गति, उपलब्ध जगह, बिजली और कूलिंग की शर्तें तथा साइट की तस्वीरें भेजें। हम आपकी मौजूदा लाइन के अनुरूप कॉन्फ़िगरेशन की समीक्षा करेंगे।",
+        "es": "Indíquenos el ancho y la velocidad del transportador, el espacio disponible, las condiciones de alimentación y refrigeración y fotos de la planta. Estudiaremos una configuración que se adapte a su línea actual."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "컨베이어 폭·속도",
+      "ko": "컨베이어 폭·속도",
+      "tr": {
+        "en": "Conveyor width & speed",
+        "zh": "输送带宽度·速度",
+        "ja": "コンベア幅・速度",
+        "hi": "कन्वेयर चौड़ाई और गति",
+        "es": "Ancho y velocidad del transportador"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "전원·냉각",
+      "ko": "전원·냉각",
+      "tr": {
+        "en": "Power & cooling",
+        "zh": "电源·冷却",
+        "ja": "電源・冷却",
+        "hi": "बिजली और कूलिंग",
+        "es": "Alimentación y refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 자주 묻는 질문",
+      "base": "현장 사진",
+      "ko": "현장 사진",
+      "tr": {
+        "en": "Site photos",
+        "zh": "现场照片",
+        "ja": "現場の写真",
+        "hi": "साइट की फ़ोटो",
+        "es": "Fotos de la planta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 자주 묻는 질문",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

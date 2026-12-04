@@ -1,0 +1,1671 @@
+{
+  "title": "FAR-UVC 램프  (/products/far-uvc-lamps/)",
+  "url": "/products/far-uvc-lamps/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "FAR-UVC 램프 | 리트젠 LICHTZEN",
+      "ko": "FAR-UVC 램프 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "FAR-UVC Lamps | LICHTZEN",
+        "zh": "FAR-UVC灯 | LICHTZEN",
+        "ja": "FAR-UVCランプ | LICHTZEN",
+        "hi": "FAR-UVC लैंप | LICHTZEN",
+        "es": "Lámparas FAR-UVC | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "FAR-UVC 222nm 엑시머 램프. 200~230nm 원자외선 영역으로 노출 지침 내에서 병원균을 불활성화하는 살균 광원입니다.",
+      "ko": "FAR-UVC 222nm 엑시머 램프. 200~230nm 원자외선 영역으로 노출 지침 내에서 병원균을 불활성화하는 살균 광원입니다.",
+      "seo": "description",
+      "tr": {
+        "en": "FAR-UVC 222 nm excimer lamp. A germicidal light source in the 200–230 nm far-UV range that inactivates pathogens within exposure guidelines.",
+        "zh": "FAR-UVC 222nm准分子灯。200~230nm远紫外区域的杀菌光源，在暴露指南范围内灭活病原体。",
+        "ja": "FAR-UVC 222nmエキシマランプ。200〜230nmの遠紫外線域で、曝露ガイドライン内で病原体を不活化する殺菌光源です。",
+        "hi": "FAR-UVC 222 nm एक्साइमर लैंप: 200–230 nm फ़ार-UV श्रेणी का कीटाणुनाशक प्रकाश स्रोत जो एक्सपोज़र दिशानिर्देशों के भीतर रोगजनकों को निष्क्रिय करता है।",
+        "es": "Lámpara excímera FAR-UVC de 222 nm: fuente germicida en el rango de ultravioleta lejano de 200–230 nm que inactiva patógenos dentro de las pautas de exposición."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / FAR-UVC 광원",
+      "ko": "제품 / FAR-UVC 광원",
+      "tr": {
+        "en": "Products / FAR-UVC light sources",
+        "zh": "产品 / FAR-UVC光源",
+        "ja": "製品 / FAR-UVC光源",
+        "hi": "उत्पाद / FAR-UVC प्रकाश स्रोत",
+        "es": "Productos / Fuentes de luz FAR-UVC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "FAR-UVC 램프",
+      "ko": "FAR-UVC 램프",
+      "tr": {
+        "en": "FAR-UVC lamp",
+        "zh": "FAR-UVC灯",
+        "ja": "FAR-UVCランプ",
+        "hi": "FAR-UVC लैंप",
+        "es": "Lámpara FAR-UVC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "FAR-UVC 광원의 적용 분야와 제품 정보를 안내합니다. 도입 시 적용 환경과 노출 조건을 함께 검토해야 합니다.",
+      "ko": "FAR-UVC 광원의 적용 분야와 제품 정보를 안내합니다. 도입 시 적용 환경과 노출 조건을 함께 검토해야 합니다.",
+      "tr": {
+        "en": "Applications and product information for FAR-UVC light sources. Application environment and exposure conditions must be reviewed together.",
+        "zh": "介绍FAR-UVC光源的应用领域和产品信息。导入时需一并评估应用环境和照射条件。",
+        "ja": "FAR-UVC光源の用途分野と製品情報をご案内します。導入時は使用環境と照射条件をあわせて検討する必要があります。",
+        "hi": "FAR-UVC प्रकाश स्रोतों के अनुप्रयोग और उत्पाद जानकारी। उपयोग वातावरण और एक्सपोज़र शर्तों की साथ में समीक्षा आवश्यक है।",
+        "es": "Aplicaciones e información de producto de las fuentes FAR-UVC. Deben revisarse a la vez el entorno de uso y las condiciones de exposición."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/media/uvc/far-uvc-type-a.webp",
+      "ko": "/assets/media/uvc/far-uvc-type-a.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · FAR-UVC 램프",
+      "base": "UV-C",
+      "ko": "UV-C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · FAR-UVC 램프",
+      "base": "FAR-UVC 광원",
+      "ko": "FAR-UVC 광원",
+      "tr": {
+        "en": "FAR-UVC light sources",
+        "zh": "FAR-UVC光源",
+        "ja": "FAR-UVC光源",
+        "hi": "FAR-UVC प्रकाश स्रोत",
+        "es": "Fuentes de luz FAR-UVC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · FAR-UVC 램프",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · FAR-UVC 램프",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · FAR-UVC 램프",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · FAR-UVC 램프",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · FAR-UVC 램프",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "FAR-UVC Excimer Lamps 적용 분야",
+      "ko": "FAR-UVC Excimer Lamps 적용 분야",
+      "tr": {
+        "en": "FAR-UVC excimer lamp applications",
+        "zh": "FAR-UVC准分子灯应用领域",
+        "ja": "FAR-UVCエキシマランプの用途",
+        "hi": "FAR-UVC एक्साइमर लैंप के अनुप्रयोग",
+        "es": "Aplicaciones de las lámparas excímeras FAR-UVC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "원자외선 (FAR-UVC : Far-Ultraviolet-C) 이란 더 넓은 UV-C 스펙트럼 (100~280nm)의 파장 범위 중에서\n\t\t\t      짧은 파장 영역 (200~230nm)의 범위를 의미하며 실용적으로는 222nm의 FAR-UVC를 주로 사용하게 됩니다.\n\t\t\t      병원균 불활성화 특성과 노출 지침(exposure guidelines) 내에서 사용할 경우 인체 건강에 미치는\n\t\t\t      부정적 영향 감소의 조합을 위해 연구되고 상업적으로 개발 중인 일종의 자외선 살균 조사입니다.",
+      "ko": "원자외선 (FAR-UVC : Far-Ultraviolet-C) 이란 더 넓은 UV-C 스펙트럼 (100~280nm)의 파장 범위 중에서\n\t\t\t      짧은 파장 영역 (200~230nm)의 범위를 의미하며 실용적으로는 222nm의 FAR-UVC를 주로 사용하게 됩니다.\n\t\t\t      병원균 불활성화 특성과 노출 지침(exposure guidelines) 내에서 사용할 경우 인체 건강에 미치는\n\t\t\t      부정적 영향 감소의 조합을 위해 연구되고 상업적으로 개발 중인 일종의 자외선 살균 조사입니다.",
+      "tr": {
+        "en": "Far-ultraviolet C (FAR-UVC) refers to the short-wavelength range (200–230 nm) within the broader UV-C spectrum (100–280 nm); in practice 222 nm FAR-UVC is mainly used. It is a form of germicidal UV being researched and commercially developed for its combination of pathogen inactivation and reduced adverse effects on human health when used within exposure guidelines.",
+        "zh": "远紫外线（FAR-UVC）是指更宽的UV-C光谱（100~280nm）中短波长区域（200~230nm）的范围，实际主要使用222nm的FAR-UVC。它是一种正在研究和商业开发的紫外线杀菌照射，兼具病原体灭活特性，并在暴露指南范围内使用时减少对人体健康的不良影响。",
+        "ja": "遠紫外線（FAR-UVC）とは、より広いUV-Cスペクトル（100〜280nm）のうち短波長域（200〜230nm）を指し、実用上は主に222nmのFAR-UVCが使われます。病原体の不活化特性と、曝露ガイドライン内で使用した場合の人体への悪影響の低減を両立するため、研究・商業開発が進む紫外線殺菌照射の一種です。",
+        "hi": "फ़ार-अल्ट्रावायलेट C (FAR-UVC) व्यापक UV-C स्पेक्ट्रम (100–280 nm) के भीतर लघु तरंगदैर्ध्य क्षेत्र (200–230 nm) को कहते हैं; व्यवहार में मुख्यतः 222 nm का उपयोग होता है। यह कीटाणुनाशक UV का एक रूप है जिस पर रोगजनकों को निष्क्रिय करने और एक्सपोज़र दिशानिर्देशों के भीतर उपयोग पर मानव स्वास्थ्य पर कम प्रतिकूल प्रभाव के संयोजन के लिए शोध और व्यावसायिक विकास हो रहा है।",
+        "es": "El ultravioleta lejano C (FAR-UVC) es la región de longitud de onda corta (200–230 nm) dentro del espectro UV-C más amplio (100–280 nm); en la práctica se usa sobre todo 222 nm. Es un tipo de UV germicida que se investiga y desarrolla comercialmente por combinar la inactivación de patógenos con menores efectos adversos para la salud humana cuando se usa dentro de las pautas de exposición."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "일반적으로 254nm에서 최대 방출을 나타내는 기존 UV-C 램프와 달리 원자외선 222nm는 생물학적 조직에 대한\n\t\t\t      침투성이 상당히 낮습니다. 이 제한된 침투 깊이는 주로 240nm 미만의 파장에서 단백질에 의한 강한 흡수로 인해\n\t\t\t      발생합니다. 결과적으로 원자외선 222nm는 민감한 세포에 도달하기 전에 대부분 피부와 눈의 바깥쪽 보호층에서\n\t\t\t      흡수되어 안전성이 더 높아집니다.",
+      "ko": "일반적으로 254nm에서 최대 방출을 나타내는 기존 UV-C 램프와 달리 원자외선 222nm는 생물학적 조직에 대한\n\t\t\t      침투성이 상당히 낮습니다. 이 제한된 침투 깊이는 주로 240nm 미만의 파장에서 단백질에 의한 강한 흡수로 인해\n\t\t\t      발생합니다. 결과적으로 원자외선 222nm는 민감한 세포에 도달하기 전에 대부분 피부와 눈의 바깥쪽 보호층에서\n\t\t\t      흡수되어 안전성이 더 높아집니다.",
+      "tr": {
+        "en": "Unlike conventional UV-C lamps, which typically peak at 254 nm, far-UV 222 nm penetrates biological tissue much less. This limited penetration depth is mainly due to strong absorption by proteins at wavelengths below 240 nm. As a result, 222 nm is mostly absorbed in the outer protective layers of the skin and eyes before reaching sensitive cells, making it safer.",
+        "zh": "与一般在254nm有最大发射的传统UV-C灯不同，远紫外线222nm对生物组织的穿透性相当低。这种有限的穿透深度主要源于240nm以下波长被蛋白质强烈吸收。因此，222nm在到达敏感细胞前大多被皮肤和眼睛的外层保护层吸收，安全性更高。",
+        "ja": "一般に254nmで最大放射を示す従来のUV-Cランプと異なり、遠紫外線222nmは生体組織への透過性がかなり低くなります。この限られた透過深度は主に240nm未満の波長でのタンパク質による強い吸収によるものです。その結果、222nmは敏感な細胞に届く前に大部分が皮膚と目の外側の保護層で吸収され、安全性が高まります。",
+        "hi": "पारंपरिक UV-C लैंप, जिनका शिखर आमतौर पर 254 nm पर होता है, के विपरीत 222 nm फ़ार-UV जैविक ऊतकों में बहुत कम प्रवेश करता है। यह सीमित प्रवेश मुख्यतः 240 nm से कम तरंगदैर्ध्य पर प्रोटीन के तीव्र अवशोषण के कारण है। परिणामस्वरूप 222 nm संवेदनशील कोशिकाओं तक पहुँचने से पहले ही त्वचा और आँखों की बाहरी सुरक्षा परतों में अधिकांशतः अवशोषित हो जाता है, जिससे यह अधिक सुरक्षित है।",
+        "es": "A diferencia de las lámparas UV-C convencionales, cuyo pico suele estar en 254 nm, el ultravioleta lejano de 222 nm penetra mucho menos en los tejidos biológicos. Esta penetración limitada se debe sobre todo a la fuerte absorción por las proteínas por debajo de 240 nm. Por ello, se absorbe mayoritariamente en las capas protectoras externas de la piel y los ojos antes de llegar a células sensibles, lo que lo hace más seguro."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "기존의 살균 UV-C 램프는 사람의 피부와 눈에 부정적인 영향을 미치기 때문에 사람의 머리 위의 병원균 불활성화나\n\t\t\t      사람이 없는 공간에만 국한되지만, 원자외선(FAR-UVC) 222nm는 안전성이 향상되어 방 전체의 병원균 불활성화에\n\t\t\t      유망한 것으로 여겨집니다. 천장에 원자외선(FAR-UVC) 조명을 설치하면 사람이 있는 동안에도 호흡 구역을\n\t\t\t      직접 소독할 수 있는 가능성이 있습니다.",
+      "ko": "기존의 살균 UV-C 램프는 사람의 피부와 눈에 부정적인 영향을 미치기 때문에 사람의 머리 위의 병원균 불활성화나\n\t\t\t      사람이 없는 공간에만 국한되지만, 원자외선(FAR-UVC) 222nm는 안전성이 향상되어 방 전체의 병원균 불활성화에\n\t\t\t      유망한 것으로 여겨집니다. 천장에 원자외선(FAR-UVC) 조명을 설치하면 사람이 있는 동안에도 호흡 구역을\n\t\t\t      직접 소독할 수 있는 가능성이 있습니다.",
+      "tr": {
+        "en": "Conventional germicidal UV-C lamps harm human skin and eyes, so they are limited to upper-room pathogen inactivation or unoccupied spaces. With its improved safety, 222 nm FAR-UVC is considered promising for whole-room pathogen inactivation. Ceiling-mounted FAR-UVC lighting could directly disinfect the breathing zone even while people are present.",
+        "zh": "传统杀菌UV-C灯会对人的皮肤和眼睛造成不良影响，因此仅限于人头顶上方的病原体灭活或无人空间；而远紫外线（FAR-UVC）222nm安全性提高，被认为有望用于整个房间的病原体灭活。在天花板安装远紫外线照明，有可能在有人期间直接对呼吸区进行消毒。",
+        "ja": "従来の殺菌用UV-Cランプは人の皮膚と目に悪影響を及ぼすため、人の頭上での病原体不活化や無人空間に限られますが、遠紫外線（FAR-UVC）222nmは安全性が向上し、部屋全体の病原体不活化に有望と考えられています。天井に遠紫外線照明を設置すれば、人がいる間も呼吸域を直接消毒できる可能性があります。",
+        "hi": "पारंपरिक कीटाणुनाशक UV-C लैंप मानव त्वचा और आँखों को नुकसान पहुँचाते हैं, इसलिए वे कमरे के ऊपरी हिस्से या ख़ाली स्थानों तक सीमित हैं। बेहतर सुरक्षा के कारण 222 nm FAR-UVC पूरे कमरे में रोगजनकों को निष्क्रिय करने के लिए आशाजनक माना जाता है। छत पर लगी FAR-UVC रोशनी लोगों की उपस्थिति में भी श्वास क्षेत्र को सीधे कीटाणुरहित कर सकती है।",
+        "es": "Las lámparas UV-C germicidas convencionales dañan la piel y los ojos, por lo que se limitan a la parte alta de la sala o a espacios vacíos. Con su mayor seguridad, el FAR-UVC de 222 nm se considera prometedor para inactivar patógenos en toda la sala. Una iluminación FAR-UVC en el techo podría desinfectar directamente la zona de respiración incluso con personas presentes."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "FAR-UVC_characteristic curve",
+      "ko": "FAR-UVC_characteristic curve",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/a703bbb94a26.webp",
+      "ko": "/assets/optimized/a703bbb94a26.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · FAR-UVC 램프",
+      "base": "전자기파의 스펙트럼과 FAR-UVC 영역",
+      "ko": "전자기파의 스펙트럼과 FAR-UVC 영역",
+      "tr": {
+        "en": "Electromagnetic spectrum and the FAR-UVC range",
+        "zh": "电磁波谱与FAR-UVC区域",
+        "ja": "電磁波のスペクトルとFAR-UVC領域",
+        "hi": "विद्युतचुंबकीय स्पेक्ट्रम और FAR-UVC श्रेणी",
+        "es": "Espectro electromagnético y rango FAR-UVC"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "UVC 비교 : 222nm Far-UVC vs. Conventional 254nm UVC",
+      "ko": "UVC 비교 : 222nm Far-UVC vs. Conventional 254nm UVC",
+      "tr": {
+        "en": "UVC comparison: 222 nm Far-UVC vs. conventional 254 nm UVC",
+        "zh": "UVC比较：222nm Far-UVC vs. 传统254nm UVC",
+        "ja": "UVC比較：222nm Far-UVC vs. 従来の254nm UVC",
+        "hi": "UVC तुलना: 222 nm Far-UVC बनाम पारंपरिक 254 nm UVC",
+        "es": "Comparación UVC: Far-UVC de 222 nm vs. UVC convencional de 254 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "구분",
+      "ko": "구분",
+      "tr": {
+        "en": "Type",
+        "zh": "类别",
+        "ja": "区分",
+        "hi": "प्रकार",
+        "es": "Tipo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "222nm (Far-UVC)",
+      "ko": "222nm (Far-UVC)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "254nm (Conventional UVC)",
+      "ko": "254nm (Conventional UVC)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "살균력",
+      "ko": "살균력",
+      "tr": {
+        "en": "Germicidal efficacy",
+        "zh": "杀菌力",
+        "ja": "殺菌力",
+        "hi": "कीटाणुनाशक क्षमता",
+        "es": "Eficacia germicida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "매우 효과적",
+      "ko": "매우 효과적",
+      "tr": {
+        "en": "Highly effective",
+        "zh": "非常有效",
+        "ja": "非常に効果的",
+        "hi": "अत्यधिक प्रभावी",
+        "es": "Muy eficaz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "박테리아, 바이러스 등 다양한 병원균 사멸에 효과적",
+      "ko": "박테리아, 바이러스 등 다양한 병원균 사멸에 효과적",
+      "tr": {
+        "en": "Effective at killing a wide range of pathogens such as bacteria and viruses",
+        "zh": "对细菌、病毒等多种病原体杀灭有效",
+        "ja": "細菌、ウイルスなどさまざまな病原体の殺滅に効果的",
+        "hi": "बैक्टीरिया और वायरस जैसे विभिन्न रोगजनकों को नष्ट करने में प्रभावी",
+        "es": "Eficaz contra diversos patógenos como bacterias y virus"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "전통적으로 가장 널리 사용되는 살균 파장, 강력한 살균력을 가짐",
+      "ko": "전통적으로 가장 널리 사용되는 살균 파장, 강력한 살균력을 가짐",
+      "tr": {
+        "en": "Traditionally the most widely used germicidal wavelength, with strong germicidal power",
+        "zh": "传统上使用最广泛的杀菌波长，杀菌力强",
+        "ja": "従来もっとも広く使われてきた殺菌波長で、強力な殺菌力",
+        "hi": "परंपरागत रूप से सबसे अधिक उपयोग होने वाली कीटाणुनाशक तरंगदैर्ध्य, प्रबल क्षमता के साथ",
+        "es": "La longitud de onda germicida más usada tradicionalmente, con gran poder germicida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "인체 안전성",
+      "ko": "인체 안전성",
+      "tr": {
+        "en": "Human safety",
+        "zh": "人体安全性",
+        "ja": "人体への安全性",
+        "hi": "मानव सुरक्षा",
+        "es": "Seguridad humana"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "피부와 눈에 비교적 안전",
+      "ko": "피부와 눈에 비교적 안전",
+      "tr": {
+        "en": "Relatively safe for skin and eyes",
+        "zh": "对皮肤和眼睛相对安全",
+        "ja": "皮膚と目に比較的安全",
+        "hi": "त्वचा और आँखों के लिए अपेक्षाकृत सुरक्षित",
+        "es": "Relativamente segura para piel y ojos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "인체 피부의 각질층이나 눈의 눈물층을 통과하지 못해 살아있는 세포에 거의 영향을 주지 않음.",
+      "ko": "인체 피부의 각질층이나 눈의 눈물층을 통과하지 못해 살아있는 세포에 거의 영향을 주지 않음.",
+      "tr": {
+        "en": "Does not pass through the stratum corneum of the skin or the tear layer of the eye, so it has little effect on living cells.",
+        "zh": "无法穿透人体皮肤角质层或眼睛泪液层，几乎不影响活细胞。",
+        "ja": "皮膚の角質層や目の涙液層を通過しないため、生きた細胞にほとんど影響しない。",
+        "hi": "त्वचा की बाहरी परत या आँख की आँसू परत से नहीं गुज़रता, इसलिए जीवित कोशिकाओं पर लगभग कोई प्रभाव नहीं।",
+        "es": "No atraviesa la capa córnea de la piel ni la película lagrimal del ojo, por lo que apenas afecta a las células vivas."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "인체에 유해",
+      "ko": "인체에 유해",
+      "tr": {
+        "en": "Harmful to humans",
+        "zh": "对人体有害",
+        "ja": "人体に有害",
+        "hi": "मनुष्यों के लिए हानिकारक",
+        "es": "Perjudicial para las personas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "피부암이나 백내장을 유발 가능하므로 사람이 없는 공간에서만 사용",
+      "ko": "피부암이나 백내장을 유발 가능하므로 사람이 없는 공간에서만 사용",
+      "tr": {
+        "en": "May cause skin cancer or cataracts, so used only in unoccupied spaces",
+        "zh": "可能诱发皮肤癌或白内障，仅在无人空间使用",
+        "ja": "皮膚がんや白内障を引き起こすおそれがあるため、無人空間でのみ使用",
+        "hi": "त्वचा कैंसर या मोतियाबिंद का कारण बन सकता है, इसलिए केवल ख़ाली स्थानों में उपयोग",
+        "es": "Puede causar cáncer de piel o cataratas; solo se usa en espacios vacíos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "작동 원리",
+      "ko": "작동 원리",
+      "tr": {
+        "en": "Principle",
+        "zh": "工作原理",
+        "ja": "作用原理",
+        "hi": "सिद्धांत",
+        "es": "Principio"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "미생물의 단백질과 DNA/RNA를 흡수·파괴.",
+      "ko": "미생물의 단백질과 DNA/RNA를 흡수·파괴.",
+      "tr": {
+        "en": "Absorbed by and destroys the proteins and DNA/RNA of microorganisms.",
+        "zh": "吸收并破坏微生物的蛋白质和DNA/RNA。",
+        "ja": "微生物のタンパク質とDNA/RNAに吸収され、破壊する。",
+        "hi": "सूक्ष्मजीवों के प्रोटीन और DNA/RNA द्वारा अवशोषित होकर उन्हें नष्ट करता है।",
+        "es": "Es absorbida por las proteínas y el ADN/ARN de los microorganismos y los destruye."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "주요 활용 분야",
+      "ko": "주요 활용 분야",
+      "tr": {
+        "en": "Main applications",
+        "zh": "主要应用领域",
+        "ja": "主な用途",
+        "hi": "मुख्य अनुप्रयोग",
+        "es": "Aplicaciones principales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "사람이 있을 때에도",
+      "ko": "사람이 있을 때에도",
+      "tr": {
+        "en": "Even when people are present",
+        "zh": "有人时也可使用",
+        "ja": "人がいるときも",
+        "hi": "लोगों की उपस्थिति में भी",
+        "es": "Incluso con personas presentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "병원, 학교, 사무실 등 지속적인 공기 및 표면 살균.",
+      "ko": "병원, 학교, 사무실 등 지속적인 공기 및 표면 살균.",
+      "tr": {
+        "en": "Continuous air and surface disinfection in hospitals, schools, offices and more.",
+        "zh": "医院、学校、办公室等的持续空气及表面杀菌。",
+        "ja": "病院、学校、オフィスなどでの継続的な空気・表面の殺菌。",
+        "hi": "अस्पतालों, स्कूलों, कार्यालयों आदि में हवा और सतहों का निरंतर कीटाणुशोधन।",
+        "es": "Desinfección continua de aire y superficies en hospitales, escuelas, oficinas, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "(원자외선 파장으로 저 에너지로 지속 살균)",
+      "ko": "(원자외선 파장으로 저 에너지로 지속 살균)",
+      "tr": {
+        "en": "(continuous low-energy disinfection at far-UV wavelength)",
+        "zh": "（以远紫外线波长低能量持续杀菌）",
+        "ja": "（遠紫外線波長で低エネルギーの継続殺菌）",
+        "hi": "(फ़ार-UV तरंगदैर्ध्य पर निरंतर कम-ऊर्जा कीटाणुशोधन)",
+        "es": "(desinfección continua de baja energía en ultravioleta lejano)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "사람이 없을 때에만",
+      "ko": "사람이 없을 때에만",
+      "tr": {
+        "en": "Only when no one is present",
+        "zh": "仅在无人时使用",
+        "ja": "人がいないときのみ",
+        "hi": "केवल जब कोई न हो",
+        "es": "Solo sin personas presentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "수술실, 실험실 등 표면 소독, 물 소독 등.",
+      "ko": "수술실, 실험실 등 표면 소독, 물 소독 등.",
+      "tr": {
+        "en": "Surface disinfection in operating rooms and laboratories, water disinfection, etc.",
+        "zh": "手术室、实验室等的表面消毒、水消毒等。",
+        "ja": "手術室、実験室などの表面消毒、水の消毒など。",
+        "hi": "ऑपरेशन थिएटर और प्रयोगशालाओं में सतह कीटाणुशोधन, जल कीटाणुशोधन आदि।",
+        "es": "Desinfección de superficies en quirófanos y laboratorios, desinfección de agua, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "(기존 살균파장으로 고 에너지로 단시간 살균)",
+      "ko": "(기존 살균파장으로 고 에너지로 단시간 살균)",
+      "tr": {
+        "en": "(short, high-energy disinfection at the conventional germicidal wavelength)",
+        "zh": "（以传统杀菌波长高能量短时间杀菌）",
+        "ja": "（従来の殺菌波長で高エネルギーの短時間殺菌）",
+        "hi": "(पारंपरिक कीटाणुनाशक तरंगदैर्ध्य पर कम समय, उच्च-ऊर्जा कीटाणुशोधन)",
+        "es": "(desinfección breve de alta energía en la longitud de onda germicida convencional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "FAR-UVC는 기존의 254nm와 유사한 수준으로 효율적으로 살균",
+      "ko": "FAR-UVC는 기존의 254nm와 유사한 수준으로 효율적으로 살균",
+      "tr": {
+        "en": "FAR-UVC disinfects as efficiently as conventional 254 nm",
+        "zh": "FAR-UVC的杀菌效率与传统254nm相近",
+        "ja": "FAR-UVCは従来の254nmと同程度に効率よく殺菌",
+        "hi": "FAR-UVC पारंपरिक 254 nm जितनी ही दक्षता से कीटाणुशोधन करता है",
+        "es": "El FAR-UVC desinfecta con una eficacia similar a la de 254 nm"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/0edda88b49ee.webp",
+      "ko": "/assets/optimized/0edda88b49ee.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "그림. 222nm 및 254nm UV에 의한 항생제 내성 박테리아 MRSA (strain USA300) 생존율 또는 살균값 (=-Log10[S])",
+      "ko": "그림. 222nm 및 254nm UV에 의한 항생제 내성 박테리아 MRSA (strain USA300) 생존율 또는 살균값 (=-Log10[S])",
+      "tr": {
+        "en": "Figure. Survival or germicidal value (= -Log10[S]) of antibiotic-resistant MRSA bacteria (strain USA300) with 222 nm and 254 nm UV",
+        "zh": "图：222nm和254nm UV对耐抗生素细菌MRSA（菌株USA300）的存活率或杀菌值（=-Log10[S]）",
+        "ja": "図：222nmおよび254nm UVによる抗生物質耐性菌MRSA（株USA300）の生存率または殺菌値（=-Log10[S]）",
+        "hi": "चित्र: 222 nm और 254 nm UV से एंटीबायोटिक-प्रतिरोधी MRSA बैक्टीरिया (स्ट्रेन USA300) की उत्तरजीविता या कीटाणुनाशक मान (= -Log10[S])",
+        "es": "Figura. Supervivencia o valor germicida (= -Log10[S]) de la bacteria resistente a antibióticos MRSA (cepa USA300) con UV de 222 nm y 254 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "출처. M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+      "ko": "출처. M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+      "tr": {
+        "en": "Source: M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+        "zh": "来源：M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+        "ja": "出典：M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+        "hi": "स्रोत: M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)",
+        "es": "Fuente: M. Buonanno et al. Germicidal Efficacy and Mammalian Skin Safety of 222-nm UV Light. RADIATION RESEARCH 187, 483–491 (2017)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "222nm Far-UVC 인체 안전성 실험-1",
+      "ko": "222nm Far-UVC 인체 안전성 실험-1",
+      "tr": {
+        "en": "222 nm Far-UVC human safety study 1",
+        "zh": "222nm Far-UVC人体安全性实验-1",
+        "ja": "222nm Far-UVC 人体安全性試験-1",
+        "hi": "222 nm Far-UVC मानव सुरक्षा अध्ययन 1",
+        "es": "Estudio de seguridad humana del Far-UVC de 222 nm (1)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/d23e2f59d77c.webp",
+      "ko": "/assets/optimized/d23e2f59d77c.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "“살균광 조사의 인간 안구 안전성: 의사들 대상으로 36개월 임상 관찰”(Sugihara K. et al 2024)\n\t\t\t    안과 진료실( L5.8m x W3m x H2.6m) , 222nm Far-UVC 램프 2개 설치",
+      "ko": "“살균광 조사의 인간 안구 안전성: 의사들 대상으로 36개월 임상 관찰”(Sugihara K. et al 2024)\n\t\t\t    안과 진료실( L5.8m x W3m x H2.6m) , 222nm Far-UVC 램프 2개 설치",
+      "tr": {
+        "en": "\"Ocular safety of germicidal light exposure in humans: 36-month clinical observation of physicians\" (Sugihara K. et al. 2024). Ophthalmology consulting room (L 5.8 m × W 3 m × H 2.6 m) with two 222 nm Far-UVC lamps installed",
+        "zh": "“杀菌光照射的人眼安全性：以医生为对象的36个月临床观察”（Sugihara K. et al 2024）眼科诊室（长5.8m×宽3m×高2.6m），安装2支222nm Far-UVC灯",
+        "ja": "「殺菌光照射のヒト眼の安全性：医師を対象とした36か月の臨床観察」（Sugihara K. et al 2024）眼科診察室（L5.8m×W3m×H2.6m）、222nm Far-UVCランプ2本を設置",
+        "hi": "\"मनुष्यों में कीटाणुनाशक प्रकाश एक्सपोज़र की नेत्र सुरक्षा: चिकित्सकों का 36 महीने का नैदानिक अवलोकन\" (Sugihara K. et al. 2024)। नेत्र परामर्श कक्ष (L 5.8 m × W 3 m × H 2.6 m) में दो 222 nm Far-UVC लैंप लगाए गए",
+        "es": "«Seguridad ocular de la exposición a luz germicida en humanos: observación clínica de 36 meses en médicos» (Sugihara K. et al. 2024). Consulta de oftalmología (L 5,8 m × A 3 m × H 2,6 m) con dos lámparas Far-UVC de 222 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "●36개월, 장기적인 222nm UVC 조사에 의한 안구 영향 없음.",
+      "ko": "●36개월, 장기적인 222nm UVC 조사에 의한 안구 영향 없음.",
+      "tr": {
+        "en": "● No ocular effects from long-term 222 nm UVC exposure over 36 months.",
+        "zh": "● 36个月长期222nm UVC照射对眼睛无影响。",
+        "ja": "● 36か月の長期222nm UVC照射による眼への影響なし。",
+        "hi": "● 36 महीनों के दीर्घकालिक 222 nm UVC एक्सपोज़र से आँखों पर कोई प्रभाव नहीं।",
+        "es": "● Sin efectos oculares tras 36 meses de exposición prolongada a UVC de 222 nm."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "출처. Sugihara K. et al,  Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+      "ko": "출처. Sugihara K. et al,  Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+      "tr": {
+        "en": "Source: Sugihara K. et al., Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+        "zh": "来源：Sugihara K. et al, Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+        "ja": "出典：Sugihara K. et al, Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+        "hi": "स्रोत: Sugihara K. et al., Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052.",
+        "es": "Fuente: Sugihara K. et al., Photochem Photobiol. 2024 Dec 10. doi: 10.1111/php.14052."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "222nm Far-UVC 인체 안전성 실험-2",
+      "ko": "222nm Far-UVC 인체 안전성 실험-2",
+      "tr": {
+        "en": "222 nm Far-UVC human safety study 2",
+        "zh": "222nm Far-UVC人体安全性实验-2",
+        "ja": "222nm Far-UVC 人体安全性試験-2",
+        "hi": "222 nm Far-UVC मानव सुरक्षा अध्ययन 2",
+        "es": "Estudio de seguridad humana del Far-UVC de 222 nm (2)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/710f6fd6b0dc.webp",
+      "ko": "/assets/optimized/710f6fd6b0dc.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "Far-UVC Application for EGD procedure (식도위장관 내시경술 (EGD) 중 내시경술자의 세균 오염을 줄임)",
+      "ko": "Far-UVC Application for EGD procedure (식도위장관 내시경술 (EGD) 중 내시경술자의 세균 오염을 줄임)",
+      "tr": {
+        "en": "Far-UVC application for EGD procedures (reducing bacterial contamination of endoscopists during esophagogastroduodenoscopy)",
+        "zh": "Far-UVC在EGD手术中的应用（减少食管胃十二指肠镜检查中内镜医师的细菌污染）",
+        "ja": "EGD手技へのFar-UVCの適用（上部消化管内視鏡検査中の内視鏡医の細菌汚染を低減）",
+        "hi": "EGD प्रक्रिया में Far-UVC का उपयोग (एसोफ़ैगोगैस्ट्रोडुओडेनोस्कोपी के दौरान एंडोस्कोपिस्ट के जीवाणु संदूषण में कमी)",
+        "es": "Aplicación del Far-UVC en EGD (reducción de la contaminación bacteriana de los endoscopistas durante la esofagogastroduodenoscopia)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "출처: (일본, 히로사키 의학대학원) Fukutoku Y, et al, The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy,DEN Open. 2023 Sep 12;4(1)",
+      "ko": "출처: (일본, 히로사키 의학대학원) Fukutoku Y, et al, The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy,DEN Open. 2023 Sep 12;4(1)",
+      "tr": {
+        "en": "Source: (Hirosaki University Graduate School of Medicine, Japan) Fukutoku Y, et al., The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy, DEN Open. 2023 Sep 12;4(1)",
+        "zh": "来源：（日本，弘前大学医学研究科）Fukutoku Y, et al, The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy, DEN Open. 2023 Sep 12;4(1)",
+        "ja": "出典：（日本、弘前大学大学院医学研究科）Fukutoku Y, et al, The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy, DEN Open. 2023 Sep 12;4(1)",
+        "hi": "स्रोत: (हिरोसाकी विश्वविद्यालय मेडिकल ग्रेजुएट स्कूल, जापान) Fukutoku Y, et al., The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy, DEN Open. 2023 Sep 12;4(1)",
+        "es": "Fuente: (Escuela de Medicina de la Universidad de Hirosaki, Japón) Fukutoku Y, et al., The new 222-nm far ultraviolet-C lowers bacterial contamination to endoscopists during esophagogastroduodenoscopy, DEN Open. 2023 Sep 12;4(1)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "Far-UVC Application : Scenario-1 (인간 관련)",
+      "ko": "Far-UVC Application : Scenario-1 (인간 관련)",
+      "tr": {
+        "en": "Far-UVC application: Scenario 1 (people)",
+        "zh": "Far-UVC应用：场景-1（人）",
+        "ja": "Far-UVCの用途：シナリオ1（人）",
+        "hi": "Far-UVC अनुप्रयोग: परिदृश्य 1 (लोग)",
+        "es": "Aplicación del Far-UVC: escenario 1 (personas)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/34929d74e6f4.webp",
+      "ko": "/assets/optimized/34929d74e6f4.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "“인체에 유해한 정도가 최소화” 되는 살균 응용은 병원 병실, 화장실, 공중 장소 등의 다양한 표면 및 공간임",
+      "ko": "“인체에 유해한 정도가 최소화” 되는 살균 응용은 병원 병실, 화장실, 공중 장소 등의 다양한 표면 및 공간임",
+      "tr": {
+        "en": "Disinfection applications that \"minimize harm to humans\" include surfaces and spaces in hospital rooms, toilets and public places",
+        "zh": "“对人体危害最小化”的杀菌应用包括医院病房、卫生间、公共场所等的各种表面和空间",
+        "ja": "「人体への有害性が最小化される」殺菌用途は、病室、トイレ、公共の場などのさまざまな表面と空間です",
+        "hi": "\"मनुष्यों को न्यूनतम हानि\" वाले कीटाणुशोधन अनुप्रयोगों में अस्पताल के कमरे, शौचालय और सार्वजनिक स्थानों की सतहें और स्थान शामिल हैं",
+        "es": "Las aplicaciones de desinfección que «minimizan el daño a las personas» incluyen superficies y espacios de habitaciones hospitalarias, aseos y lugares públicos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "Far-UVC Application : Scenario-2 (가축 관련)",
+      "ko": "Far-UVC Application : Scenario-2 (가축 관련)",
+      "tr": {
+        "en": "Far-UVC application: Scenario 2 (livestock)",
+        "zh": "Far-UVC应用：场景-2（家畜）",
+        "ja": "Far-UVCの用途：シナリオ2（家畜）",
+        "hi": "Far-UVC अनुप्रयोग: परिदृश्य 2 (पशुधन)",
+        "es": "Aplicación del Far-UVC: escenario 2 (ganado)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/5907c402f188.webp",
+      "ko": "/assets/optimized/5907c402f188.webp"
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "빈번한 조류독감, 구제역 등의 병균 살균 적용관점에서 양계장(& 오리농장), 소 돼지 축사에 적용 가능성 있음",
+      "ko": "빈번한 조류독감, 구제역 등의 병균 살균 적용관점에서 양계장(& 오리농장), 소 돼지 축사에 적용 가능성 있음",
+      "tr": {
+        "en": "Potential use in poultry (and duck) farms and cattle and pig barns to combat frequent pathogens such as avian influenza and foot-and-mouth disease",
+        "zh": "从频发的禽流感、口蹄疫等病菌杀菌角度看，有望应用于养鸡场（及养鸭场）、牛猪畜舍",
+        "ja": "頻発する鳥インフルエンザや口蹄疫などの病原体殺菌の観点から、養鶏場（およびアヒル農場）、牛・豚舎への適用可能性があります",
+        "hi": "बर्ड फ़्लू और खुरपका-मुँहपका जैसे बार-बार होने वाले रोगजनकों के विरुद्ध मुर्गी (और बत्तख) फ़ार्म तथा गाय व सुअर बाड़ों में उपयोग की संभावना",
+        "es": "Posible uso en granjas avícolas (y de patos) y establos de vacuno y porcino frente a patógenos frecuentes como la gripe aviar y la fiebre aftosa"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "LTZ Far-UVC Lamps",
+      "ko": "LTZ Far-UVC Lamps",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "사용 용도에 따라 A, B, C 모델 Lineup",
+      "ko": "사용 용도에 따라 A, B, C 모델 Lineup",
+      "tr": {
+        "en": "A, B and C model lineup by application",
+        "zh": "按用途划分的A、B、C型号系列",
+        "ja": "用途別A・B・Cモデルのラインアップ",
+        "hi": "उपयोग के अनुसार A, B और C मॉडल श्रृंखला",
+        "es": "Gama de modelos A, B y C según el uso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "Type A",
+      "ko": "Type A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "Type B",
+      "ko": "Type B",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "Type C",
+      "ko": "Type C",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "용도",
+      "ko": "용도",
+      "tr": {
+        "en": "Use",
+        "zh": "用途",
+        "ja": "用途",
+        "hi": "उपयोग",
+        "es": "Uso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "작은 공간용",
+      "ko": "작은 공간용",
+      "tr": {
+        "en": "Small spaces",
+        "zh": "小空间用",
+        "ja": "小空間用",
+        "hi": "छोटे स्थान",
+        "es": "Espacios pequeños"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 욕실",
+      "ko": "- 욕실",
+      "tr": {
+        "en": "- Bathrooms",
+        "zh": "- 浴室",
+        "ja": "- 浴室",
+        "hi": "- स्नानघर",
+        "es": "- Baños"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 자동차",
+      "ko": "- 자동차",
+      "tr": {
+        "en": "- Cars",
+        "zh": "- 汽车",
+        "ja": "- 自動車",
+        "hi": "- वाहन",
+        "es": "- Automóviles"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 대중교통",
+      "ko": "- 대중교통",
+      "tr": {
+        "en": "- Public transport",
+        "zh": "- 公共交通",
+        "ja": "- 公共交通機関",
+        "hi": "- सार्वजनिक परिवहन",
+        "es": "- Transporte público"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 병원 진료실",
+      "ko": "- 병원 진료실",
+      "tr": {
+        "en": "- Hospital consulting rooms",
+        "zh": "- 医院诊室",
+        "ja": "- 病院の診察室",
+        "hi": "- अस्पताल परामर्श कक्ष",
+        "es": "- Consultas hospitalarias"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "실내용",
+      "ko": "실내용",
+      "tr": {
+        "en": "Indoor",
+        "zh": "室内用",
+        "ja": "屋内用",
+        "hi": "इनडोर",
+        "es": "Interiores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 일반 사무실",
+      "ko": "- 일반 사무실",
+      "tr": {
+        "en": "- General offices",
+        "zh": "- 一般办公室",
+        "ja": "- 一般オフィス",
+        "hi": "- सामान्य कार्यालय",
+        "es": "- Oficinas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 식당, 카페, 요양원 등",
+      "ko": "- 식당, 카페, 요양원 등",
+      "tr": {
+        "en": "- Restaurants, cafés, care homes, etc.",
+        "zh": "- 餐厅、咖啡厅、养老院等",
+        "ja": "- レストラン、カフェ、介護施設など",
+        "hi": "- रेस्तरां, कैफ़े, वृद्धाश्रम आदि",
+        "es": "- Restaurantes, cafeterías, residencias, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 병원(진료실, 대기실, 수술실)",
+      "ko": "- 병원(진료실, 대기실, 수술실)",
+      "tr": {
+        "en": "- Hospitals (consulting rooms, waiting rooms, operating rooms)",
+        "zh": "- 医院（诊室、候诊室、手术室）",
+        "ja": "- 病院（診察室、待合室、手術室）",
+        "hi": "- अस्पताल (परामर्श कक्ष, प्रतीक्षा कक्ष, ऑपरेशन थिएटर)",
+        "es": "- Hospitales (consultas, salas de espera, quirófanos)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 식품 보관, 진열대 등",
+      "ko": "- 식품 보관, 진열대 등",
+      "tr": {
+        "en": "- Food storage, display shelves, etc.",
+        "zh": "- 食品储存、陈列柜等",
+        "ja": "- 食品保管、陳列棚など",
+        "hi": "- खाद्य भंडारण, डिस्प्ले शेल्फ़ आदि",
+        "es": "- Almacenes de alimentos, expositores, etc."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "대면적용",
+      "ko": "대면적용",
+      "tr": {
+        "en": "Large areas",
+        "zh": "大面积用",
+        "ja": "大面積用",
+        "hi": "बड़े क्षेत्र",
+        "es": "Grandes superficies"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 공항, 터미널",
+      "ko": "- 공항, 터미널",
+      "tr": {
+        "en": "- Airports, terminals",
+        "zh": "- 机场、客运站",
+        "ja": "- 空港、ターミナル",
+        "hi": "- हवाई अड्डे, टर्मिनल",
+        "es": "- Aeropuertos, terminales"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 극장, 공연장",
+      "ko": "- 극장, 공연장",
+      "tr": {
+        "en": "- Theaters, concert halls",
+        "zh": "- 剧院、演出场馆",
+        "ja": "- 劇場、公演会場",
+        "hi": "- थिएटर, सभागार",
+        "es": "- Teatros, salas de conciertos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 가축 축사",
+      "ko": "- 가축 축사",
+      "tr": {
+        "en": "- Livestock barns",
+        "zh": "- 家畜畜舍",
+        "ja": "- 家畜舎",
+        "hi": "- पशुशालाएँ",
+        "es": "- Establos de ganado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "- 식품 공장",
+      "ko": "- 식품 공장",
+      "tr": {
+        "en": "- Food factories",
+        "zh": "- 食品工厂",
+        "ja": "- 食品工場",
+        "hi": "- खाद्य कारख़ाने",
+        "es": "- Fábricas de alimentos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "살균 거리",
+      "ko": "살균 거리",
+      "tr": {
+        "en": "Disinfection distance",
+        "zh": "杀菌距离",
+        "ja": "殺菌距離",
+        "hi": "कीटाणुशोधन दूरी",
+        "es": "Distancia de desinfección"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "~2m",
+      "ko": "~2m",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "1~3m",
+      "ko": "1~3m",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "~5m",
+      "ko": "~5m",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "소비 전력",
+      "ko": "소비 전력",
+      "tr": {
+        "en": "Power consumption",
+        "zh": "功耗",
+        "ja": "消費電力",
+        "hi": "बिजली खपत",
+        "es": "Consumo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "~10W",
+      "ko": "~10W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "~20W",
+      "ko": "~20W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "~30W",
+      "ko": "~30W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "형상",
+      "ko": "형상",
+      "tr": {
+        "en": "Shape",
+        "zh": "形状",
+        "ja": "形状",
+        "hi": "आकार",
+        "es": "Forma"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/b637838c156f.webp",
+      "ko": "/assets/optimized/b637838c156f.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · FAR-UVC 램프",
+      "base": "Type A Lamp",
+      "ko": "Type A Lamp",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/e2af8a53feb7.webp",
+      "ko": "/assets/optimized/e2af8a53feb7.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · FAR-UVC 램프",
+      "base": "Type B Lamp",
+      "ko": "Type B Lamp",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/5ef1a6a7eb47.webp",
+      "ko": "/assets/optimized/5ef1a6a7eb47.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · FAR-UVC 램프",
+      "base": "Type C Lamp",
+      "ko": "Type C Lamp",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "LTZ Far-UVC Lamps 광강도 평가 (Type A)",
+      "ko": "LTZ Far-UVC Lamps 광강도 평가 (Type A)",
+      "tr": {
+        "en": "LTZ Far-UVC lamp irradiance evaluation (Type A)",
+        "zh": "LTZ Far-UVC灯光强度评估（Type A）",
+        "ja": "LTZ Far-UVCランプ 光強度評価（Type A）",
+        "hi": "LTZ Far-UVC लैंप विकिरण मूल्यांकन (टाइप A)",
+        "es": "Evaluación de irradiancia de lámparas Far-UVC LTZ (Tipo A)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · FAR-UVC 램프",
+      "base": "/assets/optimized/619203cbe583.webp",
+      "ko": "/assets/optimized/619203cbe583.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · FAR-UVC 램프",
+      "base": "거리별 UV 강도 그래프",
+      "ko": "거리별 UV 강도 그래프",
+      "tr": {
+        "en": "UV intensity by distance",
+        "zh": "不同距离的UV强度曲线",
+        "ja": "距離別UV強度グラフ",
+        "hi": "दूरी के अनुसार UV तीव्रता",
+        "es": "Intensidad UV según la distancia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "일 조사량 (24hrs/day)",
+      "ko": "일 조사량 (24hrs/day)",
+      "tr": {
+        "en": "Daily dose (24 hrs/day)",
+        "zh": "日照射量（24小时/天）",
+        "ja": "1日の照射量（24時間/日）",
+        "hi": "दैनिक खुराक (24 घंटे/दिन)",
+        "es": "Dosis diaria (24 h/día)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "거리 (m)",
+      "ko": "거리 (m)",
+      "tr": {
+        "en": "Distance (m)",
+        "zh": "距离（m）",
+        "ja": "距離（m）",
+        "hi": "दूरी (m)",
+        "es": "Distancia (m)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · FAR-UVC 램프",
+      "base": "1일 조사 광량 (mJ/cm2)",
+      "ko": "1일 조사 광량 (mJ/cm2)",
+      "tr": {
+        "en": "Daily dose (mJ/cm²)",
+        "zh": "1日照射光量（mJ/cm²）",
+        "ja": "1日照射光量（mJ/cm²）",
+        "hi": "दैनिक खुराक (mJ/cm²)",
+        "es": "Dosis diaria (mJ/cm²)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "1",
+      "ko": "1",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "221",
+      "ko": "221",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "2",
+      "ko": "2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "63",
+      "ko": "63",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "3",
+      "ko": "3",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · FAR-UVC 램프",
+      "base": "29",
+      "ko": "29",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · FAR-UVC 램프",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · FAR-UVC 램프",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · FAR-UVC 램프",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/VInr9EpVvTQ.webp",
+      "ko": "/assets/media/yt/VInr9EpVvTQ.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "UVC 자동 소독 시스템 시연",
+      "ko": "UVC 자동 소독 시스템 시연",
+      "tr": {
+        "en": "Automatic UVC disinfection demo",
+        "zh": "UVC自动消毒系统演示",
+        "ja": "UVC自動消毒システムのデモ",
+        "hi": "स्वचालित UVC कीटाणुशोधन प्रदर्शन",
+        "es": "Demostración de desinfección UVC automática"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/XP6SaMh467k.webp",
+      "ko": "/assets/media/yt/XP6SaMh467k.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "UV-C 공간 소독 시스템 Wonder-Ray S8W4",
+      "ko": "UV-C 공간 소독 시스템 Wonder-Ray S8W4",
+      "tr": {
+        "en": "UV-C room disinfection system Wonder-Ray S8W4",
+        "zh": "UV-C空间消毒系统 Wonder-Ray S8W4",
+        "ja": "UV-C空間消毒システム Wonder-Ray S8W4",
+        "hi": "UV-C कक्ष कीटाणुशोधन सिस्टम Wonder-Ray S8W4",
+        "es": "Sistema de desinfección de salas UV-C Wonder-Ray S8W4"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/a7gt0lDqChA.webp",
+      "ko": "/assets/media/yt/a7gt0lDqChA.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "병실·요양시설 UV-C 소독",
+      "ko": "병실·요양시설 UV-C 소독",
+      "tr": {
+        "en": "UV-C disinfection for wards and care homes",
+        "zh": "病房·养老设施UV-C消毒",
+        "ja": "病室・介護施設のUV-C消毒",
+        "hi": "वार्ड और देखभाल केंद्रों के लिए UV-C कीटाणुशोधन",
+        "es": "Desinfección UV-C para habitaciones y residencias"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/TWGsnTVhUL8.webp",
+      "ko": "/assets/media/yt/TWGsnTVhUL8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "222nm·254nm Far-UVC 솔루션",
+      "ko": "222nm·254nm Far-UVC 솔루션",
+      "tr": {
+        "en": "222nm and 254nm Far-UVC solutions",
+        "zh": "222nm·254nm Far-UVC解决方案",
+        "ja": "222nm・254nm Far-UVCソリューション",
+        "hi": "222nm और 254nm Far-UVC समाधान",
+        "es": "Soluciones Far-UVC de 222 nm y 254 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

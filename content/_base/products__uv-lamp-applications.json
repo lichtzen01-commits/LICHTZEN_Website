@@ -1,0 +1,1194 @@
+{
+  "tr": {
+    "UV 램프 적용 분야 | 리트젠 LICHTZEN": {
+      "en": "UV Lamp Applications | LICHTZEN",
+      "zh": "UV灯应用领域 | LICHTZEN",
+      "ja": "UVランプの用途 | LICHTZEN",
+      "hi": "UV लैंप अनुप्रयोग | LICHTZEN",
+      "es": "Aplicaciones de lámparas UV | LICHTZEN"
+    },
+    "UV 램프 적용 분야. 인쇄·코팅·접착·전자부품·광학·살균 등 산업별 UV 경화 적용 사례와 UV 도료의 장점을 정리했습니다.": {
+      "en": "UV lamp applications by industry — printing, coating, bonding, electronics, optics and disinfection — and the benefits of UV-curable coatings.",
+      "zh": "UV灯应用领域。按印刷·涂布·粘接·电子零件·光学·杀菌等行业整理的UV固化应用案例及UV涂料的优点。",
+      "ja": "UVランプの用途。印刷・コーティング・接着・電子部品・光学・殺菌など産業別のUV硬化事例と、UV塗料の利点をまとめました。",
+      "hi": "उद्योग अनुसार UV लैंप अनुप्रयोग — प्रिंटिंग, कोटिंग, बॉन्डिंग, इलेक्ट्रॉनिक्स, प्रकाशिकी और कीटाणुशोधन — और UV-क्योरेबल कोटिंग के लाभ।",
+      "es": "Aplicaciones de lámparas UV por sector —impresión, recubrimiento, unión, electrónica, óptica y desinfección— y ventajas de los recubrimientos de curado UV."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV·IR 램프": {
+      "en": "Products / UV·IR lamps",
+      "zh": "产品 / UV·IR灯管",
+      "ja": "製品 / UV・IRランプ",
+      "hi": "उत्पाद / UV·IR लैंप",
+      "es": "Productos / Lámparas UV·IR"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 램프 적용 분야": {
+      "en": "UV lamp applications",
+      "zh": "UV灯应用领域",
+      "ja": "UVランプの用途分野",
+      "hi": "UV लैंप अनुप्रयोग",
+      "es": "Aplicaciones de lámparas UV"
+    },
+    "UV": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR 램프": {
+      "en": "UV·IR lamps",
+      "zh": "UV·IR灯管",
+      "ja": "UV・IRランプ",
+      "hi": "UV·IR लैंप",
+      "es": "Lámparas UV·IR"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "자외선의 응용분야는 전 산업분야에 걸쳐서 무궁무진하며, 아래에 기술한 것 외에도 다양하게 적용할 수 있다.\n\t\t\t      UV도료를 채용함에 의하여, 건조나 경화시에 발생하는 유해한 가스의 발생을 줄임으로써 작업자의 건강을\n\t\t\t      보호할 수 있으며, 환경오염을 줄일 수 있다.": {
+      "en": "UV light has countless applications across all industries beyond those listed below. Using UV coatings reduces the harmful gases released during drying and curing, protecting operators' health and reducing environmental pollution.",
+      "zh": "紫外线的应用领域遍及所有行业，除下述内容外还可广泛应用。采用UV涂料可减少干燥或固化时产生的有害气体，保护作业人员健康并减少环境污染。",
+      "ja": "紫外線の用途はあらゆる産業に及び、以下に記したもの以外にもさまざまに応用できます。UV塗料を採用することで乾燥・硬化時に発生する有害ガスを減らし、作業者の健康を守り、環境汚染を減らすことができます。",
+      "hi": "UV प्रकाश के सभी उद्योगों में अनगिनत अनुप्रयोग हैं, नीचे दिए गए के अलावा भी। UV कोटिंग अपनाने से सुखाने और क्योरिंग में निकलने वाली हानिकारक गैसें कम होती हैं, जिससे कर्मचारियों का स्वास्थ्य सुरक्षित रहता है और प्रदूषण घटता है।",
+      "es": "La luz UV tiene innumerables aplicaciones en todos los sectores, además de las que se indican a continuación. El uso de recubrimientos UV reduce los gases nocivos que se liberan al secar y curar, protegiendo la salud de los operarios y reduciendo la contaminación."
+    },
+    "또한 자외선으로 경화된 제품의 표면은 매우 강한 경도를 가지고 있어 다양한 목적으로 사용될 수 있다.": {
+      "en": "Surfaces cured with UV are also very hard and can be used for many purposes.",
+      "zh": "此外，经紫外线固化的产品表面硬度极高，可用于多种用途。",
+      "ja": "また紫外線で硬化した製品の表面は非常に硬く、さまざまな用途に使えます。",
+      "hi": "UV से क्योर की गई सतहें बहुत कठोर होती हैं और कई उद्देश्यों के लिए उपयोगी हैं।",
+      "es": "Además, las superficies curadas con UV son muy duras y sirven para muchos fines."
+    },
+    "가장 큰 장점은 제품의 건조 및 경화가 1~2초 이내에 이루어져 생산성을 획기적으로 높일 수 있다는 점이다.": {
+      "en": "The biggest advantage is that products dry and cure within 1–2 seconds, dramatically raising productivity.",
+      "zh": "最突出的优点是产品的干燥和固化在1~2秒内完成，可大幅提高生产效率。",
+      "ja": "最大の利点は、製品の乾燥・硬化が1〜2秒以内に完了し、生産性を飛躍的に高められることです。",
+      "hi": "सबसे बड़ा लाभ यह है कि उत्पाद 1–2 सेकंड में सूख और क्योर हो जाते हैं, जिससे उत्पादकता बहुत बढ़ती है।",
+      "es": "La mayor ventaja es que los productos secan y curan en 1–2 segundos, lo que aumenta enormemente la productividad."
+    },
+    "전자산업 분야": {
+      "en": "Electronics",
+      "zh": "电子行业",
+      "ja": "電子産業分野",
+      "hi": "इलेक्ट्रॉनिक्स",
+      "es": "Electrónica"
+    },
+    "제품 라벨링 (Product labeling)": {
+      "en": "Product labeling",
+      "zh": "产品标签（Product labeling）",
+      "ja": "製品ラベリング（Product labeling）",
+      "hi": "उत्पाद लेबलिंग",
+      "es": "Etiquetado de productos"
+    },
+    "인쇄회로기판제작 (Printed Circuit Board Manufacture)": {
+      "en": "Printed circuit board manufacture",
+      "zh": "印刷电路板制造（Printed Circuit Board Manufacture）",
+      "ja": "プリント基板製造（Printed Circuit Board Manufacture）",
+      "hi": "प्रिंटेड सर्किट बोर्ड निर्माण",
+      "es": "Fabricación de placas de circuito impreso"
+    },
+    "솔더마스크 (Solder Mask)": {
+      "en": "Solder mask",
+      "zh": "阻焊（Solder Mask）",
+      "ja": "ソルダーマスク（Solder Mask）",
+      "hi": "सोल्डर मास्क",
+      "es": "Máscara de soldadura"
+    },
+    "에칭레지스트 잉크 (Etch Resist Inks)": {
+      "en": "Etch resist inks",
+      "zh": "抗蚀刻油墨（Etch Resist Inks）",
+      "ja": "エッチングレジストインク（Etch Resist Inks）",
+      "hi": "एच रेज़िस्ट स्याही",
+      "es": "Tintas de reserva para grabado"
+    },
+    "레전드 잉크 (Legend inks)": {
+      "en": "Legend inks",
+      "zh": "字符油墨（Legend inks）",
+      "ja": "レジェンドインク（Legend inks）",
+      "hi": "लेजेंड स्याही",
+      "es": "Tintas de serigrafía de componentes (legend)"
+    },
+    "세라믹 웨이퍼 (Ceramic Wafers)": {
+      "en": "Ceramic wafers",
+      "zh": "陶瓷晶圆（Ceramic Wafers）",
+      "ja": "セラミックウェハー（Ceramic Wafers）",
+      "hi": "सिरेमिक वेफ़र",
+      "es": "Obleas cerámicas"
+    },
+    "반도체 (Semiconductor)": {
+      "en": "Semiconductors",
+      "zh": "半导体（Semiconductor）",
+      "ja": "半導体（Semiconductor）",
+      "hi": "सेमीकंडक्टर",
+      "es": "Semiconductores"
+    },
+    "멤브레인 스위치 (Membrane Switches)": {
+      "en": "Membrane switches",
+      "zh": "薄膜开关（Membrane Switches）",
+      "ja": "メンブレンスイッチ（Membrane Switches）",
+      "hi": "मेम्ब्रेन स्विच",
+      "es": "Teclados de membrana"
+    },
+    "도전성 코팅 (Conductive Coatings)": {
+      "en": "Conductive coatings",
+      "zh": "导电涂层（Conductive Coatings）",
+      "ja": "導電性コーティング（Conductive Coatings）",
+      "hi": "चालक कोटिंग",
+      "es": "Recubrimientos conductores"
+    },
+    "유전체박막증착 (Dielectric coatings)": {
+      "en": "Dielectric coatings",
+      "zh": "介电涂层（Dielectric coatings）",
+      "ja": "誘電体コーティング（Dielectric coatings）",
+      "hi": "डाइइलेक्ट्रिक कोटिंग",
+      "es": "Recubrimientos dieléctricos"
+    },
+    "LCD (LCD)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "실런트 (Sealants)": {
+      "en": "Sealants",
+      "zh": "密封胶（Sealants）",
+      "ja": "シーラント（Sealants）",
+      "hi": "सीलेंट",
+      "es": "Selladores"
+    },
+    "포팅 (Potting)": {
+      "en": "Potting",
+      "zh": "灌封（Potting）",
+      "ja": "ポッティング（Potting）",
+      "hi": "पॉटिंग",
+      "es": "Encapsulado (potting)"
+    },
+    "드라이 필름 레지스트 (Dry Film Resists)": {
+      "en": "Dry film resists",
+      "zh": "干膜抗蚀剂（Dry Film Resists）",
+      "ja": "ドライフィルムレジスト（Dry Film Resists）",
+      "hi": "ड्राई फ़िल्म रेज़िस्ट",
+      "es": "Resistes de película seca"
+    },
+    "포토레지스트 (Photoresists)": {
+      "en": "Photoresists",
+      "zh": "光刻胶（Photoresists）",
+      "ja": "フォトレジスト（Photoresists）",
+      "hi": "फ़ोटोरेज़िस्ट",
+      "es": "Fotorresistes"
+    },
+    "컨포멀 코팅 (Conformal Coatings)": {
+      "en": "Conformal coatings",
+      "zh": "三防涂层（Conformal Coatings）",
+      "ja": "コンフォーマルコーティング（Conformal Coatings）",
+      "hi": "कन्फ़ॉर्मल कोटिंग",
+      "es": "Recubrimientos conformados"
+    },
+    "캡슐화 코팅 (Encapsulating Coatings)": {
+      "en": "Encapsulating coatings",
+      "zh": "封装涂层（Encapsulating Coatings）",
+      "ja": "封止コーティング（Encapsulating Coatings）",
+      "hi": "एनकैप्सुलेटिंग कोटिंग",
+      "es": "Recubrimientos de encapsulado"
+    },
+    "접착제 (Adhesives)": {
+      "en": "Adhesives",
+      "zh": "粘合剂（Adhesives）",
+      "ja": "接着剤（Adhesives）",
+      "hi": "चिपकने वाले पदार्थ",
+      "es": "Adhesivos"
+    },
+    "리소 프린팅 분야": {
+      "en": "Litho printing",
+      "zh": "平版印刷领域",
+      "ja": "リソ印刷分野",
+      "hi": "लिथो प्रिंटिंग",
+      "es": "Impresión litográfica"
+    },
+    "일반 상업 인쇄 (General and Commercial Printing)": {
+      "en": "General and commercial printing",
+      "zh": "一般商业印刷（General and Commercial Printing）",
+      "ja": "一般商業印刷（General and Commercial Printing）",
+      "hi": "सामान्य और व्यावसायिक प्रिंटिंग",
+      "es": "Impresión general y comercial"
+    },
+    "웹 옵셋 (Web Offset)": {
+      "en": "Web offset",
+      "zh": "卷筒胶印（Web Offset）",
+      "ja": "オフセット輪転（Web Offset）",
+      "hi": "वेब ऑफ़सेट",
+      "es": "Offset de bobina"
+    },
+    "매엽옵셋 (Sheet Fed Offset)": {
+      "en": "Sheet-fed offset",
+      "zh": "单张纸胶印（Sheet Fed Offset）",
+      "ja": "枚葉オフセット（Sheet Fed Offset）",
+      "hi": "शीट-फ़ेड ऑफ़सेट",
+      "es": "Offset de pliego"
+    },
+    "서식류 (Business Forms)": {
+      "en": "Business forms",
+      "zh": "商业表格（Business Forms）",
+      "ja": "ビジネスフォーム（Business Forms）",
+      "hi": "बिज़नेस फ़ॉर्म",
+      "es": "Formularios comerciales"
+    },
+    "(컴퓨터용) 연속인쇄용지 (Continuous Stationery)": {
+      "en": "Continuous stationery",
+      "zh": "（电脑用）连续打印纸（Continuous Stationery）",
+      "ja": "（コンピューター用）連続帳票（Continuous Stationery）",
+      "hi": "निरंतर स्टेशनरी",
+      "es": "Papel continuo"
+    },
+    "종이박스 (Carton)": {
+      "en": "Cartons",
+      "zh": "纸盒（Carton）",
+      "ja": "紙箱（Carton）",
+      "hi": "कार्टन",
+      "es": "Cajas de cartón"
+    },
+    "포장재 (Packaging)": {
+      "en": "Packaging",
+      "zh": "包装材料（Packaging）",
+      "ja": "包装材（Packaging）",
+      "hi": "पैकेजिंग",
+      "es": "Envases"
+    },
+    "카드 (Greetings Cards)": {
+      "en": "Greeting cards",
+      "zh": "贺卡（Greetings Cards）",
+      "ja": "グリーティングカード（Greetings Cards）",
+      "hi": "ग्रीटिंग कार्ड",
+      "es": "Tarjetas de felicitación"
+    },
+    "투명라벨 (Wet Label)": {
+      "en": "Wet labels",
+      "zh": "透明标签（Wet Label）",
+      "ja": "透明ラベル（Wet Label）",
+      "hi": "वेट लेबल",
+      "es": "Etiquetas transparentes"
+    },
+    "플라스틱 커버 (Plastic Covers)": {
+      "en": "Plastic covers",
+      "zh": "塑料封面（Plastic Covers）",
+      "ja": "プラスチックカバー（Plastic Covers）",
+      "hi": "प्लास्टिक कवर",
+      "es": "Cubiertas de plástico"
+    },
+    "특수 플라스틱 (Special Plastics)": {
+      "en": "Special plastics",
+      "zh": "特种塑料（Special Plastics）",
+      "ja": "特殊プラスチック（Special Plastics）",
+      "hi": "विशेष प्लास्टिक",
+      "es": "Plásticos especiales"
+    },
+    "신용카드 (Credit Cards)": {
+      "en": "Credit cards",
+      "zh": "信用卡（Credit Cards）",
+      "ja": "クレジットカード（Credit Cards）",
+      "hi": "क्रेडिट कार्ड",
+      "es": "Tarjetas de crédito"
+    },
+    "위조방지인쇄 (Security Printing)": {
+      "en": "Security printing",
+      "zh": "防伪印刷（Security Printing）",
+      "ja": "偽造防止印刷（Security Printing）",
+      "hi": "सुरक्षा प्रिंटिंग",
+      "es": "Impresión de seguridad"
+    },
+    "스크린 프린팅 분야": {
+      "en": "Screen printing",
+      "zh": "丝网印刷领域",
+      "ja": "スクリーン印刷分野",
+      "hi": "स्क्रीन प्रिंटिंग",
+      "es": "Serigrafía"
+    },
+    "데칼 (Decals)": {
+      "en": "Decals",
+      "zh": "贴花（Decals）",
+      "ja": "デカール（Decals）",
+      "hi": "डेकल",
+      "es": "Calcomanías"
+    },
+    "포스터 (Posters)": {
+      "en": "Posters",
+      "zh": "海报（Posters）",
+      "ja": "ポスター（Posters）",
+      "hi": "पोस्टर",
+      "es": "Pósteres"
+    },
+    "CD/DVD (CD/DVD Decoration)": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "간판 (Signs)": {
+      "en": "Signs",
+      "zh": "招牌（Signs）",
+      "ja": "看板（Signs）",
+      "hi": "साइनबोर्ड",
+      "es": "Rótulos"
+    },
+    "3차원 인쇄 및 코팅 분야": {
+      "en": "3D printing and coating",
+      "zh": "三维印刷及涂布领域",
+      "ja": "立体印刷・コーティング分野",
+      "hi": "3D प्रिंटिंग और कोटिंग",
+      "es": "Impresión y recubrimiento 3D"
+    },
+    "투피스 캔 제조 (2 Piece Can Manufacture)": {
+      "en": "2-piece can manufacture",
+      "zh": "两片罐制造（2 Piece Can Manufacture）",
+      "ja": "2ピース缶製造（2 Piece Can Manufacture）",
+      "hi": "2-पीस कैन निर्माण",
+      "es": "Fabricación de latas de 2 piezas"
+    },
+    "쓰리피스 캔 제조 (3 Piece Can Manufacture)": {
+      "en": "3-piece can manufacture",
+      "zh": "三片罐制造（3 Piece Can Manufacture）",
+      "ja": "3ピース缶製造（3 Piece Can Manufacture）",
+      "hi": "3-पीस कैन निर्माण",
+      "es": "Fabricación de latas de 3 piezas"
+    },
+    "플라스틱용기 (Plastic Containers)": {
+      "en": "Plastic containers",
+      "zh": "塑料容器（Plastic Containers）",
+      "ja": "プラスチック容器（Plastic Containers）",
+      "hi": "प्लास्टिक कंटेनर",
+      "es": "Envases de plástico"
+    },
+    "병 (Bottles)": {
+      "en": "Bottles",
+      "zh": "瓶（Bottles）",
+      "ja": "ボトル（Bottles）",
+      "hi": "बोतलें",
+      "es": "Botellas"
+    },
+    "잉크 젯 (Ink Jet)": {
+      "en": "Ink jet",
+      "zh": "喷墨（Ink Jet）",
+      "ja": "インクジェット（Ink Jet）",
+      "hi": "इंकजेट",
+      "es": "Inyección de tinta"
+    },
+    "패드 인쇄 (Pad Printing)": {
+      "en": "Pad printing",
+      "zh": "移印（Pad Printing）",
+      "ja": "パッド印刷（Pad Printing）",
+      "hi": "पैड प्रिंटिंग",
+      "es": "Tampografía"
+    },
+    "3D인쇄 부분 코팅 (Coatings on 3D parts)": {
+      "en": "Coatings on 3D parts",
+      "zh": "3D部件涂层（Coatings on 3D parts）",
+      "ja": "3D部品のコーティング（Coatings on 3D parts）",
+      "hi": "3D पुर्ज़ों पर कोटिंग",
+      "es": "Recubrimientos en piezas 3D"
+    },
+    "화장품 포장용기 및 장식 (Cosmetics Packaging & Decoration)": {
+      "en": "Cosmetics packaging & decoration",
+      "zh": "化妆品包装容器及装饰（Cosmetics Packaging & Decoration）",
+      "ja": "化粧品容器と装飾（Cosmetics Packaging & Decoration）",
+      "hi": "कॉस्मेटिक पैकेजिंग और सजावट",
+      "es": "Envases y decoración de cosméticos"
+    },
+    "자동차 산업": {
+      "en": "Automotive industry",
+      "zh": "汽车产业",
+      "ja": "自動車産業",
+      "hi": "ऑटोमोटिव उद्योग",
+      "es": "Industria automotriz"
+    },
+    "자동차 전조등 후미등 반사갓 (Head and Tail Lamp Reflectors)": {
+      "en": "Head and tail lamp reflectors",
+      "zh": "汽车前照灯·尾灯反射罩（Head and Tail Lamp Reflectors）",
+      "ja": "自動車ヘッドランプ・テールランプ反射板（Head and Tail Lamp Reflectors）",
+      "hi": "हेड और टेल लैंप रिफ़्लेक्टर",
+      "es": "Reflectores de faros y pilotos"
+    },
+    "자동차 전조등 후미등 렌즈 코팅 (Head & Tail Lamp Lenses Coatings)": {
+      "en": "Head and tail lamp lens coatings",
+      "zh": "汽车前照灯·尾灯透镜涂层（Head & Tail Lamp Lenses Coatings）",
+      "ja": "自動車ヘッドランプ・テールランプレンズコーティング（Head & Tail Lamp Lenses Coatings）",
+      "hi": "हेड और टेल लैंप लेंस कोटिंग",
+      "es": "Recubrimientos de lentes de faros y pilotos"
+    },
+    "실리콘 에어백 코팅 (Silicone Airbag Coatings)": {
+      "en": "Silicone airbag coatings",
+      "zh": "硅胶安全气囊涂层（Silicone Airbag Coatings）",
+      "ja": "シリコーンエアバッグコーティング（Silicone Airbag Coatings）",
+      "hi": "सिलिकॉन एयरबैग कोटिंग",
+      "es": "Recubrimientos de airbags de silicona"
+    },
+    "내부 부속품 트림 (Interior Trim Components)": {
+      "en": "Interior trim components",
+      "zh": "内饰件（Interior Trim Components）",
+      "ja": "内装トリム部品（Interior Trim Components）",
+      "hi": "आंतरिक ट्रिम पुर्ज़े",
+      "es": "Componentes de acabado interior"
+    },
+    "외부 부속품 트림 (Exterior Trim Components)": {
+      "en": "Exterior trim components",
+      "zh": "外饰件（Exterior Trim Components）",
+      "ja": "外装トリム部品（Exterior Trim Components）",
+      "hi": "बाहरी ट्रिम पुर्ज़े",
+      "es": "Componentes de acabado exterior"
+    },
+    "라디오안테나 (Radio Antenna)": {
+      "en": "Radio antennas",
+      "zh": "收音机天线（Radio Antenna）",
+      "ja": "ラジオアンテナ（Radio Antenna）",
+      "hi": "रेडियो एंटीना",
+      "es": "Antenas de radio"
+    },
+    "방음재 (Sound Insulation)": {
+      "en": "Sound insulation",
+      "zh": "隔音（Sound Insulation）",
+      "ja": "遮音（Sound Insulation）",
+      "hi": "ध्वनि इन्सुलेशन",
+      "es": "Aislamiento acústico"
+    },
+    "보안인쇄 (Security Printing)": {
+      "en": "Security printing",
+      "zh": "防伪印刷（Security Printing）",
+      "ja": "偽造防止印刷（Security Printing）",
+      "hi": "सुरक्षा प्रिंटिंग",
+      "es": "Impresión de seguridad"
+    },
+    "안전벨트 코팅 (Seat Belt Coatings)": {
+      "en": "Seat belt coatings",
+      "zh": "安全带涂层（Seat Belt Coatings）",
+      "ja": "シートベルトコーティング（Seat Belt Coatings）",
+      "hi": "सीट बेल्ट कोटिंग",
+      "es": "Recubrimientos de cinturones de seguridad"
+    },
+    "실리콘 하드 코팅 (Silicone Hard Coats Automotive)": {
+      "en": "Silicone hard coats (automotive)",
+      "zh": "汽车硅胶硬涂层（Silicone Hard Coats Automotive）",
+      "ja": "自動車用シリコーンハードコート（Silicone Hard Coats Automotive）",
+      "hi": "ऑटोमोटिव सिलिकॉन हार्ड कोट",
+      "es": "Recubrimientos duros de silicona para automoción"
+    },
+    "외부보호코팅 (External Protective Coatings)": {
+      "en": "External protective coatings",
+      "zh": "外部保护涂层（External Protective Coatings）",
+      "ja": "外部保護コーティング（External Protective Coatings）",
+      "hi": "बाहरी सुरक्षात्मक कोटिंग",
+      "es": "Recubrimientos protectores exteriores"
+    },
+    "핀 스트리핑 (Pin-striping)": {
+      "en": "Pin-striping",
+      "zh": "细线条装饰（Pin-striping）",
+      "ja": "ピンストライプ（Pin-striping）",
+      "hi": "पिन-स्ट्राइपिंग",
+      "es": "Fileteado decorativo"
+    },
+    "가스켓 (Gaskets)": {
+      "en": "Gaskets",
+      "zh": "垫片（Gaskets）",
+      "ja": "ガスケット（Gaskets）",
+      "hi": "गैस्केट",
+      "es": "Juntas"
+    },
+    "컨버팅 / 포장분야": {
+      "en": "Converting & packaging",
+      "zh": "加工 / 包装领域",
+      "ja": "コンバーティング / 包装分野",
+      "hi": "कन्वर्टिंग और पैकेजिंग",
+      "es": "Transformación y envasado"
+    },
+    "와이드 웹 필름 코팅 (Wide Web Film Coating)": {
+      "en": "Wide web film coating",
+      "zh": "宽幅薄膜涂布（Wide Web Film Coating）",
+      "ja": "広幅フィルムコーティング（Wide Web Film Coating）",
+      "hi": "वाइड वेब फ़िल्म कोटिंग",
+      "es": "Recubrimiento de película de gran ancho"
+    },
+    "열접착 코팅 (Laminating Adhesive)": {
+      "en": "Laminating adhesives",
+      "zh": "复合胶粘剂（Laminating Adhesive）",
+      "ja": "ラミネート接着剤（Laminating Adhesive）",
+      "hi": "लैमिनेटिंग चिपकने वाले पदार्थ",
+      "es": "Adhesivos de laminación"
+    },
+    "점착제 (Pressure Sensitive Adhesives)": {
+      "en": "Pressure-sensitive adhesives",
+      "zh": "压敏胶（Pressure Sensitive Adhesives）",
+      "ja": "粘着剤（Pressure Sensitive Adhesives）",
+      "hi": "दाब-संवेदी चिपकने वाले पदार्थ",
+      "es": "Adhesivos sensibles a la presión"
+    },
+    "실리콘 이형 코팅 (Silicone Release Coatings)": {
+      "en": "Silicone release coatings",
+      "zh": "硅胶离型涂层（Silicone Release Coatings）",
+      "ja": "シリコーン離型コーティング（Silicone Release Coatings）",
+      "hi": "सिलिकॉन रिलीज़ कोटिंग",
+      "es": "Recubrimientos antiadherentes de silicona"
+    },
+    "전자빔 분야": {
+      "en": "Electron beam",
+      "zh": "电子束领域",
+      "ja": "電子線分野",
+      "hi": "इलेक्ट्रॉन बीम",
+      "es": "Haz de electrones"
+    },
+    "무균포장 (Aseptic packaging)": {
+      "en": "Aseptic packaging",
+      "zh": "无菌包装（Aseptic packaging）",
+      "ja": "無菌包装（Aseptic packaging）",
+      "hi": "एसेप्टिक पैकेजिंग",
+      "es": "Envasado aséptico"
+    },
+    "바닥재 생산 분야": {
+      "en": "Flooring production",
+      "zh": "地板材料生产领域",
+      "ja": "床材生産分野",
+      "hi": "फ़्लोरिंग उत्पादन",
+      "es": "Producción de pavimentos"
+    },
+    "보호 라커 (Protective Lacquers)": {
+      "en": "Protective lacquers",
+      "zh": "保护漆（Protective Lacquers）",
+      "ja": "保護ラッカー（Protective Lacquers）",
+      "hi": "सुरक्षात्मक लैकर",
+      "es": "Lacas protectoras"
+    },
+    "코르크, 비닐 타일 (Cork and Vinyl Tiles)": {
+      "en": "Cork and vinyl tiles",
+      "zh": "软木、乙烯基地砖（Cork and Vinyl Tiles）",
+      "ja": "コルク・ビニールタイル（Cork and Vinyl Tiles）",
+      "hi": "कॉर्क और विनाइल टाइल",
+      "es": "Baldosas de corcho y vinilo"
+    },
+    "열코팅 (Laminate)": {
+      "en": "Laminates",
+      "zh": "层压（Laminate）",
+      "ja": "ラミネート（Laminate）",
+      "hi": "लैमिनेट",
+      "es": "Laminados"
+    },
+    "플렉서블 바닥재 (Flexible Floor Covering)": {
+      "en": "Flexible floor coverings",
+      "zh": "柔性地板（Flexible Floor Covering）",
+      "ja": "フレキシブル床材（Flexible Floor Covering）",
+      "hi": "लचीली फ़्लोरिंग",
+      "es": "Pavimentos flexibles"
+    },
+    "선처리 도장 마루 (Pre Finished Flooring)": {
+      "en": "Pre-finished flooring",
+      "zh": "预涂装地板（Pre Finished Flooring）",
+      "ja": "プレフィニッシュフローリング（Pre Finished Flooring）",
+      "hi": "प्री-फ़िनिश्ड फ़्लोरिंग",
+      "es": "Suelos con acabado previo"
+    },
+    "마루시공 (Flooring)": {
+      "en": "Flooring",
+      "zh": "地板铺装（Flooring）",
+      "ja": "フローリング（Flooring）",
+      "hi": "फ़्लोरिंग",
+      "es": "Suelos"
+    },
+    "입체 리소그래피 인쇄 분야": {
+      "en": "Stereolithography",
+      "zh": "立体光刻领域",
+      "ja": "光造形分野",
+      "hi": "स्टीरियोलिथोग्राफ़ी",
+      "es": "Estereolitografía"
+    },
+    "UV 형광 분야": {
+      "en": "UV fluorescence",
+      "zh": "UV荧光领域",
+      "ja": "UV蛍光分野",
+      "hi": "UV फ़्लोरेसेंस",
+      "es": "Fluorescencia UV"
+    },
+    "디지털 잉크젯 프린팅 분야": {
+      "en": "Digital inkjet printing",
+      "zh": "数码喷墨印刷领域",
+      "ja": "デジタルインクジェット印刷分野",
+      "hi": "डिजिटल इंकजेट प्रिंटिंग",
+      "es": "Impresión digital por inyección de tinta"
+    },
+    "Labels": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Labeling": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Pre-print Liner": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "CD Printing": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Plastic Cards and Tags": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Decorative Printing": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "플렉소 프린팅 분야": {
+      "en": "Flexo printing",
+      "zh": "柔版印刷领域",
+      "ja": "フレキソ印刷分野",
+      "hi": "फ़्लेक्सो प्रिंटिंग",
+      "es": "Flexografía"
+    },
+    "Product Marking and Encoding": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Flexible Packaging": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Sensitive Substrates": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wide and Macro Format Graphics": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Post-print Liner": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "접착 및 제품 조립 분야": {
+      "en": "Bonding & product assembly",
+      "zh": "粘接及产品组装领域",
+      "ja": "接着・製品組立分野",
+      "hi": "बॉन्डिंग और उत्पाद असेंबली",
+      "es": "Unión y montaje de productos"
+    },
+    "Gaskets": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "DVD Manufacture": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Glass Assembly": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LCD Screens": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Mobile Phones": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Optical Fiber Bonding": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Keyboards": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Touch Screen Membranes": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Acrylic Hotmelts": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Release Coatings": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Scratch Resistant Coatings": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Pressure Sensitive Adhesives": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Adhesive Tapes": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "그라비아 인쇄 분야": {
+      "en": "Gravure printing",
+      "zh": "凹版印刷领域",
+      "ja": "グラビア印刷分野",
+      "hi": "ग्रेव्योर प्रिंटिंग",
+      "es": "Huecograbado"
+    },
+    "Frozen Food Packaging": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Intaglio": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Money Stamps": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Letterpress": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Product Packaging": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Tube Packaging": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "CD/DVD Decoration": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "의료장비 분야": {
+      "en": "Medical equipment",
+      "zh": "医疗设备领域",
+      "ja": "医療機器分野",
+      "hi": "चिकित्सा उपकरण",
+      "es": "Equipos médicos"
+    },
+    "Device Assembly": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Adhesives": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Product identification": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV 관련 장비, 도료 제조업체(OEM)": {
+      "en": "UV equipment and coating manufacturers (OEM)",
+      "zh": "UV相关设备、涂料制造商（OEM）",
+      "ja": "UV関連装置・塗料メーカー（OEM）",
+      "hi": "UV उपकरण और कोटिंग निर्माता (OEM)",
+      "es": "Fabricantes de equipos UV y recubrimientos (OEM)"
+    },
+    "Ink and Coating Manufacturers": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV Equipment Manufacturers": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Application Equipment Builders": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "파우더 코팅 분야(OEM)": {
+      "en": "Powder coating (OEM)",
+      "zh": "粉末涂装领域（OEM）",
+      "ja": "粉体塗装分野（OEM）",
+      "hi": "पाउडर कोटिंग (OEM)",
+      "es": "Pintura en polvo (OEM)"
+    },
+    "MDF Board": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Metal Parts": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Plastic Parts": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "와이어 및 전선 코팅 분야": {
+      "en": "Wire and cable coating",
+      "zh": "线材及电线涂层领域",
+      "ja": "ワイヤー・電線コーティング分野",
+      "hi": "तार और केबल कोटिंग",
+      "es": "Recubrimiento de alambres y cables"
+    },
+    "CD Manufacturing": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "DVD Manufacturing": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Tape Decoration": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Optical Fiber Mfg": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Optical Fiber Ribbon": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Optical Fiber Coloring": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wire marking": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wire Coloring": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Wire bonding": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "목재 및 가구 마감처리 분야": {
+      "en": "Wood and furniture finishing",
+      "zh": "木材及家具表面处理领域",
+      "ja": "木材・家具の仕上げ分野",
+      "hi": "लकड़ी और फ़र्नीचर फ़िनिशिंग",
+      "es": "Acabado de madera y muebles"
+    },
+    "Particle Board Filler": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Furniture Finishing": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Protective Coatings": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "Fishing Poles": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

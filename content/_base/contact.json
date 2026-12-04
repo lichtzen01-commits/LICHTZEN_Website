@@ -1,0 +1,375 @@
+{
+  "tr": {
+    "문의하기 | 리트젠 LICHTZEN": {
+      "en": "Contact | LICHTZEN",
+      "zh": "联系我们 | LICHTZEN",
+      "ja": "お問い合わせ | LICHTZEN",
+      "hi": "संपर्क करें | LICHTZEN",
+      "es": "Contacto | LICHTZEN"
+    },
+    "UV 경화 장비·맞춤 설비·컨베이어, 교체용 UV 램프와 부품을 상담하세요. 회사명·이메일·문의 내용만 적으면 되고, 사진·도면·사양서를 첨부할 수 있습니다.": {
+      "en": "Ask about UV curing equipment, custom systems, conveyors, replacement UV lamps and parts. Only company, email and message are required.",
+      "zh": "咨询UV固化设备、定制设备、输送机及替换用UV灯和零部件。只需填写公司名称、邮箱和咨询内容，可附照片·图纸·规格书。",
+      "ja": "UV硬化装置・カスタム設備・コンベア、交換用UVランプと部品のご相談。会社名・メール・お問い合わせ内容だけで送信でき、写真・図面・仕様書も添付できます。",
+      "hi": "UV क्योरिंग उपकरण, कस्टम सिस्टम, कन्वेयर, प्रतिस्थापन UV लैंप और पुर्ज़ों के बारे में पूछें। केवल कंपनी, ईमेल और संदेश आवश्यक हैं।",
+      "es": "Consulte sobre equipos de curado UV, sistemas a medida, transportadores, lámparas UV y piezas. Solo se piden empresa, correo y mensaje."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "무엇이든 편하게 물어보세요": {
+      "en": "Ask us anything",
+      "zh": "随时咨询",
+      "ja": "お気軽にお問い合わせください",
+      "hi": "बेझिझक पूछें",
+      "es": "Consúltenos sin compromiso"
+    },
+    "정리되지 않은 고민도 괜찮습니다. 지금 겪는 문제나 필요한 것을 알려주시면 담당자가 확인하고 연락드립니다.": {
+      "en": "It's fine if your concern isn't organized yet. Tell us the problem or what you need, and our team will review it and get back to you.",
+      "zh": "困扰没有整理好也没关系。告诉我们您遇到的问题或需求，负责人确认后会与您联系。",
+      "ja": "お悩みが整理されていなくても大丈夫です。今抱えている問題や必要なものを教えていただければ、担当者が確認してご連絡します。",
+      "hi": "अगर समस्या अभी स्पष्ट नहीं है तो भी कोई बात नहीं। अपनी समस्या या ज़रूरत बताएँ, हमारी टीम देखकर संपर्क करेगी।",
+      "es": "No importa si su inquietud aún no está clara. Cuéntenos el problema o lo que necesita y nuestro equipo le contactará."
+    },
+    "국내 상담": {
+      "en": "Domestic inquiries",
+      "zh": "国内咨询",
+      "ja": "国内のご相談",
+      "hi": "घरेलू पूछताछ",
+      "es": "Consultas nacionales"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "해외 영업": {
+      "en": "International sales",
+      "zh": "海外销售",
+      "ja": "海外営業",
+      "hi": "अंतरराष्ट्रीय बिक्री",
+      "es": "Ventas internacionales"
+    },
+    "070-4088-6117": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 이메일": {
+      "en": "Email (Korea)",
+      "zh": "国内邮箱",
+      "ja": "国内メール",
+      "hi": "ईमेल (कोरिया)",
+      "es": "Correo (Corea)"
+    },
+    "ltz@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "해외 이메일": {
+      "en": "Email (overseas)",
+      "zh": "海外邮箱",
+      "ja": "海外メール",
+      "hi": "ईमेल (विदेश)",
+      "es": "Correo (internacional)"
+    },
+    "itl@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "1": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "/ 3": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "어떤 도움이 필요하신가요?": {
+      "en": "What do you need help with?",
+      "zh": "需要什么帮助？",
+      "ja": "どのようなサポートが必要ですか？",
+      "hi": "आपको किस सहायता की ज़रूरत है?",
+      "es": "¿Qué ayuda necesita?"
+    },
+    "가장 가까운 것을 골라 주세요. 자료부터 보고 싶으시면": {
+      "en": "Choose the closest match. To see documents first:",
+      "zh": "请选择最接近的一项。想先看资料：",
+      "ja": "近いものを選んでください。先に資料を見たい場合：",
+      "hi": "सबसे नज़दीकी विकल्प चुनें। पहले दस्तावेज़ देखने हों तो:",
+      "es": "Elija la opción más cercana. Para ver primero la documentación:"
+    },
+    "카탈로그·사양 자료 보기 →": {
+      "en": "View catalogs and spec sheets →",
+      "zh": "查看目录·规格资料 →",
+      "ja": "カタログ・仕様資料を見る →",
+      "hi": "कैटलॉग·स्पेक शीट देखें →",
+      "es": "Ver catálogos·fichas técnicas →"
+    },
+    "램프 교체·부품": {
+      "en": "Lamp replacement & parts",
+      "zh": "灯管更换·零部件",
+      "ja": "ランプ交換・部品",
+      "hi": "लैंप बदलना और पुर्ज़े",
+      "es": "Sustitución de lámparas y piezas"
+    },
+    "단종·수입 램프도 사진만 있으면 됩니다": {
+      "en": "Even discontinued or imported lamps: a photo is enough",
+      "zh": "停产或进口灯管，有照片即可",
+      "ja": "生産終了・輸入ランプも写真があれば大丈夫",
+      "hi": "बंद या आयातित लैंप के लिए भी फ़ोटो काफ़ी है",
+      "es": "Incluso lámparas descatalogadas o importadas: basta una foto"
+    },
+    "신규 장비·라인 도입": {
+      "en": "New system·line",
+      "zh": "新设备·生产线导入",
+      "ja": "新規装置・ライン導入",
+      "hi": "नया उपकरण·लाइन",
+      "es": "Nuevo equipo·línea"
+    },
+    "소재와 생산 조건부터 함께 정리합니다": {
+      "en": "We start from your materials and production conditions",
+      "zh": "从材料和生产条件开始一起梳理",
+      "ja": "素材と生産条件から一緒に整理します",
+      "hi": "हम आपकी सामग्री और उत्पादन शर्तों से शुरू करते हैं",
+      "es": "Partimos de sus materiales y condiciones de producción"
+    },
+    "경화·건조 품질 문제": {
+      "en": "Curing·drying quality problems",
+      "zh": "固化·干燥质量问题",
+      "ja": "硬化・乾燥の品質問題",
+      "hi": "क्योरिंग·ड्रायिंग गुणवत्ता समस्या",
+      "es": "Problemas de calidad de curado·secado"
+    },
+    "덜 굳거나 뜨겁거나 얼룩이 생길 때": {
+      "en": "Under-cured, too hot or uneven results",
+      "zh": "固化不足、过热或出现斑痕时",
+      "ja": "硬化不足・高温・ムラが出るとき",
+      "hi": "कम क्योरिंग, ज़्यादा गर्मी या धब्बे",
+      "es": "Curado insuficiente, exceso de calor o manchas"
+    },
+    "샘플 테스트": {
+      "en": "Sample test",
+      "zh": "样品测试",
+      "ja": "サンプルテスト",
+      "hi": "सैंपल परीक्षण",
+      "es": "Prueba con muestras"
+    },
+    "우리 소재로 먼저 경화해 보고 결정": {
+      "en": "Cure your own material first, then decide",
+      "zh": "先用自己的材料固化测试再决定",
+      "ja": "自社素材で先に硬化してから判断",
+      "hi": "पहले अपनी सामग्री पर क्योरिंग आज़माएँ, फिर तय करें",
+      "es": "Cure primero su propio material y luego decida"
+    },
+    "자료·도면 요청": {
+      "en": "Documents & drawings",
+      "zh": "资料·图纸申请",
+      "ja": "資料・図面のご依頼",
+      "hi": "दस्तावेज़ और ड्रॉइंग",
+      "es": "Documentación y planos"
+    },
+    "카탈로그, 사양서, 도면": {
+      "en": "Catalogs, spec sheets, drawings",
+      "zh": "目录、规格书、图纸",
+      "ja": "カタログ、仕様書、図面",
+      "hi": "कैटलॉग, विनिर्देश, ड्रॉइंग",
+      "es": "Catálogos, fichas técnicas, planos"
+    },
+    "기타·잘 모르겠어요": {
+      "en": "Other·not sure",
+      "zh": "其他·不确定",
+      "ja": "その他・よくわからない",
+      "hi": "अन्य·निश्चित नहीं",
+      "es": "Otro·no estoy seguro"
+    },
+    "편하게 말씀해 주세요": {
+      "en": "Just tell us in your own words",
+      "zh": "请随意告诉我们",
+      "ja": "お気軽にどうぞ",
+      "hi": "अपने शब्दों में बताइए",
+      "es": "Cuéntenoslo con sus palabras"
+    },
+    "자세히 알려주세요": {
+      "en": "Tell us more",
+      "zh": "请详细说明",
+      "ja": "詳しく教えてください",
+      "hi": "और बताइए",
+      "es": "Cuéntenos más"
+    },
+    "사진·도면을 여기에 끌어다 놓거나 눌러서 선택하세요": {
+      "en": "Drop photos or drawings here, or tap to choose",
+      "zh": "将照片或图纸拖到这里，或点击选择",
+      "ja": "写真・図面をここにドロップするか、タップして選択",
+      "hi": "फ़ोटो या ड्रॉइंग यहाँ छोड़ें या चुनने के लिए टैप करें",
+      "es": "Suelte aquí fotos o planos, o toque para elegir"
+    },
+    "휴대폰에서는 바로 촬영할 수 있습니다 · 파일당 10MB · 5개까지": {
+      "en": "On a phone you can take a photo directly · 10 MB per file · up to 5 files",
+      "zh": "手机可直接拍照 · 每个文件10MB · 最多5个",
+      "ja": "スマホではその場で撮影できます · 1ファイル10MB · 5個まで",
+      "hi": "फ़ोन पर सीधे फ़ोटो ले सकते हैं · प्रति फ़ाइल 10MB · अधिकतम 5",
+      "es": "En el móvil puede hacer la foto directamente · 10 MB por archivo · hasta 5"
+    },
+    "내용": {
+      "en": "Message",
+      "zh": "内容",
+      "ja": "内容",
+      "hi": "संदेश",
+      "es": "Mensaje"
+    },
+    "필수": {
+      "en": "Required",
+      "zh": "必填",
+      "ja": "必須",
+      "hi": "आवश्यक",
+      "es": "Obligatorio"
+    },
+    "예) 궁금한 점을 편하게 적어주세요.": {
+      "en": "e.g. Feel free to write any question.",
+      "zh": "例：请随意写下您的问题。",
+      "ja": "例）気になることをお気軽にご記入ください。",
+      "hi": "उदा. अपना प्रश्न बेझिझक लिखें।",
+      "es": "p. ej. Escriba su pregunta con total libertad."
+    },
+    "어디로 연락드릴까요?": {
+      "en": "Where should we reply?",
+      "zh": "我们该如何联系您？",
+      "ja": "どちらにご連絡しましょうか？",
+      "hi": "हम आपसे कहाँ संपर्क करें?",
+      "es": "¿Dónde le respondemos?"
+    },
+    "이메일": {
+      "en": "Email",
+      "zh": "电子邮件",
+      "ja": "メール",
+      "hi": "ईमेल",
+      "es": "Correo electrónico"
+    },
+    "회사명": {
+      "en": "Company",
+      "zh": "公司名称",
+      "ja": "会社名",
+      "hi": "कंपनी",
+      "es": "Empresa"
+    },
+    "선택": {
+      "en": "Optional",
+      "zh": "选填",
+      "ja": "任意",
+      "hi": "वैकल्पिक",
+      "es": "Opcional"
+    },
+    "연락처": {
+      "en": "Phone",
+      "zh": "联系电话",
+      "ja": "電話番号",
+      "hi": "फ़ोन",
+      "es": "Teléfono"
+    },
+    "문의 답변을 위한 개인정보 수집·이용에 동의합니다.": {
+      "en": "I agree to the collection and use of personal information to answer my inquiry.",
+      "zh": "同意为回复咨询而收集和使用个人信息。",
+      "ja": "お問い合わせへの回答のための個人情報の収集・利用に同意します。",
+      "hi": "पूछताछ का जवाब देने के लिए व्यक्तिगत जानकारी के संग्रह और उपयोग से सहमत हूँ।",
+      "es": "Acepto la recogida y uso de datos personales para responder a mi consulta."
+    },
+    "내용 보기": {
+      "en": "View details",
+      "zh": "查看内容",
+      "ja": "内容を見る",
+      "hi": "विवरण देखें",
+      "es": "Ver detalles"
+    },
+    "← 이전": {
+      "en": "← Back",
+      "zh": "← 上一步",
+      "ja": "← 戻る",
+      "hi": "← पीछे",
+      "es": "← Atrás"
+    },
+    "다음 →": {
+      "en": "Next →",
+      "zh": "下一步 →",
+      "ja": "次へ →",
+      "hi": "आगे →",
+      "es": "Siguiente →"
+    },
+    "문의 보내기": {
+      "en": "Send inquiry",
+      "zh": "提交咨询",
+      "ja": "送信",
+      "hi": "पूछताछ भेजें",
+      "es": "Enviar consulta"
+    },
+    "문의가 접수되었습니다": {
+      "en": "Your inquiry has been received",
+      "zh": "咨询已提交",
+      "ja": "お問い合わせを受け付けました",
+      "hi": "आपकी पूछताछ मिल गई है",
+      "es": "Hemos recibido su consulta"
+    },
+    "테스트 사이트라 실제로 전송되지는 않았습니다. 정식 공개 후에는 담당자가 확인하고 연락드립니다.": {
+      "en": "This is a test site, so nothing was actually sent. After launch, our team will review it and contact you.",
+      "zh": "这是测试网站，实际上并未发送。正式上线后，负责人会确认并与您联系。",
+      "ja": "テストサイトのため、実際には送信されていません。正式公開後は担当者が確認してご連絡します。",
+      "hi": "यह परीक्षण साइट है, इसलिए वास्तव में कुछ नहीं भेजा गया। लॉन्च के बाद हमारी टीम देखकर संपर्क करेगी।",
+      "es": "Es un sitio de prueba, por lo que no se ha enviado nada. Tras el lanzamiento, nuestro equipo la revisará y le contactará."
+    },
+    "LOCATION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "찾아오시는 길": {
+      "en": "Directions",
+      "zh": "交通指南",
+      "ja": "アクセス",
+      "hi": "कैसे पहुँचें",
+      "es": "Cómo llegar"
+    },
+    "경기도 군포시 구군포3길 2 (당정동)": {
+      "en": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Korea",
+      "zh": "韩国京畿道军浦市旧军浦3街2号",
+      "ja": "京畿道軍浦市旧軍浦3キル2（堂井洞）",
+      "hi": "2 गुगुनपो 3-गिल, गुनपो-सी, ग्योंगगी-दो, कोरिया",
+      "es": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Corea"
+    },
+    "오시는 길 자세히 보기 →": {
+      "en": "Directions in detail →",
+      "zh": "查看详细交通路线 →",
+      "ja": "アクセスの詳細を見る →",
+      "hi": "रास्ते की पूरी जानकारी →",
+      "es": "Ver cómo llegar →"
+    }
+  }
+}

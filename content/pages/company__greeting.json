@@ -1,0 +1,385 @@
+{
+  "title": "생산 현장의 더 나은 공정을 위해.  (/company/greeting/)",
+  "url": "/company/greeting/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "인사말 | 리트젠 LICHTZEN",
+      "ko": "인사말 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Greeting | LICHTZEN",
+        "zh": "致辞 | LICHTZEN",
+        "ja": "ごあいさつ | LICHTZEN",
+        "hi": "CEO संदेश | LICHTZEN",
+        "es": "Mensaje del CEO | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "리트젠 대표 인사말. 1995년 창립 이래 UV·MIR 램프, UV 경화·IR 건조 시스템, UV·IR LED 경화 시스템을 개발·제조해 온 리트젠의 방향을 소개합니다.",
+      "ko": "리트젠 대표 인사말. 1995년 창립 이래 UV·MIR 램프, UV 경화·IR 건조 시스템, UV·IR LED 경화 시스템을 개발·제조해 온 리트젠의 방향을 소개합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "CEO message: since 1995 LICHTZEN has developed and made UV and MIR lamps, UV curing and IR drying systems, and UV/IR LED curing systems.",
+        "zh": "代表致辞：自1995年以来，LICHTZEN开发制造UV·MIR灯、UV固化·IR干燥系统和UV·IR LED固化系统。",
+        "ja": "代表あいさつ。1995年の創業以来、UV・MIRランプ、UV硬化・IR乾燥システム、UV・IR LED硬化システムを開発・製造してきたLICHTZENの方向性をご紹介します。",
+        "hi": "CEO संदेश: 1995 से LICHTZEN UV और MIR लैंप, UV क्योरिंग व IR ड्रायिंग सिस्टम, और UV/IR LED क्योरिंग सिस्टम विकसित और निर्मित करती आ रही है।",
+        "es": "Mensaje del CEO: desde 1995, LICHTZEN desarrolla y fabrica lámparas UV y MIR, sistemas de curado UV y secado IR, y sistemas de curado UV/IR LED."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 소개",
+      "ko": "리트젠 소개",
+      "tr": {
+        "en": "About LICHTZEN",
+        "zh": "LICHTZEN简介",
+        "ja": "LICHTZENについて",
+        "hi": "LICHTZEN के बारे में",
+        "es": "Acerca de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "인사말",
+      "ko": "인사말",
+      "tr": {
+        "en": "Greeting",
+        "zh": "致辞",
+        "ja": "ごあいさつ",
+        "hi": "अभिवादन",
+        "es": "Saludo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "연혁",
+      "ko": "연혁",
+      "tr": {
+        "en": "History",
+        "zh": "发展历程",
+        "ja": "沿革",
+        "hi": "इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "사업부·조직",
+      "ko": "사업부·조직",
+      "tr": {
+        "en": "Divisions & organization",
+        "zh": "事业部与组织",
+        "ja": "事業部・組織",
+        "hi": "विभाग और संगठन",
+        "es": "Divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "특허·인증",
+      "ko": "특허·인증",
+      "tr": {
+        "en": "Patents & certificates",
+        "zh": "专利与认证",
+        "ja": "特許・認証",
+        "hi": "पेटेंट और प्रमाणपत्र",
+        "es": "Patentes y certificados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "채용",
+      "ko": "채용",
+      "tr": {
+        "en": "Careers",
+        "zh": "招聘",
+        "ja": "採用情報",
+        "hi": "करियर",
+        "es": "Empleo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "오시는 길",
+      "ko": "오시는 길",
+      "tr": {
+        "en": "Location",
+        "zh": "交通指南",
+        "ja": "アクセス",
+        "hi": "स्थान",
+        "es": "Ubicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "MESSAGE",
+      "ko": "MESSAGE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "생산 현장의 더 나은 공정을 위해.",
+      "ko": "생산 현장의 더 나은 공정을 위해.",
+      "tr": {
+        "en": "For better processes on the production floor.",
+        "zh": "为生产现场打造更好的工艺。",
+        "ja": "生産現場のより良い工程のために。",
+        "hi": "उत्पादन स्थल पर बेहतर प्रक्रियाओं के लिए।",
+        "es": "Por mejores procesos en la planta de producción."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 생산 현장의 더 나은 공정을 위해.",
+      "base": "리트젠 대표이사 성수현",
+      "ko": "리트젠 대표이사 성수현",
+      "tr": {
+        "en": "Sung Soo Hyun, CEO of LICHTZEN",
+        "zh": "LICHTZEN 代表理事 Sung Soo Hyun",
+        "ja": "LICHTZEN 代表取締役 Sung Soo Hyun",
+        "hi": "Sung Soo Hyun, CEO, LICHTZEN",
+        "es": "Sung Soo Hyun, CEO de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 생산 현장의 더 나은 공정을 위해.",
+      "base": "SINCE 1995",
+      "ko": "SINCE 1995",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "광응용·표면처리",
+      "ko": "광응용·표면처리",
+      "tr": {
+        "en": "Your partner in light application",
+        "zh": "光应用·表面处理",
+        "ja": "光応用・表面処理",
+        "hi": "प्रकाश अनुप्रयोग और सतह उपचार",
+        "es": "Aplicación de la luz y tratamiento de superficies"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "기술의 파트너",
+      "ko": "기술의 파트너",
+      "tr": {
+        "en": "and surface treatment technology",
+        "zh": "技术合作伙伴",
+        "ja": "技術のパートナー",
+        "hi": "तकनीकी साझेदार",
+        "es": "Su socio tecnológico"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광응용·표면처리 기술의 파트너",
+      "base": "회사 역량 보기",
+      "ko": "회사 역량 보기",
+      "tr": {
+        "en": "See our capabilities",
+        "zh": "了解公司实力",
+        "ja": "会社の強みを見る",
+        "hi": "कंपनी की क्षमताएँ देखें",
+        "es": "Ver capacidades de la empresa"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광응용·표면처리 기술의 파트너",
+      "base": "리트젠을 찾아주신 고객 여러분께 감사드립니다.",
+      "ko": "리트젠을 찾아주신 고객 여러분께 감사드립니다.",
+      "tr": {
+        "en": "Thank you for your interest in LICHTZEN.",
+        "zh": "感谢各位客户对LICHTZEN的关注。",
+        "ja": "LICHTZENにお越しいただいたお客様に感謝申し上げます。",
+        "hi": "LICHTZEN में रुचि लेने के लिए धन्यवाद।",
+        "es": "Gracias por su interés en LICHTZEN."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광응용·표면처리 기술의 파트너",
+      "base": "1995년 창립 이래 리트젠은 UV·MIR 램프, UV 경화 시스템, IR 건조 시스템, UV LED 및 IR LED 경화 시스템과 반도체·LCD 노광기 등 광응용·표면처리 분야의 제품을 개발·제조해 왔습니다.",
+      "ko": "1995년 창립 이래 리트젠은 UV·MIR 램프, UV 경화 시스템, IR 건조 시스템, UV LED 및 IR LED 경화 시스템과 반도체·LCD 노광기 등 광응용·표면처리 분야의 제품을 개발·제조해 왔습니다.",
+      "tr": {
+        "en": "Since its founding in 1995, LICHTZEN has developed and manufactured light application and surface treatment products, including UV and MIR lamps, UV curing systems, IR drying systems, UV LED and IR LED curing systems, and exposure units for semiconductors and LCDs.",
+        "zh": "自1995年创立以来，LICHTZEN一直开发和制造UV·MIR灯、UV固化系统、IR干燥系统、UV LED及IR LED固化系统以及半导体·LCD曝光机等光应用·表面处理领域的产品。",
+        "ja": "1995年の創業以来、LICHTZENはUV・MIRランプ、UV硬化システム、IR乾燥システム、UV LEDおよびIR LED硬化システム、半導体・LCD露光機など、光応用・表面処理分野の製品を開発・製造してきました。",
+        "hi": "1995 में स्थापना के बाद से LICHTZEN ने प्रकाश अनुप्रयोग और सतह उपचार के उत्पाद विकसित और निर्मित किए हैं: UV और MIR लैंप, UV क्योरिंग सिस्टम, IR ड्रायिंग सिस्टम, UV LED व IR LED क्योरिंग सिस्टम, तथा सेमीकंडक्टर और LCD एक्सपोज़र उपकरण।",
+        "es": "Desde su fundación en 1995, LICHTZEN ha desarrollado y fabricado productos de aplicación de la luz y tratamiento de superficies: lámparas UV y MIR, sistemas de curado UV, sistemas de secado IR, sistemas de curado UV LED e IR LED, y equipos de exposición para semiconductores y LCD."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광응용·표면처리 기술의 파트너",
+      "base": "광응용 기술연구소를 중심으로 기술 교류와 제품 국산화를 이어오며, 고객의 소재와 공정에 맞는 광원과 장비를 검토하고 있습니다.",
+      "ko": "광응용 기술연구소를 중심으로 기술 교류와 제품 국산화를 이어오며, 고객의 소재와 공정에 맞는 광원과 장비를 검토하고 있습니다.",
+      "tr": {
+        "en": "Centered on our Light Application Technology Research Institute, we continue technical exchange and localization, reviewing the light sources and equipment that fit each customer's materials and processes.",
+        "zh": "我们以光应用技术研究所为中心，持续开展技术交流和产品国产化，为客户的材料和工艺评估合适的光源与设备。",
+        "ja": "光応用技術研究所を中心に技術交流と製品の国産化を続け、お客様の材料と工程に合った光源と装置を検討しています。",
+        "hi": "अपने प्रकाश अनुप्रयोग अनुसंधान संस्थान के माध्यम से हम तकनीकी आदान-प्रदान और उत्पाद स्थानीयकरण जारी रखते हैं, और आपकी सामग्री व प्रक्रिया के अनुरूप प्रकाश स्रोत व उपकरण का मूल्यांकन करते हैं।",
+        "es": "Con nuestro instituto de investigación en aplicación de la luz como eje, mantenemos el intercambio técnico y la localización de productos, y evaluamos la fuente de luz y el equipo adecuados para sus materiales y procesos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광응용·표면처리 기술의 파트너",
+      "base": "고객의 품질과 생산성을 중심에 두고, 사양 검토부터 설계·제작, 품질관리와 A/S까지 책임 있게 대응하겠습니다.",
+      "ko": "고객의 품질과 생산성을 중심에 두고, 사양 검토부터 설계·제작, 품질관리와 A/S까지 책임 있게 대응하겠습니다.",
+      "tr": {
+        "en": "With our customers' quality and productivity at the center, we take responsibility from specification review through design, manufacturing, quality control and after-sales service.",
+        "zh": "我们以客户的品质和生产效率为中心，从规格评估到设计制造、质量管理和售后服务，负责到底。",
+        "ja": "お客様の品質と生産性を中心に、仕様検討から設計・製作、品質管理、アフターサービスまで責任を持って対応します。",
+        "hi": "ग्राहक की गुणवत्ता और उत्पादकता को केंद्र में रखकर हम विनिर्देश समीक्षा से लेकर डिज़ाइन, निर्माण, गुणवत्ता नियंत्रण और बिक्री-पश्चात सेवा तक ज़िम्मेदारी से काम करेंगे।",
+        "es": "Con la calidad y la productividad del cliente en el centro, respondemos con responsabilidad desde la revisión de especificaciones hasta el diseño, la fabricación, el control de calidad y el servicio posventa."
+      }
+    },
+    {
+      "type": "text",
+      "where": "인용 · 광응용·표면처리 기술의 파트너",
+      "base": "남과 같이 해서는 남 이상 될 수 없다.",
+      "ko": "남과 같이 해서는 남 이상 될 수 없다.",
+      "tr": {
+        "en": "Doing what others do will never take you beyond them.",
+        "zh": "与别人做得一样，就无法超越别人。",
+        "ja": "人と同じことをしていては、人以上にはなれない。",
+        "hi": "दूसरों जैसा करके दूसरों से आगे नहीं बढ़ा जा सकता।",
+        "es": "Si haces lo mismo que los demás, no llegarás más lejos que ellos."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광응용·표면처리 기술의 파트너",
+      "base": "축적한 기술과 경험을 바탕으로 오늘보다 나은 공정을 함께 만들어 가겠습니다.",
+      "ko": "축적한 기술과 경험을 바탕으로 오늘보다 나은 공정을 함께 만들어 가겠습니다.",
+      "tr": {
+        "en": "Building on our accumulated technology and experience, we will create better processes together with you.",
+        "zh": "我们将以积累的技术和经验，与您共同打造比今天更好的工艺。",
+        "ja": "蓄積した技術と経験をもとに、今日より良い工程を共につくってまいります。",
+        "hi": "संचित तकनीक और अनुभव के आधार पर हम आपके साथ आज से बेहतर प्रक्रियाएँ बनाएँगे।",
+        "es": "Con la tecnología y la experiencia acumuladas, crearemos con usted procesos mejores que los de hoy."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광응용·표면처리 기술의 파트너",
+      "base": "주식회사 리트젠",
+      "ko": "주식회사 리트젠",
+      "tr": {
+        "en": "LICHTZEN Co., Ltd.",
+        "zh": "LICHTZEN Co., Ltd.",
+        "ja": "LICHTZEN Co., Ltd.",
+        "hi": "LICHTZEN Co., Ltd.",
+        "es": "LICHTZEN Co., Ltd."
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 광응용·표면처리 기술의 파트너",
+      "base": "대표이사 성수현",
+      "ko": "대표이사 성수현",
+      "tr": {
+        "en": "Sung Soo Hyun, CEO",
+        "zh": "代表理事 Sung Soo Hyun",
+        "ja": "代表取締役 Sung Soo Hyun",
+        "hi": "Sung Soo Hyun, CEO",
+        "es": "Sung Soo Hyun, CEO"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광응용·표면처리 기술의 파트너",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

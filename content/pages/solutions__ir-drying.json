@@ -1,0 +1,621 @@
+{
+  "title": "IR 가열·건조  (/solutions/ir-drying/)",
+  "url": "/solutions/ir-drying/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "IR 가열·건조 | 리트젠 LICHTZEN",
+      "ko": "IR 가열·건조 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "IR Heating & Drying | LICHTZEN",
+        "zh": "IR加热·干燥 | LICHTZEN",
+        "ja": "IR加熱・乾燥 | LICHTZEN",
+        "hi": "IR हीटिंग और ड्रायिंग | LICHTZEN",
+        "es": "Calentamiento y secado IR | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "수성 도료·코팅의 IR 가열·건조 공정에서 검토할 소재·목표 온도·체류 시간과 리트젠 MIR·NIR 램프, MIR 건조 시스템 구성을 확인하세요.",
+      "ko": "수성 도료·코팅의 IR 가열·건조 공정에서 검토할 소재·목표 온도·체류 시간과 리트젠 MIR·NIR 램프, MIR 건조 시스템 구성을 확인하세요.",
+      "seo": "description",
+      "tr": {
+        "en": "IR heating and drying of water-based paints and coatings: material, target temperature and dwell time, with LICHTZEN MIR/NIR lamps and MIR drying systems.",
+        "zh": "水性涂料·涂层的IR加热·干燥工艺：需评估的材料、目标温度、停留时间，以及LICHTZEN MIR·NIR灯和MIR干燥系统配置。",
+        "ja": "水性塗料・コーティングのIR加熱・乾燥工程で検討すべき材料・目標温度・滞留時間と、LICHTZENのMIR・NIRランプ、MIR乾燥システム構成。",
+        "hi": "जल-आधारित पेंट और कोटिंग की IR हीटिंग व ड्रायिंग: सामग्री, लक्ष्य तापमान और ठहराव, LICHTZEN MIR/NIR लैंप और MIR ड्रायिंग सिस्टम के साथ।",
+        "es": "Calentamiento y secado IR de pinturas al agua y recubrimientos: material, temperatura y permanencia, con lámparas MIR/NIR y sistemas de secado MIR de LICHTZEN."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "← 전체 적용 분야",
+      "ko": "← 전체 적용 분야",
+      "tr": {
+        "en": "← All applications",
+        "zh": "← 全部应用领域",
+        "ja": "← すべての用途分野",
+        "hi": "← सभी अनुप्रयोग",
+        "es": "← Todas las aplicaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "IR HEATING & DRYING",
+      "ko": "IR HEATING & DRYING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "IR 가열·건조",
+      "ko": "IR 가열·건조",
+      "tr": {
+        "en": "IR heating & drying",
+        "zh": "IR加热与干燥",
+        "ja": "IR加熱・乾燥",
+        "hi": "IR हीटिंग और सुखाना",
+        "es": "Calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · IR 가열·건조",
+      "base": "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.",
+      "ko": "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.",
+      "tr": {
+        "en": "From process conditions to related light sources and equipment, check what is needed for the review.",
+        "zh": "从工艺条件到相关光源与设备，确认评估所需的项目。",
+        "ja": "工程条件から関連する光源・設備まで、検討に必要な項目をご確認ください。",
+        "hi": "प्रक्रिया शर्तों से लेकर संबंधित प्रकाश स्रोत व उपकरण तक, समीक्षा के लिए आवश्यक बातें देखें।",
+        "es": "Desde las condiciones del proceso hasta las fuentes de luz y equipos relacionados, revise lo necesario para la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · IR 가열·건조",
+      "base": "도료·코팅 소재",
+      "ko": "도료·코팅 소재",
+      "tr": {
+        "en": "Paints & coating materials",
+        "zh": "涂料·涂层材料",
+        "ja": "塗料・コーティング材",
+        "hi": "पेंट और कोटिंग सामग्री",
+        "es": "Pinturas y materiales de recubrimiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · IR 가열·건조",
+      "base": "가열·건조 공정",
+      "ko": "가열·건조 공정",
+      "tr": {
+        "en": "Heating & drying processes",
+        "zh": "加热·干燥工艺",
+        "ja": "加熱・乾燥工程",
+        "hi": "हीटिंग और ड्रायिंग प्रक्रियाएँ",
+        "es": "Procesos de calentamiento y secado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · IR 가열·건조",
+      "base": "이 공정으로 기술 상담",
+      "ko": "이 공정으로 기술 상담",
+      "tr": {
+        "en": "Technical consultation for this process",
+        "zh": "就此工艺进行技术咨询",
+        "ja": "この工程で技術相談",
+        "hi": "इस प्रक्रिया के लिए तकनीकी परामर्श",
+        "es": "Consulta técnica para este proceso"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · IR 가열·건조",
+      "base": "/assets/media/ir-drying-oven.webp",
+      "ko": "/assets/media/ir-drying-oven.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · IR 가열·건조",
+      "base": "IR 가열·건조 적용 장비",
+      "ko": "IR 가열·건조 적용 장비",
+      "tr": {
+        "en": "IR heating & drying equipment",
+        "zh": "IR加热·干燥应用设备",
+        "ja": "IR加熱・乾燥の適用装置",
+        "hi": "IR हीटिंग·ड्रायिंग उपकरण",
+        "es": "Equipo de calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · IR 가열·건조",
+      "base": "PROCESS REQUIREMENTS",
+      "ko": "PROCESS REQUIREMENTS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "먼저 확인할 공정 조건",
+      "ko": "먼저 확인할 공정 조건",
+      "tr": {
+        "en": "Process conditions to check first",
+        "zh": "需要先确认的工艺条件",
+        "ja": "まず確認する工程条件",
+        "hi": "पहले जाँचने वाली प्रक्रिया शर्तें",
+        "es": "Condiciones del proceso a revisar primero"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 먼저 확인할 공정 조건",
+      "base": "01",
+      "ko": "01",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "대상 소재와 건조 목적",
+      "ko": "대상 소재와 건조 목적",
+      "tr": {
+        "en": "Target material and drying purpose",
+        "zh": "对象材料和干燥目的",
+        "ja": "対象材料と乾燥の目的",
+        "hi": "लक्षित सामग्री और ड्रायिंग का उद्देश्य",
+        "es": "Material objetivo y finalidad del secado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 대상 소재와 건조 목적",
+      "base": "02",
+      "ko": "02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "목표 온도와 체류·이송 조건",
+      "ko": "목표 온도와 체류·이송 조건",
+      "tr": {
+        "en": "Target temperature, dwell and transport conditions",
+        "zh": "目标温度和停留·输送条件",
+        "ja": "目標温度と滞留・搬送条件",
+        "hi": "लक्ष्य तापमान और ठहराव व परिवहन शर्तें",
+        "es": "Temperatura objetivo y condiciones de permanencia y transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 목표 온도와 체류·이송 조건",
+      "base": "03",
+      "ko": "03",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "광원 배치·전원과 설치 환경",
+      "ko": "광원 배치·전원과 설치 환경",
+      "tr": {
+        "en": "Light source layout, power and installation environment",
+        "zh": "光源布置·电源和安装环境",
+        "ja": "光源配置・電源と設置環境",
+        "hi": "प्रकाश स्रोत की व्यवस्था, बिजली और स्थापना वातावरण",
+        "es": "Disposición de la fuente de luz, alimentación y entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원 배치·전원과 설치 환경",
+      "base": "RELATED SYSTEMS",
+      "ko": "RELATED SYSTEMS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "관련 광원·시스템",
+      "ko": "관련 광원·시스템",
+      "tr": {
+        "en": "Related light sources & systems",
+        "zh": "相关光源·系统",
+        "ja": "関連する光源・システム",
+        "hi": "संबंधित प्रकाश स्रोत व सिस्टम",
+        "es": "Fuentes de luz y sistemas relacionados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 관련 광원·시스템",
+      "base": "제품별 상세 사양과 적용 조건을 확인하세요.",
+      "ko": "제품별 상세 사양과 적용 조건을 확인하세요.",
+      "tr": {
+        "en": "Check detailed specifications and application conditions by product.",
+        "zh": "查看各产品的详细规格与适用条件。",
+        "ja": "製品ごとの詳細仕様と適用条件をご確認ください。",
+        "hi": "प्रत्येक उत्पाद के विस्तृत विनिर्देश व अनुप्रयोग शर्तें देखें।",
+        "es": "Consulte las especificaciones y condiciones de aplicación de cada producto."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 관련 광원·시스템",
+      "base": "/assets/media/mir-700.webp",
+      "ko": "/assets/media/mir-700.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 관련 광원·시스템",
+      "base": "MIR 건조 시스템",
+      "ko": "MIR 건조 시스템",
+      "tr": {
+        "en": "MIR drying system",
+        "zh": "MIR干燥系统",
+        "ja": "MIR乾燥システム",
+        "hi": "MIR ड्रायिंग सिस्टम",
+        "es": "Sistema de secado MIR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 관련 광원·시스템",
+      "base": "중적외선(MIR)을 활용하는 건조 시스템입니다. 적용 소재와 코팅·가열 조건에 따른 시스템 구성을 확인할 수 있습니다.",
+      "ko": "중적외선(MIR)을 활용하는 건조 시스템입니다. 적용 소재와 코팅·가열 조건에 따른 시스템 구성을 확인할 수 있습니다.",
+      "tr": {
+        "en": "Drying system using medium-wave infrared (MIR). See system configurations for your material and coating or heating conditions.",
+        "zh": "利用中波红外(MIR)的干燥系统，可确认适合材料及涂布·加热条件的系统配置。",
+        "ja": "中赤外線(MIR)を利用した乾燥システムです。材料とコーティング・加熱条件に応じたシステム構成を確認できます。",
+        "hi": "मध्यम तरंग इन्फ्रारेड (MIR) आधारित ड्रायिंग सिस्टम। सामग्री और कोटिंग·हीटिंग शर्तों के अनुसार विन्यास देखें।",
+        "es": "Sistema de secado por infrarrojo de onda media (MIR). Consulte configuraciones según material y condiciones de recubrimiento o calentamiento."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 관련 광원·시스템",
+      "base": "사양 확인",
+      "ko": "사양 확인",
+      "tr": {
+        "en": "View specifications",
+        "zh": "查看规格",
+        "ja": "仕様を見る",
+        "hi": "विनिर्देश देखें",
+        "es": "Ver especificaciones"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 관련 광원·시스템",
+      "base": "/assets/optimized/4bef8da2c106.webp",
+      "ko": "/assets/optimized/4bef8da2c106.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 관련 광원·시스템",
+      "base": "MIR 램프",
+      "ko": "MIR 램프",
+      "tr": {
+        "en": "MIR lamp",
+        "zh": "MIR灯管",
+        "ja": "MIRランプ",
+        "hi": "MIR लैंप",
+        "es": "Lámpara MIR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 관련 광원·시스템",
+      "base": "UV·IR 램프",
+      "ko": "UV·IR 램프",
+      "tr": {
+        "en": "UV·IR lamps",
+        "zh": "UV·IR灯管",
+        "ja": "UV・IRランプ",
+        "hi": "UV·IR लैंप",
+        "es": "Lámparas UV·IR"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 관련 광원·시스템",
+      "base": "/assets/optimized/b89d541c3fc5-main.webp",
+      "ko": "/assets/optimized/b89d541c3fc5-main.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 관련 광원·시스템",
+      "base": "NIR 램프",
+      "ko": "NIR 램프",
+      "tr": {
+        "en": "NIR lamp",
+        "zh": "NIR灯管",
+        "ja": "NIRランプ",
+        "hi": "NIR लैंप",
+        "es": "Lámpara NIR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 관련 광원·시스템",
+      "base": "TALK TO OUR ENGINEERING TEAM",
+      "ko": "TALK TO OUR ENGINEERING TEAM",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "검토 자료를 준비하셨나요?",
+      "ko": "검토 자료를 준비하셨나요?",
+      "tr": {
+        "en": "Have your review materials ready?",
+        "zh": "评估资料准备好了吗？",
+        "ja": "検討資料のご準備はできましたか？",
+        "hi": "क्या समीक्षा सामग्री तैयार है?",
+        "es": "¿Tiene listo el material para la evaluación?"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 검토 자료를 준비하셨나요?",
+      "base": "소재·공정 조건, 장비 사진과 도면 또는 기존 모델명을 함께 보내주세요.",
+      "ko": "소재·공정 조건, 장비 사진과 도면 또는 기존 모델명을 함께 보내주세요.",
+      "tr": {
+        "en": "Please send material and process conditions, photos and drawings of the equipment, or the existing model name.",
+        "zh": "请一并发送材料·工艺条件、设备照片与图纸或现有型号。",
+        "ja": "材料・工程条件、装置の写真や図面、または既存の型番をお送りください。",
+        "hi": "सामग्री व प्रक्रिया शर्तें, उपकरण की फ़ोटो व ड्रॉइंग, या मौजूदा मॉडल नाम भेजें।",
+        "es": "Envíenos las condiciones de material y proceso, fotos y planos del equipo o el modelo actual."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 검토 자료를 준비하셨나요?",
+      "base": "공정 조건 전달하기",
+      "ko": "공정 조건 전달하기",
+      "tr": {
+        "en": "Send your process conditions",
+        "zh": "提交工艺条件",
+        "ja": "工程条件を送る",
+        "hi": "प्रक्रिया शर्तें भेजें",
+        "es": "Enviar condiciones del proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/_c77coPgg1g.webp",
+      "ko": "/assets/media/yt/_c77coPgg1g.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "UV & IR LED 경화·건조 복합 시스템",
+      "ko": "UV & IR LED 경화·건조 복합 시스템",
+      "tr": {
+        "en": "Combined UV & IR LED curing and drying system",
+        "zh": "UV & IR LED固化·干燥复合系统",
+        "ja": "UV & IR LED硬化・乾燥複合システム",
+        "hi": "UV और IR LED क्योरिंग-ड्रायिंग संयुक्त सिस्टम",
+        "es": "Sistema combinado UV e IR LED de curado y secado"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/3aboDX-0JE8.webp",
+      "ko": "/assets/media/yt/3aboDX-0JE8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "IR 적외선 건조 시스템",
+      "ko": "IR 적외선 건조 시스템",
+      "tr": {
+        "en": "IR drying system",
+        "zh": "IR红外干燥系统",
+        "ja": "IR赤外線乾燥システム",
+        "hi": "IR ड्रायिंग सिस्टम",
+        "es": "Sistema de secado IR"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/OBMfR0mZuF0.webp",
+      "ko": "/assets/media/yt/OBMfR0mZuF0.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "박스 오븐",
+      "ko": "박스 오븐",
+      "tr": {
+        "en": "Box oven",
+        "zh": "箱式烘箱",
+        "ja": "ボックスオーブン",
+        "hi": "बॉक्स ओवन",
+        "es": "Horno de caja"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/cAnGuVd0UJ4.webp",
+      "ko": "/assets/media/yt/cAnGuVd0UJ4.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "NIR 근적외선 건조기",
+      "ko": "NIR 근적외선 건조기",
+      "tr": {
+        "en": "NIR dryer",
+        "zh": "NIR近红外干燥机",
+        "ja": "NIR近赤外線乾燥機",
+        "hi": "NIR ड्रायर",
+        "es": "Secador NIR"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/lH2my7VAdwE.webp",
+      "ko": "/assets/media/yt/lH2my7VAdwE.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "VCSEL 적외선 LED 가열",
+      "ko": "VCSEL 적외선 LED 가열",
+      "tr": {
+        "en": "VCSEL infrared LED heating",
+        "zh": "VCSEL红外LED加热",
+        "ja": "VCSEL赤外線LED加熱",
+        "hi": "VCSEL इन्फ्रारेड LED हीटिंग",
+        "es": "Calentamiento con LED infrarrojo VCSEL"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

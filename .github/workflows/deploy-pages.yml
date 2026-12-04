@@ -6,7 +6,11 @@ on:
     paths:
       - "deploy/site/**"
       - "deploy/bundle/**"
-      - "scripts/build_static_site.py"
+      - "scripts/**"
+      - "content/**"
+      - "cms/admin/**"
+      - "docs/i18n/**"
+      - "docs/seo/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
 
@@ -25,6 +29,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: pip install beautifulsoup4==4.15.0 pillow==12.3.0
+
       # /      = the homepage being renewed (deploy/site). Its links start at
       #          the domain root, so they are prefixed with /<repo>.
       # /test/ = the test HTML with the sales workspace (deploy/bundle, sample
@@ -35,8 +47,13 @@ jobs:
           SITE_BASE: /${{ github.event.repository.name }}
         run: |
           cp -r deploy/site _site
+          # Staff edits from the editor (content/): news, exhibitions, page text and photos, translations.
+          # The report ("번역 필요", texts no longer found) is shown on the run's summary page.
+          scripts/build_deploy.sh _site
           python3 -c "import sys; sys.path.insert(0, 'scripts'); import build_static_site as b; b.rebase('_site', '$SITE_BASE'); print('CSP added to', b.add_security_meta('_site'), 'pages')"
           cp -r deploy/bundle _site/test
+          # The editor (/admin). Copied after the CSP step: it loads Decap CMS from jsDelivr.
+          cp -r cms/admin _site/admin
           touch _site/.nojekyll
 
       - uses: actions/upload-pages-artifact@v3

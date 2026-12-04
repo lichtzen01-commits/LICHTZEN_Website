@@ -1,0 +1,299 @@
+{
+  "title": "리트젠 소식  (/news/)",
+  "url": "/news/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "리트젠 소식 · 전시회·신제품·제품 자료 | 리트젠 LICHTZEN",
+      "ko": "리트젠 소식 · 전시회·신제품·제품 자료 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "News · exhibitions, new products, product materials | LICHTZEN",
+        "zh": "新闻 · 展会·新产品·产品资料 | LICHTZEN",
+        "ja": "ニュース · 展示会・新製品・製品資料 | LICHTZEN",
+        "hi": "समाचार · प्रदर्शनियाँ, नए उत्पाद, उत्पाद सामग्री | LICHTZEN",
+        "es": "Noticias · ferias, nuevos productos, materiales | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "리트젠의 전시회 참가, 신제품 출시, 제품 자료 등 새 소식을 모아 봅니다.",
+      "ko": "리트젠의 전시회 참가, 신제품 출시, 제품 자료 등 새 소식을 모아 봅니다.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN news in one place: exhibitions, new products and product materials.",
+        "zh": "汇集力特珍的展会参展、新品发布、产品资料等最新消息。",
+        "ja": "リトゼンの展示会出展、新製品、製品資料などのニュースをまとめています。",
+        "hi": "LICHTZEN की प्रदर्शनियाँ, नए उत्पाद और उत्पाद सामग्री—सभी समाचार एक जगह।",
+        "es": "Las noticias de LICHTZEN en un solo lugar: ferias, nuevos productos y materiales."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "소식",
+      "ko": "소식",
+      "tr": {
+        "en": "News",
+        "zh": "新闻",
+        "ja": "ニュース",
+        "hi": "समाचार",
+        "es": "Noticias"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "NEWS",
+      "ko": "NEWS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "리트젠 소식",
+      "ko": "리트젠 소식",
+      "tr": {
+        "en": "LICHTZEN news",
+        "zh": "LICHTZEN新闻",
+        "ja": "LICHTZENニュース",
+        "hi": "LICHTZEN समाचार",
+        "es": "Noticias de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 리트젠 소식",
+      "base": "전시회 참가, 신제품, 제품 자료 등 리트젠의 새 소식을 전합니다.",
+      "ko": "전시회 참가, 신제품, 제품 자료 등 리트젠의 새 소식을 전합니다.",
+      "tr": {
+        "en": "Exhibitions, new products, product materials and other news from LICHTZEN.",
+        "zh": "发布力特珍的展会参展、新产品、产品资料等消息。",
+        "ja": "展示会出展、新製品、製品資料などリトゼンのニュースをお届けします。",
+        "hi": "LICHTZEN की प्रदर्शनियाँ, नए उत्पाद, उत्पाद सामग्री और अन्य समाचार।",
+        "es": "Ferias, nuevos productos, materiales y otras noticias de LICHTZEN."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 리트젠 소식",
+      "base": "/assets/media/expo/icck-award-640.webp",
+      "ko": "/assets/media/expo/icck-award-640.webp"
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "수상",
+      "ko": "수상",
+      "tr": {
+        "en": "Awards",
+        "zh": "获奖",
+        "ja": "受賞",
+        "hi": "पुरस्कार",
+        "es": "Premios"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "2026.12.02",
+      "ko": "2026.12.02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "리트젠, ‘ICCK 비즈니스 어워즈 2026’ 반도체·첨단제조 부문 수상",
+      "ko": "리트젠, ‘ICCK 비즈니스 어워즈 2026’ 반도체·첨단제조 부문 수상",
+      "tr": {
+        "en": "LICHTZEN wins the Semiconductor & Advanced Manufacturing award at the ICCK Business Awards 2026",
+        "zh": "Lichtzen荣获“ICCK商业大奖2026”半导体·先进制造类别奖项",
+        "ja": "Lichtzen、「ICCKビジネスアワード2026」半導体・先端製造部門を受賞",
+        "hi": "Lichtzen को ‘ICCK बिज़नेस अवॉर्ड्स 2026’ में सेमीकंडक्टर व एडवांस्ड मैन्युफ़ैक्चरिंग पुरस्कार",
+        "es": "LICHTZEN gana el premio de Semiconductores y Fabricación Avanzada en los Premios ICCK 2026"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 리트젠 소식",
+      "base": "/assets/optimized/news-exhibition-2026.webp",
+      "ko": "/assets/optimized/news-exhibition-2026.webp"
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "전시회",
+      "ko": "전시회",
+      "tr": {
+        "en": "Exhibition",
+        "zh": "展会",
+        "ja": "展示会",
+        "hi": "प्रदर्शनी",
+        "es": "Feria"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "2026.05.27",
+      "ko": "2026.05.27",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "대한의료관련감염관리학회 제31차 학술대회와 연수교육 ( 2026. 05. 28 ~ 29)  병설 전시회  출전",
+      "ko": "대한의료관련감염관리학회 제31차 학술대회와 연수교육 ( 2026. 05. 28 ~ 29)  병설 전시회  출전",
+      "tr": {
+        "en": "Exhibiting at the 31st Annual Conference of the Korean Society for Healthcare-associated Infection Control and Prevention (28–29 May 2026)",
+        "zh": "参展韩国医疗相关感染管理学会第31届学术大会及研修教育（2026.05.28~29）同期展会",
+        "ja": "大韓医療関連感染管理学会 第31回学術大会・研修教育（2026.05.28〜29）併設展示会に出展",
+        "hi": "कोरियन सोसाइटी फ़ॉर हेल्थकेयर-एसोसिएटेड इंफ़ेक्शन कंट्रोल के 31वें सम्मेलन (28–29 मई 2026) की प्रदर्शनी में भागीदारी",
+        "es": "Participación en la exposición del 31.º Congreso de la Sociedad Coreana de Control de Infecciones Asociadas a la Atención Sanitaria (28–29 de mayo de 2026)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 리트젠 소식",
+      "base": "/assets/optimized/news-uvc-brochures.webp",
+      "ko": "/assets/optimized/news-uvc-brochures.webp"
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "제품 자료",
+      "ko": "제품 자료",
+      "tr": {
+        "en": "Product info",
+        "zh": "产品资料",
+        "ja": "製品資料",
+        "hi": "उत्पाद जानकारी",
+        "es": "Información de producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "2026.02.03",
+      "ko": "2026.02.03",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 리트젠 소식",
+      "base": "UV-C 222nm 및 254nm 파장을 적용한 ㈜리트젠 소독기 제품 자료",
+      "ko": "UV-C 222nm 및 254nm 파장을 적용한 ㈜리트젠 소독기 제품 자료",
+      "tr": {
+        "en": "LICHTZEN disinfection products using UV-C 222 nm and 254 nm wavelengths",
+        "zh": "采用UV-C 222nm和254nm波长的LICHTZEN消毒器产品资料",
+        "ja": "UV-C 222nm・254nm波長を用いたLICHTZEN殺菌装置の製品資料",
+        "hi": "UV-C 222nm और 254nm तरंगदैर्ध्य वाले LICHTZEN कीटाणुशोधन उत्पाद",
+        "es": "Productos de desinfección LICHTZEN con longitudes de onda UV-C de 222 nm y 254 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 리트젠 소식",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

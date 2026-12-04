@@ -1,0 +1,1182 @@
+{
+  "title": "광원을 이해하고, 생산 공정을 연결합니다.  (/company/)",
+  "url": "/company/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "리트젠 소개 | 리트젠 LICHTZEN",
+      "ko": "리트젠 소개 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "About LICHTZEN | LICHTZEN",
+        "zh": "公司介绍 | LICHTZEN",
+        "ja": "LICHTZENについて | LICHTZEN",
+        "hi": "LICHTZEN के बारे में | LICHTZEN",
+        "es": "Acerca de LICHTZEN | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "리트젠은 장비·LED·램프 사업부가 광원과 설비를 함께 검토하는 군포 소재 광응용 제조기업입니다. 1995년 설립, 본사·공장·연구소를 한곳에서 운영합니다.",
+      "ko": "리트젠은 장비·LED·램프 사업부가 광원과 설비를 함께 검토하는 군포 소재 광응용 제조기업입니다. 1995년 설립, 본사·공장·연구소를 한곳에서 운영합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN, founded 1995 in Gunpo, Korea, makes UV/IR light sources and curing equipment, with head office, factory and R&D center on one site.",
+        "zh": "LICHTZEN是位于韩国军浦的光应用制造企业，设备、LED、灯事业部共同评估光源与设备。1995年成立，总部、工厂和研究所位于同一地点。",
+        "ja": "LICHTZENは装置・LED・ランプ事業部が光源と設備を一緒に検討する、韓国・軍浦の光応用メーカーです。1995年設立、本社・工場・研究所を一か所で運営しています。",
+        "hi": "LICHTZEN गुनपो, कोरिया की प्रकाश अनुप्रयोग निर्माता है, जिसके उपकरण, LED और लैंप डिवीज़न प्रकाश स्रोत और उपकरण का साथ मूल्यांकन करते हैं। 1995 में स्थापित, मुख्यालय, कारखाना और R&D एक ही स्थान पर।",
+        "es": "LICHTZEN es un fabricante de aplicaciones de la luz en Gunpo, Corea, cuyas divisiones de equipos, LED y lámparas evalúan juntas la fuente de luz y el equipo. Fundada en 1995, con sede, fábrica e I+D en un solo lugar."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 소개",
+      "ko": "리트젠 소개",
+      "tr": {
+        "en": "About LICHTZEN",
+        "zh": "LICHTZEN简介",
+        "ja": "LICHTZENについて",
+        "hi": "LICHTZEN के बारे में",
+        "es": "Acerca de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "인사말",
+      "ko": "인사말",
+      "tr": {
+        "en": "Greeting",
+        "zh": "致辞",
+        "ja": "ごあいさつ",
+        "hi": "अभिवादन",
+        "es": "Saludo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "연혁",
+      "ko": "연혁",
+      "tr": {
+        "en": "History",
+        "zh": "发展历程",
+        "ja": "沿革",
+        "hi": "इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "사업부·조직",
+      "ko": "사업부·조직",
+      "tr": {
+        "en": "Divisions & organization",
+        "zh": "事业部与组织",
+        "ja": "事業部・組織",
+        "hi": "विभाग और संगठन",
+        "es": "Divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "특허·인증",
+      "ko": "특허·인증",
+      "tr": {
+        "en": "Patents & certificates",
+        "zh": "专利与认证",
+        "ja": "特許・認証",
+        "hi": "पेटेंट और प्रमाणपत्र",
+        "es": "Patentes y certificados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "채용",
+      "ko": "채용",
+      "tr": {
+        "en": "Careers",
+        "zh": "招聘",
+        "ja": "採用情報",
+        "hi": "करियर",
+        "es": "Empleo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "오시는 길",
+      "ko": "오시는 길",
+      "tr": {
+        "en": "Location",
+        "zh": "交通指南",
+        "ja": "アクセス",
+        "hi": "स्थान",
+        "es": "Ubicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "LIGHT TECHNOLOGY. BUILT FOR YOUR PROCESS.",
+      "ko": "LIGHT TECHNOLOGY. BUILT FOR YOUR PROCESS.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "광원을 이해하고,",
+      "ko": "광원을 이해하고,",
+      "tr": {
+        "en": "We understand light sources",
+        "zh": "理解光源，",
+        "ja": "光源を理解し、",
+        "hi": "हम प्रकाश स्रोतों को समझते हैं",
+        "es": "Entendemos las fuentes de luz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "생산 공정을 연결합니다.",
+      "ko": "생산 공정을 연결합니다.",
+      "tr": {
+        "en": "and connect production processes.",
+        "zh": "连接生产工艺。",
+        "ja": "生産工程をつなぎます。",
+        "hi": "और उत्पादन प्रक्रियाओं को जोड़ते हैं।",
+        "es": "y conectamos los procesos de producción."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "UV 경화 시스템부터 LED와 산업용 램프까지.",
+      "ko": "UV 경화 시스템부터 LED와 산업용 램프까지.",
+      "tr": {
+        "en": "From UV curing systems to LEDs and industrial lamps.",
+        "zh": "从UV固化系统到LED和工业灯。",
+        "ja": "UV硬化システムからLED、産業用ランプまで。",
+        "hi": "UV क्योरिंग सिस्टम से LED और औद्योगिक लैंप तक।",
+        "es": "De sistemas de curado UV a LED y lámparas industriales."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "리트젠은 고객의 소재와 공정 조건에서 출발합니다.",
+      "ko": "리트젠은 고객의 소재와 공정 조건에서 출발합니다.",
+      "tr": {
+        "en": "LICHTZEN starts from your materials and process conditions.",
+        "zh": "LICHTZEN从客户的材料和工艺条件出发。",
+        "ja": "LICHTZENはお客様の材料と工程条件から出発します。",
+        "hi": "LICHTZEN आपकी सामग्री और प्रक्रिया की शर्तों से शुरुआत करती है।",
+        "es": "LICHTZEN parte de sus materiales y condiciones de proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "회사소개서 다운로드",
+      "ko": "회사소개서 다운로드",
+      "tr": {
+        "en": "Download company profile",
+        "zh": "下载公司介绍",
+        "ja": "会社案内をダウンロード",
+        "hi": "कंपनी प्रोफ़ाइल डाउनलोड करें",
+        "es": "Descargar presentación de la empresa"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "/assets/optimized/9134e478c103.webp",
+      "ko": "/assets/optimized/9134e478c103.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "리트젠 본사·공장·광응용 연구소",
+      "ko": "리트젠 본사·공장·광응용 연구소",
+      "tr": {
+        "en": "LICHTZEN head office, factory and light application R&D center",
+        "zh": "LICHTZEN总部·工厂·光应用研究所",
+        "ja": "LICHTZEN本社・工場・光応用研究所",
+        "hi": "LICHTZEN मुख्यालय, कारखाना और प्रकाश अनुप्रयोग अनुसंधान केंद्र",
+        "es": "Sede, fábrica y centro de I+D de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "1995",
+      "ko": "1995",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "광응용 기술의 시작",
+      "ko": "광응용 기술의 시작",
+      "tr": {
+        "en": "The start of light application technology",
+        "zh": "光应用技术的起点",
+        "ja": "光応用技術の始まり",
+        "hi": "प्रकाश अनुप्रयोग तकनीक की शुरुआत",
+        "es": "El inicio de la tecnología de aplicación de la luz"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "UV · LED · IR",
+      "ko": "UV · LED · IR",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "광원부터 시스템까지",
+      "ko": "광원부터 시스템까지",
+      "tr": {
+        "en": "From light sources to systems",
+        "zh": "从光源到系统",
+        "ja": "光源からシステムまで",
+        "hi": "प्रकाश स्रोत से सिस्टम तक",
+        "es": "De la fuente de luz al sistema"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "설계 · 제조",
+      "ko": "설계 · 제조",
+      "tr": {
+        "en": "Design & manufacturing",
+        "zh": "设计 · 制造",
+        "ja": "設計 · 製造",
+        "hi": "डिज़ाइन · निर्माण",
+        "es": "Diseño · fabricación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "공정 조건에 따른 맞춤 구성",
+      "ko": "공정 조건에 따른 맞춤 구성",
+      "tr": {
+        "en": "Configured to your process conditions",
+        "zh": "根据工艺条件定制配置",
+        "ja": "工程条件に合わせた構成",
+        "hi": "प्रक्रिया की शर्तों के अनुसार कॉन्फ़िगरेशन",
+        "es": "Configurado según sus condiciones de proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "기술 상담 · A/S",
+      "ko": "기술 상담 · A/S",
+      "tr": {
+        "en": "Technical support & after-sales service",
+        "zh": "技术咨询 · 售后服务",
+        "ja": "技術相談 · アフターサービス",
+        "hi": "तकनीकी परामर्श · बिक्री-पश्चात सेवा",
+        "es": "Asesoría técnica · servicio posventa"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "도입과 운영을 연결하는 지원",
+      "ko": "도입과 운영을 연결하는 지원",
+      "tr": {
+        "en": "Support from installation through operation",
+        "zh": "连接导入与运营的支持",
+        "ja": "導入から運用までのサポート",
+        "hi": "स्थापना से संचालन तक सहायता",
+        "es": "Apoyo desde la instalación hasta la operación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 광원을 이해하고, 생산 공정을 연결합니다.",
+      "base": "WHAT WE BUILD",
+      "ko": "WHAT WE BUILD",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "세 가지 전문성이 하나의 공정으로.",
+      "ko": "세 가지 전문성이 하나의 공정으로.",
+      "tr": {
+        "en": "Three areas of expertise in one process.",
+        "zh": "三种专业能力融为一个工艺。",
+        "ja": "3つの専門性をひとつの工程に。",
+        "hi": "तीन विशेषज्ञताएँ, एक प्रक्रिया।",
+        "es": "Tres especialidades en un solo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "장비·LED·램프 사업부가 광원과 설비를 함께 검토합니다.",
+      "ko": "장비·LED·램프 사업부가 광원과 설비를 함께 검토합니다.",
+      "tr": {
+        "en": "Our equipment, LED and lamp divisions review light sources and equipment together.",
+        "zh": "设备、LED、灯事业部共同评估光源与设备。",
+        "ja": "装置・LED・ランプ事業部が光源と設備を一緒に検討します。",
+        "hi": "हमारे उपकरण, LED और लैंप डिवीज़न प्रकाश स्रोत और उपकरण का साथ मिलकर मूल्यांकन करते हैं।",
+        "es": "Nuestras divisiones de equipos, LED y lámparas evalúan juntas la fuente de luz y el equipo."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "/assets/optimized/c0d798d248f8.webp",
+      "ko": "/assets/optimized/c0d798d248f8.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "장비사업부 제품",
+      "ko": "장비사업부 제품",
+      "tr": {
+        "en": "Equipment Division products",
+        "zh": "设备事业部产品",
+        "ja": "装置事業部の製品",
+        "hi": "उपकरण डिवीज़न के उत्पाद",
+        "es": "Productos de la División de Equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "01 / 장비사업부",
+      "ko": "01 / 장비사업부",
+      "tr": {
+        "en": "01 / Equipment Division",
+        "zh": "01 / 设备事业部",
+        "ja": "01 / 装置事業部",
+        "hi": "01 / उपकरण डिवीज़न",
+        "es": "01 / División de Equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "공정에 맞는 UV 경화·MIR 건조 시스템",
+      "ko": "공정에 맞는 UV 경화·MIR 건조 시스템",
+      "tr": {
+        "en": "UV curing and MIR drying systems for your process",
+        "zh": "适合工艺的UV固化·MIR干燥系统",
+        "ja": "工程に合ったUV硬化・MIR乾燥システム",
+        "hi": "आपकी प्रक्रिया के लिए UV क्योरिंग और MIR ड्रायिंग सिस्टम",
+        "es": "Sistemas de curado UV y secado MIR para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "적용 소재, 조사 폭과 이송 조건을 바탕으로 설비와 생산 라인을 검토합니다.",
+      "ko": "적용 소재, 조사 폭과 이송 조건을 바탕으로 설비와 생산 라인을 검토합니다.",
+      "tr": {
+        "en": "We review equipment and production lines based on material, irradiation width and transport conditions.",
+        "zh": "根据应用材料、照射宽度和输送条件评估设备与生产线。",
+        "ja": "適用材料、照射幅、搬送条件をもとに設備と生産ラインを検討します。",
+        "hi": "सामग्री, विकिरण चौड़ाई और परिवहन शर्तों के आधार पर उपकरण और उत्पादन लाइन का मूल्यांकन।",
+        "es": "Evaluamos equipos y líneas de producción según el material, el ancho de irradiación y las condiciones de transporte."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "제품군 보기",
+      "ko": "제품군 보기",
+      "tr": {
+        "en": "View product range",
+        "zh": "查看产品系列",
+        "ja": "製品群を見る",
+        "hi": "उत्पाद श्रृंखला देखें",
+        "es": "Ver gama de productos"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "/assets/legacy/c47e8b6a7d0e.gif",
+      "ko": "/assets/legacy/c47e8b6a7d0e.gif"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "LED 사업부 제품",
+      "ko": "LED 사업부 제품",
+      "tr": {
+        "en": "LED Division products",
+        "zh": "LED事业部产品",
+        "ja": "LED事業部の製品",
+        "hi": "LED डिवीज़न के उत्पाद",
+        "es": "Productos de la División LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "02 / LED 사업부",
+      "ko": "02 / LED 사업부",
+      "tr": {
+        "en": "02 / LED Division",
+        "zh": "02 / LED事业部",
+        "ja": "02 / LED事業部",
+        "hi": "02 / LED डिवीज़न",
+        "es": "02 / División LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "조사 영역에 맞는 UV LED",
+      "ko": "조사 영역에 맞는 UV LED",
+      "tr": {
+        "en": "UV LEDs for your irradiation area",
+        "zh": "适合照射区域的UV LED",
+        "ja": "照射領域に合ったUV LED",
+        "hi": "आपके विकिरण क्षेत्र के लिए UV LED",
+        "es": "UV LED para su área de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "스팟·선형·면형 구성과 파장, 냉각 조건에 맞는 광원을 확인합니다.",
+      "ko": "스팟·선형·면형 구성과 파장, 냉각 조건에 맞는 광원을 확인합니다.",
+      "tr": {
+        "en": "We match spot, line or area configurations, wavelength and cooling to your needs.",
+        "zh": "确认适合点状·线状·面状配置、波长及冷却条件的光源。",
+        "ja": "スポット・ライン・エリア構成と波長、冷却条件に合った光源を確認します。",
+        "hi": "स्पॉट, लाइन या एरिया कॉन्फ़िगरेशन, तरंगदैर्ध्य और कूलिंग शर्तों के अनुरूप प्रकाश स्रोत।",
+        "es": "Adaptamos configuraciones puntuales, lineales o de área, longitud de onda y refrigeración."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "/assets/media/lamps/mercury-uv-lamps-640.webp",
+      "ko": "/assets/media/lamps/mercury-uv-lamps-640.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "램프사업부 제품",
+      "ko": "램프사업부 제품",
+      "tr": {
+        "en": "Lamp Division products",
+        "zh": "灯事业部产品",
+        "ja": "ランプ事業部の製品",
+        "hi": "लैंप डिवीज़न के उत्पाद",
+        "es": "Productos de la División de Lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "03 / 램프사업부",
+      "ko": "03 / 램프사업부",
+      "tr": {
+        "en": "03 / Lamp Division",
+        "zh": "03 / 灯事业部",
+        "ja": "03 / ランプ事業部",
+        "hi": "03 / लैंप डिवीज़न",
+        "es": "03 / División de Lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "장비에 맞는 교체용·산업용 광원",
+      "ko": "장비에 맞는 교체용·산업용 광원",
+      "tr": {
+        "en": "Replacement and industrial light sources for your equipment",
+        "zh": "适合设备的替换用·工业用光源",
+        "ja": "装置に合った交換用・産業用光源",
+        "hi": "आपके उपकरण के लिए प्रतिस्थापन और औद्योगिक प्रकाश स्रोत",
+        "es": "Fuentes de luz de reemplazo e industriales para sus equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "UV·MIR·NIR 램프와 노광·살균용 광원을 공급하고 교체 사양을 확인합니다.",
+      "ko": "UV·MIR·NIR 램프와 노광·살균용 광원을 공급하고 교체 사양을 확인합니다.",
+      "tr": {
+        "en": "We supply UV, MIR and NIR lamps plus exposure and disinfection light sources, and confirm replacement specifications.",
+        "zh": "供应UV·MIR·NIR灯以及曝光·杀菌用光源，并确认替换规格。",
+        "ja": "UV・MIR・NIRランプと露光・殺菌用光源を供給し、交換仕様を確認します。",
+        "hi": "UV, MIR और NIR लैंप तथा एक्सपोज़र और कीटाणुशोधन प्रकाश स्रोतों की आपूर्ति और प्रतिस्थापन विनिर्देशों की पुष्टि।",
+        "es": "Suministramos lámparas UV, MIR y NIR y fuentes de luz para exposición y desinfección, y confirmamos especificaciones de reemplazo."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 세 가지 전문성이 하나의 공정으로.",
+      "base": "HOW WE WORK",
+      "ko": "HOW WE WORK",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "사양을 함께 검토하는 기술 파트너.",
+      "ko": "사양을 함께 검토하는 기술 파트너.",
+      "tr": {
+        "en": "A technical partner who reviews specifications with you.",
+        "zh": "共同评估规格的技术伙伴。",
+        "ja": "仕様を一緒に検討する技術パートナー。",
+        "hi": "आपके साथ विनिर्देशों की समीक्षा करने वाला तकनीकी साझेदार।",
+        "es": "Un socio técnico que revisa las especificaciones con usted."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "설비를 처음 도입할 때도, 사용 중인 램프를 교체할 때도 필요한 정보부터 확인합니다.",
+      "ko": "설비를 처음 도입할 때도, 사용 중인 램프를 교체할 때도 필요한 정보부터 확인합니다.",
+      "tr": {
+        "en": "Whether you are installing new equipment or replacing a lamp in use, we start with the information you need.",
+        "zh": "无论是首次引进设备，还是更换正在使用的灯，都从必要的信息开始确认。",
+        "ja": "設備を初めて導入するときも、使用中のランプを交換するときも、必要な情報から確認します。",
+        "hi": "नया उपकरण लगाना हो या चालू लैंप बदलना हो, हम ज़रूरी जानकारी से शुरुआत करते हैं।",
+        "es": "Tanto si instala un equipo nuevo como si reemplaza una lámpara en uso, empezamos por la información necesaria."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "01",
+      "ko": "01",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "공정 조건 확인",
+      "ko": "공정 조건 확인",
+      "tr": {
+        "en": "Check process conditions",
+        "zh": "确认工艺条件",
+        "ja": "工程条件の確認",
+        "hi": "प्रक्रिया शर्तों की जाँच",
+        "es": "Revisión de condiciones de proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "소재·경화 대상·생산 조건과 설치 공간을 확인합니다.",
+      "ko": "소재·경화 대상·생산 조건과 설치 공간을 확인합니다.",
+      "tr": {
+        "en": "We check the material, curing target, production conditions and installation space.",
+        "zh": "确认材料、固化对象、生产条件和安装空间。",
+        "ja": "材料・硬化対象・生産条件と設置スペースを確認します。",
+        "hi": "सामग्री, क्योरिंग लक्ष्य, उत्पादन शर्तें और स्थापना स्थान की जाँच।",
+        "es": "Confirmamos el material, el objeto a curar, las condiciones de producción y el espacio de instalación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "02",
+      "ko": "02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "광원·사양 검토",
+      "ko": "광원·사양 검토",
+      "tr": {
+        "en": "Review light source and specifications",
+        "zh": "评估光源·规格",
+        "ja": "光源・仕様の検討",
+        "hi": "प्रकाश स्रोत और विनिर्देश समीक्षा",
+        "es": "Evaluación de fuente de luz y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "파장·조사 영역·냉각·이송 조건을 함께 검토합니다.",
+      "ko": "파장·조사 영역·냉각·이송 조건을 함께 검토합니다.",
+      "tr": {
+        "en": "We review wavelength, irradiation area, cooling and transport conditions together.",
+        "zh": "综合评估波长、照射区域、冷却和输送条件。",
+        "ja": "波長・照射領域・冷却・搬送条件を合わせて検討します。",
+        "hi": "तरंगदैर्ध्य, विकिरण क्षेत्र, कूलिंग और परिवहन शर्तों की एक साथ समीक्षा।",
+        "es": "Evaluamos juntos la longitud de onda, el área de irradiación, la refrigeración y el transporte."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "03",
+      "ko": "03",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "설계·제작",
+      "ko": "설계·제작",
+      "tr": {
+        "en": "Design & manufacturing",
+        "zh": "设计·制造",
+        "ja": "設計・製作",
+        "hi": "डिज़ाइन और निर्माण",
+        "es": "Diseño y fabricación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "장비 구성과 기구·제어 조건에 맞춰 제작을 진행합니다.",
+      "ko": "장비 구성과 기구·제어 조건에 맞춰 제작을 진행합니다.",
+      "tr": {
+        "en": "We build to the equipment configuration and mechanical and control conditions.",
+        "zh": "按照设备配置及机构·控制条件进行制造。",
+        "ja": "装置構成と機構・制御条件に合わせて製作します。",
+        "hi": "उपकरण कॉन्फ़िगरेशन और यांत्रिक व नियंत्रण शर्तों के अनुसार निर्माण।",
+        "es": "Fabricamos según la configuración del equipo y las condiciones mecánicas y de control."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "04",
+      "ko": "04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "교체·유지보수",
+      "ko": "교체·유지보수",
+      "tr": {
+        "en": "Replacement & maintenance",
+        "zh": "更换·维护",
+        "ja": "交換・保守",
+        "hi": "प्रतिस्थापन और रखरखाव",
+        "es": "Reemplazo y mantenimiento"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "운영 중 필요한 광원·부품과 A/S를 안내합니다.",
+      "ko": "운영 중 필요한 광원·부품과 A/S를 안내합니다.",
+      "tr": {
+        "en": "We provide light sources, parts and after-sales service during operation.",
+        "zh": "提供运行中所需的光源、零部件和售后服务。",
+        "ja": "運用中に必要な光源・部品とアフターサービスをご案内します。",
+        "hi": "संचालन के दौरान आवश्यक प्रकाश स्रोत, पुर्ज़े और बिक्री-पश्चात सेवा।",
+        "es": "Ofrecemos fuentes de luz, piezas y servicio posventa durante la operación."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "/assets/optimized/497c210d2080.webp",
+      "ko": "/assets/optimized/497c210d2080.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "리트젠 장비 제조·조립 현장",
+      "ko": "리트젠 장비 제조·조립 현장",
+      "tr": {
+        "en": "LICHTZEN equipment manufacturing and assembly floor",
+        "zh": "LICHTZEN设备制造·组装现场",
+        "ja": "LICHTZENの装置製造・組立現場",
+        "hi": "LICHTZEN उपकरण निर्माण और असेंबली स्थल",
+        "es": "Planta de fabricación y montaje de equipos de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 사양을 함께 검토하는 기술 파트너.",
+      "base": "ENGINEERING & MANUFACTURING",
+      "ko": "ENGINEERING & MANUFACTURING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "설계와 제작이",
+      "ko": "설계와 제작이",
+      "tr": {
+        "en": "Design and manufacturing",
+        "zh": "设计与制造",
+        "ja": "設計と製作が",
+        "hi": "डिज़ाइन और निर्माण",
+        "es": "El diseño y la fabricación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "한 현장에서 이어집니다.",
+      "ko": "한 현장에서 이어집니다.",
+      "tr": {
+        "en": "continue on a single site.",
+        "zh": "在同一现场衔接。",
+        "ja": "ひとつの現場でつながります。",
+        "hi": "एक ही स्थान पर जारी रहते हैं।",
+        "es": "continúan en un mismo lugar."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "군포 본사에 장비 제조 공간, 광응용 연구소, 설계·영업 부서와 램프사업부를 운영합니다.",
+      "ko": "군포 본사에 장비 제조 공간, 광응용 연구소, 설계·영업 부서와 램프사업부를 운영합니다.",
+      "tr": {
+        "en": "Our Gunpo head office houses equipment manufacturing, the light application R&D center, design and sales departments, and the lamp division.",
+        "zh": "军浦总部设有设备制造空间、光应用研究所、设计·营业部门和灯事业部。",
+        "ja": "軍浦本社に装置製造スペース、光応用研究所、設計・営業部門とランプ事業部があります。",
+        "hi": "गुनपो मुख्यालय में उपकरण निर्माण, प्रकाश अनुप्रयोग अनुसंधान केंद्र, डिज़ाइन व बिक्री विभाग और लैंप डिवीज़न हैं।",
+        "es": "Nuestra sede de Gunpo reúne la fabricación de equipos, el centro de I+D en aplicación de la luz, los departamentos de diseño y ventas y la división de lámparas."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "기구·제어 설계와 장비 시스템 제조",
+      "ko": "기구·제어 설계와 장비 시스템 제조",
+      "tr": {
+        "en": "Mechanical and control design, and equipment system manufacturing",
+        "zh": "机构·控制设计与设备系统制造",
+        "ja": "機構・制御設計と装置システムの製造",
+        "hi": "यांत्रिक व नियंत्रण डिज़ाइन और उपकरण सिस्टम निर्माण",
+        "es": "Diseño mecánico y de control, y fabricación de sistemas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "광계측과 광원·공정 조건 검토",
+      "ko": "광계측과 광원·공정 조건 검토",
+      "tr": {
+        "en": "Light measurement and review of light sources and process conditions",
+        "zh": "光学测量与光源·工艺条件评估",
+        "ja": "光計測と光源・工程条件の検討",
+        "hi": "प्रकाश मापन और प्रकाश स्रोत व प्रक्रिया शर्तों की समीक्षा",
+        "es": "Medición óptica y evaluación de fuentes de luz y condiciones de proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "UV·MIR 램프 제조 및 교체 사양 대응",
+      "ko": "UV·MIR 램프 제조 및 교체 사양 대응",
+      "tr": {
+        "en": "UV and MIR lamp manufacturing and replacement specifications",
+        "zh": "UV·MIR灯制造及替换规格对应",
+        "ja": "UV・MIRランプの製造と交換仕様への対応",
+        "hi": "UV और MIR लैंप निर्माण और प्रतिस्थापन विनिर्देश",
+        "es": "Fabricación de lámparas UV y MIR y especificaciones de reemplazo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "사업부·조직 살펴보기",
+      "ko": "사업부·조직 살펴보기",
+      "tr": {
+        "en": "Explore divisions & organization",
+        "zh": "了解事业部·组织",
+        "ja": "事業部・組織を見る",
+        "hi": "डिवीज़न और संगठन देखें",
+        "es": "Ver divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 설계와 제작이 한 현장에서 이어집니다.",
+      "base": "COMPANY & CREDENTIALS",
+      "ko": "COMPANY & CREDENTIALS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "함께 일할 회사를 확인하세요.",
+      "ko": "함께 일할 회사를 확인하세요.",
+      "tr": {
+        "en": "Get to know the company you will work with.",
+        "zh": "了解将与您合作的公司。",
+        "ja": "一緒に働く会社をご確認ください。",
+        "hi": "जिस कंपनी के साथ आप काम करेंगे, उसे जानें।",
+        "es": "Conozca a la empresa con la que trabajará."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 함께 일할 회사를 확인하세요.",
+      "base": "회사 정보와 기술의 기록을 필요한 항목별로 확인할 수 있습니다.",
+      "ko": "회사 정보와 기술의 기록을 필요한 항목별로 확인할 수 있습니다.",
+      "tr": {
+        "en": "Company information and our technology record, organized by topic.",
+        "zh": "可按项目查看公司信息和技术记录。",
+        "ja": "会社情報と技術の記録を項目別にご覧いただけます。",
+        "hi": "कंपनी की जानकारी और तकनीकी रिकॉर्ड विषय के अनुसार।",
+        "es": "Información de la empresa e historial tecnológico, organizados por tema."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 함께 일할 회사를 확인하세요.",
+      "base": "OUR HISTORY",
+      "ko": "OUR HISTORY",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 함께 일할 회사를 확인하세요.",
+      "base": "회사연혁",
+      "ko": "회사연혁",
+      "tr": {
+        "en": "History",
+        "zh": "公司沿革",
+        "ja": "沿革",
+        "hi": "कंपनी का इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 함께 일할 회사를 확인하세요.",
+      "base": "1995년 설립부터 이어온 제품과 기술의 변화",
+      "ko": "1995년 설립부터 이어온 제품과 기술의 변화",
+      "tr": {
+        "en": "How our products and technology have evolved since 1995",
+        "zh": "自1995年成立以来产品与技术的变化",
+        "ja": "1995年の設立から続く製品と技術の変化",
+        "hi": "1995 से हमारे उत्पादों और तकनीक का विकास",
+        "es": "La evolución de nuestros productos y tecnología desde 1995"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 함께 일할 회사를 확인하세요.",
+      "base": "PATENTS & CERTIFICATES",
+      "ko": "PATENTS & CERTIFICATES",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 함께 일할 회사를 확인하세요.",
+      "base": "등록·인증·수상 증서와 공개 기록",
+      "ko": "등록·인증·수상 증서와 공개 기록",
+      "tr": {
+        "en": "Registrations, certifications, awards and public records",
+        "zh": "注册·认证·获奖证书及公开记录",
+        "ja": "登録・認証・受賞の証書と公開記録",
+        "hi": "पंजीकरण, प्रमाणन, पुरस्कार और सार्वजनिक रिकॉर्ड",
+        "es": "Registros, certificaciones, premios y documentos públicos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 함께 일할 회사를 확인하세요.",
+      "base": "PEOPLE & BUSINESS",
+      "ko": "PEOPLE & BUSINESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 함께 일할 회사를 확인하세요.",
+      "base": "각 사업부의 역할과 지원 조직",
+      "ko": "각 사업부의 역할과 지원 조직",
+      "tr": {
+        "en": "Roles of each division and support teams",
+        "zh": "各事业部的职责与支持组织",
+        "ja": "各事業部の役割と支援組織",
+        "hi": "प्रत्येक डिवीज़न और सहायता टीमों की भूमिकाएँ",
+        "es": "Funciones de cada división y equipos de apoyo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 함께 일할 회사를 확인하세요.",
+      "base": "주식회사 리트젠 · 대표 성수현",
+      "ko": "주식회사 리트젠 · 대표 성수현",
+      "tr": {
+        "en": "LICHTZEN Co., Ltd. · CEO Sung Soo Hyun",
+        "zh": "LICHTZEN Co., Ltd. · 代表 Sung Soo Hyun",
+        "ja": "LICHTZEN Co., Ltd. · 代表 Sung Soo Hyun",
+        "hi": "LICHTZEN Co., Ltd. · CEO Sung Soo Hyun",
+        "es": "LICHTZEN Co., Ltd. · CEO Sung Soo Hyun"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 함께 일할 회사를 확인하세요.",
+      "base": "경기도 군포시 구군포3길 2",
+      "ko": "경기도 군포시 구군포3길 2",
+      "tr": {
+        "en": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Korea",
+        "zh": "韩国京畿道军浦市旧军浦3街2号",
+        "ja": "韓国京畿道軍浦市旧軍浦3ギル2",
+        "hi": "2 गुगुनपो 3-गिल, गुनपो-सी, ग्योंगगी-दो, कोरिया",
+        "es": "2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do, Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 함께 일할 회사를 확인하세요.",
+      "base": "CONVEYOR SOLUTIONS · OHSUNG UNICON",
+      "ko": "CONVEYOR SOLUTIONS · OHSUNG UNICON",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "컨베이어는 오성유니콘에서.",
+      "ko": "컨베이어는 오성유니콘에서.",
+      "tr": {
+        "en": "Conveyors from Ohsung Unicon.",
+        "zh": "输送机来自Ohsung Unicon。",
+        "ja": "コンベアはOhsung Uniconから。",
+        "hi": "कन्वेयर Ohsung Unicon से।",
+        "es": "Transportadores de Ohsung Unicon."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어는 오성유니콘에서.",
+      "base": "표준 컨베이어부터 생산 라인의 이송 구성까지, 오성유니콘의 제품과 기업 정보를 공식 홈페이지에서 확인하세요.",
+      "ko": "표준 컨베이어부터 생산 라인의 이송 구성까지, 오성유니콘의 제품과 기업 정보를 공식 홈페이지에서 확인하세요.",
+      "tr": {
+        "en": "From standard conveyors to transport configurations for whole production lines, see Ohsung Unicon's products and company information on its official website.",
+        "zh": "从标准输送机到生产线的输送配置，请在官方网站查看Ohsung Unicon的产品和企业信息。",
+        "ja": "標準コンベアから生産ラインの搬送構成まで、Ohsung Uniconの製品と企業情報は公式サイトでご確認ください。",
+        "hi": "मानक कन्वेयर से लेकर पूरी उत्पादन लाइन के परिवहन कॉन्फ़िगरेशन तक, Ohsung Unicon के उत्पाद और कंपनी जानकारी उसकी आधिकारिक वेबसाइट पर देखें।",
+        "es": "Desde transportadores estándar hasta configuraciones de transporte para líneas completas: vea los productos y la información de Ohsung Unicon en su sitio oficial."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 컨베이어는 오성유니콘에서.",
+      "base": "컨베이어 종류 살펴보기",
+      "ko": "컨베이어 종류 살펴보기",
+      "tr": {
+        "en": "Explore conveyor types",
+        "zh": "查看输送机类型",
+        "ja": "コンベアの種類を見る",
+        "hi": "कन्वेयर के प्रकार देखें",
+        "es": "Ver tipos de transportadores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 컨베이어는 오성유니콘에서.",
+      "base": "오성유니콘",
+      "ko": "오성유니콘",
+      "tr": {
+        "en": "Ohsung Unicon",
+        "zh": "Ohsung Unicon",
+        "ja": "Ohsung Unicon",
+        "hi": "Ohsung Unicon",
+        "es": "Ohsung Unicon"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 컨베이어는 오성유니콘에서.",
+      "base": "컨베이어 · 이송 시스템",
+      "ko": "컨베이어 · 이송 시스템",
+      "tr": {
+        "en": "Conveyors & transport systems",
+        "zh": "输送机 · 输送系统",
+        "ja": "コンベア · 搬送システム",
+        "hi": "कन्वेयर · परिवहन सिस्टम",
+        "es": "Transportadores · sistemas de transporte"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 컨베이어는 오성유니콘에서.",
+      "base": "공식 홈페이지가 새 탭에서 열립니다.",
+      "ko": "공식 홈페이지가 새 탭에서 열립니다.",
+      "tr": {
+        "en": "The official website opens in a new tab.",
+        "zh": "官方网站将在新标签页中打开。",
+        "ja": "公式サイトは新しいタブで開きます。",
+        "hi": "आधिकारिक वेबसाइट नए टैब में खुलेगी।",
+        "es": "El sitio oficial se abre en una pestaña nueva."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 컨베이어는 오성유니콘에서.",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

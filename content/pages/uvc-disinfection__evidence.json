@@ -1,0 +1,1661 @@
+{
+  "title": "UV-C 소독기 시험·인증 근거  (/uvc-disinfection/evidence/)",
+  "url": "/uvc-disinfection/evidence/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "UV-C 소독기 시험성적서·KC 인증·임상평가 | 리트젠 LICHTZEN",
+      "ko": "UV-C 소독기 시험성적서·KC 인증·임상평가 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "UV-C Disinfector Test Reports, KC Certification and Clinical Evaluation | LICHTZEN",
+        "zh": "UV-C 消毒器检测报告·KC认证·临床评估 | LICHTZEN",
+        "ja": "UV-C消毒器 試験成績書・KC認証・臨床評価 | LICHTZEN",
+        "hi": "UV-C डिसइन्फेक्टर परीक्षण रिपोर्ट, KC प्रमाणन और नैदानिक मूल्यांकन | LICHTZEN",
+        "es": "Informes de ensayo, certificación KC y evaluación clínica del desinfectante UV-C | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "Wonder-Ray® UV-C 소독기의 BS 8628:2022 살균력 시험, 종합병원·장기요양기관 임상평가, KTL·KTR 시험성적서, KC 적합등록, 오존 0.007 ppm 데이터.",
+      "ko": "Wonder-Ray® UV-C 소독기의 BS 8628:2022 살균력 시험, 종합병원·장기요양기관 임상평가, KTL·KTR 시험성적서, KC 적합등록, 오존 0.007 ppm 데이터.",
+      "seo": "description",
+      "tr": {
+        "en": "Wonder-Ray® UV-C disinfector data: BS 8628:2022 efficacy test, clinical evaluation at hospitals and long-term care facilities, KTL and KTR test reports, KC registration and 0.007 ppm ozone.",
+        "zh": "Wonder-Ray® UV-C 消毒器的BS 8628:2022杀菌力测试、综合医院与长期护理机构临床评估、KTL·KTR检测报告、KC合格注册及臭氧0.007 ppm数据。",
+        "ja": "Wonder-Ray® UV-C消毒器のBS 8628:2022殺菌力試験、総合病院・長期療養施設での臨床評価、KTL・KTR試験成績書、KC適合登録、オゾン0.007 ppmのデータ。",
+        "hi": "Wonder-Ray® UV-C डिसइन्फेक्टर डेटा: BS 8628:2022 प्रभावकारिता परीक्षण, अस्पतालों व दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन, KTL और KTR रिपोर्ट, KC पंजीकरण और 0.007 ppm ओज़ोन।",
+        "es": "Datos del desinfectante UV-C Wonder-Ray®: ensayo de eficacia BS 8628:2022, evaluación clínica en hospitales y centros de cuidados prolongados, informes KTL y KTR, registro KC y ozono de 0,007 ppm."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "UV-C 소독 솔루션",
+      "ko": "UV-C 소독 솔루션",
+      "tr": {
+        "en": "UV-C disinfection solutions",
+        "zh": "UV-C 消毒解决方案",
+        "ja": "UV-C消毒ソリューション",
+        "hi": "UV-C कीटाणुशोधन समाधान",
+        "es": "Soluciones de desinfección UV-C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "시험·인증 근거",
+      "ko": "시험·인증 근거",
+      "tr": {
+        "en": "Tests and certifications",
+        "zh": "测试与认证依据",
+        "ja": "試験・認証の根拠",
+        "hi": "परीक्षण और प्रमाणन",
+        "es": "Ensayos y certificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "TEST & CERTIFICATION",
+      "ko": "TEST & CERTIFICATION",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "UV-C 소독기 시험·인증 근거",
+      "ko": "UV-C 소독기 시험·인증 근거",
+      "tr": {
+        "en": "UV-C disinfector test and certification evidence",
+        "zh": "UV-C 消毒器测试与认证依据",
+        "ja": "UV-C消毒器の試験・認証の根拠",
+        "hi": "UV-C डिसइन्फेक्टर परीक्षण और प्रमाणन साक्ष्य",
+        "es": "Pruebas y certificaciones de los desinfectantes UV-C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · UV-C 소독기 시험·인증 근거",
+      "base": "BS 8628:2022 살균력 시험, 종합병원·장기요양기관 임상평가, KTL·KTR·KCL 공인 시험과 KC 적합등록으로 확인한 결과입니다.",
+      "ko": "BS 8628:2022 살균력 시험, 종합병원·장기요양기관 임상평가, KTL·KTR·KCL 공인 시험과 KC 적합등록으로 확인한 결과입니다.",
+      "tr": {
+        "en": "Results confirmed by BS 8628:2022 efficacy testing, clinical evaluation at general hospitals and long-term care facilities, accredited KTL, KTR and KCL tests, and KC conformity registration.",
+        "zh": "通过BS 8628:2022杀菌力测试、综合医院和长期护理机构的临床评估、KTL·KTR·KCL认证测试以及KC合格注册确认的结果。",
+        "ja": "BS 8628:2022殺菌力試験、総合病院・長期療養施設での臨床評価、KTL・KTR・KCLの公認試験とKC適合登録で確認した結果です。",
+        "hi": "BS 8628:2022 प्रभावकारिता परीक्षण, सामान्य अस्पतालों और दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन, KTL, KTR और KCL के मान्यता प्राप्त परीक्षणों तथा KC अनुरूपता पंजीकरण से पुष्ट परिणाम।",
+        "es": "Resultados confirmados mediante ensayos de eficacia BS 8628:2022, evaluación clínica en hospitales generales y centros de cuidados prolongados, ensayos acreditados de KTL, KTR y KCL, y el registro de conformidad KC."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · UV-C 소독기 시험·인증 근거",
+      "base": "STERILIZATION TEST",
+      "ko": "STERILIZATION TEST",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "살균력 시험 (BS 8628:2022)",
+      "ko": "살균력 시험 (BS 8628:2022)",
+      "tr": {
+        "en": "Efficacy test (BS 8628:2022)",
+        "zh": "杀菌力测试（BS 8628:2022）",
+        "ja": "殺菌力試験（BS 8628:2022）",
+        "hi": "प्रभावकारिता परीक्षण (BS 8628:2022)",
+        "es": "Ensayo de eficacia (BS 8628:2022)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 살균력 시험 (BS 8628:2022)",
+      "base": "유럽표준 BS 8628:2022에 따른 자체시험 결과입니다. 측정위치: 수평면, 거리 2m, 높이 1m.",
+      "ko": "유럽표준 BS 8628:2022에 따른 자체시험 결과입니다. 측정위치: 수평면, 거리 2m, 높이 1m.",
+      "tr": {
+        "en": "In-house test results to the European standard BS 8628:2022. Measured on a horizontal plane, 2 m away, 1 m high.",
+        "zh": "依据欧洲标准BS 8628:2022的自主测试结果。测量位置：水平面，距离2m，高度1m。",
+        "ja": "欧州規格BS 8628:2022に基づく自社試験の結果です。測定位置：水平面、距離2m、高さ1m。",
+        "hi": "यूरोपीय मानक BS 8628:2022 के अनुसार आंतरिक परीक्षण परिणाम। क्षैतिज तल पर, 2 m दूरी, 1 m ऊँचाई पर मापा गया।",
+        "es": "Resultados de ensayos internos según la norma europea BS 8628:2022. Medido en plano horizontal, a 2 m de distancia y 1 m de altura."
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "병원균",
+      "ko": "병원균",
+      "tr": {
+        "en": "Pathogen",
+        "zh": "病原菌",
+        "ja": "病原菌",
+        "hi": "रोगाणु",
+        "es": "Patógeno"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "15분 노출 (Log 감소)",
+      "ko": "15분 노출 (Log 감소)",
+      "tr": {
+        "en": "15-min exposure (log reduction)",
+        "zh": "照射15分钟（Log 降低）",
+        "ja": "15分照射（Log減少）",
+        "hi": "15 मिनट एक्सपोज़र (लॉग कमी)",
+        "es": "Exposición de 15 min (reducción log)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "30분 노출 (Log 감소)",
+      "ko": "30분 노출 (Log 감소)",
+      "tr": {
+        "en": "30-min exposure (log reduction)",
+        "zh": "照射30分钟（Log 降低）",
+        "ja": "30分照射（Log減少）",
+        "hi": "30 मिनट एक्सपोज़र (लॉग कमी)",
+        "es": "Exposición de 30 min (reducción log)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "S. aureus",
+      "ko": "S. aureus",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 살균력 시험 (BS 8628:2022)",
+      "base": "6.0",
+      "ko": "6.0",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "E. coli",
+      "ko": "E. coli",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 살균력 시험 (BS 8628:2022)",
+      "base": "5.0",
+      "ko": "5.0",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "C. difficile",
+      "ko": "C. difficile",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "C. albicans",
+      "ko": "C. albicans",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 살균력 시험 (BS 8628:2022)",
+      "base": "5.6",
+      "ko": "5.6",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 살균력 시험 (BS 8628:2022)",
+      "base": "M. peregrinum",
+      "ko": "M. peregrinum",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 살균력 시험 (BS 8628:2022)",
+      "base": "5.1",
+      "ko": "5.1",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 살균력 시험 (BS 8628:2022)",
+      "base": "5.8",
+      "ko": "5.8",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 살균력 시험 (BS 8628:2022)",
+      "base": "대상 장비: Wonder-Ray®-S8W4 · 살균력 99.999% 이상",
+      "ko": "대상 장비: Wonder-Ray®-S8W4 · 살균력 99.999% 이상",
+      "tr": {
+        "en": "Tested unit: Wonder-Ray®-S8W4 · efficacy 99.999% or more",
+        "zh": "测试设备：Wonder-Ray®-S8W4 · 杀菌力99.999%以上",
+        "ja": "対象機器：Wonder-Ray®-S8W4・殺菌力99.999%以上",
+        "hi": "परीक्षित उपकरण: Wonder-Ray®-S8W4 · प्रभावकारिता 99.999% या अधिक",
+        "es": "Equipo ensayado: Wonder-Ray®-S8W4 · eficacia del 99,999 % o más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 살균력 시험 (BS 8628:2022)",
+      "base": "CLINICAL EVALUATION",
+      "ko": "CLINICAL EVALUATION",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "임상평가 결과",
+      "ko": "임상평가 결과",
+      "tr": {
+        "en": "Clinical evaluation results",
+        "zh": "临床评估结果",
+        "ja": "臨床評価結果",
+        "hi": "नैदानिक मूल्यांकन परिणाम",
+        "es": "Resultados de la evaluación clínica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 임상평가 결과",
+      "base": "종합병원 4곳, 장기요양기관 2곳에서 진행한 임상평가 결과입니다.",
+      "ko": "종합병원 4곳, 장기요양기관 2곳에서 진행한 임상평가 결과입니다.",
+      "tr": {
+        "en": "Results of the clinical evaluation at four general hospitals and two long-term care facilities.",
+        "zh": "在4家综合医院和2家长期护理机构进行的临床评估结果。",
+        "ja": "総合病院4か所、長期療養施設2か所で実施した臨床評価の結果です。",
+        "hi": "चार सामान्य अस्पतालों और दो दीर्घकालिक देखभाल केंद्रों में हुए नैदानिक मूल्यांकन के परिणाम।",
+        "es": "Resultados de la evaluación clínica en cuatro hospitales generales y dos centros de cuidados prolongados."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 임상평가 결과",
+      "base": "종합병원 중환자실 1인실 7곳을 포함한 실제 병원 현장에서, 청소만 했을 때보다 UV-C 소독 후 바닥면과 각 접촉 표면의 오염균 수가 검출 한계 수준까지 크게 감소하는 것을 확인했습니다. 특히 바닥면은 청소 후에도 오염균이 높게 남는 경향을 보였으나, UV-C 소독 후에는 모든 측정 지점에서 균일하게 낮은 수준을 유지했습니다.",
+      "ko": "종합병원 중환자실 1인실 7곳을 포함한 실제 병원 현장에서, 청소만 했을 때보다 UV-C 소독 후 바닥면과 각 접촉 표면의 오염균 수가 검출 한계 수준까지 크게 감소하는 것을 확인했습니다. 특히 바닥면은 청소 후에도 오염균이 높게 남는 경향을 보였으나, UV-C 소독 후에는 모든 측정 지점에서 균일하게 낮은 수준을 유지했습니다.",
+      "tr": {
+        "en": "In real hospital settings, including seven single ICU rooms in general hospitals, bacterial counts on floors and touch surfaces fell to near the detection limit after UV-C disinfection, far below cleaning alone. Floors in particular stayed heavily contaminated after cleaning, but after UV-C every measuring point stayed uniformly low.",
+        "zh": "在包括综合医院7间重症监护单人病房在内的真实医院现场，确认UV-C消毒后地面和各接触表面的污染菌数比仅清洁时大幅降低，接近检测极限。特别是地面在清洁后仍有较高的污染菌残留，但UV-C消毒后所有测量点均保持一致的低水平。",
+        "ja": "総合病院の集中治療室個室7室を含む実際の病院現場で、清掃のみの場合に比べUV-C消毒後は床面と各接触表面の汚染菌数が検出限界レベルまで大きく減少することを確認しました。特に床面は清掃後も汚染菌が多く残る傾向がありましたが、UV-C消毒後はすべての測定地点で均一に低いレベルを保ちました。",
+        "hi": "सामान्य अस्पतालों के सात एकल ICU कमरों सहित वास्तविक अस्पताल परिस्थितियों में, UV-C कीटाणुशोधन के बाद फ़र्श और छूने वाली सतहों पर बैक्टीरिया की संख्या केवल सफ़ाई की तुलना में बहुत कम होकर पहचान सीमा के पास पहुँच गई। ख़ासकर फ़र्श सफ़ाई के बाद भी अधिक संदूषित रहे, पर UV-C के बाद हर माप बिंदु पर स्तर समान रूप से कम रहा।",
+        "es": "En entornos hospitalarios reales, incluidas siete habitaciones individuales de UCI de hospitales generales, los recuentos bacterianos en suelos y superficies de contacto cayeron hasta casi el límite de detección tras la desinfección UV-C, muy por debajo de la limpieza sola. En particular, los suelos seguían muy contaminados tras la limpieza, pero tras el UV-C todos los puntos de medición se mantuvieron uniformemente bajos."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 임상평가 결과",
+      "base": "/assets/media/uvc/chart-before.webp",
+      "ko": "/assets/media/uvc/chart-before.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 임상평가 결과",
+      "base": "청소 전",
+      "ko": "청소 전",
+      "tr": {
+        "en": "Before cleaning",
+        "zh": "清洁前",
+        "ja": "清掃前",
+        "hi": "सफ़ाई से पहले",
+        "es": "Antes de limpiar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 임상평가 결과",
+      "base": "다양한 표면에서 오염균이 검출됨",
+      "ko": "다양한 표면에서 오염균이 검출됨",
+      "tr": {
+        "en": "Bacteria detected on many surfaces",
+        "zh": "多种表面检出污染菌",
+        "ja": "さまざまな表面で汚染菌を検出",
+        "hi": "कई सतहों पर बैक्टीरिया पाए गए",
+        "es": "Bacterias detectadas en muchas superficies"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 임상평가 결과",
+      "base": "/assets/media/uvc/chart-after.webp",
+      "ko": "/assets/media/uvc/chart-after.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 임상평가 결과",
+      "base": "일반 청소 후",
+      "ko": "일반 청소 후",
+      "tr": {
+        "en": "After routine cleaning",
+        "zh": "常规清洁后",
+        "ja": "通常清掃後",
+        "hi": "सामान्य सफ़ाई के बाद",
+        "es": "Tras la limpieza habitual"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 임상평가 결과",
+      "base": "일부 오염이 남을 수 있음",
+      "ko": "일부 오염이 남을 수 있음",
+      "tr": {
+        "en": "Some contamination may remain",
+        "zh": "可能残留部分污染",
+        "ja": "一部の汚染が残る場合がある",
+        "hi": "कुछ संदूषण रह सकता है",
+        "es": "Puede quedar algo de contaminación"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 임상평가 결과",
+      "base": "/assets/media/uvc/chart-uvc.webp",
+      "ko": "/assets/media/uvc/chart-uvc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 임상평가 결과",
+      "base": "UV-C 소독 후",
+      "ko": "UV-C 소독 후",
+      "tr": {
+        "en": "After UV-C disinfection",
+        "zh": "UV-C 消毒后",
+        "ja": "UV-C消毒後",
+        "hi": "UV-C कीटाणुशोधन के बाद",
+        "es": "Tras la desinfección UV-C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 임상평가 결과",
+      "base": "오염 수준이 크게 감소함",
+      "ko": "오염 수준이 크게 감소함",
+      "tr": {
+        "en": "Contamination greatly reduced",
+        "zh": "污染水平大幅降低",
+        "ja": "汚染レベルが大きく減少",
+        "hi": "संदूषण में भारी कमी",
+        "es": "Contaminación muy reducida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 임상평가 결과",
+      "base": "종합병원 4곳 · 장기요양기관 2곳 임상평가 · 출처: 「의료환경에 적합한 자외선소독기 개발과 임상평가보고서」(2024년)",
+      "ko": "종합병원 4곳 · 장기요양기관 2곳 임상평가 · 출처: 「의료환경에 적합한 자외선소독기 개발과 임상평가보고서」(2024년)",
+      "tr": {
+        "en": "Clinical evaluation at 4 general hospitals and 2 long-term care facilities · Source: Development and Clinical Evaluation of a UV Disinfector for Healthcare Settings (report, 2024)",
+        "zh": "4家综合医院 · 2家长期护理机构临床评估 · 出处：《适用于医疗环境的紫外线消毒器开发与临床评估报告》（2024年）",
+        "ja": "総合病院4か所・長期療養施設2か所での臨床評価・出典：「医療環境に適した紫外線消毒器の開発と臨床評価報告書」（2024年）",
+        "hi": "4 सामान्य अस्पतालों और 2 दीर्घकालिक देखभाल केंद्रों में नैदानिक मूल्यांकन · स्रोत: स्वास्थ्य-सेवा हेतु UV डिसइन्फेक्टर का विकास और नैदानिक मूल्यांकन (रिपोर्ट, 2024)",
+        "es": "Evaluación clínica en 4 hospitales generales y 2 centros de cuidados prolongados · Fuente: Desarrollo y evaluación clínica de un desinfectante UV para entornos sanitarios (informe, 2024)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 임상평가 결과",
+      "base": "ACCREDITED TESTS",
+      "ko": "ACCREDITED TESTS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "공인 시험성적서",
+      "ko": "공인 시험성적서",
+      "tr": {
+        "en": "Accredited test reports",
+        "zh": "认证检测报告",
+        "ja": "公認試験成績書",
+        "hi": "मान्यता प्राप्त परीक्षण रिपोर्ट",
+        "es": "Informes de ensayo acreditados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공인 시험성적서",
+      "base": "한국산업기술시험원(KTL), 한국화학융합시험연구원(KTR)의 공인 시험 결과입니다.",
+      "ko": "한국산업기술시험원(KTL), 한국화학융합시험연구원(KTR)의 공인 시험 결과입니다.",
+      "tr": {
+        "en": "Accredited test results from the Korea Testing Laboratory (KTL) and the Korea Testing & Research Institute (KTR).",
+        "zh": "韩国产业技术试验院（KTL）和韩国化学融合试验研究院（KTR）的认证测试结果。",
+        "ja": "韓国産業技術試験院（KTL）、韓国化学融合試験研究院（KTR）の公認試験結果です。",
+        "hi": "कोरिया टेस्टिंग लैबोरेटरी (KTL) और कोरिया टेस्टिंग एंड रिसर्च इंस्टीट्यूट (KTR) के मान्यता प्राप्त परीक्षण परिणाम।",
+        "es": "Resultados de ensayos acreditados de Korea Testing Laboratory (KTL) y Korea Testing & Research Institute (KTR)."
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 공인 시험성적서",
+      "base": "Log 5.23",
+      "ko": "Log 5.23",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "대장균(E. coli) 살균소독력 · 99.999% 이상 저감",
+      "ko": "대장균(E. coli) 살균소독력 · 99.999% 이상 저감",
+      "tr": {
+        "en": "E. coli disinfection efficacy · 99.999%+ reduction",
+        "zh": "大肠杆菌（E. coli）杀菌消毒力 · 降低99.999%以上",
+        "ja": "大腸菌（E. coli）殺菌消毒力・99.999%以上低減",
+        "hi": "E. coli कीटाणुशोधन प्रभावकारिता · 99.999% से अधिक कमी",
+        "es": "Eficacia frente a E. coli · reducción del 99,999 % o más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 공인 시험성적서",
+      "base": "KTR 시험성적서 TBK-2024-007080 (2024.11.25)",
+      "ko": "KTR 시험성적서 TBK-2024-007080 (2024.11.25)",
+      "tr": {
+        "en": "KTR test report TBK-2024-007080 (2024-11-25)",
+        "zh": "KTR 检测报告 TBK-2024-007080（2024.11.25）",
+        "ja": "KTR試験成績書 TBK-2024-007080（2024.11.25）",
+        "hi": "KTR परीक्षण रिपोर्ट TBK-2024-007080 (2024-11-25)",
+        "es": "Informe de ensayo KTR TBK-2024-007080 (25/11/2024)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 공인 시험성적서",
+      "base": "Log 5.18",
+      "ko": "Log 5.18",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "황색포도상구균(S. aureus) 살균소독력 · 99.999% 이상 저감",
+      "ko": "황색포도상구균(S. aureus) 살균소독력 · 99.999% 이상 저감",
+      "tr": {
+        "en": "S. aureus disinfection efficacy · 99.999%+ reduction",
+        "zh": "金黄色葡萄球菌（S. aureus）杀菌消毒力 · 降低99.999%以上",
+        "ja": "黄色ブドウ球菌（S. aureus）殺菌消毒力・99.999%以上低減",
+        "hi": "S. aureus कीटाणुशोधन प्रभावकारिता · 99.999% से अधिक कमी",
+        "es": "Eficacia frente a S. aureus · reducción del 99,999 % o más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 공인 시험성적서",
+      "base": "99.9%",
+      "ko": "99.9%",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "부유바이러스 저감율 (phi X174)",
+      "ko": "부유바이러스 저감율 (phi X174)",
+      "tr": {
+        "en": "Airborne virus reduction (phi X174)",
+        "zh": "浮游病毒降低率（phi X174）",
+        "ja": "浮遊ウイルス低減率（phi X174）",
+        "hi": "वायुजनित वायरस कमी (phi X174)",
+        "es": "Reducción de virus en el aire (phi X174)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 공인 시험성적서",
+      "base": "KTL 성적서 24-072340-01-1 (2024.12.04)",
+      "ko": "KTL 성적서 24-072340-01-1 (2024.12.04)",
+      "tr": {
+        "en": "KTL report 24-072340-01-1 (2024-12-04)",
+        "zh": "KTL 报告 24-072340-01-1（2024.12.04）",
+        "ja": "KTL成績書 24-072340-01-1（2024.12.04）",
+        "hi": "KTL रिपोर्ट 24-072340-01-1 (2024-12-04)",
+        "es": "Informe KTL 24-072340-01-1 (04/12/2024)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "부유세균 저감율 (S. epidermidis)",
+      "ko": "부유세균 저감율 (S. epidermidis)",
+      "tr": {
+        "en": "Airborne bacteria reduction (S. epidermidis)",
+        "zh": "浮游细菌降低率（S. epidermidis）",
+        "ja": "浮遊細菌低減率（S. epidermidis）",
+        "hi": "वायुजनित बैक्टीरिया कमी (S. epidermidis)",
+        "es": "Reducción de bacterias en el aire (S. epidermidis)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 공인 시험성적서",
+      "base": "KTL 성적서 24-072340-01-2 (2024.12.04)",
+      "ko": "KTL 성적서 24-072340-01-2 (2024.12.04)",
+      "tr": {
+        "en": "KTL report 24-072340-01-2 (2024-12-04)",
+        "zh": "KTL 报告 24-072340-01-2（2024.12.04）",
+        "ja": "KTL成績書 24-072340-01-2（2024.12.04）",
+        "hi": "KTL रिपोर्ट 24-072340-01-2 (2024-12-04)",
+        "es": "Informe KTL 24-072340-01-2 (04/12/2024)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 공인 시험성적서",
+      "base": "0.007 ppm",
+      "ko": "0.007 ppm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "측정 오존 농도 · 실내 기준 0.06 ppm 이하",
+      "ko": "측정 오존 농도 · 실내 기준 0.06 ppm 이하",
+      "tr": {
+        "en": "Measured ozone · indoor limit 0.06 ppm or less",
+        "zh": "实测臭氧浓度 · 室内标准0.06 ppm以下",
+        "ja": "測定オゾン濃度・室内基準0.06 ppm以下",
+        "hi": "मापी गई ओज़ोन · इनडोर सीमा 0.06 ppm या कम",
+        "es": "Ozono medido · límite interior de 0,06 ppm o menos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 공인 시험성적서",
+      "base": "KTL 성적서 24-072340-01-3 (2024.12.10)",
+      "ko": "KTL 성적서 24-072340-01-3 (2024.12.10)",
+      "tr": {
+        "en": "KTL report 24-072340-01-3 (2024-12-10)",
+        "zh": "KTL 报告 24-072340-01-3（2024.12.10）",
+        "ja": "KTL成績書 24-072340-01-3（2024.12.10）",
+        "hi": "KTL रिपोर्ट 24-072340-01-3 (2024-12-10)",
+        "es": "Informe KTL 24-072340-01-3 (10/12/2024)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 공인 시험성적서",
+      "base": "KC",
+      "ko": "KC",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "방송통신기자재등의 적합등록",
+      "ko": "방송통신기자재등의 적합등록",
+      "tr": {
+        "en": "Broadcasting and communication equipment conformity registration",
+        "zh": "广播通信器材合格注册",
+        "ja": "放送通信機器等の適合登録",
+        "hi": "प्रसारण एवं संचार उपकरण अनुरूपता पंजीकरण",
+        "es": "Registro de conformidad de equipos de radiodifusión y comunicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 공인 시험성적서",
+      "base": "등록번호 R-R-LU0-WonderRay-W12 (2025.04.29)",
+      "ko": "등록번호 R-R-LU0-WonderRay-W12 (2025.04.29)",
+      "tr": {
+        "en": "Registration no. R-R-LU0-WonderRay-W12 (2025-04-29)",
+        "zh": "注册号 R-R-LU0-WonderRay-W12（2025.04.29）",
+        "ja": "登録番号 R-R-LU0-WonderRay-W12（2025.04.29）",
+        "hi": "पंजीकरण सं. R-R-LU0-WonderRay-W12 (2025-04-29)",
+        "es": "N.º de registro R-R-LU0-WonderRay-W12 (29/04/2025)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공인 시험성적서",
+      "base": "CERTIFICATES & IP",
+      "ko": "CERTIFICATES & IP",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "제품 인증과 지적재산권",
+      "ko": "제품 인증과 지적재산권",
+      "tr": {
+        "en": "Certifications and intellectual property",
+        "zh": "产品认证与知识产权",
+        "ja": "製品認証と知的財産権",
+        "hi": "प्रमाणन और बौद्धिक संपदा",
+        "es": "Certificaciones y propiedad intelectual"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-patent.webp",
+      "ko": "/assets/media/uvc/cert-patent.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "등록특허 · 자외선을 이용한 살균기",
+      "ko": "등록특허 · 자외선을 이용한 살균기",
+      "tr": {
+        "en": "Registered patent · UV sterilizer",
+        "zh": "注册专利 · 利用紫外线的杀菌器",
+        "ja": "登録特許・紫外線を利用した殺菌器",
+        "hi": "पंजीकृत पेटेंट · UV स्टेरिलाइज़र",
+        "es": "Patente registrada · esterilizador UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 제품 인증과 지적재산권",
+      "base": "등록번호 10-2771631",
+      "ko": "등록번호 10-2771631",
+      "tr": {
+        "en": "Registration no. 10-2771631",
+        "zh": "注册号 10-2771631",
+        "ja": "登録番号 10-2771631",
+        "hi": "पंजीकरण सं. 10-2771631",
+        "es": "N.º de registro 10-2771631"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-kc.webp",
+      "ko": "/assets/media/uvc/cert-kc.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "방송통신기자재등 적합등록",
+      "ko": "방송통신기자재등 적합등록",
+      "tr": {
+        "en": "Broadcasting and communication equipment conformity registration (KC)",
+        "zh": "广播通信器材合格注册（KC）",
+        "ja": "放送通信機器等の適合登録（KC）",
+        "hi": "प्रसारण एवं संचार उपकरण अनुरूपता पंजीकरण (KC)",
+        "es": "Registro de conformidad de equipos de radiodifusión y comunicación (KC)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 제품 인증과 지적재산권",
+      "base": "R-R-LU0-WonderRay-W12 · 모델 LTZ-WonderRay-W12",
+      "ko": "R-R-LU0-WonderRay-W12 · 모델 LTZ-WonderRay-W12",
+      "tr": {
+        "en": "R-R-LU0-WonderRay-W12 · model LTZ-WonderRay-W12",
+        "zh": "R-R-LU0-WonderRay-W12 · 型号 LTZ-WonderRay-W12",
+        "ja": "R-R-LU0-WonderRay-W12・モデル LTZ-WonderRay-W12",
+        "hi": "R-R-LU0-WonderRay-W12 · मॉडल LTZ-WonderRay-W12",
+        "es": "R-R-LU0-WonderRay-W12 · modelo LTZ-WonderRay-W12"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-ktl-virus.webp",
+      "ko": "/assets/media/uvc/cert-ktl-virus.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "KTL 부유바이러스 저감 시험",
+      "ko": "KTL 부유바이러스 저감 시험",
+      "tr": {
+        "en": "KTL airborne virus reduction test",
+        "zh": "KTL 浮游病毒降低测试",
+        "ja": "KTL浮遊ウイルス低減試験",
+        "hi": "KTL वायुजनित वायरस कमी परीक्षण",
+        "es": "Ensayo KTL de reducción de virus en el aire"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 제품 인증과 지적재산권",
+      "base": "결과 99.9%",
+      "ko": "결과 99.9%",
+      "tr": {
+        "en": "Result: 99.9%",
+        "zh": "结果 99.9%",
+        "ja": "結果 99.9%",
+        "hi": "परिणाम: 99.9%",
+        "es": "Resultado: 99,9 %"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-ktl-bacteria.webp",
+      "ko": "/assets/media/uvc/cert-ktl-bacteria.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "KTL 부유세균 저감 시험",
+      "ko": "KTL 부유세균 저감 시험",
+      "tr": {
+        "en": "KTL airborne bacteria reduction test",
+        "zh": "KTL 浮游细菌降低测试",
+        "ja": "KTL浮遊細菌低減試験",
+        "hi": "KTL वायुजनित बैक्टीरिया कमी परीक्षण",
+        "es": "Ensayo KTL de reducción de bacterias en el aire"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-ktl-ozone.webp",
+      "ko": "/assets/media/uvc/cert-ktl-ozone.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "KTL 오존 발생 관련 시험",
+      "ko": "KTL 오존 발생 관련 시험",
+      "tr": {
+        "en": "KTL ozone generation test",
+        "zh": "KTL 臭氧产生相关测试",
+        "ja": "KTLオゾン発生関連試験",
+        "hi": "KTL ओज़ोन उत्पादन परीक्षण",
+        "es": "Ensayo KTL de generación de ozono"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 제품 인증과 지적재산권",
+      "base": "결과 최대 0.007 ppm",
+      "ko": "결과 최대 0.007 ppm",
+      "tr": {
+        "en": "Result: max. 0.007 ppm",
+        "zh": "结果 最高 0.007 ppm",
+        "ja": "結果 最大0.007 ppm",
+        "hi": "परिणाम: अधिकतम 0.007 ppm",
+        "es": "Resultado: máx. 0,007 ppm"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 제품 인증과 지적재산권",
+      "base": "/assets/media/uvc/cert-ktr.webp",
+      "ko": "/assets/media/uvc/cert-ktr.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 제품 인증과 지적재산권",
+      "base": "KTR 살균소독력 시험",
+      "ko": "KTR 살균소독력 시험",
+      "tr": {
+        "en": "KTR disinfection efficacy test",
+        "zh": "KTR 杀菌消毒力测试",
+        "ja": "KTR殺菌消毒力試験",
+        "hi": "KTR कीटाणुशोधन प्रभावकारिता परीक्षण",
+        "es": "Ensayo KTR de eficacia desinfectante"
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 설명 · 제품 인증과 지적재산권",
+      "base": "TBK-2024-007080",
+      "ko": "TBK-2024-007080",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 제품 인증과 지적재산권",
+      "base": "디자인특허 등록번호 30-1329825",
+      "ko": "디자인특허 등록번호 30-1329825",
+      "tr": {
+        "en": "Design patent registration no. 30-1329825",
+        "zh": "外观专利注册号 30-1329825",
+        "ja": "意匠特許 登録番号 30-1329825",
+        "hi": "डिज़ाइन पेटेंट पंजीकरण सं. 30-1329825",
+        "es": "Patente de diseño n.º 30-1329825"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 제품 인증과 지적재산권",
+      "base": "OZONE",
+      "ko": "OZONE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "오존 관련 데이터",
+      "ko": "오존 관련 데이터",
+      "tr": {
+        "en": "Ozone data",
+        "zh": "臭氧相关数据",
+        "ja": "オゾン関連データ",
+        "hi": "ओज़ोन डेटा",
+        "es": "Datos de ozono"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 오존 관련 데이터",
+      "base": "오존이 발생할 수 있는 특정 파장을 차단하는 설계입니다.",
+      "ko": "오존이 발생할 수 있는 특정 파장을 차단하는 설계입니다.",
+      "tr": {
+        "en": "Designed to block the specific wavelengths that can produce ozone.",
+        "zh": "阻断可能产生臭氧的特定波长的设计。",
+        "ja": "オゾンを発生させ得る特定波長を遮断する設計です。",
+        "hi": "ओज़ोन बनाने वाली विशिष्ट तरंगदैर्ध्य को रोकने के लिए डिज़ाइन किया गया।",
+        "es": "Diseñado para bloquear las longitudes de onda que pueden generar ozono."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 오존 관련 데이터",
+      "base": "측정 오존 발생 농도",
+      "ko": "측정 오존 발생 농도",
+      "tr": {
+        "en": "Measured ozone generation",
+        "zh": "实测臭氧产生浓度",
+        "ja": "測定オゾン発生濃度",
+        "hi": "मापा गया ओज़ोन उत्पादन",
+        "es": "Generación de ozono medida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 오존 관련 데이터",
+      "base": "KTL 시험, 2024.12.10",
+      "ko": "KTL 시험, 2024.12.10",
+      "tr": {
+        "en": "KTL test, 2024-12-10",
+        "zh": "KTL 测试，2024.12.10",
+        "ja": "KTL試験、2024.12.10",
+        "hi": "KTL परीक्षण, 2024-12-10",
+        "es": "Ensayo KTL, 10/12/2024"
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 오존 관련 데이터",
+      "base": "0.06 ppm 이하",
+      "ko": "0.06 ppm 이하",
+      "tr": {
+        "en": "0.06 ppm or less",
+        "zh": "0.06 ppm 以下",
+        "ja": "0.06 ppm以下",
+        "hi": "0.06 ppm या कम",
+        "es": "0,06 ppm o menos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 오존 관련 데이터",
+      "base": "실내 오존 농도 기준",
+      "ko": "실내 오존 농도 기준",
+      "tr": {
+        "en": "Indoor ozone limit",
+        "zh": "室内臭氧浓度标准",
+        "ja": "室内オゾン濃度基準",
+        "hi": "इनडोर ओज़ोन सीमा",
+        "es": "Límite de ozono en interiores"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 오존 관련 데이터",
+      "base": "측정값은 기준치의 약 12% 수준",
+      "ko": "측정값은 기준치의 약 12% 수준",
+      "tr": {
+        "en": "About 12% of the limit",
+        "zh": "实测值约为标准值的12%",
+        "ja": "測定値は基準値の約12%",
+        "hi": "सीमा का लगभग 12%",
+        "es": "Alrededor del 12 % del límite"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 오존 관련 데이터",
+      "base": "Wonder-Ray®는 오존이 발생할 수 있는 특정 파장을 차단해 공기 중 오존 발생을 억제합니다. 램프에는 특수 필름을 코팅해 외부 충격에 의한 파손을 줄이고, 유사시 사람을 보호합니다.",
+      "ko": "Wonder-Ray®는 오존이 발생할 수 있는 특정 파장을 차단해 공기 중 오존 발생을 억제합니다. 램프에는 특수 필름을 코팅해 외부 충격에 의한 파손을 줄이고, 유사시 사람을 보호합니다.",
+      "tr": {
+        "en": "Wonder-Ray® blocks the specific wavelengths that can produce ozone, suppressing ozone in the air. The lamps carry a special protective film that reduces breakage from impact and protects people if a lamp does break.",
+        "zh": "Wonder-Ray® 阻断可能产生臭氧的特定波长，抑制空气中臭氧的产生。灯管涂有特殊薄膜，可减少外部冲击造成的破损，并在意外时保护人员。",
+        "ja": "Wonder-Ray®はオゾンを発生させ得る特定波長を遮断し、空気中のオゾン発生を抑えます。ランプには特殊フィルムをコーティングし、外部衝撃による破損を減らし、万一の際に人を守ります。",
+        "hi": "Wonder-Ray® ओज़ोन बनाने वाली विशिष्ट तरंगदैर्ध्य को रोककर हवा में ओज़ोन बनने से रोकता है। लैंप पर विशेष सुरक्षात्मक फ़िल्म है जो झटके से टूटने को कम करती है और लैंप टूटने पर लोगों की रक्षा करती है।",
+        "es": "Wonder-Ray® bloquea las longitudes de onda que pueden generar ozono y así lo suprime en el aire. Las lámparas llevan una película protectora especial que reduce las roturas por impacto y protege a las personas si una lámpara se rompe."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 오존 관련 데이터",
+      "base": "SAFETY GUIDE",
+      "ko": "SAFETY GUIDE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "사용 안전 가이드",
+      "ko": "사용 안전 가이드",
+      "tr": {
+        "en": "Safety guide",
+        "zh": "使用安全指南",
+        "ja": "使用安全ガイド",
+        "hi": "सुरक्षा मार्गदर्शिका",
+        "es": "Guía de seguridad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사용 안전 가이드",
+      "base": "제품별로 권장되는 사용 환경과 안전 수칙입니다.",
+      "ko": "제품별로 권장되는 사용 환경과 안전 수칙입니다.",
+      "tr": {
+        "en": "Recommended operating conditions and safety rules for each product.",
+        "zh": "各产品建议的使用环境和安全守则。",
+        "ja": "製品ごとに推奨される使用環境と安全上の注意です。",
+        "hi": "हर उत्पाद के लिए अनुशंसित उपयोग शर्तें और सुरक्षा नियम।",
+        "es": "Condiciones de uso recomendadas y normas de seguridad de cada producto."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사용 안전 가이드",
+      "base": "Wonder-Ray®-S8W4 (254nm)",
+      "ko": "Wonder-Ray®-S8W4 (254nm)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "반드시 사람이 없는 공간에서만 작동하세요.",
+      "ko": "반드시 사람이 없는 공간에서만 작동하세요.",
+      "tr": {
+        "en": "Operate only in unoccupied rooms.",
+        "zh": "必须仅在无人空间运行。",
+        "ja": "必ず無人の空間でのみ作動させてください。",
+        "hi": "केवल ख़ाली कमरों में ही चलाएँ।",
+        "es": "Utilícelo solo en espacios desocupados."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "작동 중에는 기기를 직접 바라보거나 신체 일부를 노출하지 마세요.",
+      "ko": "작동 중에는 기기를 직접 바라보거나 신체 일부를 노출하지 마세요.",
+      "tr": {
+        "en": "Do not look directly at the unit or expose any part of your body while it runs.",
+        "zh": "运行中请勿直视设备或暴露身体任何部位。",
+        "ja": "作動中は機器を直接見たり身体の一部を露出したりしないでください。",
+        "hi": "चलते समय उपकरण की ओर सीधे न देखें और शरीर का कोई भाग खुला न रखें।",
+        "es": "No mire directamente el equipo ni exponga ninguna parte del cuerpo mientras funciona."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "병실 크기와 구조에 맞는 적정 조사 시간을 시뮬레이션으로 산출해 사용하세요 (권장 30분 이상).",
+      "ko": "병실 크기와 구조에 맞는 적정 조사 시간을 시뮬레이션으로 산출해 사용하세요 (권장 30분 이상).",
+      "tr": {
+        "en": "Use the exposure time calculated by simulation for the room's size and layout (30 minutes or more recommended).",
+        "zh": "请使用根据病房大小和结构模拟计算的适当照射时间（建议30分钟以上）。",
+        "ja": "病室の大きさと構造に合う適正照射時間をシミュレーションで算出して使用してください（推奨30分以上）。",
+        "hi": "कमरे के आकार और बनावट के अनुसार सिमुलेशन से निकाला गया एक्सपोज़र समय उपयोग करें (30 मिनट या अधिक की सलाह)।",
+        "es": "Utilice el tiempo de exposición calculado por simulación según el tamaño y la distribución de la sala (se recomiendan 30 minutos o más)."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "기기 무상 A/S 보증 기간은 1년, 램프 사용 보증시간은 5,000시간이며 누적 사용시간이 본체에 표시됩니다.",
+      "ko": "기기 무상 A/S 보증 기간은 1년, 램프 사용 보증시간은 5,000시간이며 누적 사용시간이 본체에 표시됩니다.",
+      "tr": {
+        "en": "The unit has a 1-year free service warranty and the lamps a 5,000-hour warranty; cumulative operating hours are shown on the unit.",
+        "zh": "设备免费保修1年，灯管保用5,000小时，累计使用时间显示在主机上。",
+        "ja": "本体の無償A/S保証は1年、ランプ使用保証時間は5,000時間で、累積使用時間が本体に表示されます。",
+        "hi": "उपकरण पर 1 वर्ष की मुफ़्त सेवा वारंटी और लैंप पर 5,000 घंटे की वारंटी है; कुल संचालन घंटे उपकरण पर दिखते हैं।",
+        "es": "El equipo tiene 1 año de garantía de servicio gratuito y las lámparas 5.000 horas; las horas acumuladas se muestran en el equipo."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 사용 안전 가이드",
+      "base": "Wonder-Ray® Far-UVC (222nm)",
+      "ko": "Wonder-Ray® Far-UVC (222nm)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "사람이 있는 공간에서도 사용할 수 있으나, 타입별 권장 설치 거리와 조사 범위를 지켜 설치하세요.",
+      "ko": "사람이 있는 공간에서도 사용할 수 있으나, 타입별 권장 설치 거리와 조사 범위를 지켜 설치하세요.",
+      "tr": {
+        "en": "It can be used with people present, but install it at the recommended distance and irradiation range for each type.",
+        "zh": "可在有人空间使用，但请遵守各型号建议的安装距离和照射范围。",
+        "ja": "人がいる空間でも使用できますが、タイプ別の推奨設置距離と照射範囲を守って設置してください。",
+        "hi": "इसे लोगों की उपस्थिति में उपयोग किया जा सकता है, पर हर टाइप की अनुशंसित स्थापना दूरी और विकिरण सीमा का पालन करें।",
+        "es": "Puede usarse con personas presentes, pero instálelo respetando la distancia y el alcance recomendados para cada tipo."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "공간 크기에 맞는 모델(타입 A~C)을 선택하면 더 효과적으로 살균할 수 있습니다.",
+      "ko": "공간 크기에 맞는 모델(타입 A~C)을 선택하면 더 효과적으로 살균할 수 있습니다.",
+      "tr": {
+        "en": "Choosing the model (Type A–C) that matches the room size gives more effective disinfection.",
+        "zh": "选择与空间大小相符的型号（A~C型）可更有效地杀菌。",
+        "ja": "空間の大きさに合うモデル（タイプA〜C）を選ぶと、より効果的に殺菌できます。",
+        "hi": "कमरे के आकार के अनुसार मॉडल (टाइप A–C) चुनने से कीटाणुशोधन अधिक प्रभावी होता है।",
+        "es": "Elegir el modelo (tipo A–C) adecuado al tamaño del espacio desinfecta con mayor eficacia."
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 사용 안전 가이드",
+      "base": "램프 사용 보증시간은 5,000시간이며, 사용 환경에 따라 최대 약 8,000시간까지 사용할 수 있습니다. 기기 무상 A/S 보증 기간은 1년입니다.",
+      "ko": "램프 사용 보증시간은 5,000시간이며, 사용 환경에 따라 최대 약 8,000시간까지 사용할 수 있습니다. 기기 무상 A/S 보증 기간은 1년입니다.",
+      "tr": {
+        "en": "Lamps are warranted for 5,000 hours and can last up to about 8,000 hours depending on conditions. The unit has a 1-year free service warranty.",
+        "zh": "灯管保用5,000小时，视使用环境最长可用约8,000小时。设备免费保修期为1年。",
+        "ja": "ランプ使用保証時間は5,000時間で、使用環境により最大約8,000時間使用できます。本体の無償A/S保証期間は1年です。",
+        "hi": "लैंप पर 5,000 घंटे की वारंटी है और परिस्थितियों के अनुसार ये लगभग 8,000 घंटे तक चल सकते हैं। उपकरण पर 1 वर्ष की मुफ़्त सेवा वारंटी है।",
+        "es": "Las lámparas tienen 5.000 horas de garantía y pueden durar hasta unas 8.000 horas según las condiciones. El equipo tiene 1 año de garantía de servicio gratuito."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 사용 안전 가이드",
+      "base": "* 실제 사용 환경에 따라 살균 효과가 다를 수 있습니다.",
+      "ko": "* 실제 사용 환경에 따라 살균 효과가 다를 수 있습니다.",
+      "tr": {
+        "en": "* Disinfection results may vary with actual operating conditions.",
+        "zh": "* 实际杀菌效果可能因使用环境而异。",
+        "ja": "* 実際の使用環境により殺菌効果は異なる場合があります。",
+        "hi": "* वास्तविक उपयोग परिस्थितियों के अनुसार कीटाणुशोधन प्रभाव भिन्न हो सकता है।",
+        "es": "* El efecto germicida puede variar según las condiciones reales de uso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 사용 안전 가이드",
+      "base": "COMPARE",
+      "ko": "COMPARE",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "254nm · 222nm 비교",
+      "ko": "254nm · 222nm 비교",
+      "tr": {
+        "en": "254 nm vs 222 nm",
+        "zh": "254nm · 222nm 对比",
+        "ja": "254nm・222nmの比較",
+        "hi": "254 nm बनाम 222 nm",
+        "es": "254 nm frente a 222 nm"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "구분",
+      "ko": "구분",
+      "tr": {
+        "en": "Type",
+        "zh": "类别",
+        "ja": "区分",
+        "hi": "प्रकार",
+        "es": "Tipo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "254nm · Wonder-Ray®-S8W4",
+      "ko": "254nm · Wonder-Ray®-S8W4",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "222nm · Far-UVC",
+      "ko": "222nm · Far-UVC",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "사용 가능 환경",
+      "ko": "사용 가능 환경",
+      "tr": {
+        "en": "Where it can be used",
+        "zh": "可使用环境",
+        "ja": "使用可能な環境",
+        "hi": "उपयोग का वातावरण",
+        "es": "Dónde se puede usar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "사람이 없는 공간 전용",
+      "ko": "사람이 없는 공간 전용",
+      "tr": {
+        "en": "Unoccupied spaces only",
+        "zh": "仅限无人空间",
+        "ja": "無人の空間専用",
+        "hi": "केवल ख़ाली स्थान",
+        "es": "Solo espacios vacíos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "사람이 있는 공간에서도 사용 가능",
+      "ko": "사람이 있는 공간에서도 사용 가능",
+      "tr": {
+        "en": "Can be used with people present",
+        "zh": "有人空间也可使用",
+        "ja": "人がいる空間でも使用可能",
+        "hi": "लोगों की उपस्थिति में उपयोग संभव",
+        "es": "Se puede usar con personas presentes"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "살균 방식",
+      "ko": "살균 방식",
+      "tr": {
+        "en": "Disinfection method",
+        "zh": "杀菌方式",
+        "ja": "殺菌方式",
+        "hi": "कीटाणुशोधन विधि",
+        "es": "Método de desinfección"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "고출력 직접 조사",
+      "ko": "고출력 직접 조사",
+      "tr": {
+        "en": "High-output direct exposure",
+        "zh": "高功率直接照射",
+        "ja": "高出力の直接照射",
+        "hi": "उच्च-आउटपुट प्रत्यक्ष एक्सपोज़र",
+        "es": "Exposición directa de alta potencia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "표피까지만 도달하는 저침투 조사",
+      "ko": "표피까지만 도달하는 저침투 조사",
+      "tr": {
+        "en": "Low-penetration exposure that reaches only the outer skin layer",
+        "zh": "仅到达表皮的低穿透照射",
+        "ja": "表皮までしか届かない低浸透照射",
+        "hi": "केवल त्वचा की बाहरी परत तक पहुँचने वाला कम-प्रवेश एक्सपोज़र",
+        "es": "Exposición de baja penetración que solo alcanza la capa externa de la piel"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "살균력",
+      "ko": "살균력",
+      "tr": {
+        "en": "Germicidal efficacy",
+        "zh": "杀菌力",
+        "ja": "殺菌力",
+        "hi": "कीटाणुनाशक क्षमता",
+        "es": "Eficacia germicida"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": ">99.999% (5 Log)",
+      "ko": ">99.999% (5 Log)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "E. coli · S. enterica 99.9%",
+      "ko": "E. coli · S. enterica 99.9%",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "피부 TLV",
+      "ko": "피부 TLV",
+      "tr": {
+        "en": "Skin TLV",
+        "zh": "皮肤TLV",
+        "ja": "皮膚TLV",
+        "hi": "त्वचा TLV",
+        "es": "TLV cutáneo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "10 mJ/cm²",
+      "ko": "10 mJ/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "479 mJ/cm²",
+      "ko": "479 mJ/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "소비 전력",
+      "ko": "소비 전력",
+      "tr": {
+        "en": "Power consumption",
+        "zh": "功耗",
+        "ja": "消費電力",
+        "hi": "बिजली खपत",
+        "es": "Consumo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "1,850W",
+      "ko": "1,850W",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "6W ~ 30W (타입별)",
+      "ko": "6W ~ 30W (타입별)",
+      "tr": {
+        "en": "6–30 W (by type)",
+        "zh": "6W ~ 30W（按型号）",
+        "ja": "6W〜30W（タイプ別）",
+        "hi": "6–30 W (टाइप के अनुसार)",
+        "es": "6–30 W (según el tipo)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "대표 형태",
+      "ko": "대표 형태",
+      "tr": {
+        "en": "Typical form",
+        "zh": "典型形态",
+        "ja": "代表的な形態",
+        "hi": "प्रमुख रूप",
+        "es": "Formato típico"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "이동형 소독 장비",
+      "ko": "이동형 소독 장비",
+      "tr": {
+        "en": "Mobile disinfection unit",
+        "zh": "移动式消毒设备",
+        "ja": "移動式消毒装置",
+        "hi": "मोबाइल कीटाणुशोधन उपकरण",
+        "es": "Equipo de desinfección móvil"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "고정형 소형 램프 모듈",
+      "ko": "고정형 소형 램프 모듈",
+      "tr": {
+        "en": "Fixed compact lamp module",
+        "zh": "固定式小型灯模块",
+        "ja": "固定式小型ランプモジュール",
+        "hi": "स्थिर कॉम्पैक्ट लैंप मॉड्यूल",
+        "es": "Módulo de lámpara compacto fijo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · 254nm · 222nm 비교",
+      "base": "대표 적용처",
+      "ko": "대표 적용처",
+      "tr": {
+        "en": "Typical applications",
+        "zh": "典型应用场所",
+        "ja": "代表的な適用先",
+        "hi": "प्रमुख उपयोग स्थान",
+        "es": "Aplicaciones típicas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "병실, 무인 소독이 가능한 시설 공간",
+      "ko": "병실, 무인 소독이 가능한 시설 공간",
+      "tr": {
+        "en": "Patient rooms and facilities that can be disinfected when empty",
+        "zh": "病房及可无人消毒的设施空间",
+        "ja": "病室、無人消毒が可能な施設空間",
+        "hi": "मरीज़ कक्ष और ख़ाली होने पर कीटाणुरहित किए जा सकने वाले स्थान",
+        "es": "Habitaciones e instalaciones que pueden desinfectarse vacías"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · 254nm · 222nm 비교",
+      "base": "진료실, 사무실, 카페, 대중교통 등 상주 공간",
+      "ko": "진료실, 사무실, 카페, 대중교통 등 상주 공간",
+      "tr": {
+        "en": "Occupied spaces such as clinics, offices, cafés and public transport",
+        "zh": "诊室、办公室、咖啡馆、公共交通等常驻空间",
+        "ja": "診療室、オフィス、カフェ、公共交通など人が常駐する空間",
+        "hi": "क्लिनिक, कार्यालय, कैफ़े और सार्वजनिक परिवहन जैसे भरे स्थान",
+        "es": "Espacios ocupados como consultas, oficinas, cafeterías y transporte público"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 254nm · 222nm 비교",
+      "base": "UV-C 소독 솔루션 보기",
+      "ko": "UV-C 소독 솔루션 보기",
+      "tr": {
+        "en": "View UV-C disinfection solutions",
+        "zh": "查看UV-C消毒解决方案",
+        "ja": "UV-C消毒ソリューションを見る",
+        "hi": "UV-C कीटाणुशोधन समाधान देखें",
+        "es": "Ver soluciones de desinfección UV-C"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 254nm · 222nm 비교",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

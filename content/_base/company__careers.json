@@ -1,0 +1,263 @@
+{
+  "tr": {
+    "채용정보 | 리트젠 LICHTZEN": {
+      "en": "Careers | LICHTZEN",
+      "zh": "招聘信息 | LICHTZEN",
+      "ja": "採用情報 | LICHTZEN",
+      "hi": "करियर | LICHTZEN",
+      "es": "Empleo | LICHTZEN"
+    },
+    "리트젠 채용 안내. UV·IR 광원과 경화·건조 장비의 설계·제조·연구 분야 모집 직무와 지원 방법은 관리부로 문의해 주세요.": {
+      "en": "Careers at LICHTZEN: design, manufacturing and R&D roles in UV/IR light sources and curing and drying equipment. Contact Management Support to apply.",
+      "zh": "LICHTZEN招聘信息：UV·IR光源及固化·干燥设备的设计、制造、研发职位。应聘方式请咨询管理部。",
+      "ja": "LICHTZEN採用案内。UV・IR光源と硬化・乾燥装置の設計・製造・研究分野の募集職種と応募方法は管理部までお問い合わせください。",
+      "hi": "LICHTZEN में करियर: UV/IR प्रकाश स्रोतों और क्योरिंग व ड्रायिंग उपकरणों में डिज़ाइन, निर्माण और R&D पद। आवेदन के लिए प्रबंधन विभाग से संपर्क करें।",
+      "es": "Empleo en LICHTZEN: puestos de diseño, fabricación e I+D en fuentes de luz UV/IR y equipos de curado y secado. Consulte a Administración para postularse."
+    },
+    "리트젠 소개": {
+      "en": "About LICHTZEN",
+      "zh": "LICHTZEN简介",
+      "ja": "LICHTZENについて",
+      "hi": "LICHTZEN के बारे में",
+      "es": "Acerca de LICHTZEN"
+    },
+    "인사말": {
+      "en": "Greeting",
+      "zh": "致辞",
+      "ja": "ごあいさつ",
+      "hi": "अभिवादन",
+      "es": "Saludo"
+    },
+    "연혁": {
+      "en": "History",
+      "zh": "发展历程",
+      "ja": "沿革",
+      "hi": "इतिहास",
+      "es": "Historia"
+    },
+    "사업부·조직": {
+      "en": "Divisions & organization",
+      "zh": "事业部与组织",
+      "ja": "事業部・組織",
+      "hi": "विभाग और संगठन",
+      "es": "Divisiones y organización"
+    },
+    "특허·인증": {
+      "en": "Patents & certificates",
+      "zh": "专利与认证",
+      "ja": "特許・認証",
+      "hi": "पेटेंट और प्रमाणपत्र",
+      "es": "Patentes y certificados"
+    },
+    "채용": {
+      "en": "Careers",
+      "zh": "招聘",
+      "ja": "採用情報",
+      "hi": "करियर",
+      "es": "Empleo"
+    },
+    "오시는 길": {
+      "en": "Location",
+      "zh": "交通指南",
+      "ja": "アクセス",
+      "hi": "स्थान",
+      "es": "Ubicación"
+    },
+    "CAREERS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "빛의 기술을 함께 만들어 갈 동료.": {
+      "en": "Colleagues to build light technology with us.",
+      "zh": "与我们一起打造光的技术。",
+      "ja": "光の技術を共につくる仲間。",
+      "hi": "प्रकाश की तकनीक साथ मिलकर बनाने वाले सहकर्मी।",
+      "es": "Compañeros para crear juntos la tecnología de la luz."
+    },
+    "리트젠의 채용 절차와 지원 안내입니다.": {
+      "en": "Hiring process and how to apply at LICHTZEN.",
+      "zh": "LICHTZEN的招聘流程与应聘指南。",
+      "ja": "LICHTZENの採用プロセスと応募案内です。",
+      "hi": "LICHTZEN की भर्ती प्रक्रिया और आवेदन जानकारी।",
+      "es": "Proceso de selección y cómo postularse en LICHTZEN."
+    },
+    "함께 만드는": {
+      "en": "Together we build",
+      "zh": "共同打造的",
+      "ja": "共につくる",
+      "hi": "साथ मिलकर बनाई जाने वाली",
+      "es": "Tecnología de aplicación"
+    },
+    "광응용 기술": {
+      "en": "light application technology",
+      "zh": "光应用技术",
+      "ja": "光応用技術",
+      "hi": "प्रकाश अनुप्रयोग तकनीक",
+      "es": "de la luz que creamos juntos"
+    },
+    "신입·경력 수시 모집": {
+      "en": "New graduates and experienced hires, year-round",
+      "zh": "随时招聘应届生及有经验者",
+      "ja": "新卒・経験者随時募集",
+      "hi": "नए और अनुभवी उम्मीदवारों की नियमित भर्ती",
+      "es": "Contratación continua de recién titulados y profesionales con experiencia"
+    },
+    "채용 안내": {
+      "en": "Recruitment",
+      "zh": "招聘指南",
+      "ja": "採用案内",
+      "hi": "भर्ती जानकारी",
+      "es": "Información de empleo"
+    },
+    "모집 직무와 지원 가능 여부는 관리부에 문의해 주세요. 희망 직무의 채용이 진행되지 않을 때에도 관련 안내를 받을 수 있습니다.": {
+      "en": "Please contact the Administration Department about open positions and eligibility. Even when your preferred role is not open, we can let you know about related opportunities.",
+      "zh": "招聘职位及是否可应聘，请咨询管理部。即使目前没有您期望职位的招聘，也可获得相关信息。",
+      "ja": "募集職種や応募の可否は管理部にお問い合わせください。希望職種の採用がない場合でもご案内いたします。",
+      "hi": "खुले पदों और आवेदन की पात्रता के लिए प्रबंधन विभाग से संपर्क करें। आपके इच्छित पद की भर्ती न होने पर भी आपको जानकारी दी जाएगी।",
+      "es": "Consulte al Departamento de Administración los puestos abiertos y si puede postularse. Le informaremos aunque no haya contratación para el puesto que desea."
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "서류전형": {
+      "en": "Document screening",
+      "zh": "简历筛选",
+      "ja": "書類選考",
+      "hi": "दस्तावेज़ समीक्षा",
+      "es": "Revisión de documentos"
+    },
+    "직무 관련 경력·역량 검토": {
+      "en": "Review of relevant experience and skills",
+      "zh": "审核与职位相关的经历和能力",
+      "ja": "職務に関連する経歴・能力の審査",
+      "hi": "पद से जुड़े अनुभव और क्षमता की समीक्षा",
+      "es": "Revisión de experiencia y competencias para el puesto"
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "면접": {
+      "en": "Interview",
+      "zh": "面试",
+      "ja": "面接",
+      "hi": "साक्षात्कार",
+      "es": "Entrevista"
+    },
+    "임원·부서장 개별 면접": {
+      "en": "Individual interviews with executives and department heads",
+      "zh": "高管·部门负责人单独面试",
+      "ja": "役員・部門長による個別面接",
+      "hi": "अधिकारियों और विभाग प्रमुखों के साथ व्यक्तिगत साक्षात्कार",
+      "es": "Entrevistas individuales con directivos y jefes de departamento"
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "처우 협의": {
+      "en": "Terms discussion",
+      "zh": "待遇协商",
+      "ja": "処遇協議",
+      "hi": "शर्तों पर बातचीत",
+      "es": "Negociación de condiciones"
+    },
+    "직급·처우 수준 결정": {
+      "en": "Position and compensation decided",
+      "zh": "确定职级与待遇",
+      "ja": "職級・処遇の決定",
+      "hi": "पद और वेतन स्तर का निर्धारण",
+      "es": "Definición de categoría y condiciones"
+    },
+    "04": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "최종 안내": {
+      "en": "Final notice",
+      "zh": "最终通知",
+      "ja": "最終案内",
+      "hi": "अंतिम सूचना",
+      "es": "Aviso final"
+    },
+    "합격 및 입사 절차 안내": {
+      "en": "Offer and onboarding guidance",
+      "zh": "录用及入职手续说明",
+      "ja": "合格および入社手続きのご案内",
+      "hi": "चयन और नियुक्ति प्रक्रिया की जानकारी",
+      "es": "Información sobre la aceptación y el proceso de incorporación"
+    },
+    "관리부 채용 문의": {
+      "en": "Recruiting inquiries: Administration Department",
+      "zh": "管理部招聘咨询",
+      "ja": "管理部 採用お問い合わせ",
+      "hi": "भर्ती संबंधी पूछताछ: प्रबंधन विभाग",
+      "es": "Consultas de empleo: Administración"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "ltz@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

@@ -1,0 +1,1369 @@
+{
+  "tr": {
+    "UV 경화 시스템·맞춤 설비·컨베이어 | 리트젠 LICHTZEN": {
+      "en": "UV Curing Systems, Custom Equipment & Conveyors | LICHTZEN",
+      "zh": "UV固化系统·定制设备·输送机 | LICHTZEN",
+      "ja": "UV硬化システム・カスタム設備・コンベア | LICHTZEN",
+      "hi": "UV क्योरिंग सिस्टम, कस्टम उपकरण और कन्वेयर | LICHTZEN",
+      "es": "Sistemas de curado UV, equipos a medida y transportadores | LICHTZEN"
+    },
+    "1995년 설립한 UV·IR 광원과 경화·건조 장비 제조사. UV 램프·UV LED·MIR 램프부터 맞춤형 UV 경화 시스템과 컨베이어까지 공정 조건에 맞춰 검토합니다.": {
+      "en": "Korean maker of UV/IR light sources and curing and drying equipment since 1995: UV lamps, UV LEDs, MIR lamps, custom UV curing systems and conveyors.",
+      "zh": "成立于1995年的UV·IR光源及固化·干燥设备制造商。从UV灯、UV LED、MIR灯到定制UV固化系统和输送机，按工艺条件进行评估。",
+      "ja": "1995年設立のUV・IR光源と硬化・乾燥装置のメーカー。UVランプ・UV LED・MIRランプからカスタムUV硬化システム、コンベアまで工程条件に合わせて検討します。",
+      "hi": "1995 से UV/IR प्रकाश स्रोतों और क्योरिंग व ड्रायिंग उपकरणों की कोरियाई निर्माता: UV लैंप, UV LED, MIR लैंप, कस्टम UV क्योरिंग सिस्टम और कन्वेयर।",
+      "es": "Fabricante coreano de fuentes de luz UV/IR y equipos de curado y secado desde 1995: lámparas UV, UV LED, lámparas MIR, sistemas de curado UV a medida y transportadores."
+    },
+    "UV 램프가 소재를 경화하는 리트젠 장비": {
+      "en": "LICHTZEN equipment curing material with a UV lamp",
+      "zh": "LICHTZEN设备中UV灯正在固化材料",
+      "ja": "UVランプが材料を硬化するLICHTZENの装置",
+      "hi": "सामग्री को क्योर करता UV लैंप वाला LICHTZEN उपकरण",
+      "es": "Equipo LICHTZEN con lámpara UV curando un material"
+    },
+    "UV 램프부터\n생산 라인 전체까지": {
+      "en": "From UV lamps\nto entire production lines",
+      "zh": "从UV灯管\n到整条生产线",
+      "ja": "UVランプから\n生産ライン全体まで",
+      "hi": "UV लैंप से\nपूरी उत्पादन लाइन तक",
+      "es": "Desde la lámpara UV\nhasta toda la línea de producción"
+    },
+    "광원을 이해하고 직접 만드는 기술,\n공정의 해답을 설계하고 완성하는 엔지니어링": {
+      "en": "Technology that understands and builds its own light sources,\nengineering that designs and delivers answers for your process",
+      "zh": "理解并亲自制造光源的技术，\n为工艺设计并实现解决方案的工程能力",
+      "ja": "光源を理解し自ら作る技術、\n工程の答えを設計し完成させるエンジニアリング",
+      "hi": "प्रकाश स्रोतों को समझने और स्वयं बनाने की तकनीक,\nआपकी प्रक्रिया का समाधान डिज़ाइन कर पूरा करने वाली इंजीनियरिंग",
+      "es": "Tecnología que entiende y fabrica sus propias fuentes de luz,\ningeniería que diseña y completa la solución para su proceso"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "WHY LICHTZEN?": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "광원을 만드는 회사가": {
+      "en": "A light source maker",
+      "zh": "自己生产光源的公司",
+      "ja": "光源をつくる会社が",
+      "hi": "प्रकाश स्रोत बनाने वाली कंपनी",
+      "es": "Un fabricante de fuentes de luz"
+    },
+    "장비와 라인을 설계합니다.": {
+      "en": "that designs systems and lines.",
+      "zh": "设计设备与生产线。",
+      "ja": "装置とラインを設計します。",
+      "hi": "उपकरण और लाइन डिज़ाइन करती है।",
+      "es": "que diseña equipos y líneas."
+    },
+    "UV 램프와 LED 모듈을 직접 만들기 때문에, 공정에 맞는 광원부터 장비와 생산라인까지 여러 업체를 거칠 필요가 없습니다.": {
+      "en": "Because we make our own UV lamps and LED modules, you don't need several suppliers for the light source, equipment and production line that fit your process.",
+      "zh": "我们自行生产UV灯管和LED模组，从适合工艺的光源到设备和生产线，无需经过多家供应商。",
+      "ja": "UVランプとLEDモジュールを自社で製造しているため、工程に合う光源から装置、生産ラインまで複数の業者を通す必要がありません。",
+      "hi": "हम अपने UV लैंप और LED मॉड्यूल खुद बनाते हैं, इसलिए प्रकाश स्रोत, उपकरण और उत्पादन लाइन के लिए कई आपूर्तिकर्ताओं की ज़रूरत नहीं।",
+      "es": "Como fabricamos nuestras propias lámparas UV y módulos LED, no necesita varios proveedores para la fuente de luz, el equipo y la línea de producción."
+    },
+    "리트젠이 한 번에 검토하고 끝까지 책임집니다.": {
+      "en": "LICHTZEN reviews it all at once and takes responsibility to the end.",
+      "zh": "由LICHTZEN一次性评估，并负责到底。",
+      "ja": "LICHTZENがまとめて検討し、最後まで責任を持ちます。",
+      "hi": "LICHTZEN सब कुछ एक साथ जाँचता है और अंत तक ज़िम्मेदारी लेता है।",
+      "es": "LICHTZEN lo revisa todo de una vez y responde hasta el final."
+    },
+    "SINCE 1995": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "31년의 광기술, 고객의 생산성을 바꾸다": {
+      "en": "31 years of light technology, changing our customers' productivity",
+      "zh": "31年光技术，改变客户的生产力",
+      "ja": "31年の光技術が、お客様の生産性を変える",
+      "hi": "31 वर्षों की प्रकाश तकनीक, ग्राहकों की उत्पादकता बदलती है",
+      "es": "31 años de tecnología de la luz que transforman la productividad"
+    },
+    "1995년 UV 장비로 시작해 UV LED 경화, IR 건조, UV-C 살균까지 광원 응용 분야를 넓혀 왔습니다.": {
+      "en": "Starting with UV systems in 1995, we have expanded into UV LED curing, IR drying and UV-C disinfection.",
+      "zh": "1995年从UV设备起步，逐步扩展到UV LED固化、IR干燥和UV-C杀菌。",
+      "ja": "1995年にUV装置から始まり、UV LED硬化、IR乾燥、UV-C殺菌へと光源応用分野を広げてきました。",
+      "hi": "1995 में UV उपकरणों से शुरुआत करके हमने UV LED क्योरिंग, IR ड्रायिंग और UV-C कीटाणुशोधन तक विस्तार किया है।",
+      "es": "Empezamos en 1995 con equipos UV y hemos ampliado al curado UV LED, el secado IR y la desinfección UV-C."
+    },
+    "IN-HOUSE LIGHT SOURCES": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "빛의 시작부터, 직접 만듭니다": {
+      "en": "We make it ourselves, from the source of the light",
+      "zh": "从光的源头开始，亲自制造",
+      "ja": "光の源から、自社でつくります",
+      "hi": "प्रकाश की शुरुआत से, हम खुद बनाते हैं",
+      "es": "Lo fabricamos nosotros, desde el origen de la luz"
+    },
+    "수은·메탈할라이드·갈륨 UV 램프와 MIR·NIR 램프, UV·IR LED를 군포 공장에서 생산합니다.": {
+      "en": "Mercury, metal halide and gallium UV lamps, MIR/NIR lamps and UV/IR LEDs are produced in our Gunpo factory.",
+      "zh": "汞灯、金属卤化物灯、镓灯等UV灯管以及MIR·NIR灯管、UV·IR LED均在军浦工厂生产。",
+      "ja": "水銀・メタルハライド・ガリウムのUVランプ、MIR・NIRランプ、UV・IR LEDを軍浦工場で生産しています。",
+      "hi": "मरकरी, मेटल हैलाइड और गैलियम UV लैंप, MIR·NIR लैंप और UV·IR LED हमारी गुनपो फ़ैक्टरी में बनते हैं।",
+      "es": "Lámparas UV de mercurio, halogenuros metálicos y galio, lámparas MIR·NIR y LED UV·IR se producen en nuestra fábrica de Gunpo."
+    },
+    "CUSTOM & SAMPLE TEST": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "오리지널을 넘어, 더 나은 대안": {
+      "en": "Beyond the original, a better alternative",
+      "zh": "超越原装，更好的替代",
+      "ja": "オリジナルを超える、より良い代替",
+      "hi": "मूल से आगे, एक बेहतर विकल्प",
+      "es": "Más allá del original, una alternativa mejor"
+    },
+    "단종·수입 램프의 대체품과 소량 주문을 제작하고, 샘플 테스트로 경화 조건을 먼저 확인합니다.": {
+      "en": "We build replacements for discontinued or imported lamps in small quantities and confirm curing conditions with sample tests first.",
+      "zh": "可小批量制作停产或进口灯管的替代品，并先通过样品测试确认固化条件。",
+      "ja": "生産終了品や輸入ランプの代替品を少量から製作し、サンプルテストで硬化条件を先に確認します。",
+      "hi": "बंद हो चुके या आयातित लैंप के विकल्प कम मात्रा में बनाते हैं और सैंपल परीक्षण से पहले क्योरिंग शर्तें जाँचते हैं।",
+      "es": "Fabricamos sustitutos de lámparas descatalogadas o importadas en pocas unidades y confirmamos antes las condiciones de curado con muestras."
+    },
+    "OPTICAL & THERMAL DESIGN": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "감이 아닌 데이터로, 빛의 성능을 설계": {
+      "en": "Designing light performance with data, not guesswork",
+      "zh": "用数据而非感觉，设计光的性能",
+      "ja": "勘ではなくデータで、光の性能を設計",
+      "hi": "अनुमान नहीं, डेटा से प्रकाश का प्रदर्शन डिज़ाइन",
+      "es": "Diseñamos el rendimiento de la luz con datos, no con intuición"
+    },
+    "광학 시뮬레이션과 방열·기류 해석, 광측정 장비 22대로 조도 균일도와 수명을 설계합니다.": {
+      "en": "Optical simulation, thermal and airflow analysis and 22 light measurement instruments shape uniformity and lifetime.",
+      "zh": "通过光学仿真、散热与气流分析以及22台光测量设备设计照度均匀性和寿命。",
+      "ja": "光学シミュレーション、放熱・気流解析、22台の光測定機器で照度均一性と寿命を設計します。",
+      "hi": "ऑप्टिकल सिमुलेशन, ताप व वायु प्रवाह विश्लेषण और 22 प्रकाश मापन उपकरणों से एकरूपता और जीवनकाल डिज़ाइन करते हैं।",
+      "es": "Con simulación óptica, análisis térmico y de flujo de aire y 22 equipos de medición de luz diseñamos la uniformidad y la vida útil."
+    },
+    "LINE INTEGRATION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "장비 하나부터 생산라인 전체까지": {
+      "en": "From a single machine to the entire production line",
+      "zh": "从一台设备到整条生产线",
+      "ja": "装置1台から生産ライン全体まで",
+      "hi": "एक मशीन से पूरी उत्पादन लाइन तक",
+      "es": "Desde un solo equipo hasta toda la línea de producción"
+    },
+    "15m 조립 라인과 관계사 오성유니콘의 컨베이어·40m 라인 조립 역량으로 생산 라인 단위를 맡습니다.": {
+      "en": "A 15 m assembly line and our affiliate Ohsung Unicon's conveyors and 40 m line assembly let us take on whole production lines.",
+      "zh": "依托15米装配线以及关联公司Ohsung Unicon的输送机和40米生产线装配能力，承接整条生产线。",
+      "ja": "15mの組立ラインと関連会社Ohsung Uniconのコンベア・40mライン組立能力で、生産ライン単位で対応します。",
+      "hi": "15 मीटर असेंबली लाइन और सहयोगी कंपनी Ohsung Unicon के कन्वेयर व 40 मीटर लाइन असेंबली क्षमता से पूरी उत्पादन लाइन सँभालते हैं।",
+      "es": "Con una línea de montaje de 15 m y los transportadores y la capacidad de montaje de líneas de 40 m de nuestra filial Ohsung Unicon, asumimos líneas completas."
+    },
+    "QUALITY & GLOBAL": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "39개국의 산업 현장, 우리의 기술이 작동합니다": {
+      "en": "Our technology at work in industries across 39 countries",
+      "zh": "我们的技术在39个国家的产业现场运转",
+      "ja": "39か国の産業現場で、私たちの技術が稼働しています",
+      "hi": "39 देशों के उद्योगों में हमारी तकनीक काम कर रही है",
+      "es": "Nuestra tecnología funciona en la industria de 39 países"
+    },
+    "ISO 9001·ISO 14001 인증과 등록 특허 18건, 39개국 공급 경험을 갖추고 있습니다.": {
+      "en": "ISO 9001 and ISO 14001 certified, 18 registered patents and supply experience in 39 countries.",
+      "zh": "通过ISO 9001·ISO 14001认证，拥有18项注册专利，产品供应至39个国家。",
+      "ja": "ISO 9001・ISO 14001認証、登録特許18件、39か国への供給実績があります。",
+      "hi": "ISO 9001·ISO 14001 प्रमाणित, 18 पंजीकृत पेटेंट और 39 देशों में आपूर्ति का अनुभव।",
+      "es": "Certificaciones ISO 9001 e ISO 14001, 18 patentes registradas y suministro a 39 países."
+    },
+    "ALL-IN-ONE SOLUTION": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "광원부터 생산라인까지,": {
+      "en": "From light source to production line,",
+      "zh": "从光源到生产线，",
+      "ja": "光源から生産ラインまで、",
+      "hi": "प्रकाश स्रोत से उत्पादन लाइन तक,",
+      "es": "De la fuente de luz a la línea de producción,"
+    },
+    "한 곳에서 해결하세요.": {
+      "en": "solved in one place.",
+      "zh": "一站式解决。",
+      "ja": "一か所で解決。",
+      "hi": "एक ही जगह समाधान।",
+      "es": "resuelto en un solo lugar."
+    },
+    "램프, LED, 경화·건조 장비, 생산라인까지 여러 업체를 거칠 필요 없이 리트젠 단 한 곳에서 상담부터 설계, 제작까지 진행할 수 있습니다.": {
+      "en": "Lamps, LEDs, curing and drying equipment and entire production lines: no need for several suppliers. With LICHTZEN alone, you go from consultation to design and manufacturing.",
+      "zh": "从灯管、LED、固化·干燥设备到生产线，无需经过多家供应商，只需LICHTZEN一家即可完成从咨询、设计到制造的全过程。",
+      "ja": "ランプ、LED、硬化・乾燥装置、生産ラインまで、複数の業者を通さずLICHTZEN一社だけで相談から設計、製作まで進められます。",
+      "hi": "लैंप, LED, क्योरिंग·ड्रायिंग उपकरण और उत्पादन लाइन तक — कई आपूर्तिकर्ताओं के बिना, केवल LICHTZEN में परामर्श से डिज़ाइन और निर्माण तक।",
+      "es": "Lámparas, LED, equipos de curado y secado y líneas de producción: sin varios proveedores, solo con LICHTZEN, de la consulta al diseño y la fabricación."
+    },
+    "01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 01": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공정 분석": {
+      "en": "Process analysis",
+      "zh": "工艺分析",
+      "ja": "工程分析",
+      "hi": "प्रक्रिया विश्लेषण",
+      "es": "Análisis del proceso"
+    },
+    "소재와 생산 속도, 목표 온도, 설치 공간을 확인해 필요한 조건을 정리합니다.": {
+      "en": "We check materials, line speed, target temperature and installation space to define what you need.",
+      "zh": "确认材料、生产速度、目标温度和安装空间，整理所需条件。",
+      "ja": "材料、生産速度、目標温度、設置スペースを確認し、必要な条件を整理します。",
+      "hi": "सामग्री, लाइन गति, लक्ष्य तापमान और जगह जाँचकर ज़रूरी शर्तें तय करते हैं।",
+      "es": "Revisamos materiales, velocidad de línea, temperatura objetivo y espacio para definir sus requisitos."
+    },
+    "02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 02": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "광원 선정 및 테스트": {
+      "en": "Light source selection & testing",
+      "zh": "光源选型与测试",
+      "ja": "光源選定・テスト",
+      "hi": "प्रकाश स्रोत चयन व परीक्षण",
+      "es": "Selección y prueba de la fuente de luz"
+    },
+    "후보 램프·LED로 고객의 소재에 직접 경화·건조 테스트를 진행합니다.": {
+      "en": "We run curing and drying tests on your own material with candidate lamps and LEDs.",
+      "zh": "用候选灯管·LED直接在客户材料上进行固化·干燥测试。",
+      "ja": "候補のランプ・LEDで、お客様の材料に直接硬化・乾燥テストを行います。",
+      "hi": "संभावित लैंप·LED से आपकी सामग्री पर सीधे क्योरिंग·ड्रायिंग परीक्षण करते हैं।",
+      "es": "Probamos el curado y secado en su propio material con lámparas y LED candidatos."
+    },
+    "03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 03": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "장비 및 생산라인 설계": {
+      "en": "Equipment & line design",
+      "zh": "设备与生产线设计",
+      "ja": "装置・生産ライン設計",
+      "hi": "उपकरण व लाइन डिज़ाइन",
+      "es": "Diseño del equipo y la línea"
+    },
+    "광학·열·기구·제어를 설계하고 컨베이어를 포함한 라인 구성을 확정합니다.": {
+      "en": "We design the optics, thermal, mechanics and controls, and finalize the line layout including conveyors.",
+      "zh": "设计光学·热·机构·控制，并确定包括输送机在内的生产线配置。",
+      "ja": "光学・熱・機構・制御を設計し、コンベアを含むライン構成を確定します。",
+      "hi": "ऑप्टिक्स, थर्मल, मैकेनिक्स व कंट्रोल डिज़ाइन कर कन्वेयर सहित लाइन तय करते हैं।",
+      "es": "Diseñamos óptica, térmica, mecánica y control, y cerramos la línea con transportadores."
+    },
+    "04": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 04": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제작 및 품질 검증": {
+      "en": "Manufacturing & quality verification",
+      "zh": "制造与质量验证",
+      "ja": "製作・品質検証",
+      "hi": "निर्माण व गुणवत्ता सत्यापन",
+      "es": "Fabricación y verificación de calidad"
+    },
+    "자체 공장에서 조립한 뒤 광량과 온도를 측정해 확인하고 출하합니다.": {
+      "en": "Assembled in our own factory, then shipped after irradiance and temperature are measured.",
+      "zh": "在自有工厂组装后，测量光量和温度确认后出货。",
+      "ja": "自社工場で組み立て、光量と温度を測定・確認して出荷します。",
+      "hi": "अपनी फ़ैक्टरी में असेंबल कर, प्रकाश व तापमान मापकर भेजते हैं।",
+      "es": "Se monta en nuestra propia fábrica y se envía tras medir irradiancia y temperatura."
+    },
+    "05": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 05": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "납품 및 설치": {
+      "en": "Delivery & installation",
+      "zh": "交付与安装",
+      "ja": "納品・設置",
+      "hi": "डिलीवरी व इंस्टॉलेशन",
+      "es": "Entrega e instalación"
+    },
+    "설치 조건을 미리 협의하고 납품 후 운전 방법을 안내합니다.": {
+      "en": "We agree on installation conditions in advance and show you how to operate it after delivery.",
+      "zh": "提前协商安装条件，交付后指导操作方法。",
+      "ja": "設置条件を事前に協議し、納品後に運転方法をご案内します。",
+      "hi": "इंस्टॉलेशन शर्तें पहले तय कर, डिलीवरी के बाद संचालन बताते हैं।",
+      "es": "Acordamos antes las condiciones de instalación y le explicamos el manejo tras la entrega."
+    },
+    "06": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "STEP 06": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "운영 및 유지보수": {
+      "en": "Operation & maintenance",
+      "zh": "运行与维护",
+      "ja": "運用・保守",
+      "hi": "संचालन व रखरखाव",
+      "es": "Operación y mantenimiento"
+    },
+    "교체 램프와 부품 공급, A/S로 가동 이후에도 계속 지원합니다.": {
+      "en": "Replacement lamps, parts and service keep supporting you after start-up.",
+      "zh": "通过替换灯管、零部件供应和售后服务，在投产后持续支持。",
+      "ja": "交換ランプや部品の供給、アフターサービスで稼働後も継続して支援します。",
+      "hi": "बदलने वाले लैंप, पुर्ज़े और सर्विस से शुरू होने के बाद भी सहायता देते हैं।",
+      "es": "Lámparas de repuesto, piezas y servicio técnico le siguen apoyando tras la puesta en marcha."
+    },
+    "엔지니어링 4단계 자세히 보기": {
+      "en": "See our four-step engineering",
+      "zh": "查看工程四步详情",
+      "ja": "エンジニアリング4ステップを詳しく見る",
+      "hi": "चार चरणों वाली इंजीनियरिंग देखें",
+      "es": "Ver la ingeniería en cuatro pasos"
+    },
+    "PRODUCTS & SYSTEMS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공정에 맞는 광원과 시스템.": {
+      "en": "Light sources and systems for your process.",
+      "zh": "适合工艺的光源与系统。",
+      "ja": "工程に合った光源とシステム。",
+      "hi": "आपकी प्रक्रिया के लिए प्रकाश स्रोत और सिस्टम।",
+      "es": "Fuentes de luz y sistemas para su proceso."
+    },
+    "UV·LED·IR 광원부터 맞춤형 경화·건조 시스템까지.": {
+      "en": "From UV·LED·IR light sources to custom curing and drying systems.",
+      "zh": "从UV·LED·IR光源到定制固化·干燥系统。",
+      "ja": "UV・LED・IR光源から特注の硬化・乾燥システムまで。",
+      "hi": "UV·LED·IR प्रकाश स्रोतों से कस्टम क्योरिंग·ड्रायिंग सिस्टम तक।",
+      "es": "De fuentes de luz UV·LED·IR a sistemas de curado y secado a medida."
+    },
+    "UV 경화·맞춤 설비": {
+      "en": "UV curing & custom systems",
+      "zh": "UV固化与定制设备",
+      "ja": "UV硬化・特注装置",
+      "hi": "UV क्योरिंग और अनुकूलित सिस्टम",
+      "es": "Curado UV y sistemas a medida"
+    },
+    "UV LED 경화 시스템": {
+      "en": "UV LED curing systems",
+      "zh": "UV LED固化系统",
+      "ja": "UV LED硬化システム",
+      "hi": "UV LED क्योरिंग सिस्टम",
+      "es": "Sistemas de curado UV LED"
+    },
+    "IR·MIR 건조 시스템": {
+      "en": "IR / MIR drying systems",
+      "zh": "IR／MIR干燥系统",
+      "ja": "IR・MIR乾燥システム",
+      "hi": "IR / MIR सुखाने के सिस्टम",
+      "es": "Sistemas de secado IR / MIR"
+    },
+    "산업용 UV·IR 램프": {
+      "en": "Industrial UV / IR lamps",
+      "zh": "工业UV／IR灯管",
+      "ja": "産業用UV・IRランプ",
+      "hi": "औद्योगिक UV / IR लैंप",
+      "es": "Lámparas UV / IR industriales"
+    },
+    "UV 모듈 시스템": {
+      "en": "UV module system",
+      "zh": "UV模块系统",
+      "ja": "UVモジュールシステム",
+      "hi": "UV मॉड्यूल सिस्टम",
+      "es": "Sistema de módulos UV"
+    },
+    "소재와 생산 조건에 맞는 경화 설비.": {
+      "en": "Curing systems matched to your material and production conditions.",
+      "zh": "适合材料和生产条件的固化设备。",
+      "ja": "材料と生産条件に合った硬化装置。",
+      "hi": "आपकी सामग्री और उत्पादन शर्तों के अनुरूप क्योरिंग उपकरण।",
+      "es": "Equipos de curado adaptados a su material y condiciones de producción."
+    },
+    "공정·설비 검토": {
+      "en": "Process·system review",
+      "zh": "工艺·设备评估",
+      "ja": "工程・装置の検討",
+      "hi": "प्रक्रिया·उपकरण समीक्षा",
+      "es": "Revisión de proceso·equipo"
+    },
+    "UV 경화": {
+      "en": "UV curing",
+      "zh": "UV固化",
+      "ja": "UV硬化",
+      "hi": "UV क्योरिंग",
+      "es": "Curado UV"
+    },
+    "자세히 보기": {
+      "en": "Learn more",
+      "zh": "了解详情",
+      "ja": "詳しく見る",
+      "hi": "और जानें",
+      "es": "Ver más"
+    },
+    "Linear Type UV LED": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "파장·조사 영역·냉각 조건으로 검토합니다.": {
+      "en": "Reviewed by wavelength, irradiation area and cooling.",
+      "zh": "按波长、照射区域和冷却条件评估。",
+      "ja": "波長・照射領域・冷却条件で検討します。",
+      "hi": "तरंगदैर्ध्य, विकिरण क्षेत्र और कूलिंग के आधार पर समीक्षा।",
+      "es": "Se revisa por longitud de onda, área de irradiación y refrigeración."
+    },
+    "UV LED": {
+      "en": "UV LED",
+      "zh": "UV LED",
+      "ja": "UV LED",
+      "hi": "UV LED",
+      "es": "UV LED"
+    },
+    "파장·조사 영역": {
+      "en": "Wavelength & irradiation area",
+      "zh": "波长·照射区域",
+      "ja": "波長・照射領域",
+      "hi": "तरंगदैर्ध्य व क्षेत्र",
+      "es": "Longitud de onda y área"
+    },
+    "IR 가열·건조 장비": {
+      "en": "IR heating & drying equipment",
+      "zh": "IR加热·干燥设备",
+      "ja": "IR加熱・乾燥装置",
+      "hi": "IR हीटिंग·ड्रायिंग उपकरण",
+      "es": "Equipo de calentamiento y secado IR"
+    },
+    "소재와 목표 온도·이송 조건을 검토합니다.": {
+      "en": "Reviewed by material, target temperature and conveying conditions.",
+      "zh": "按材料、目标温度和输送条件评估。",
+      "ja": "材料と目標温度・搬送条件を検討します。",
+      "hi": "सामग्री, लक्ष्य तापमान और परिवहन शर्तों के आधार पर समीक्षा।",
+      "es": "Se revisa por material, temperatura objetivo y condiciones de transporte."
+    },
+    "가열·건조": {
+      "en": "Heating·drying",
+      "zh": "加热·干燥",
+      "ja": "加熱・乾燥",
+      "hi": "हीटिंग·ड्रायिंग",
+      "es": "Calentamiento·secado"
+    },
+    "목표 온도": {
+      "en": "Target temperature",
+      "zh": "目标温度",
+      "ja": "目標温度",
+      "hi": "लक्ष्य तापमान",
+      "es": "Temperatura objetivo"
+    },
+    "수은(Hg) 램프": {
+      "en": "Mercury (Hg) lamp",
+      "zh": "汞(Hg)灯",
+      "ja": "水銀(Hg)ランプ",
+      "hi": "पारा (Hg) लैंप",
+      "es": "Lámpara de mercurio (Hg)"
+    },
+    "신규 선정부터 기존 광원의 교체 사양까지.": {
+      "en": "From new selection to replacement specs for existing light sources.",
+      "zh": "从新选型到现有光源的替换规格。",
+      "ja": "新規選定から既存光源の交換仕様まで。",
+      "hi": "नए चयन से मौजूदा प्रकाश स्रोत के प्रतिस्थापन विनिर्देश तक।",
+      "es": "Desde la selección nueva hasta las especificaciones de reemplazo."
+    },
+    "광원·교체": {
+      "en": "Light sources·replacement",
+      "zh": "光源·更换",
+      "ja": "光源・交換",
+      "hi": "प्रकाश स्रोत·प्रतिस्थापन",
+      "es": "Fuentes de luz·reemplazo"
+    },
+    "소량 제작": {
+      "en": "Small-lot production",
+      "zh": "小批量制作",
+      "ja": "少量製作",
+      "hi": "छोटे लॉट उत्पादन",
+      "es": "Lotes pequeños"
+    },
+    "APPLICATIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공정에서 시작하는 솔루션.": {
+      "en": "Solutions built around your process.",
+      "zh": "从工艺出发的解决方案。",
+      "ja": "工程から始まるソリューション。",
+      "hi": "आपकी प्रक्रिया पर आधारित समाधान।",
+      "es": "Soluciones basadas en su proceso."
+    },
+    "적용 분야와 설치 조건에 맞는 시스템을 확인하세요.": {
+      "en": "Find systems that fit your application and installation conditions.",
+      "zh": "查看适合您应用领域和安装条件的系统。",
+      "ja": "用途分野と設置条件に合ったシステムをご確認ください。",
+      "hi": "अपने अनुप्रयोग और स्थापना शर्तों के अनुरूप सिस्टम देखें।",
+      "es": "Encuentre sistemas adecuados a su aplicación y condiciones de instalación."
+    },
+    "필름·연속 생산 적용 장비": {
+      "en": "Equipment for film & continuous production",
+      "zh": "薄膜·连续生产应用设备",
+      "ja": "フィルム・連続生産向け装置",
+      "hi": "फ़िल्म और निरंतर उत्पादन के उपकरण",
+      "es": "Equipos para película y producción continua"
+    },
+    "필름·연속 생산": {
+      "en": "Film & continuous production",
+      "zh": "薄膜与连续生产",
+      "ja": "フィルム・連続生産",
+      "hi": "फिल्म और निरंतर उत्पादन",
+      "es": "Película y producción continua"
+    },
+    "필름·광학 소재의 경화·코팅·연속 이송 공정.": {
+      "en": "Curing, coating and continuous transport of film and optical materials.",
+      "zh": "薄膜·光学材料的固化·涂布·连续输送工艺。",
+      "ja": "フィルム・光学材料の硬化・コーティング・連続搬送工程。",
+      "hi": "फ़िल्म व ऑप्टिकल सामग्री की क्योरिंग, कोटिंग और निरंतर परिवहन।",
+      "es": "Curado, recubrimiento y transporte continuo de películas y materiales ópticos."
+    },
+    "유효 조사 폭·이송 속도": {
+      "en": "Effective width & line speed",
+      "zh": "有效照射宽度·输送速度",
+      "ja": "有効照射幅・搬送速度",
+      "hi": "प्रभावी चौड़ाई व गति",
+      "es": "Ancho efectivo y velocidad"
+    },
+    "냉각·코터 모듈": {
+      "en": "Cooling & coater modules",
+      "zh": "冷却·涂布模块",
+      "ja": "冷却・コーターモジュール",
+      "hi": "कूलिंग व कोटर मॉड्यूल",
+      "es": "Refrigeración y recubridor"
+    },
+    "PCB·인쇄·코팅 적용 장비": {
+      "en": "PCB, printing & coating equipment",
+      "zh": "PCB·印刷·涂布应用设备",
+      "ja": "PCB・印刷・コーティングの適用装置",
+      "hi": "PCB, प्रिंटिंग व कोटिंग उपकरण",
+      "es": "Equipo para PCB, impresión y recubrimiento"
+    },
+    "PCB·인쇄·코팅": {
+      "en": "PCB, printing & coating",
+      "zh": "PCB、印刷与涂布",
+      "ja": "PCB・印刷・塗工",
+      "hi": "PCB, प्रिंटिंग और कोटिंग",
+      "es": "PCB, impresión y recubrimiento"
+    },
+    "PCB·인쇄 기재의 인쇄·코팅 후 UV 경화.": {
+      "en": "UV curing after printing and coating on PCBs and printed substrates.",
+      "zh": "PCB·印刷基材印刷·涂布后的UV固化。",
+      "ja": "PCB・印刷基材の印刷・コーティング後のUV硬化。",
+      "hi": "PCB व प्रिंटेड सब्सट्रेट पर प्रिंटिंग·कोटिंग के बाद UV क्योरिंग।",
+      "es": "Curado UV tras impresión y recubrimiento de PCB y sustratos impresos."
+    },
+    "기판 폭·이송 조건": {
+      "en": "Board width & transport",
+      "zh": "基板宽度·输送条件",
+      "ja": "基板幅・搬送条件",
+      "hi": "बोर्ड चौड़ाई व परिवहन",
+      "es": "Ancho de placa y transporte"
+    },
+    "램프 구성·설치 공간": {
+      "en": "Lamp layout & space",
+      "zh": "灯管配置·安装空间",
+      "ja": "ランプ構成・設置スペース",
+      "hi": "लैंप व्यवस्था व स्थान",
+      "es": "Lámparas y espacio"
+    },
+    "정밀 본딩 적용 장비": {
+      "en": "Equipment for precision bonding",
+      "zh": "精密粘接应用设备",
+      "ja": "精密接着向け装置",
+      "hi": "सटीक बॉन्डिंग के उपकरण",
+      "es": "Equipos para unión de precisión"
+    },
+    "정밀 본딩": {
+      "en": "Precision bonding",
+      "zh": "精密粘接",
+      "ja": "精密接着",
+      "hi": "सटीक बॉन्डिंग",
+      "es": "Unión de precisión"
+    },
+    "카메라 모듈·디스플레이 접착 부위의 UV 조사.": {
+      "en": "UV irradiation of bonded areas in camera modules and displays.",
+      "zh": "摄像头模组·显示屏粘接部位的UV照射。",
+      "ja": "カメラモジュール・ディスプレイ接着部へのUV照射。",
+      "hi": "कैमरा मॉड्यूल व डिस्प्ले के बॉन्डिंग हिस्सों पर UV विकिरण।",
+      "es": "Irradiación UV de zonas de unión en módulos de cámara y pantallas."
+    },
+    "조사 면적·거리": {
+      "en": "Irradiation area & distance",
+      "zh": "照射面积·距离",
+      "ja": "照射面積・距離",
+      "hi": "क्षेत्र व दूरी",
+      "es": "Área y distancia"
+    },
+    "스팟·선형·면형 광원": {
+      "en": "Spot, line & area sources",
+      "zh": "点·线·面光源",
+      "ja": "スポット・ライン・エリア光源",
+      "hi": "स्पॉट, लाइन व एरिया स्रोत",
+      "es": "Fuentes puntuales, lineales y de área"
+    },
+    "IR 가열·건조 적용 장비": {
+      "en": "IR heating & drying equipment",
+      "zh": "IR加热·干燥应用设备",
+      "ja": "IR加熱・乾燥の適用装置",
+      "hi": "IR हीटिंग·ड्रायिंग उपकरण",
+      "es": "Equipo de calentamiento y secado IR"
+    },
+    "IR 가열·건조": {
+      "en": "IR heating & drying",
+      "zh": "IR加热与干燥",
+      "ja": "IR加熱・乾燥",
+      "hi": "IR हीटिंग और सुखाना",
+      "es": "Calentamiento y secado IR"
+    },
+    "도료·코팅 소재의 가열·건조 공정.": {
+      "en": "Heating and drying of paints and coating materials.",
+      "zh": "涂料·涂层材料的加热·干燥工艺。",
+      "ja": "塗料・コーティング材の加熱・乾燥工程。",
+      "hi": "पेंट व कोटिंग सामग्री का हीटिंग·ड्रायिंग।",
+      "es": "Calentamiento y secado de pinturas y recubrimientos."
+    },
+    "체류·이송 조건": {
+      "en": "Dwell & transport",
+      "zh": "停留·输送条件",
+      "ja": "滞留・搬送条件",
+      "hi": "ठहराव व परिवहन",
+      "es": "Permanencia y transporte"
+    },
+    "PROJECTS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "공정에 맞춰 만든 장비": {
+      "en": "Equipment built for the process",
+      "zh": "按工艺打造的设备",
+      "ja": "工程に合わせてつくった装置",
+      "hi": "प्रक्रिया के अनुसार बने उपकरण",
+      "es": "Equipos construidos para cada proceso"
+    },
+    "디스플레이·반도체·배터리 공정에 맞춰 수행한 장비 사례입니다. 고객사 이름은 밝히지 않습니다.": {
+      "en": "Equipment built for display, semiconductor and battery processes. Customer names are withheld.",
+      "zh": "为显示器、半导体、电池工艺打造的设备案例。不公开客户名称。",
+      "ja": "ディスプレイ・半導体・バッテリー工程に合わせた装置実績です。顧客名は伏せています。",
+      "hi": "डिस्प्ले, सेमीकंडक्टर और बैटरी प्रक्रियाओं के लिए बनाए गए उपकरण। ग्राहकों के नाम नहीं दिए गए हैं।",
+      "es": "Equipos construidos para procesos de pantallas, semiconductores y baterías. Omitimos los nombres de clientes."
+    },
+    "디스플레이": {
+      "en": "Display",
+      "zh": "显示器",
+      "ja": "ディスプレイ",
+      "hi": "डिस्प्ले",
+      "es": "Pantallas"
+    },
+    "UTG+TSP OCA/OCR UV LED 경화 시스템": {
+      "en": "UV LED curing system for UTG + TSP OCA/OCR",
+      "zh": "UTG+TSP OCA/OCR UV LED固化系统",
+      "ja": "UTG+TSP OCA/OCR UV LED硬化システム",
+      "hi": "UTG + TSP OCA/OCR के लिए UV LED क्योरिंग सिस्टम",
+      "es": "Sistema de curado UV LED para OCA/OCR de UTG + TSP"
+    },
+    "12채널 · 400×180mm": {
+      "en": "12 channels · 400×180 mm",
+      "zh": "12通道 · 400×180mm",
+      "ja": "12チャンネル · 400×180mm",
+      "hi": "12 चैनल · 400×180mm",
+      "es": "12 canales · 400×180 mm"
+    },
+    "500mW/㎠ 이상": {
+      "en": "500 mW/cm² or more",
+      "zh": "500mW/㎠以上",
+      "ja": "500mW/㎠以上",
+      "hi": "500 mW/cm² या अधिक",
+      "es": "500 mW/cm² o más"
+    },
+    "60°C 이하 저온 경화": {
+      "en": "Low-temperature curing below 60 °C",
+      "zh": "60°C以下低温固化",
+      "ja": "60°C以下の低温硬化",
+      "hi": "60°C से कम तापमान पर क्योरिंग",
+      "es": "Curado a baja temperatura, por debajo de 60 °C"
+    },
+    "사례 보기": {
+      "en": "View project",
+      "zh": "查看案例",
+      "ja": "実績を見る",
+      "hi": "परियोजना देखें",
+      "es": "Ver proyecto"
+    },
+    "반도체": {
+      "en": "Semiconductor",
+      "zh": "半导体",
+      "ja": "半導体",
+      "hi": "सेमीकंडक्टर",
+      "es": "Semiconductores"
+    },
+    "UV 램프": {
+      "en": "UV lamps",
+      "zh": "UV灯",
+      "ja": "UVランプ",
+      "hi": "UV लैंप",
+      "es": "Lámparas UV"
+    },
+    "다이싱 테이프 UV 경화 (질소 퍼지)": {
+      "en": "Dicing tape UV curing (nitrogen purge)",
+      "zh": "切割胶带UV固化（氮气吹扫）",
+      "ja": "ダイシングテープUV硬化（窒素パージ）",
+      "hi": "डाइसिंग टेप UV क्योरिंग (नाइट्रोजन पर्ज)",
+      "es": "Curado UV de cinta de corte (purga de nitrógeno)"
+    },
+    "4.2kW 고압 수은 램프": {
+      "en": "4.2 kW high-pressure mercury lamp",
+      "zh": "4.2kW高压汞灯",
+      "ja": "4.2kW高圧水銀ランプ",
+      "hi": "4.2kW हाई-प्रेशर मर्करी लैंप",
+      "es": "Lámpara de mercurio de alta presión de 4,2 kW"
+    },
+    "6/8/10인치 웨이퍼": {
+      "en": "6/8/10 in wafers",
+      "zh": "6/8/10英寸晶圆",
+      "ja": "6/8/10インチウェハ",
+      "hi": "6/8/10 इंच वेफ़र",
+      "es": "Obleas de 6/8/10 in"
+    },
+    "70mW/㎠": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "EV 배터리": {
+      "en": "EV battery",
+      "zh": "电动车电池",
+      "ja": "EVバッテリー",
+      "hi": "EV बैटरी",
+      "es": "Batería de VE"
+    },
+    "NIR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "CTP 모듈 NIR+열풍 인라인 오븐": {
+      "en": "NIR + hot-air in-line oven for CTP modules",
+      "zh": "CTP模组NIR+热风在线烘箱",
+      "ja": "CTPモジュール用NIR+熱風インラインオーブン",
+      "hi": "CTP मॉड्यूल के लिए NIR + हॉट-एयर इन-लाइन ओवन",
+      "es": "Horno en línea NIR + aire caliente para módulos CTP"
+    },
+    "80°C · 5분": {
+      "en": "80 °C · 5 min",
+      "zh": "80°C · 5分钟",
+      "ja": "80°C · 5分",
+      "hi": "80°C · 5 मिनट",
+      "es": "80 °C · 5 min"
+    },
+    "30kW": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "프로젝트 전체 보기": {
+      "en": "See all projects",
+      "zh": "查看全部项目",
+      "ja": "すべてのプロジェクトを見る",
+      "hi": "सभी परियोजनाएँ देखें",
+      "es": "Ver todos los proyectos"
+    },
+    "GLOBAL BUSINESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "한국에서 시작된 빛,": {
+      "en": "Light that began in Korea,",
+      "zh": "始于韩国的光，",
+      "ja": "韓国から始まった光が、",
+      "hi": "कोरिया से शुरू हुआ प्रकाश,",
+      "es": "La luz que nació en Corea"
+    },
+    "세계의 산업을 밝히다.": {
+      "en": "lighting up industry worldwide.",
+      "zh": "照亮世界的产业。",
+      "ja": "世界の産業を照らす。",
+      "hi": "दुनिया के उद्योगों को रोशन करता है।",
+      "es": "ilumina la industria mundial."
+    },
+    "100": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "만 달러 +": {
+      "en": "M USD +",
+      "zh": "万美元 +",
+      "ja": "万ドル +",
+      "hi": "मिलियन USD +",
+      "es": "M USD +"
+    },
+    "2025년 수출": {
+      "en": "Exports in 2025",
+      "zh": "2025年出口",
+      "ja": "2025年 輸出",
+      "hi": "2025 निर्यात",
+      "es": "Exportaciones 2025"
+    },
+    "1,000": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "곳 +": {
+      "en": "+",
+      "zh": "+",
+      "ja": "+",
+      "hi": "+",
+      "es": "+"
+    },
+    "함께한 고객사": {
+      "en": "Customers served",
+      "zh": "合作客户",
+      "ja": "取引実績のある顧客",
+      "hi": "सेवा दिए गए ग्राहक",
+      "es": "Clientes atendidos"
+    },
+    "39": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "개국": {
+      "en": "countries",
+      "zh": "个国家",
+      "ja": "か国",
+      "hi": "देश",
+      "es": "países"
+    },
+    "제품 공급 국가": {
+      "en": "Countries supplied",
+      "zh": "产品供应国家",
+      "ja": "製品供給国",
+      "hi": "आपूर्ति वाले देश",
+      "es": "Países abastecidos"
+    },
+    "EXHIBITIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "세계 전시회에서 만나는 리트젠": {
+      "en": "Meet LICHTZEN at trade shows worldwide",
+      "zh": "在全球展会上与Lichtzen相遇",
+      "ja": "世界の展示会で出会うLichtzen",
+      "hi": "दुनिया भर की प्रदर्शनियों में Lichtzen से मिलें",
+      "es": "Conozca a LICHTZEN en ferias de todo el mundo"
+    },
+    "9개 나라 12개 전시회에서 라벨·인쇄, 전자·디스플레이, 접착·코팅 분야 고객을 만났습니다.": {
+      "en": "At 12 trade shows in 9 countries we have met customers in labels and printing, electronics and displays, and adhesives and coatings.",
+      "zh": "我们在9个国家的12场展会上,与标签·印刷、电子·显示、粘合·涂层领域的客户见面。",
+      "ja": "9か国・12の展示会で、ラベル・印刷、電子・ディスプレイ、接着・コーティング分野のお客様と出会ってきました。",
+      "hi": "9 देशों की 12 प्रदर्शनियों में हमने लेबल व प्रिंटिंग, इलेक्ट्रॉनिक्स व डिस्प्ले और एडहेसिव व कोटिंग क्षेत्र के ग्राहकों से मुलाकात की है।",
+      "es": "En 12 ferias de 9 países hemos conocido a clientes de etiquetas e impresión, electrónica y pantallas, y adhesivos y recubrimientos."
+    },
+    "전시회 전체 보기": {
+      "en": "See all trade shows",
+      "zh": "查看全部展会",
+      "ja": "展示会をすべて見る",
+      "hi": "सभी प्रदर्शनियाँ देखें",
+      "es": "Ver todas las ferias"
+    },
+    "CLIENTS & PARTNERS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다양한 생산 현장에서 함께합니다.": {
+      "en": "Trusted on production floors across industries.",
+      "zh": "服务于各行各业的生产现场。",
+      "ja": "さまざまな生産現場で選ばれています。",
+      "hi": "अनेक उद्योगों के उत्पादन स्थलों पर भरोसा।",
+      "es": "Presentes en plantas de producción de muchos sectores."
+    },
+    "삼성SDI": {
+      "en": "Samsung SDI",
+      "zh": "Samsung SDI",
+      "ja": "Samsung SDI",
+      "hi": "Samsung SDI",
+      "es": "Samsung SDI"
+    },
+    "삼성디스플레이": {
+      "en": "Samsung Display",
+      "zh": "Samsung Display",
+      "ja": "Samsung Display",
+      "hi": "Samsung Display",
+      "es": "Samsung Display"
+    },
+    "삼성전자": {
+      "en": "Samsung Electronics",
+      "zh": "Samsung Electronics",
+      "ja": "Samsung Electronics",
+      "hi": "Samsung Electronics",
+      "es": "Samsung Electronics"
+    },
+    "LG": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LX하우시스": {
+      "en": "LX Hausys",
+      "zh": "LX Hausys",
+      "ja": "LX Hausys",
+      "hi": "LX Hausys",
+      "es": "LX Hausys"
+    },
+    "LS ELECTRIC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LG디스플레이": {
+      "en": "LG Display",
+      "zh": "LG Display",
+      "ja": "LG Display",
+      "hi": "LG Display",
+      "es": "LG Display"
+    },
+    "AP Systems": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "POSCO": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "한화": {
+      "en": "Hanwha",
+      "zh": "Hanwha",
+      "ja": "Hanwha",
+      "hi": "Hanwha",
+      "es": "Hanwha"
+    },
+    "KCC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "SKC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "동일": {
+      "en": "Dongil",
+      "zh": "Dongil",
+      "ja": "Dongil",
+      "hi": "Dongil",
+      "es": "Dongil"
+    },
+    "현대케피코": {
+      "en": "Hyundai Kefico",
+      "zh": "Hyundai Kefico",
+      "ja": "Hyundai Kefico",
+      "hi": "Hyundai Kefico",
+      "es": "Hyundai Kefico"
+    },
+    "한미": {
+      "en": "Hanmi",
+      "zh": "Hanmi",
+      "ja": "Hanmi",
+      "hi": "Hanmi",
+      "es": "Hanmi"
+    },
+    "서울아산병원": {
+      "en": "Asan Medical Center",
+      "zh": "Asan Medical Center",
+      "ja": "Asan Medical Center",
+      "hi": "Asan Medical Center",
+      "es": "Asan Medical Center"
+    },
+    "건국대학교": {
+      "en": "Konkuk University",
+      "zh": "Konkuk University",
+      "ja": "Konkuk University",
+      "hi": "Konkuk University",
+      "es": "Konkuk University"
+    },
+    "아모레퍼시픽": {
+      "en": "Amorepacific",
+      "zh": "Amorepacific",
+      "ja": "Amorepacific",
+      "hi": "Amorepacific",
+      "es": "Amorepacific"
+    },
+    "동국제강": {
+      "en": "Dongkuk Steel",
+      "zh": "Dongkuk Steel",
+      "ja": "Dongkuk Steel",
+      "hi": "Dongkuk Steel",
+      "es": "Dongkuk Steel"
+    },
+    "도레이첨단소재": {
+      "en": "Toray Advanced Materials Korea",
+      "zh": "Toray Advanced Materials Korea",
+      "ja": "Toray Advanced Materials Korea",
+      "hi": "Toray Advanced Materials Korea",
+      "es": "Toray Advanced Materials Korea"
+    },
+    "에스티": {
+      "en": "ST",
+      "zh": "ST",
+      "ja": "ST",
+      "hi": "ST",
+      "es": "ST"
+    },
+    "SFA": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "현대모비스": {
+      "en": "Hyundai Mobis",
+      "zh": "Hyundai Mobis",
+      "ja": "Hyundai Mobis",
+      "hi": "Hyundai Mobis",
+      "es": "Hyundai Mobis"
+    },
+    "한국콜마": {
+      "en": "Kolmar Korea",
+      "zh": "Kolmar Korea",
+      "ja": "Kolmar Korea",
+      "hi": "Kolmar Korea",
+      "es": "Kolmar Korea"
+    },
+    "PANASIA": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "노루페인트": {
+      "en": "Noroo Paint",
+      "zh": "Noroo Paint",
+      "ja": "Noroo Paint",
+      "hi": "Noroo Paint",
+      "es": "Noroo Paint"
+    },
+    "일신": {
+      "en": "Ilshin",
+      "zh": "Ilshin",
+      "ja": "Ilshin",
+      "hi": "Ilshin",
+      "es": "Ilshin"
+    },
+    "조광페인트": {
+      "en": "Chokwang Paint",
+      "zh": "Chokwang Paint",
+      "ja": "Chokwang Paint",
+      "hi": "Chokwang Paint",
+      "es": "Chokwang Paint"
+    },
+    "MANN HUMMEL": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "SHINWHA": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "무엇이 고민이신가요?": {
+      "en": "What can we help you with?",
+      "zh": "您有什么困扰？",
+      "ja": "どんなことでお困りですか？",
+      "hi": "आपकी क्या समस्या है?",
+      "es": "¿En qué podemos ayudarle?"
+    },
+    "무엇부터 시작해야 할지 모르셔도 괜찮습니다.": {
+      "en": "It's fine if you don't know where to start.",
+      "zh": "不知道从哪里开始也没关系。",
+      "ja": "何から始めればよいか分からなくても大丈夫です。",
+      "hi": "कहाँ से शुरू करें, न पता हो तो भी कोई बात नहीं।",
+      "es": "No importa si no sabe por dónde empezar."
+    },
+    "현재 고민이나 필요한 사항을 남겨주시면 함께 방향을 찾아드리겠습니다.": {
+      "en": "Tell us your current challenge or what you need, and we'll find the way forward together.",
+      "zh": "请留下您目前的困扰或需求，我们将与您一起找到方向。",
+      "ja": "今のお悩みや必要なことをお知らせいただければ、一緒に方向性を見つけます。",
+      "hi": "अपनी मौजूदा चुनौती या ज़रूरत बताइए, हम मिलकर रास्ता खोजेंगे।",
+      "es": "Cuéntenos su problema o lo que necesita y buscaremos juntos el camino."
+    },
+    "램프 교체·소량 제작": {
+      "en": "Lamp replacement·small batch",
+      "zh": "灯管更换·小批量制作",
+      "ja": "ランプ交換・少量製作",
+      "hi": "लैंप बदलना·कम मात्रा में निर्माण",
+      "es": "Reemplazo de lámparas·lotes pequeños"
+    },
+    "단종·수입 램프도 사진과 치수만 있으면 됩니다": {
+      "en": "Even discontinued or imported lamps — a photo and dimensions are enough",
+      "zh": "停产或进口灯管，只要有照片和尺寸即可",
+      "ja": "生産終了品や輸入ランプも、写真と寸法があれば大丈夫です",
+      "hi": "बंद या आयातित लैंप भी — फ़ोटो और माप ही काफ़ी है",
+      "es": "Incluso lámparas descatalogadas o importadas: basta con una foto y las medidas"
+    },
+    "신규 장비·라인 도입": {
+      "en": "New system·line",
+      "zh": "新设备·生产线导入",
+      "ja": "新規装置・ライン導入",
+      "hi": "नया उपकरण·लाइन",
+      "es": "Nuevo equipo·línea"
+    },
+    "소재와 생산 속도부터 함께 정리합니다": {
+      "en": "We start by sorting out your material and line speed together",
+      "zh": "从材料和生产速度开始一起梳理",
+      "ja": "材料と生産速度から一緒に整理します",
+      "hi": "सामग्री और लाइन गति से मिलकर शुरुआत करते हैं",
+      "es": "Empezamos ordenando juntos el material y la velocidad de línea"
+    },
+    "경화·건조 품질 문제": {
+      "en": "Curing·drying quality problems",
+      "zh": "固化·干燥质量问题",
+      "ja": "硬化・乾燥の品質問題",
+      "hi": "क्योरिंग·ड्रायिंग गुणवत्ता समस्या",
+      "es": "Problemas de calidad de curado·secado"
+    },
+    "덜 굳거나, 너무 뜨겁거나, 얼룩이 생길 때": {
+      "en": "Under-cured, too hot, or leaving marks",
+      "zh": "固化不足、温度过高或出现斑痕时",
+      "ja": "硬化不足、熱すぎる、ムラが出るとき",
+      "hi": "जब पूरी तरह न सूखे, बहुत गर्म हो या दाग पड़ें",
+      "es": "Cuando no cura del todo, se calienta demasiado o deja marcas"
+    },
+    "샘플 테스트": {
+      "en": "Sample test",
+      "zh": "样品测试",
+      "ja": "サンプルテスト",
+      "hi": "सैंपल परीक्षण",
+      "es": "Prueba con muestras"
+    },
+    "우리 소재로 먼저 경화해 보고 결정하세요": {
+      "en": "Cure your own material first, then decide",
+      "zh": "先用您的材料试固化，再做决定",
+      "ja": "自社の材料でまず硬化を試してから決めてください",
+      "hi": "पहले अपनी सामग्री पर क्योरिंग आज़माएँ, फिर निर्णय लें",
+      "es": "Pruebe primero el curado con su material y luego decida"
+    },
+    "OEM 공급": {
+      "en": "OEM supply",
+      "zh": "OEM供应",
+      "ja": "OEM供給",
+      "hi": "OEM आपूर्ति",
+      "es": "Suministro OEM"
+    },
+    "사양·수량·표기 조건을 알려주세요": {
+      "en": "Tell us your specs, volume and labeling needs",
+      "zh": "请告诉我们规格、数量和标识要求",
+      "ja": "仕様・数量・表示条件をお知らせください",
+      "hi": "विनिर्देश, मात्रा और लेबलिंग शर्तें बताएँ",
+      "es": "Indíquenos especificaciones, volumen y requisitos de etiquetado"
+    },
+    "램프 A/S": {
+      "en": "Lamp service",
+      "zh": "灯管售后",
+      "ja": "ランプのアフターサービス",
+      "hi": "लैंप सर्विस",
+      "es": "Servicio técnico de lámparas"
+    },
+    "사용 중인 램프·장비 점검과 수리": {
+      "en": "Inspection and repair of lamps and systems in use",
+      "zh": "在用灯管·设备的检查与维修",
+      "ja": "使用中のランプ・装置の点検と修理",
+      "hi": "उपयोग में लैंप·उपकरण की जाँच और मरम्मत",
+      "es": "Inspección y reparación de lámparas y equipos en uso"
+    },
+    "국내 상담": {
+      "en": "Domestic inquiries",
+      "zh": "国内咨询",
+      "ja": "国内のご相談",
+      "hi": "घरेलू पूछताछ",
+      "es": "Consultas nacionales"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "ltz@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "해외 영업": {
+      "en": "International sales",
+      "zh": "海外销售",
+      "ja": "海外営業",
+      "hi": "अंतरराष्ट्रीय बिक्री",
+      "es": "Ventas internacionales"
+    },
+    "itl@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "LICHTZEN 영상": {
+      "en": "LICHTZEN video",
+      "zh": "LICHTZEN 视频",
+      "ja": "LICHTZEN 動画",
+      "hi": "LICHTZEN वीडियो",
+      "es": "Vídeo de LICHTZEN"
+    },
+    "YouTube에서 보기 ↗": {
+      "en": "Watch on YouTube ↗",
+      "zh": "在 YouTube 上观看 ↗",
+      "ja": "YouTubeで見る ↗",
+      "hi": "YouTube पर देखें ↗",
+      "es": "Ver en YouTube ↗"
+    }
+  }
+}

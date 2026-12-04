@@ -1,0 +1,494 @@
+{
+  "title": "공정을 함께 검토하는 전문 조직.  (/company/organization/)",
+  "url": "/company/organization/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "사업부·조직 | 리트젠 LICHTZEN",
+      "ko": "사업부·조직 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Divisions & Organization | LICHTZEN",
+        "zh": "事业部·组织 | LICHTZEN",
+        "ja": "事業部・組織 | LICHTZEN",
+        "hi": "डिवीज़न और संगठन | LICHTZEN",
+        "es": "Divisiones y organización | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "장비·LED·램프 사업부와 연구·품질·영업 조직, 관계사 오성유니콘(컨베이어)까지 리트젠의 사업부 구성과 담당 분야를 소개합니다.",
+      "ko": "장비·LED·램프 사업부와 연구·품질·영업 조직, 관계사 오성유니콘(컨베이어)까지 리트젠의 사업부 구성과 담당 분야를 소개합니다.",
+      "seo": "description",
+      "tr": {
+        "en": "LICHTZEN's divisions and responsibilities: equipment, LED and lamp divisions, R&D, quality and sales, and the affiliate Ohsung Unicon (conveyors).",
+        "zh": "LICHTZEN的事业部构成与负责领域：设备、LED、灯事业部，研发、质量、营业组织以及关联公司Ohsung Unicon（输送机）。",
+        "ja": "装置・LED・ランプ事業部、研究・品質・営業組織、関連会社Ohsung Unicon（コンベア）まで、LICHTZENの事業部構成と担当分野をご紹介します。",
+        "hi": "LICHTZEN के डिवीज़न और ज़िम्मेदारियाँ: उपकरण, LED और लैंप डिवीज़न, R&D, गुणवत्ता और बिक्री, तथा सहयोगी कंपनी Ohsung Unicon (कन्वेयर)।",
+        "es": "Divisiones y responsabilidades de LICHTZEN: equipos, LED y lámparas, I+D, calidad y ventas, y la empresa asociada Ohsung Unicon (transportadores)."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "리트젠 소개",
+      "ko": "리트젠 소개",
+      "tr": {
+        "en": "About LICHTZEN",
+        "zh": "LICHTZEN简介",
+        "ja": "LICHTZENについて",
+        "hi": "LICHTZEN के बारे में",
+        "es": "Acerca de LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "인사말",
+      "ko": "인사말",
+      "tr": {
+        "en": "Greeting",
+        "zh": "致辞",
+        "ja": "ごあいさつ",
+        "hi": "अभिवादन",
+        "es": "Saludo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "연혁",
+      "ko": "연혁",
+      "tr": {
+        "en": "History",
+        "zh": "发展历程",
+        "ja": "沿革",
+        "hi": "इतिहास",
+        "es": "Historia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "사업부·조직",
+      "ko": "사업부·조직",
+      "tr": {
+        "en": "Divisions & organization",
+        "zh": "事业部与组织",
+        "ja": "事業部・組織",
+        "hi": "विभाग और संगठन",
+        "es": "Divisiones y organización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "특허·인증",
+      "ko": "특허·인증",
+      "tr": {
+        "en": "Patents & certificates",
+        "zh": "专利与认证",
+        "ja": "特許・認証",
+        "hi": "पेटेंट और प्रमाणपत्र",
+        "es": "Patentes y certificados"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "채용",
+      "ko": "채용",
+      "tr": {
+        "en": "Careers",
+        "zh": "招聘",
+        "ja": "採用情報",
+        "hi": "करियर",
+        "es": "Empleo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "오시는 길",
+      "ko": "오시는 길",
+      "tr": {
+        "en": "Location",
+        "zh": "交通指南",
+        "ja": "アクセス",
+        "hi": "स्थान",
+        "es": "Ubicación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PEOPLE & BUSINESS",
+      "ko": "PEOPLE & BUSINESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "공정을 함께 검토하는 전문 조직.",
+      "ko": "공정을 함께 검토하는 전문 조직.",
+      "tr": {
+        "en": "A specialist organization that reviews your process with you.",
+        "zh": "与您共同评估工艺的专业组织。",
+        "ja": "工程を一緒に検討する専門組織。",
+        "hi": "आपकी प्रक्रिया की साथ समीक्षा करने वाला विशेषज्ञ संगठन।",
+        "es": "Una organización especializada que revisa su proceso con usted."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "장비·LED·램프 사업부와 연구·품질·영업 조직이 연결됩니다.",
+      "ko": "장비·LED·램프 사업부와 연구·품질·영업 조직이 연결됩니다.",
+      "tr": {
+        "en": "Equipment, LED and lamp divisions work together with R&D, quality and sales.",
+        "zh": "设备、LED、灯事业部与研发、质量、营业组织紧密相连。",
+        "ja": "装置・LED・ランプ事業部と研究・品質・営業組織がつながっています。",
+        "hi": "उपकरण, LED और लैंप डिवीज़न R&D, गुणवत्ता और बिक्री के साथ जुड़े हैं।",
+        "es": "Las divisiones de equipos, LED y lámparas trabajan junto con I+D, calidad y ventas."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공정을 함께 검토하는 전문 조직.",
+      "base": "대표이사",
+      "ko": "대표이사",
+      "tr": {
+        "en": "CEO",
+        "zh": "代表理事",
+        "ja": "代表取締役",
+        "hi": "CEO",
+        "es": "CEO"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공정을 함께 검토하는 전문 조직.",
+      "base": "품질 보증부",
+      "ko": "품질 보증부",
+      "tr": {
+        "en": "Quality Assurance",
+        "zh": "质量保证部",
+        "ja": "品質保証部",
+        "hi": "गुणवत्ता आश्वासन",
+        "es": "Aseguramiento de la Calidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 공정을 함께 검토하는 전문 조직.",
+      "base": "기술 연구소",
+      "ko": "기술 연구소",
+      "tr": {
+        "en": "R&D Center",
+        "zh": "技术研究所",
+        "ja": "技術研究所",
+        "hi": "R&D केंद्र",
+        "es": "Centro de I+D"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "경영지원부",
+      "ko": "경영지원부",
+      "tr": {
+        "en": "Management Support",
+        "zh": "经营支持部",
+        "ja": "経営支援部",
+        "hi": "प्रबंधन सहायता",
+        "es": "Apoyo a la Gestión"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "관리·구매",
+      "ko": "관리·구매",
+      "tr": {
+        "en": "Administration & purchasing",
+        "zh": "管理·采购",
+        "ja": "管理・購買",
+        "hi": "प्रशासन · क्रय",
+        "es": "Administración · compras"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "LED 사업부",
+      "ko": "LED 사업부",
+      "tr": {
+        "en": "LED Division",
+        "zh": "LED事业部",
+        "ja": "LED事業部",
+        "hi": "LED डिवीज़न",
+        "es": "División LED"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "광학설계 · 기구 및 제어",
+      "ko": "광학설계 · 기구 및 제어",
+      "tr": {
+        "en": "Optical, mechanical and control design",
+        "zh": "光学设计 · 机构及控制",
+        "ja": "光学設計 · 機構および制御",
+        "hi": "ऑप्टिकल डिज़ाइन · यांत्रिक और नियंत्रण",
+        "es": "Diseño óptico · mecánica y control"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "장비사업부",
+      "ko": "장비사업부",
+      "tr": {
+        "en": "Equipment Division",
+        "zh": "设备事业部",
+        "ja": "装置事業部",
+        "hi": "उपकरण डिवीज़न",
+        "es": "División de Equipos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "판금 · 조립 · 기구설계 · 제어설계",
+      "ko": "판금 · 조립 · 기구설계 · 제어설계",
+      "tr": {
+        "en": "Sheet metal, assembly, mechanical and control design",
+        "zh": "钣金 · 组装 · 机构设计 · 控制设计",
+        "ja": "板金 · 組立 · 機構設計 · 制御設計",
+        "hi": "शीट मेटल · असेंबली · यांत्रिक डिज़ाइन · नियंत्रण डिज़ाइन",
+        "es": "Chapa · montaje · diseño mecánico · diseño de control"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "램프사업부",
+      "ko": "램프사업부",
+      "tr": {
+        "en": "Lamp Division",
+        "zh": "灯事业部",
+        "ja": "ランプ事業部",
+        "hi": "लैंप डिवीज़न",
+        "es": "División de Lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "UV LAMP · MIR LAMP · 노광용 LAMP · 살균",
+      "ko": "UV LAMP · MIR LAMP · 노광용 LAMP · 살균",
+      "tr": {
+        "en": "UV, MIR, exposure and disinfection lamps",
+        "zh": "UV灯 · MIR灯 · 曝光灯 · 杀菌",
+        "ja": "UVランプ · MIRランプ · 露光用ランプ · 殺菌",
+        "hi": "UV लैंप · MIR लैंप · एक्सपोज़र लैंप · कीटाणुशोधन",
+        "es": "Lámparas UV · lámparas MIR · lámparas de exposición · desinfección"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "기술영업부",
+      "ko": "기술영업부",
+      "tr": {
+        "en": "Technical Sales",
+        "zh": "技术营业部",
+        "ja": "技術営業部",
+        "hi": "तकनीकी बिक्री",
+        "es": "Ventas Técnicas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 공정을 함께 검토하는 전문 조직.",
+      "base": "해외영업 · 국내영업 · 무역",
+      "ko": "해외영업 · 국내영업 · 무역",
+      "tr": {
+        "en": "Overseas sales, domestic sales & trade",
+        "zh": "海外营业 · 国内营业 · 贸易",
+        "ja": "海外営業 · 国内営業 · 貿易",
+        "hi": "विदेशी बिक्री · घरेलू बिक्री · व्यापार",
+        "es": "Ventas internacionales · ventas nacionales · comercio exterior"
+      }
+    },
+    {
+      "type": "text",
+      "where": "펼침 제목 · 공정을 함께 검토하는 전문 조직.",
+      "base": "2026 회사소개서 전체 조직도 보기",
+      "ko": "2026 회사소개서 전체 조직도 보기",
+      "tr": {
+        "en": "View the full organization chart (2026 company profile)",
+        "zh": "查看2026公司介绍完整组织图",
+        "ja": "2026年会社案内の組織図全体を見る",
+        "hi": "पूरा संगठन चार्ट देखें (2026 कंपनी प्रोफ़ाइल)",
+        "es": "Ver el organigrama completo (presentación 2026)"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 공정을 함께 검토하는 전문 조직.",
+      "base": "/assets/optimized/85662f006b98.webp",
+      "ko": "/assets/optimized/85662f006b98.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 공정을 함께 검토하는 전문 조직.",
+      "base": "2026 회사소개서의 리트젠·오성유니콘·연구개발 조직도",
+      "ko": "2026 회사소개서의 리트젠·오성유니콘·연구개발 조직도",
+      "tr": {
+        "en": "Organization chart of LICHTZEN, Ohsung Unicon and R&D from the 2026 company profile",
+        "zh": "2026公司介绍中的LICHTZEN·Ohsung Unicon·研发组织图",
+        "ja": "2026年会社案内のLICHTZEN・Ohsung Unicon・研究開発組織図",
+        "hi": "2026 कंपनी प्रोफ़ाइल से LICHTZEN, Ohsung Unicon और R&D संगठन चार्ट",
+        "es": "Organigrama de LICHTZEN, Ohsung Unicon e I+D de la presentación 2026"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "생산 현장 영상",
+      "ko": "생산 현장 영상",
+      "tr": {
+        "en": "From our production floor",
+        "zh": "生产现场视频",
+        "ja": "生産現場の動画",
+        "hi": "उत्पादन स्थल से वीडियो",
+        "es": "Vídeo de nuestra planta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 생산 현장 영상",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 생산 현장 영상",
+      "base": "/assets/media/yt/5-M4M0e4zOo.webp",
+      "ko": "/assets/media/yt/5-M4M0e4zOo.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 생산 현장 영상",
+      "base": "UV 램프 제작 과정",
+      "ko": "UV 램프 제작 과정",
+      "tr": {
+        "en": "How we make UV lamps",
+        "zh": "UV灯管制作过程",
+        "ja": "UVランプの製作工程",
+        "hi": "UV लैंप निर्माण प्रक्रिया",
+        "es": "Fabricación de lámparas UV"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 생산 현장 영상",
+      "base": "/assets/media/yt/aXH8LYqsWuo.webp",
+      "ko": "/assets/media/yt/aXH8LYqsWuo.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 생산 현장 영상",
+      "base": "자동화 설비",
+      "ko": "자동화 설비",
+      "tr": {
+        "en": "Automation equipment",
+        "zh": "自动化设备",
+        "ja": "自動化設備",
+        "hi": "ऑटोमेशन उपकरण",
+        "es": "Equipos de automatización"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 생산 현장 영상",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

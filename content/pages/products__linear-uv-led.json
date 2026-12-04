@@ -1,0 +1,932 @@
+{
+  "title": "Linear Type UV LED  (/products/linear-uv-led/)",
+  "url": "/products/linear-uv-led/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "Linear Type UV LED | 리트젠 LICHTZEN",
+      "ko": "Linear Type UV LED | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Linear Type UV LED | LICHTZEN",
+        "zh": "Linear Type UV LED | LICHTZEN",
+        "ja": "Linear Type UV LED | LICHTZEN",
+        "hi": "Linear Type UV LED | LICHTZEN",
+        "es": "Linear Type UV LED | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "선형 Linear Type UV LED. 365·385·395·405nm 파장, 길이 100~2,100mm, 공랭식·수랭식. 인쇄·코팅·필름 라인의 선 조사 경화용 모듈입니다.",
+      "ko": "선형 Linear Type UV LED. 365·385·395·405nm 파장, 길이 100~2,100mm, 공랭식·수랭식. 인쇄·코팅·필름 라인의 선 조사 경화용 모듈입니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Linear Type UV LED. 365/385/395/405 nm, lengths of 100–2,100 mm, air or water cooled. A module for line-irradiation curing on printing, coating and film lines.",
+        "zh": "线状Linear Type UV LED。365·385·395·405nm波长，长度100~2,100mm，风冷·水冷。用于印刷·涂布·薄膜生产线线状照射固化的模块。",
+        "ja": "ライン型Linear Type UV LED。365・385・395・405nm、長さ100〜2,100mm、空冷・水冷。印刷・コーティング・フィルムラインのライン照射硬化用モジュールです。",
+        "hi": "Linear Type UV LED: 365/385/395/405 nm, 100–2,100 mm लंबाई, एयर या वॉटर कूलिंग। प्रिंटिंग, कोटिंग और फ़िल्म लाइनों पर लाइन-विकिरण क्योरिंग मॉड्यूल।",
+        "es": "Linear Type UV LED: 365/385/395/405 nm, longitudes de 100–2.100 mm, refrigeración por aire o agua. Módulo de curado lineal para líneas de impresión, recubrimiento y película."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV·IR LED",
+      "ko": "제품 / UV·IR LED",
+      "tr": {
+        "en": "Products / UV·IR LEDs",
+        "zh": "产品 / UV·IR LED",
+        "ja": "製品 / UV・IR LED",
+        "hi": "उत्पाद / UV·IR LED",
+        "es": "Productos / LED UV·IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "Linear Type UV LED",
+      "ko": "Linear Type UV LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "선형 조사 영역을 위한 UV LED 제품군입니다. 모델별 유효 조사 영역·파장·냉각 방식을 확인할 수 있습니다.",
+      "ko": "선형 조사 영역을 위한 UV LED 제품군입니다. 모델별 유효 조사 영역·파장·냉각 방식을 확인할 수 있습니다.",
+      "tr": {
+        "en": "UV LED family for linear irradiation. Compare effective irradiation area, wavelength and cooling per model.",
+        "zh": "用于线形照射区域的UV LED产品系列，可确认各型号的有效照射区域、波长和冷却方式。",
+        "ja": "ライン照射用のUV LED製品群です。型番ごとの有効照射領域・波長・冷却方式を確認できます。",
+        "hi": "रैखिक विकिरण के लिए UV LED श्रृंखला। मॉडल के अनुसार प्रभावी क्षेत्र, तरंगदैर्ध्य और कूलिंग की तुलना करें।",
+        "es": "Familia UV LED para irradiación lineal. Compare área efectiva, longitud de onda y refrigeración por modelo."
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/legacy/c47e8b6a7d0e.gif",
+      "ko": "/assets/legacy/c47e8b6a7d0e.gif"
+    },
+    {
+      "type": "text",
+      "where": "문구 · Linear Type UV LED",
+      "base": "LED",
+      "ko": "LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Linear Type UV LED",
+      "base": "UV·IR LED",
+      "ko": "UV·IR LED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Linear Type UV LED",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Linear Type UV LED",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "파장",
+      "ko": "파장",
+      "tr": {
+        "en": "Wavelength",
+        "zh": "波长",
+        "ja": "波長",
+        "hi": "तरंगदैर्ध्य",
+        "es": "Longitud de onda"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Linear Type UV LED",
+      "base": "365 nm · 385 nm · 395 nm · 405 nm",
+      "ko": "365 nm · 385 nm · 395 nm · 405 nm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "조사 방식",
+      "ko": "조사 방식",
+      "tr": {
+        "en": "Irradiation format",
+        "zh": "照射形式",
+        "ja": "照射形式",
+        "hi": "विकिरण स्वरूप",
+        "es": "Formato de irradiación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Linear Type UV LED",
+      "base": "선형",
+      "ko": "선형",
+      "tr": {
+        "en": "Linear",
+        "zh": "线形",
+        "ja": "ライン",
+        "hi": "रैखिक",
+        "es": "Lineal"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · Linear Type UV LED",
+      "base": "냉각 방식",
+      "ko": "냉각 방식",
+      "tr": {
+        "en": "Cooling",
+        "zh": "冷却方式",
+        "ja": "冷却方式",
+        "hi": "शीतलन",
+        "es": "Refrigeración"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · Linear Type UV LED",
+      "base": "공랭식 · 수랭식",
+      "ko": "공랭식 · 수랭식",
+      "tr": {
+        "en": "Air-cooled · water-cooled",
+        "zh": "风冷 · 水冷",
+        "ja": "空冷・水冷",
+        "hi": "एयर-कूल्ड · वॉटर-कूल्ड",
+        "es": "Refrigeración por aire · por agua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-100",
+      "ko": "LZL-LL-100",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 제목 · Linear Type UV LED",
+      "base": "Model",
+      "ko": "Model",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "유효조사영역",
+      "ko": "유효조사영역",
+      "tr": {
+        "en": "Effective irradiation area",
+        "zh": "有效照射区域",
+        "ja": "有効照射領域",
+        "hi": "प्रभावी विकिरण क्षेत्र",
+        "es": "Área de irradiación efectiva"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "80×5mm",
+      "ko": "80×5mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "조도",
+      "ko": "조도",
+      "tr": {
+        "en": "Irradiance",
+        "zh": "照度",
+        "ja": "照度",
+        "hi": "विकिरण तीव्रता",
+        "es": "Irradiancia"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "1,000 ~ 7,000 mW/cm²",
+      "ko": "1,000 ~ 7,000 mW/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "365, 385, 395, 405nm (선택)",
+      "ko": "365, 385, 395, 405nm (선택)",
+      "tr": {
+        "en": "365, 385, 395, 405 nm (selectable)",
+        "zh": "365、385、395、405nm（可选）",
+        "ja": "365、385、395、405nm（選択）",
+        "hi": "365, 385, 395, 405 nm (चयन योग्य)",
+        "es": "365, 385, 395, 405 nm (a elegir)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "IR LED (선택)",
+      "ko": "IR LED (선택)",
+      "tr": {
+        "en": "IR LED (option)",
+        "zh": "IR LED（可选）",
+        "ja": "IR LED（選択）",
+        "hi": "IR LED (वैकल्पिक)",
+        "es": "LED IR (opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "공랭식(FAN, CDA)",
+      "ko": "공랭식(FAN, CDA)",
+      "tr": {
+        "en": "Air-cooled (fan, CDA)",
+        "zh": "风冷（风扇、CDA）",
+        "ja": "空冷（ファン、CDA）",
+        "hi": "एयर-कूल्ड (फ़ैन, CDA)",
+        "es": "Refrigeración por aire (ventilador, CDA)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "수랭식 (선택)",
+      "ko": "수랭식 (선택)",
+      "tr": {
+        "en": "Water-cooled (option)",
+        "zh": "水冷（可选）",
+        "ja": "水冷（選択）",
+        "hi": "वॉटर-कूल्ड (वैकल्पिक)",
+        "es": "Refrigeración por agua (opcional)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "시뮬레이션 Data",
+      "ko": "시뮬레이션 Data",
+      "tr": {
+        "en": "Simulation data",
+        "zh": "模拟数据",
+        "ja": "シミュレーションデータ",
+        "hi": "सिमुलेशन डेटा",
+        "es": "Datos de simulación"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/legacy/002ce0494130.jpg",
+      "ko": "/assets/legacy/002ce0494130.jpg"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Linear Type UV LED",
+      "base": "Simulation Data",
+      "ko": "Simulation Data",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-240",
+      "ko": "LZL-LL-240",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/optimized/b39f974012aa.webp",
+      "ko": "/assets/optimized/b39f974012aa.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Linear Type UV LED",
+      "base": "LZL-LL-240 Product Image",
+      "ko": "LZL-LL-240 Product Image",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "225×10mm",
+      "ko": "225×10mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "1,000 ~ 5,000 mW/cm²",
+      "ko": "1,000 ~ 5,000 mW/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/legacy/a2035f0806f5.jpg",
+      "ko": "/assets/legacy/a2035f0806f5.jpg"
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-320",
+      "ko": "LZL-LL-320",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/optimized/f6b420bdeb47.webp",
+      "ko": "/assets/optimized/f6b420bdeb47.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · Linear Type UV LED",
+      "base": "LZL-LL-320 Product Image",
+      "ko": "LZL-LL-320 Product Image",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "270×5mm",
+      "ko": "270×5mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-372",
+      "ko": "LZL-LL-372",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/optimized/63cbcb51ee4c.webp",
+      "ko": "/assets/optimized/63cbcb51ee4c.webp"
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "320×15mm",
+      "ko": "320×15mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "1,000 ~ 4,000 mW/cm2",
+      "ko": "1,000 ~ 4,000 mW/cm2",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-637",
+      "ko": "LZL-LL-637",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/optimized/74a5cb75c355.webp",
+      "ko": "/assets/optimized/74a5cb75c355.webp"
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "590×15mm",
+      "ko": "590×15mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "LZL-LL-1867",
+      "ko": "LZL-LL-1867",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/optimized/9dedc5197792.webp",
+      "ko": "/assets/optimized/9dedc5197792.webp"
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "1700×10mm",
+      "ko": "1700×10mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "표 · Linear Type UV LED",
+      "base": "1,000 ~ 6,000 mW/cm²",
+      "ko": "1,000 ~ 6,000 mW/cm²",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · Linear Type UV LED",
+      "base": "/assets/legacy/e897264e9af2.jpg",
+      "ko": "/assets/legacy/e897264e9af2.jpg"
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · Linear Type UV LED",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · Linear Type UV LED",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Linear Type UV LED",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "영상으로 보기",
+      "ko": "영상으로 보기",
+      "tr": {
+        "en": "Watch the video",
+        "zh": "观看视频",
+        "ja": "動画で見る",
+        "hi": "वीडियो देखें",
+        "es": "Ver el vídeo"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 영상으로 보기",
+      "base": "유튜브 채널 보기 ↗",
+      "ko": "유튜브 채널 보기 ↗",
+      "tr": {
+        "en": "YouTube channel ↗",
+        "zh": "YouTube频道 ↗",
+        "ja": "YouTubeチャンネル ↗",
+        "hi": "YouTube चैनल ↗",
+        "es": "Canal de YouTube ↗"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/QYc2a20WjYQ.webp",
+      "ko": "/assets/media/yt/QYc2a20WjYQ.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "고출력 UV/IR LED 시스템",
+      "ko": "고출력 UV/IR LED 시스템",
+      "tr": {
+        "en": "High-power UV/IR LED system",
+        "zh": "高功率UV/IR LED系统",
+        "ja": "高出力UV/IR LEDシステム",
+        "hi": "हाई-पावर UV/IR LED सिस्टम",
+        "es": "Sistema UV/IR LED de alta potencia"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 영상으로 보기",
+      "base": "/assets/media/yt/_c77coPgg1g.webp",
+      "ko": "/assets/media/yt/_c77coPgg1g.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 영상으로 보기",
+      "base": "UV & IR LED 경화·건조 복합 시스템",
+      "ko": "UV & IR LED 경화·건조 복합 시스템",
+      "tr": {
+        "en": "Combined UV & IR LED curing and drying system",
+        "zh": "UV & IR LED固化·干燥复合系统",
+        "ja": "UV & IR LED硬化・乾燥複合システム",
+        "hi": "UV और IR LED क्योरिंग-ड्रायिंग संयुक्त सिस्टम",
+        "es": "Sistema combinado UV e IR LED de curado y secado"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 영상으로 보기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

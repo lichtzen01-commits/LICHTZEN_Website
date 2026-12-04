@@ -1,0 +1,2776 @@
+{
+  "title": "귀사가 원하는 UV LAMP 리트젠과 함께 설계하세요.  (/tools/lamp-configurator.html)",
+  "url": "/tools/lamp-configurator.html",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "LICHTZEN | UV Lamp 3D Configurator",
+      "ko": "LICHTZEN | UV Lamp 3D Configurator",
+      "seo": "title",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 페이지",
+      "base": "LICHTZEN SINCE 1995",
+      "ko": "LICHTZEN SINCE 1995",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼",
+      "base": "한국어",
+      "ko": "한국어",
+      "tr": {
+        "en": "Korean",
+        "zh": "韩语",
+        "ja": "韓国語",
+        "hi": "कोरियाई",
+        "es": "Coreano"
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼",
+      "base": "EN",
+      "ko": "EN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼",
+      "base": "中文",
+      "ko": "中文",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼",
+      "base": "日本語",
+      "ko": "日本語",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼",
+      "base": "견적받기",
+      "ko": "견적받기",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "귀사가 원하는 UV LAMP",
+      "ko": "귀사가 원하는 UV LAMP",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "리트젠과 함께 설계하세요.",
+      "ko": "리트젠과 함께 설계하세요.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "01",
+      "ko": "01",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "사양 입력",
+      "ko": "사양 입력",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "02",
+      "ko": "02",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "2D 도면 다운로드",
+      "ko": "2D 도면 다운로드",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "03",
+      "ko": "03",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "견적 or 샘플 요청 (정상가 50% · EXW)",
+      "ko": "견적 or 샘플 요청 (정상가 50% · EXW)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "램프 종류",
+      "ko": "램프 종류",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "MERCURY",
+      "ko": "MERCURY",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "램프 종류 선택",
+      "ko": "램프 종류 선택",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "4가지 램프 중 선택하세요.",
+      "ko": "4가지 램프 중 선택하세요.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "수은 램프",
+      "ko": "수은 램프",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "메탈 램프",
+      "ko": "메탈 램프",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "갈륨 램프",
+      "ko": "갈륨 램프",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "특수 램프",
+      "ko": "특수 램프",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "특수 램프: NIR · MIR · Excimer 등",
+      "ko": "특수 램프: NIR · MIR · Excimer 등",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "3D",
+      "ko": "3D",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "2D 도면",
+      "ko": "2D 도면",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "부품 선택",
+      "ko": "부품 선택",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "도면 저장",
+      "ko": "도면 저장",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "테스트 샘플",
+      "ko": "테스트 샘플",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "↶ 3D로 돌아가기",
+      "ko": "↶ 3D로 돌아가기",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 귀사가 원하는 UV LAMP 리트젠과 함께 ",
+      "base": "↓ 도면 저장",
+      "ko": "↓ 도면 저장",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "전체 사양 입력",
+      "ko": "전체 사양 입력",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "원하는 항목만 수정하세요 · 단위 mm",
+      "ko": "원하는 항목만 수정하세요 · 단위 mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "Lamp Type / 램프 종류",
+      "ko": "Lamp Type / 램프 종류",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "METAL",
+      "ko": "METAL",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "GALLIUM",
+      "ko": "GALLIUM",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "SPECIAL LAMP",
+      "ko": "SPECIAL LAMP",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "특수램프 예시: NIR / MIR / Excimer / 기타 특수램프",
+      "ko": "특수램프 예시: NIR / MIR / Excimer / 기타 특수램프",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "Main Dimensions / 필수 치수",
+      "ko": "Main Dimensions / 필수 치수",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Overall Length",
+      "ko": "Overall Length",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "전장",
+      "ko": "전장",
+      "tr": {
+        "en": "Overall length",
+        "zh": "全长",
+        "ja": "全長",
+        "hi": "कुल लंबाई",
+        "es": "Longitud total"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "mm",
+      "ko": "mm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Arc Length",
+      "ko": "Arc Length",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "발광장",
+      "ko": "발광장",
+      "tr": {
+        "en": "Arc length",
+        "zh": "发光长度",
+        "ja": "発光長",
+        "hi": "आर्क लंबाई",
+        "es": "Longitud de arco"
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Tube O.D.",
+      "ko": "Tube O.D.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "외경 Ø",
+      "ko": "외경 Ø",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Quantity",
+      "ko": "Quantity",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "수량",
+      "ko": "수량",
+      "tr": {
+        "en": "Quantity",
+        "zh": "数量",
+        "ja": "数量",
+        "hi": "मात्रा",
+        "es": "Cantidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "pcs",
+      "ko": "pcs",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "＋ More dimensions / 베이스 및 상세 치수",
+      "ko": "＋ More dimensions / 베이스 및 상세 치수",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "SH-SH / 양쪽 베이스 사이 길이",
+      "ko": "SH-SH / 양쪽 베이스 사이 길이",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Lead 1 / 좌",
+      "ko": "Lead 1 / 좌",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Lead 2 / 우",
+      "ko": "Lead 2 / 우",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Base / 베이스 형상 설정",
+      "ko": "Base / 베이스 형상 설정",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "좌측 베이스",
+      "ko": "좌측 베이스",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "STEPPED",
+      "ko": "STEPPED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "설정",
+      "ko": "설정",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 전체 사양 입력",
+      "base": "우측 베이스",
+      "ko": "우측 베이스",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "카탈로그 선택 대신, 베이스 형상 타입과 치수를 직접 입력하면 3D 형상과 도면이 함께 변경됩니다.",
+      "ko": "카탈로그 선택 대신, 베이스 형상 타입과 치수를 직접 입력하면 3D 형상과 도면이 함께 변경됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "End Coating",
+      "ko": "End Coating",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "White ceramic",
+      "ko": "White ceramic",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "Brown ceramic",
+      "ko": "Brown ceramic",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "Gold",
+      "ko": "Gold",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "None",
+      "ko": "None",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Lead Material",
+      "ko": "Lead Material",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "JS",
+      "ko": "JS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "JSS",
+      "ko": "JSS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "JT",
+      "ko": "JT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "JTT",
+      "ko": "JTT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Terminal",
+      "ko": "Terminal",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "O type / O형",
+      "ko": "O type / O형",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 전체 사양 입력",
+      "base": "Audio type / 오디오형",
+      "ko": "Audio type / 오디오형",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "※ SH-SH 정의는 리트젠 실제 제조 도면과 대조 필요",
+      "ko": "※ SH-SH 정의는 리트젠 실제 제조 도면과 대조 필요",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "04",
+      "ko": "04",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "Electrical Specifications",
+      "ko": "Electrical Specifications",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Voltage / 전압",
+      "ko": "Voltage / 전압",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "V",
+      "ko": "V",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Current / 전류",
+      "ko": "Current / 전류",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "A",
+      "ko": "A",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Lamp Power",
+      "ko": "Lamp Power",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "kW",
+      "ko": "kW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Power Density",
+      "ko": "Power Density",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "W/cm",
+      "ko": "W/cm",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "05",
+      "ko": "05",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "RFQ / 요청 정보",
+      "ko": "RFQ / 요청 정보",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Original Model",
+      "ko": "Original Model",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 전체 사양 입력",
+      "base": "Model / Part No.",
+      "ko": "Model / Part No.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Destination Country",
+      "ko": "Destination Country",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 전체 사양 입력",
+      "base": "Japan / India...",
+      "ko": "Japan / India...",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Business Email",
+      "ko": "Business Email",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 전체 사양 입력",
+      "base": "name@company.com",
+      "ko": "name@company.com",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 전체 사양 입력",
+      "base": "Special Instructions",
+      "ko": "Special Instructions",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 전체 사양 입력",
+      "base": "Ozoneless, ballast, applications, drawings...",
+      "ko": "Ozoneless, ballast, applications, drawings...",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "기본 치수 검증 결과가 표시됩니다.",
+      "ko": "기본 치수 검증 결과가 표시됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "데모 버전: 서버·이메일 발송은 연결되지 않았습니다.",
+      "ko": "데모 버전: 서버·이메일 발송은 연결되지 않았습니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "Live Lamp Visualization",
+      "ko": "Live Lamp Visualization",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "대형 미리보기 · 모델 및 도면이 치수 변경과 동기화됩니다",
+      "ko": "대형 미리보기 · 모델 및 도면이 치수 변경과 동기화됩니다",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "3D VIEW",
+      "ko": "3D VIEW",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "2D DRAWING",
+      "ko": "2D DRAWING",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "원본 도면을 업로드하면 여기에 표시됩니다.",
+      "ko": "원본 도면을 업로드하면 여기에 표시됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "3D PART PICKING · CLICK TO EDIT",
+      "ko": "3D PART PICKING · CLICK TO EDIT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "✳ 램프의",
+      "ko": "✳ 램프의",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · Live Lamp Visualization",
+      "base": "부품을 클릭",
+      "ko": "부품을 클릭",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "하거나 아래 부품 버튼을 선택하세요",
+      "ko": "하거나 아래 부품 버튼을 선택하세요",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "드래그로 회전 · 마우스 휠로 확대 · 예시 3D 모델",
+      "ko": "드래그로 회전 · 마우스 휠로 확대 · 예시 3D 모델",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "3D 사선",
+      "ko": "3D 사선",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "정면",
+      "ko": "정면",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "크기 초기화",
+      "ko": "크기 초기화",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "제품 형상은 시각적 참고용이며 실제 CAD 형상과 다를 수 있습니다.",
+      "ko": "제품 형상은 시각적 참고용이며 실제 CAD 형상과 다를 수 있습니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "◇ 석영관",
+      "ko": "◇ 석영관",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "☀ 발광부",
+      "ko": "☀ 발광부",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "◧ 좌측 베이스",
+      "ko": "◧ 좌측 베이스",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "◨ 우측 베이스",
+      "ko": "◨ 우측 베이스",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "— 좌측 리드선",
+      "ko": "— 좌측 리드선",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "— 우측 리드선",
+      "ko": "— 우측 리드선",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "◌ 코팅",
+      "ko": "◌ 코팅",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "×",
+      "ko": "×",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "COMPONENT INSPECTOR / 부품 편집",
+      "ko": "COMPONENT INSPECTOR / 부품 편집",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · Live Lamp Visualization",
+      "base": "Quartz Tube · 석영관",
+      "ko": "Quartz Tube · 석영관",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Live Lamp Visualization",
+      "base": "3D 화면에서 수정할 부품을 선택하세요.",
+      "ko": "3D 화면에서 수정할 부품을 선택하세요.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "SELECTED",
+      "ko": "SELECTED",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "OVERALL LENGTH",
+      "ko": "OVERALL LENGTH",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "900",
+      "ko": "900",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "ARC LENGTH",
+      "ko": "ARC LENGTH",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "700",
+      "ko": "700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "QUARTZ TUBE Ø",
+      "ko": "QUARTZ TUBE Ø",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "25",
+      "ko": "25",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · Live Lamp Visualization",
+      "base": "POWER DENSITY",
+      "ko": "POWER DENSITY",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "42.9",
+      "ko": "42.9",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "YOUR DESIGN",
+      "ko": "YOUR DESIGN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · Live Lamp Visualization",
+      "base": "도면 및 견적 정보 저장",
+      "ko": "도면 및 견적 정보 저장",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "✉ 견적받기 / Request Quote",
+      "ko": "✉ 견적받기 / Request Quote",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "↓ SVG 도면 다운로드",
+      "ko": "↓ SVG 도면 다운로드",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "↓ DXF 도면 다운로드",
+      "ko": "↓ DXF 도면 다운로드",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "PDF로 출력 / 저장",
+      "ko": "PDF로 출력 / 저장",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "3D 이미지 PNG",
+      "ko": "3D 이미지 PNG",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · Live Lamp Visualization",
+      "base": "RFQ 사양서 TXT",
+      "ko": "RFQ 사양서 TXT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Live Lamp Visualization",
+      "base": "고객 검토용 자동 생성 도면입니다. SVG는 2D 미리보기, DXF도 화면과 동일한 A3 테두리·치수선·고객정보 표·베이스 확대도를 포함합니다. 베이스 형태는 첨부 카탈로그를 참조한 개략 시각화이며, 카탈로그의 상세 도형이나 재질이 자동으로 확정되는 것은 아닙니다. 선택 재질은 고객 요청값이고 공차·전극 구조는 실제 제조 도면과 다를 수 있습니다.",
+      "ko": "고객 검토용 자동 생성 도면입니다. SVG는 2D 미리보기, DXF도 화면과 동일한 A3 테두리·치수선·고객정보 표·베이스 확대도를 포함합니다. 베이스 형태는 첨부 카탈로그를 참조한 개략 시각화이며, 카탈로그의 상세 도형이나 재질이 자동으로 확정되는 것은 아닙니다. 선택 재질은 고객 요청값이고 공차·전극 구조는 실제 제조 도면과 다를 수 있습니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · Live Lamp Visualization",
+      "base": "제작 및 발주 전에 리트젠 엔지니어의 승인이 필요합니다.",
+      "ko": "제작 및 발주 전에 리트젠 엔지니어의 승인이 필요합니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · Live Lamp Visualization",
+      "base": "LICHTZEN BASE SPECIFICATION V1.1",
+      "ko": "LICHTZEN BASE SPECIFICATION V1.1",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "베이스 참고 카탈로그 · 44종",
+      "ko": "베이스 참고 카탈로그 · 44종",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 베이스 참고 카탈로그 · 44종",
+      "base": "실제 PDF의 모델 명칭 및 참고 그림을 표시합니다. 이미지는 형상 식별용이며, 재질·공차는 별도 검토 대상입니다.",
+      "ko": "실제 PDF의 모델 명칭 및 참고 그림을 표시합니다. 이미지는 형상 식별용이며, 재질·공차는 별도 검토 대상입니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 베이스 참고 카탈로그 · 44종",
+      "base": "Search base: TK, EX, SQ, HAT... / 한국어 검색",
+      "ko": "Search base: TK, EX, SQ, HAT... / 한국어 검색",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "전체 종류",
+      "ko": "전체 종류",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "Cylindrical / stepped",
+      "ko": "Cylindrical / stepped",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "Exposure / stepped",
+      "ko": "Exposure / stepped",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "Special / metal",
+      "ko": "Special / metal",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "Square / H-type",
+      "ko": "Square / H-type",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 베이스 참고 카탈로그 · 44종",
+      "base": "Hat",
+      "ko": "Hat",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 베이스 참고 카탈로그 · 44종",
+      "base": "↗ 원본 목록 보기",
+      "ko": "↗ 원본 목록 보기",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 베이스 참고 카탈로그 · 44종",
+      "base": "LTZ Base V1.1 source catalog diagram",
+      "ko": "LTZ Base V1.1 source catalog diagram",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 베이스 참고 카탈로그 · 44종",
+      "base": "44 models",
+      "ko": "44 models",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 베이스 참고 카탈로그 · 44종",
+      "base": "왼쪽 베이스 선택",
+      "ko": "왼쪽 베이스 선택",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 베이스 참고 카탈로그 · 44종",
+      "base": "원본: LTZ Base_V1.1.pdf · 1페이지",
+      "ko": "원본: LTZ Base_V1.1.pdf · 1페이지",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 베이스 참고 카탈로그 · 44종",
+      "base": "LICHTZEN · REQUEST",
+      "ko": "LICHTZEN · REQUEST",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 견적받기",
+      "base": "샘플 요청",
+      "ko": "샘플 요청",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "회사명 *",
+      "ko": "회사명 *",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 견적받기",
+      "base": "Company",
+      "ko": "Company",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "담당자",
+      "ko": "담당자",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 견적받기",
+      "base": "Contact",
+      "ko": "Contact",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "이메일 *",
+      "ko": "이메일 *",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "수량 (pcs) *",
+      "ko": "수량 (pcs) *",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "국가",
+      "ko": "국가",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "선택 항목 · 견적받기",
+      "base": "국가 선택",
+      "ko": "국가 선택",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 견적받기",
+      "base": "문의사항",
+      "ko": "문의사항",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 견적받기",
+      "base": "궁금한 점이나 요청사항을 작성해 주세요.",
+      "ko": "궁금한 점이나 요청사항을 작성해 주세요.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 견적받기",
+      "base": "샘플 테스트 완료 후 결과를 리트젠에 공유하는 것에 동의합니다. (필수)",
+      "ko": "샘플 테스트 완료 후 결과를 리트젠에 공유하는 것에 동의합니다. (필수)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 견적받기",
+      "base": "내용 보기·서명",
+      "ko": "내용 보기·서명",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 견적받기",
+      "base": "Customer handwritten signature",
+      "ko": "Customer handwritten signature",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 견적받기",
+      "base": "요청 날짜",
+      "ko": "요청 날짜",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 견적받기",
+      "base": "견적 요청",
+      "ko": "견적 요청",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 견적받기",
+      "base": "LICHTZEN · SAMPLE AGREEMENT",
+      "ko": "LICHTZEN · SAMPLE AGREEMENT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "샘플 테스트 결과 공유 동의서",
+      "ko": "샘플 테스트 결과 공유 동의서",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 샘플 테스트 결과 공유 동의서",
+      "base": "본인은 리트젠에서 제공받은 샘플 램프의 테스트 완료 후 성능, 사용 조건 및 테스트 결과를 리트젠에 공유하는 데 동의합니다. 샘플 제공 여부와 조건은 리트젠의 검토 후 안내됩니다.",
+      "ko": "본인은 리트젠에서 제공받은 샘플 램프의 테스트 완료 후 성능, 사용 조건 및 테스트 결과를 리트젠에 공유하는 데 동의합니다. 샘플 제공 여부와 조건은 리트젠의 검토 후 안내됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 샘플 테스트 결과 공유 동의서",
+      "base": "회사명",
+      "ko": "회사명",
+      "tr": {
+        "en": "Company",
+        "zh": "公司名称",
+        "ja": "会社名",
+        "hi": "कंपनी",
+        "es": "Empresa"
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 샘플 테스트 결과 공유 동의서",
+      "base": "담당자명",
+      "ko": "담당자명",
+      "tr": {
+        "en": "Contact name",
+        "zh": "联系人",
+        "ja": "ご担当者名",
+        "hi": "संपर्क व्यक्ति",
+        "es": "Persona de contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 샘플 테스트 결과 공유 동의서",
+      "base": "동의 날짜",
+      "ko": "동의 날짜",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "강조 · 샘플 테스트 결과 공유 동의서",
+      "base": "직접 서명",
+      "ko": "직접 서명",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 샘플 테스트 결과 공유 동의서",
+      "base": "서명 지우기",
+      "ko": "서명 지우기",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 샘플 테스트 결과 공유 동의서",
+      "base": "위 서명란에 마우스 또는 손가락으로 서명해 주세요.",
+      "ko": "위 서명란에 마우스 또는 손가락으로 서명해 주세요.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 샘플 테스트 결과 공유 동의서",
+      "base": "취소",
+      "ko": "취소",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 샘플 테스트 결과 공유 동의서",
+      "base": "동의하고 서명 완료",
+      "ko": "동의하고 서명 완료",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 샘플 테스트 결과 공유 동의서",
+      "base": "LICHTZEN · DRAWING DETAILS",
+      "ko": "LICHTZEN · DRAWING DETAILS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "고객 정보 및 요청사항",
+      "ko": "고객 정보 및 요청사항",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 고객 정보 및 요청사항",
+      "base": "입력한 내용은 오른쪽 도면 표와 견적 요청서에 반영됩니다.",
+      "ko": "입력한 내용은 오른쪽 도면 표와 견적 요청서에 반영됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 및 요청사항",
+      "base": "램프 이름 / 모델명",
+      "ko": "램프 이름 / 모델명",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 및 요청사항",
+      "base": "예: UV Mercury 3kW / Model 123",
+      "ko": "예: UV Mercury 3kW / Model 123",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 및 요청사항",
+      "base": "요청 담당자명",
+      "ko": "요청 담당자명",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 및 요청사항",
+      "base": "Requested by / Contact person",
+      "ko": "Requested by / Contact person",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 및 요청사항",
+      "base": "고객사",
+      "ko": "고객사",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 및 요청사항",
+      "base": "Company name",
+      "ko": "Company name",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 및 요청사항",
+      "base": "고객사 이메일",
+      "ko": "고객사 이메일",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 및 요청사항",
+      "base": "비고 / 고객 요청사항",
+      "ko": "비고 / 고객 요청사항",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 및 요청사항",
+      "base": "Customer requests, testing conditions, special notes, delivery comments, etc.",
+      "ko": "Customer requests, testing conditions, special notes, delivery comments, etc.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "작은 글씨 · 고객 정보 및 요청사항",
+      "base": "모든 항목은 선택 입력이며, 미입력 시 도면에는 ‘—’로 표시됩니다.",
+      "ko": "모든 항목은 선택 입력이며, 미입력 시 도면에는 ‘—’로 표시됩니다.",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 및 요청사항",
+      "base": "도면에 반영하기",
+      "ko": "도면에 반영하기",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 고객 정보 및 요청사항",
+      "base": "LICHTZEN",
+      "ko": "LICHTZEN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 및 요청사항",
+      "base": "🇰🇷 KO",
+      "ko": "🇰🇷 KO",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 및 요청사항",
+      "base": "🇺🇸 EN",
+      "ko": "🇺🇸 EN",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 및 요청사항",
+      "base": "🇨🇳 中文",
+      "ko": "🇨🇳 中文",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 및 요청사항",
+      "base": "🇯🇵 日本語",
+      "ko": "🇯🇵 日本語",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "고객 정보 입력",
+      "ko": "고객 정보 입력",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 입력",
+      "base": "문의 담당자 *",
+      "ko": "문의 담당자 *",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 입력",
+      "base": "Contact name",
+      "ko": "Contact name",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 입력",
+      "base": "고객사 *",
+      "ko": "고객사 *",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 이름 · 고객 정보 입력",
+      "base": "비고 / 요청사항 (선택)",
+      "ko": "비고 / 요청사항 (선택)",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "입력란 안내 · 고객 정보 입력",
+      "base": "요청 사양, 테스트 목적, 참고 사항",
+      "ko": "요청 사양, 테스트 목적, 참고 사항",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 고객 정보 입력",
+      "base": "3D 램프 설계 시작",
+      "ko": "3D 램프 설계 시작",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "도면 저장 형식",
+      "ko": "도면 저장 형식",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 도면 저장 형식",
+      "base": "DXF",
+      "ko": "DXF",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 도면 저장 형식",
+      "base": "PDF",
+      "ko": "PDF",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 도면 저장 형식",
+      "base": "PNG",
+      "ko": "PNG",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "버튼 · 도면 저장 형식",
+      "base": "닫기",
+      "ko": "닫기",
+      "tr": {
+        "en": "Close",
+        "zh": "关闭",
+        "ja": "閉じる",
+        "hi": "बंद करें",
+        "es": "Cerrar"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Cloudflare Worker for the /admin login (see cms/README.md). Deploy with: npx wrangler deploy
+# GITHUB_CLIENT_SECRET is set as a secret (npx wrangler secret put GITHUB_CLIENT_SECRET), never here.
+name = "ltz-cms-auth"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+ALLOWED_ORIGIN = "https://lichtzen01-commits.github.io"
+# GITHUB_CLIENT_ID = "set in the dashboard or here (it is not secret)"

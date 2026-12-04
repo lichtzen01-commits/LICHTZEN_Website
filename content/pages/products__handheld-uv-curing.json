@@ -1,0 +1,495 @@
+{
+  "title": "핸드형 UV 경화기  (/products/handheld-uv-curing/)",
+  "url": "/products/handheld-uv-curing/",
+  "items": [
+    {
+      "type": "text",
+      "where": "검색 결과 제목 (구글·네이버에 보이는 제목)",
+      "base": "핸드형 UV 경화기 | 리트젠 LICHTZEN",
+      "ko": "핸드형 UV 경화기 | 리트젠 LICHTZEN",
+      "seo": "title",
+      "tr": {
+        "en": "Handheld UV Curing Unit | LICHTZEN",
+        "zh": "手持式UV固化机 | LICHTZEN",
+        "ja": "ハンディ型UV硬化装置 | LICHTZEN",
+        "hi": "हैंडहेल्ड UV क्योरिंग यूनिट | LICHTZEN",
+        "es": "Unidad de curado UV portátil | LICHTZEN"
+      }
+    },
+    {
+      "type": "text",
+      "where": "검색 결과 설명 (제목 아래 2줄)",
+      "base": "핸드형 UV 경화기. 파라볼릭 반사갓으로 넓은 면적을 균일하게 조사해 PCB 보호 코팅, UV 수지·접착제 경화, 유리·플라스틱·금속 접합에 씁니다.",
+      "ko": "핸드형 UV 경화기. 파라볼릭 반사갓으로 넓은 면적을 균일하게 조사해 PCB 보호 코팅, UV 수지·접착제 경화, 유리·플라스틱·금속 접합에 씁니다.",
+      "seo": "description",
+      "tr": {
+        "en": "Handheld UV curing unit with a parabolic reflector for even wide-area curing of PCB coatings, UV resins and adhesives, and glass, plastic and metal bonding.",
+        "zh": "手持式UV固化机。抛物面反射罩均匀照射大面积，用于PCB保护涂层、UV树脂·粘合剂固化及玻璃·塑料·金属粘接。",
+        "ja": "ハンディ型UV硬化装置。パラボリック反射板で広い面積を均一に照射し、PCB保護コーティング、UV樹脂・接着剤の硬化、ガラス・プラスチック・金属の接着に使用します。",
+        "hi": "पैराबोलिक रिफ़्लेक्टर वाली हैंडहेल्ड UV क्योरिंग यूनिट: बड़े क्षेत्र की समान क्योरिंग, PCB कोटिंग, UV रेज़िन व चिपकने वाले पदार्थ, और काँच, प्लास्टिक व धातु बॉन्डिंग।",
+        "es": "Unidad de curado UV portátil con reflector parabólico para curar de forma uniforme grandes áreas: recubrimientos de PCB, resinas y adhesivos UV, y unión de vidrio, plástico y metal."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "제품 / UV 경화 시스템",
+      "ko": "제품 / UV 경화 시스템",
+      "tr": {
+        "en": "Products / UV curing systems",
+        "zh": "产品 / UV固化系统",
+        "ja": "製品 / UV硬化システム",
+        "hi": "उत्पाद / UV क्योरिंग सिस्टम",
+        "es": "Productos / Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "PRODUCT",
+      "ko": "PRODUCT",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "큰 제목",
+      "base": "핸드형 UV 경화기",
+      "ko": "핸드형 UV 경화기",
+      "tr": {
+        "en": "Handheld UV curing unit",
+        "zh": "手持式UV固化机",
+        "ja": "ハンディ型UV硬化機",
+        "hi": "हैंडहेल्ड UV क्योरिंग यूनिट",
+        "es": "Unidad de curado UV portátil"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 핸드형 UV 경화기",
+      "base": "/assets/media/uvcure-60ph.webp",
+      "ko": "/assets/media/uvcure-60ph.webp"
+    },
+    {
+      "type": "text",
+      "where": "문구 · 핸드형 UV 경화기",
+      "base": "UV",
+      "ko": "UV",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 핸드형 UV 경화기",
+      "base": "UV 경화 시스템",
+      "ko": "UV 경화 시스템",
+      "tr": {
+        "en": "UV curing systems",
+        "zh": "UV固化系统",
+        "ja": "UV硬化システム",
+        "hi": "UV क्योरिंग सिस्टम",
+        "es": "Sistemas de curado UV"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 핸드형 UV 경화기",
+      "base": "제품군",
+      "ko": "제품군",
+      "tr": {
+        "en": "Product family",
+        "zh": "产品类别",
+        "ja": "製品群",
+        "hi": "उत्पाद श्रेणी",
+        "es": "Familia de productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 핸드형 UV 경화기",
+      "base": "검토 자료",
+      "ko": "검토 자료",
+      "tr": {
+        "en": "Review materials",
+        "zh": "评估资料",
+        "ja": "検討資料",
+        "hi": "समीक्षा सामग्री",
+        "es": "Material para la evaluación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 핸드형 UV 경화기",
+      "base": "제품 사양 · 적용 조건 · 설치 환경",
+      "ko": "제품 사양 · 적용 조건 · 설치 환경",
+      "tr": {
+        "en": "Product specifications · application conditions · installation environment",
+        "zh": "产品规格 · 应用条件 · 安装环境",
+        "ja": "製品仕様・適用条件・設置環境",
+        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+      }
+    },
+    {
+      "type": "text",
+      "where": "항목 · 핸드형 UV 경화기",
+      "base": "상담 시 준비",
+      "ko": "상담 시 준비",
+      "tr": {
+        "en": "What to prepare for a consultation",
+        "zh": "咨询前准备",
+        "ja": "ご相談時の準備",
+        "hi": "परामर्श के लिए क्या तैयार रखें",
+        "es": "Qué preparar para la consulta"
+      }
+    },
+    {
+      "type": "text",
+      "where": "내용 · 핸드형 UV 경화기",
+      "base": "소재·공정 조건 또는 기존 모델명·사진",
+      "ko": "소재·공정 조건 또는 기존 모델명·사진",
+      "tr": {
+        "en": "Material and process conditions, or existing model name and photos",
+        "zh": "材料·工艺条件或现有型号·照片",
+        "ja": "材料・工程条件、または既存の型番・写真",
+        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "이 제품 문의하기",
+      "ko": "이 제품 문의하기",
+      "tr": {
+        "en": "Ask about this product",
+        "zh": "咨询此产品",
+        "ja": "この製品について相談",
+        "hi": "इस उत्पाद के बारे में पूछें",
+        "es": "Consultar este producto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "제품 상세·사양",
+      "ko": "제품 상세·사양",
+      "tr": {
+        "en": "Details & specifications",
+        "zh": "详情与规格",
+        "ja": "詳細・仕様",
+        "hi": "विवरण और विनिर्देश",
+        "es": "Detalles y especificaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "기술 상담",
+      "ko": "기술 상담",
+      "tr": {
+        "en": "Technical consultation",
+        "zh": "技术咨询",
+        "ja": "技術相談",
+        "hi": "तकनीकी परामर्श",
+        "es": "Consulta técnica"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "전체 제품",
+      "ko": "전체 제품",
+      "tr": {
+        "en": "All products",
+        "zh": "全部产品",
+        "ja": "全製品",
+        "hi": "सभी उत्पाद",
+        "es": "Todos los productos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 핸드형 UV 경화기",
+      "base": "특징",
+      "ko": "특징",
+      "tr": {
+        "en": "Features",
+        "zh": "特点",
+        "ja": "特長",
+        "hi": "विशेषताएँ",
+        "es": "Características"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "높은 UV 강도를 넓은 면적에 일정한 분포로 조사",
+      "ko": "높은 UV 강도를 넓은 면적에 일정한 분포로 조사",
+      "tr": {
+        "en": "Even distribution of high UV intensity over a wide area",
+        "zh": "将高UV强度以均匀分布照射到大面积",
+        "ja": "高いUV強度を広い面積に均一に照射",
+        "hi": "बड़े क्षेत्र पर उच्च UV तीव्रता का समान वितरण",
+        "es": "Distribución uniforme de alta intensidad UV sobre grandes áreas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "파라볼릭(Parabolic) 반사갓 사용으로 균일도 확보",
+      "ko": "파라볼릭(Parabolic) 반사갓 사용으로 균일도 확보",
+      "tr": {
+        "en": "Parabolic reflector for uniformity",
+        "zh": "采用抛物面反射罩确保均匀度",
+        "ja": "パラボリック反射板で均一性を確保",
+        "hi": "एकरूपता के लिए पैराबोलिक रिफ़्लेक्टर",
+        "es": "Reflector parabólico para mayor uniformidad"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "컴팩트한 크기로 사용 및 운반 용이",
+      "ko": "컴팩트한 크기로 사용 및 운반 용이",
+      "tr": {
+        "en": "Compact size, easy to use and carry",
+        "zh": "体积小巧，便于使用和携带",
+        "ja": "コンパクトで使いやすく持ち運びも簡単",
+        "hi": "कॉम्पैक्ट आकार, उपयोग और ले जाने में आसान",
+        "es": "Tamaño compacto, fácil de usar y transportar"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "저렴한 가격",
+      "ko": "저렴한 가격",
+      "tr": {
+        "en": "Affordable price",
+        "zh": "价格实惠",
+        "ja": "手頃な価格",
+        "hi": "किफ़ायती मूल्य",
+        "es": "Precio asequible"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "인쇄회로 기판(PCB) 보호 코팅 (Conformal coating)",
+      "ko": "인쇄회로 기판(PCB) 보호 코팅 (Conformal coating)",
+      "tr": {
+        "en": "Conformal coating of printed circuit boards (PCB)",
+        "zh": "印刷电路板（PCB）保护涂层（Conformal coating）",
+        "ja": "プリント基板（PCB）の保護コーティング（Conformal coating）",
+        "hi": "प्रिंटेड सर्किट बोर्ड (PCB) की कन्फ़ॉर्मल कोटिंग",
+        "es": "Recubrimiento conformado de placas de circuito impreso (PCB)"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "자외선 경화형 수지, 접착제/점착제, 택카, 코팅 등의 경화",
+      "ko": "자외선 경화형 수지, 접착제/점착제, 택카, 코팅 등의 경화",
+      "tr": {
+        "en": "Curing UV-curable resins, adhesives, tack coats and coatings",
+        "zh": "紫外线固化型树脂、粘合剂、增粘涂层、涂层等的固化",
+        "ja": "紫外線硬化型樹脂、接着剤、タックコート、コーティングなどの硬化",
+        "hi": "UV-क्योरेबल रेज़िन, चिपकने वाले पदार्थ, टैक कोट और कोटिंग की क्योरिंग",
+        "es": "Curado de resinas UV, adhesivos, capas de anclaje y recubrimientos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "유리, 플라스틱, 금속 등의 접합",
+      "ko": "유리, 플라스틱, 금속 등의 접합",
+      "tr": {
+        "en": "Bonding glass, plastic, metal and more",
+        "zh": "玻璃、塑料、金属等的粘接",
+        "ja": "ガラス、プラスチック、金属などの接着",
+        "hi": "काँच, प्लास्टिक, धातु आदि की बॉन्डिंग",
+        "es": "Unión de vidrio, plástico, metal y más"
+      }
+    },
+    {
+      "type": "text",
+      "where": "목록 · 핸드형 UV 경화기",
+      "base": "플라스틱, 택카, 코팅제 등의 합번 검사",
+      "ko": "플라스틱, 택카, 코팅제 등의 합번 검사",
+      "tr": {
+        "en": "Inspection of plastics, tack coats and coatings",
+        "zh": "塑料、增粘涂层、涂层剂等的检查",
+        "ja": "プラスチック、タックコート、コーティング剤などの検査",
+        "hi": "प्लास्टिक, टैक कोट और कोटिंग का निरीक्षण",
+        "es": "Inspección de plásticos, capas de anclaje y recubrimientos"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 핸드형 UV 경화기",
+      "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
+      "tr": {
+        "en": "Please confirm application conditions and final specifications with us during consultation.",
+        "zh": "产品的适用条件与最终规格请在咨询时确认。",
+        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+      }
+    },
+    {
+      "type": "text",
+      "where": "소제목 · 핸드형 UV 경화기",
+      "base": "공정에 맞는 사양 확인",
+      "ko": "공정에 맞는 사양 확인",
+      "tr": {
+        "en": "Check specifications for your process",
+        "zh": "确认适合工艺的规格",
+        "ja": "工程に合う仕様を確認",
+        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+        "es": "Especificaciones para su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 핸드형 UV 경화기",
+      "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
+      "tr": {
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "기술 상담·견적",
+      "ko": "기술 상담·견적",
+      "tr": {
+        "en": "Consultation & quote",
+        "zh": "技术咨询与报价",
+        "ja": "技術相談・見積",
+        "hi": "परामर्श और कोटेशन",
+        "es": "Consulta y presupuesto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 핸드형 UV 경화기",
+      "base": "031-419-6700",
+      "ko": "031-419-6700",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 핸드형 UV 경화기",
+      "base": "국내 영업 · 제품 상담",
+      "ko": "국내 영업 · 제품 상담",
+      "tr": {
+        "en": "Korea sales & product support",
+        "zh": "韩国销售与产品咨询",
+        "ja": "韓国営業・製品相談",
+        "hi": "कोरिया बिक्री और उत्पाद सहायता",
+        "es": "Ventas y soporte en Corea"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구 · 핸드형 UV 경화기",
+      "base": "LET’S TALK ABOUT YOUR PROCESS",
+      "ko": "LET’S TALK ABOUT YOUR PROCESS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "제목",
+      "base": "다음 공정, 함께 검토하겠습니다.",
+      "ko": "다음 공정, 함께 검토하겠습니다.",
+      "tr": {
+        "en": "Let's review your next process together.",
+        "zh": "下一道工序，一起来评估。",
+        "ja": "次の工程、一緒に検討しましょう。",
+        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+        "es": "Revisemos juntos su próximo proceso."
+      }
+    },
+    {
+      "type": "text",
+      "where": "문단 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
+      "tr": {
+        "en": "New systems · light source replacement · technical documents · lamp service",
+        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "문의하기",
+      "ko": "문의하기",
+      "tr": {
+        "en": "Contact us",
+        "zh": "咨询",
+        "ja": "お問い合わせ",
+        "hi": "संपर्क करें",
+        "es": "Contacto"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크 · 다음 공정, 함께 검토하겠습니다.",
+      "base": "고객지원 바로가기",
+      "ko": "고객지원 바로가기",
+      "tr": {
+        "en": "Go to support",
+        "zh": "前往客户支持",
+        "ja": "サポートへ",
+        "hi": "सहायता पर जाएँ",
+        "es": "Ir a soporte"
+      }
+    }
+  ]
+}

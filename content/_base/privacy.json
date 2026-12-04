@@ -1,0 +1,914 @@
+{
+  "tr": {
+    "개인정보처리방침 | 리트젠 LICHTZEN": {
+      "en": "Privacy Policy | LICHTZEN",
+      "zh": "隐私政策 | LICHTZEN",
+      "ja": "プライバシーポリシー | LICHTZEN",
+      "hi": "गोपनीयता नीति | LICHTZEN",
+      "es": "Política de privacidad | LICHTZEN"
+    },
+    "주식회사 리트젠 개인정보처리방침. 문의·상담과 견적 처리를 위한 개인정보 수집 항목, 보유 기간, 위탁, 파기, 정보주체 권리와 개인정보 보호책임자를 안내합니다.": {
+      "en": "LICHTZEN privacy policy: data collected for inquiries and quotes, retention, outsourcing, overseas transfer, destruction, your rights and the privacy officer.",
+      "zh": "LICHTZEN隐私政策：为咨询·报价收集的个人信息项目、保留期限、委托、跨境转移、销毁、信息主体权利及个人信息保护负责人。",
+      "ja": "LICHTZENプライバシーポリシー。お問い合わせ・見積のための収集項目、保有期間、委託、国外移転、破棄、情報主体の権利と個人情報保護責任者をご案内します。",
+      "hi": "LICHTZEN गोपनीयता नीति: पूछताछ और कोटेशन के लिए एकत्र जानकारी, प्रतिधारण, आउटसोर्सिंग, विदेश स्थानांतरण, नष्ट करना, आपके अधिकार और गोपनीयता अधिकारी।",
+      "es": "Política de privacidad de LICHTZEN: datos recogidos para consultas y presupuestos, conservación, encargos, transferencia internacional, destrucción, derechos y responsable."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "개인정보처리방침": {
+      "en": "Privacy policy",
+      "zh": "隐私政策",
+      "ja": "プライバシーポリシー",
+      "hi": "गोपनीयता नीति",
+      "es": "Política de privacidad"
+    },
+    "PRIVACY POLICY": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "주식회사 리트젠은 「개인정보 보호법」 제30조에 따라 정보주체의 개인정보를 보호하고 관련 고충을 신속하게 처리하기 위해 다음과 같이 개인정보처리방침을 수립·공개합니다.": {
+      "en": "In accordance with Article 30 of the Personal Information Protection Act, LICHTZEN Co., Ltd. establishes and discloses this Privacy Policy to protect data subjects' personal information and to handle related complaints promptly.",
+      "zh": "LICHTZEN Co., Ltd.依据韩国《个人信息保护法》第30条，为保护信息主体的个人信息并迅速处理相关投诉，制定并公开本隐私政策。",
+      "ja": "LICHTZEN Co., Ltd.は、韓国「個人情報保護法」第30条に基づき、情報主体の個人情報を保護し関連する苦情を迅速に処理するため、次のとおりプライバシーポリシーを定め公開します。",
+      "hi": "कोरिया के व्यक्तिगत जानकारी संरक्षण अधिनियम के अनुच्छेद 30 के अनुसार, LICHTZEN Co., Ltd. डेटा विषयों की व्यक्तिगत जानकारी की सुरक्षा और संबंधित शिकायतों के शीघ्र निपटान हेतु यह गोपनीयता नीति स्थापित और प्रकाशित करती है।",
+      "es": "Conforme al artículo 30 de la Ley de Protección de Información Personal de Corea, LICHTZEN Co., Ltd. establece y publica esta Política de privacidad para proteger los datos personales de los interesados y atender con rapidez las reclamaciones."
+    },
+    "목차": {
+      "en": "Contents",
+      "zh": "目录",
+      "ja": "目次",
+      "hi": "विषय-सूची",
+      "es": "Índice"
+    },
+    "개인정보의 처리 목적": {
+      "en": "Purposes of processing personal information",
+      "zh": "个人信息处理目的",
+      "ja": "個人情報の処理目的",
+      "hi": "व्यक्तिगत जानकारी के प्रसंस्करण के उद्देश्य",
+      "es": "Finalidades del tratamiento de datos personales"
+    },
+    "처리하는 개인정보의 항목": {
+      "en": "Personal information processed",
+      "zh": "处理的个人信息项目",
+      "ja": "処理する個人情報の項目",
+      "hi": "संसाधित व्यक्तिगत जानकारी",
+      "es": "Datos personales tratados"
+    },
+    "개인정보의 처리 및 보유 기간": {
+      "en": "Processing and retention period",
+      "zh": "个人信息的处理及保留期限",
+      "ja": "個人情報の処理および保有期間",
+      "hi": "प्रसंस्करण और प्रतिधारण अवधि",
+      "es": "Tratamiento y plazo de conservación"
+    },
+    "개인정보의 제3자 제공": {
+      "en": "Provision to third parties",
+      "zh": "向第三方提供个人信息",
+      "ja": "個人情報の第三者提供",
+      "hi": "तृतीय पक्षों को प्रदान करना",
+      "es": "Cesión a terceros"
+    },
+    "개인정보 처리업무의 위탁": {
+      "en": "Outsourcing of processing",
+      "zh": "个人信息处理业务的委托",
+      "ja": "個人情報処理業務の委託",
+      "hi": "प्रसंस्करण का आउटसोर्सिंग",
+      "es": "Encargo del tratamiento"
+    },
+    "개인정보의 국외 이전": {
+      "en": "Overseas transfer of personal information",
+      "zh": "个人信息的跨境转移",
+      "ja": "個人情報の国外移転",
+      "hi": "व्यक्तिगत जानकारी का विदेश स्थानांतरण",
+      "es": "Transferencia internacional de datos personales"
+    },
+    "개인정보의 파기 절차 및 방법": {
+      "en": "Destruction procedures and methods",
+      "zh": "个人信息的销毁程序及方法",
+      "ja": "個人情報の破棄手続きおよび方法",
+      "hi": "नष्ट करने की प्रक्रिया और तरीक़ा",
+      "es": "Procedimiento y método de destrucción"
+    },
+    "정보주체와 법정대리인의 권리·의무 및 행사 방법": {
+      "en": "Rights and obligations of data subjects and legal representatives and how to exercise them",
+      "zh": "信息主体及法定代理人的权利·义务及行使方法",
+      "ja": "情報主体と法定代理人の権利・義務および行使方法",
+      "hi": "डेटा विषयों और कानूनी प्रतिनिधियों के अधिकार, दायित्व और उनका प्रयोग",
+      "es": "Derechos y obligaciones de los interesados y representantes legales y cómo ejercerlos"
+    },
+    "개인정보의 안전성 확보 조치": {
+      "en": "Measures to ensure the security of personal information",
+      "zh": "确保个人信息安全的措施",
+      "ja": "個人情報の安全性確保措置",
+      "hi": "व्यक्तिगत जानकारी की सुरक्षा के उपाय",
+      "es": "Medidas de seguridad de los datos personales"
+    },
+    "개인정보 자동 수집 장치의 설치·운영 및 거부": {
+      "en": "Installation, operation and refusal of automatic collection devices",
+      "zh": "个人信息自动收集装置的设置·运营及拒绝",
+      "ja": "個人情報自動収集装置の設置・運営および拒否",
+      "hi": "स्वचालित संग्रह उपकरणों की स्थापना, संचालन और अस्वीकृति",
+      "es": "Instalación, uso y rechazo de dispositivos de recogida automática"
+    },
+    "개인정보 보호책임자": {
+      "en": "Privacy officer",
+      "zh": "个人信息保护负责人",
+      "ja": "個人情報保護責任者",
+      "hi": "गोपनीयता अधिकारी",
+      "es": "Responsable de privacidad"
+    },
+    "권익침해 구제 방법": {
+      "en": "Remedies for infringement of rights",
+      "zh": "权益侵害救济方法",
+      "ja": "権益侵害の救済方法",
+      "hi": "अधिकारों के उल्लंघन पर उपचार",
+      "es": "Vías de reparación ante vulneraciones de derechos"
+    },
+    "개인정보처리방침의 변경": {
+      "en": "Changes to this Privacy Policy",
+      "zh": "隐私政策的变更",
+      "ja": "プライバシーポリシーの変更",
+      "hi": "इस गोपनीयता नीति में परिवर्तन",
+      "es": "Cambios en esta Política de privacidad"
+    },
+    "제1조 개인정보의 처리 목적": {
+      "en": "Article 1 Purposes of processing personal information",
+      "zh": "第1条 个人信息处理目的",
+      "ja": "第1条 個人情報の処理目的",
+      "hi": "अनुच्छेद 1 व्यक्तिगत जानकारी के प्रसंस्करण के उद्देश्य",
+      "es": "Artículo 1. Finalidades del tratamiento de datos personales"
+    },
+    "회사는 다음 목적을 위해 개인정보를 처리합니다. 처리한 개인정보는 다음 목적 외의 용도로는 이용하지 않으며, 목적이 바뀌는 경우에는 「개인정보 보호법」 제18조에 따라 별도의 동의를 받는 등 필요한 조치를 합니다.": {
+      "en": "The Company processes personal information for the following purposes. Personal information is not used for any other purpose; if the purpose changes, the Company takes necessary measures such as obtaining separate consent under Article 18 of the Personal Information Protection Act.",
+      "zh": "本公司为以下目的处理个人信息。所处理的个人信息不用于以下目的以外的用途，目的变更时将依据《个人信息保护法》第18条另行取得同意等采取必要措施。",
+      "ja": "当社は次の目的のために個人情報を処理します。処理した個人情報は次の目的以外には利用せず、目的が変わる場合は「個人情報保護法」第18条に基づき別途同意を得るなど必要な措置を講じます。",
+      "hi": "कंपनी निम्नलिखित उद्देश्यों के लिए व्यक्तिगत जानकारी संसाधित करती है। इनके अलावा किसी अन्य उद्देश्य के लिए इसका उपयोग नहीं किया जाता; उद्देश्य बदलने पर व्यक्तिगत जानकारी संरक्षण अधिनियम के अनुच्छेद 18 के अनुसार अलग सहमति लेने जैसे आवश्यक उपाय किए जाते हैं।",
+      "es": "La Empresa trata datos personales para las siguientes finalidades. No los utiliza para otros fines; si la finalidad cambia, adopta las medidas necesarias, como obtener un consentimiento específico conforme al artículo 18 de la Ley de Protección de Información Personal."
+    },
+    "문의·상담 응대:": {
+      "en": "Responding to inquiries and consultations:",
+      "zh": "咨询·商谈应对：",
+      "ja": "お問い合わせ・相談への対応：",
+      "hi": "पूछताछ और परामर्श का उत्तर:",
+      "es": "Atención de consultas:"
+    },
+    "제품·견적·기술 상담, 샘플 테스트, 램프 교체·A/S 요청의 접수, 본인 확인, 답변과 결과 안내": {
+      "en": "receiving product, quotation and technical inquiries, sample test, lamp replacement and after-sales requests; identity verification; replies and results",
+      "zh": "受理产品·报价·技术咨询、样品测试、灯更换·售后申请，确认本人身份，答复及结果通知",
+      "ja": "製品・見積・技術相談、サンプルテスト、ランプ交換・アフターサービス依頼の受付、本人確認、回答と結果のご案内",
+      "hi": "उत्पाद, कोटेशन और तकनीकी पूछताछ, सैंपल परीक्षण, लैंप प्रतिस्थापन और सेवा अनुरोध प्राप्त करना; पहचान सत्यापन; उत्तर और परिणाम",
+      "es": "recepción de consultas de productos, presupuestos y técnicas, pruebas de muestras, solicitudes de reemplazo de lámparas y posventa; verificación de identidad; respuestas y resultados"
+    },
+    "견적·계약 이행:": {
+      "en": "Quotations and contract performance:",
+      "zh": "报价·合同履行：",
+      "ja": "見積・契約の履行：",
+      "hi": "कोटेशन और अनुबंध निष्पादन:",
+      "es": "Presupuestos y ejecución de contratos:"
+    },
+    "견적서·사양서 제공, 계약 체결과 이행, 납품·설치·사후지원 연락": {
+      "en": "providing quotations and specifications, concluding and performing contracts, and contacting for delivery, installation and after-sales support",
+      "zh": "提供报价单·规格书，签订及履行合同，交货·安装·售后支持联络",
+      "ja": "見積書・仕様書の提供、契約の締結と履行、納品・設置・アフターサポートの連絡",
+      "hi": "कोटेशन और विनिर्देश प्रदान करना, अनुबंध करना और निभाना, डिलीवरी, स्थापना और बिक्री-पश्चात सहायता के लिए संपर्क",
+      "es": "envío de presupuestos y especificaciones, celebración y ejecución de contratos, contacto para entrega, instalación y soporte posventa"
+    },
+    "고충 처리:": {
+      "en": "Handling complaints:",
+      "zh": "投诉处理：",
+      "ja": "苦情処理：",
+      "hi": "शिकायत निवारण:",
+      "es": "Gestión de reclamaciones:"
+    },
+    "민원 확인, 사실 조사를 위한 연락, 처리 결과 안내": {
+      "en": "confirming complaints, contacting for fact-finding, and notifying results",
+      "zh": "确认投诉，为调查事实进行联络，通知处理结果",
+      "ja": "苦情の確認、事実調査のための連絡、処理結果のご案内",
+      "hi": "शिकायत की पुष्टि, तथ्य-जाँच के लिए संपर्क और परिणाम की सूचना",
+      "es": "verificación de reclamaciones, contacto para investigar los hechos y comunicación de resultados"
+    },
+    "제2조 처리하는 개인정보의 항목": {
+      "en": "Article 2 Personal information processed",
+      "zh": "第2条 处理的个人信息项目",
+      "ja": "第2条 処理する個人情報の項目",
+      "hi": "अनुच्छेद 2 संसाधित व्यक्तिगत जानकारी",
+      "es": "Artículo 2. Datos personales tratados"
+    },
+    "구분": {
+      "en": "Type",
+      "zh": "类别",
+      "ja": "区分",
+      "hi": "प्रकार",
+      "es": "Tipo"
+    },
+    "필수 항목": {
+      "en": "Required items",
+      "zh": "必填项目",
+      "ja": "必須項目",
+      "hi": "अनिवार्य जानकारी",
+      "es": "Datos obligatorios"
+    },
+    "선택 항목": {
+      "en": "Optional items",
+      "zh": "选填项目",
+      "ja": "任意項目",
+      "hi": "वैकल्पिक जानकारी",
+      "es": "Datos opcionales"
+    },
+    "홈페이지 문의·상담": {
+      "en": "Website inquiries & consultations",
+      "zh": "网站咨询·商谈",
+      "ja": "ウェブサイトでのお問い合わせ・相談",
+      "hi": "वेबसाइट पूछताछ और परामर्श",
+      "es": "Consultas a través del sitio web"
+    },
+    "회사명, 담당자 성명, 이메일, 문의 내용": {
+      "en": "Company name, contact person's name, email, inquiry details",
+      "zh": "公司名称、负责人姓名、邮箱、咨询内容",
+      "ja": "会社名、担当者氏名、メールアドレス、お問い合わせ内容",
+      "hi": "कंपनी का नाम, संपर्क व्यक्ति का नाम, ईमेल, पूछताछ का विवरण",
+      "es": "Nombre de la empresa, nombre del contacto, correo electrónico, contenido de la consulta"
+    },
+    "연락처(전화번호), 관심 제품, 첨부파일(사진·도면 등)": {
+      "en": "Contact number (phone), product of interest, attachments (photos, drawings, etc.)",
+      "zh": "联系电话、关注产品、附件（照片·图纸等）",
+      "ja": "連絡先（電話番号）、関心のある製品、添付ファイル（写真・図面など）",
+      "hi": "संपर्क नंबर (फ़ोन), रुचि का उत्पाद, अटैचमेंट (फ़ोटो, ड्रॉइंग आदि)",
+      "es": "Teléfono, producto de interés, archivos adjuntos (fotos, planos, etc.)"
+    },
+    "램프 A/S 접수": {
+      "en": "Lamp service request",
+      "zh": "灯管售后申请",
+      "ja": "ランプ修理受付",
+      "hi": "लैंप सेवा अनुरोध",
+      "es": "Servicio de lámparas"
+    },
+    "회사명, 담당자 성명, 연락처, 이메일, 제품·증상 정보": {
+      "en": "Company name, contact person's name, contact number, email, product and symptom information",
+      "zh": "公司名称、负责人姓名、联系电话、邮箱、产品·症状信息",
+      "ja": "会社名、担当者氏名、連絡先、メールアドレス、製品・症状の情報",
+      "hi": "कंपनी का नाम, संपर्क व्यक्ति का नाम, संपर्क नंबर, ईमेल, उत्पाद और लक्षण की जानकारी",
+      "es": "Nombre de la empresa, nombre del contacto, teléfono, correo electrónico, información del producto y del síntoma"
+    },
+    "사진, 시리얼 번호": {
+      "en": "Photos, serial number",
+      "zh": "照片、序列号",
+      "ja": "写真、シリアル番号",
+      "hi": "फ़ोटो, सीरियल नंबर",
+      "es": "Fotos, número de serie"
+    },
+    "견적·계약 이행": {
+      "en": "Quotations & contract performance",
+      "zh": "报价·合同履行",
+      "ja": "見積・契約の履行",
+      "hi": "कोटेशन और अनुबंध निष्पादन",
+      "es": "Presupuestos y ejecución de contratos"
+    },
+    "회사명, 담당자 성명, 연락처, 이메일, 납품 주소": {
+      "en": "Company name, contact person's name, contact number, email, delivery address",
+      "zh": "公司名称、负责人姓名、联系电话、邮箱、交货地址",
+      "ja": "会社名、担当者氏名、連絡先、メールアドレス、納品先住所",
+      "hi": "कंपनी का नाम, संपर्क व्यक्ति का नाम, संपर्क नंबर, ईमेल, डिलीवरी पता",
+      "es": "Nombre de la empresa, nombre del contacto, teléfono, correo electrónico, dirección de entrega"
+    },
+    "부서, 직책": {
+      "en": "Department, position",
+      "zh": "部门、职位",
+      "ja": "部署、役職",
+      "hi": "विभाग, पद",
+      "es": "Departamento, cargo"
+    },
+    "서비스 이용 과정에서 접속 IP 주소, 접속 일시, 브라우저 정보 등 접속 기록이 호스팅 서버에 자동으로 생성될 수 있습니다. 첨부파일에는 개인정보나 영업비밀이 포함되지 않도록 해 주세요.": {
+      "en": "While using the service, access records such as IP address, access time and browser information may be generated automatically on the hosting server. Please make sure attachments do not contain personal information or trade secrets.",
+      "zh": "在使用服务过程中，访问IP地址、访问时间、浏览器信息等访问记录可能会在托管服务器上自动生成。请勿在附件中包含个人信息或商业秘密。",
+      "ja": "サービス利用の過程で、接続IPアドレス、接続日時、ブラウザ情報などの接続記録がホスティングサーバーに自動的に生成される場合があります。添付ファイルには個人情報や営業秘密を含めないでください。",
+      "hi": "सेवा के उपयोग के दौरान होस्टिंग सर्वर पर IP पता, एक्सेस समय और ब्राउज़र जानकारी जैसे एक्सेस रिकॉर्ड स्वतः बन सकते हैं। कृपया अटैचमेंट में व्यक्तिगत जानकारी या व्यापार रहस्य शामिल न करें।",
+      "es": "Durante el uso del servicio, el servidor de alojamiento puede generar automáticamente registros de acceso como la dirección IP, la hora de acceso y la información del navegador. No incluya datos personales ni secretos comerciales en los archivos adjuntos."
+    },
+    "제3조 개인정보의 처리 및 보유 기간": {
+      "en": "Article 3 Processing and retention period",
+      "zh": "第3条 个人信息的处理及保留期限",
+      "ja": "第3条 個人情報の処理および保有期間",
+      "hi": "अनुच्छेद 3 प्रसंस्करण और प्रतिधारण अवधि",
+      "es": "Artículo 3. Tratamiento y plazo de conservación"
+    },
+    "회사는 법령에 따른 보유 기간 또는 정보주체에게 동의받은 보유 기간 안에서 개인정보를 처리·보유합니다.": {
+      "en": "The Company processes and retains personal information within the retention period required by law or consented to by the data subject.",
+      "zh": "本公司在法律规定的保留期限或经信息主体同意的保留期限内处理和保留个人信息。",
+      "ja": "当社は法令に基づく保有期間または情報主体から同意を得た保有期間内で個人情報を処理・保有します。",
+      "hi": "कंपनी कानून द्वारा निर्धारित या डेटा विषय द्वारा सहमत प्रतिधारण अवधि के भीतर व्यक्तिगत जानकारी संसाधित और प्रतिधारित करती है।",
+      "es": "La Empresa trata y conserva los datos personales dentro del plazo legal o del plazo consentido por el interesado."
+    },
+    "문의·상담:": {
+      "en": "Inquiries and consultations:",
+      "zh": "咨询·商谈：",
+      "ja": "お問い合わせ・相談：",
+      "hi": "पूछताछ और परामर्श:",
+      "es": "Consultas:"
+    },
+    "문의 처리 완료 후 5년. 다만 이후 견적·계약으로 이어진 경우 아래 법령 보존 기간을 따릅니다.": {
+      "en": "5 years after the inquiry has been handled. However, if it leads to a quotation or contract, the statutory retention periods below apply.",
+      "zh": "咨询处理完毕后5年。但之后转为报价·合同的，按以下法定保存期限执行。",
+      "ja": "お問い合わせ処理完了後5年。ただし、その後見積・契約に至った場合は、下記の法定保存期間に従います。",
+      "hi": "पूछताछ का निपटान होने के बाद 5 वर्ष। हालाँकि, यदि बाद में कोटेशन या अनुबंध होता है, तो नीचे दी गई कानूनी अवधि लागू होती है।",
+      "es": "5 años tras resolver la consulta. No obstante, si da lugar a un presupuesto o contrato, se aplican los plazos legales siguientes."
+    },
+    "견적·계약 관련 기록:": {
+      "en": "Records related to quotations and contracts:",
+      "zh": "报价·合同相关记录：",
+      "ja": "見積・契約関連の記録：",
+      "hi": "कोटेशन और अनुबंध संबंधी रिकॉर्ड:",
+      "es": "Registros de presupuestos y contratos:"
+    },
+    "관계 법령에 따른 보존 기간": {
+      "en": "retention periods under relevant laws",
+      "zh": "依照相关法律的保存期限",
+      "ja": "関係法令に基づく保存期間",
+      "hi": "संबंधित कानूनों के अनुसार प्रतिधारण अवधि",
+      "es": "plazos de conservación según la normativa aplicable"
+    },
+    "계약 또는 청약철회 등에 관한 기록: 5년 (「전자상거래 등에서의 소비자보호에 관한 법률」)": {
+      "en": "Records on contracts or withdrawal of offers: 5 years (Act on the Consumer Protection in Electronic Commerce)",
+      "zh": "有关合同或撤回要约等的记录：5年（《电子商务等消费者保护法》）",
+      "ja": "契約または申込撤回などに関する記録：5年（「電子商取引等における消費者保護に関する法律」）",
+      "hi": "अनुबंध या प्रस्ताव वापसी संबंधी रिकॉर्ड: 5 वर्ष (इलेक्ट्रॉनिक वाणिज्य में उपभोक्ता संरक्षण अधिनियम)",
+      "es": "Registros sobre contratos o desistimiento: 5 años (Ley de Protección del Consumidor en el Comercio Electrónico)"
+    },
+    "대금 결제 및 재화 등의 공급에 관한 기록: 5년 (같은 법)": {
+      "en": "Records on payment and supply of goods: 5 years (same Act)",
+      "zh": "有关货款支付及商品供应的记录：5年（同法）",
+      "ja": "代金決済および財貨等の供給に関する記録：5年（同法）",
+      "hi": "भुगतान और माल की आपूर्ति संबंधी रिकॉर्ड: 5 वर्ष (वही अधिनियम)",
+      "es": "Registros sobre pagos y suministro de bienes: 5 años (misma ley)"
+    },
+    "소비자의 불만 또는 분쟁 처리에 관한 기록: 3년 (같은 법)": {
+      "en": "Records on consumer complaints or dispute resolution: 3 years (same Act)",
+      "zh": "有关消费者投诉或纠纷处理的记录：3年（同法）",
+      "ja": "消費者の苦情または紛争処理に関する記録：3年（同法）",
+      "hi": "उपभोक्ता शिकायत या विवाद समाधान संबंधी रिकॉर्ड: 3 वर्ष (वही अधिनियम)",
+      "es": "Registros sobre reclamaciones o resolución de disputas de consumidores: 3 años (misma ley)"
+    },
+    "세금계산서 등 거래 증빙: 5년 (「국세기본법」, 「법인세법」)": {
+      "en": "Transaction records such as tax invoices: 5 years (Framework Act on National Taxes, Corporate Tax Act)",
+      "zh": "税务发票等交易凭证：5年（《国税基本法》《法人税法》）",
+      "ja": "税金計算書など取引の証憑：5年（「国税基本法」「法人税法」）",
+      "hi": "टैक्स इनवॉइस जैसे लेन-देन प्रमाण: 5 वर्ष (राष्ट्रीय कर मूल अधिनियम, कॉर्पोरेट कर अधिनियम)",
+      "es": "Justificantes de transacciones como facturas fiscales: 5 años (Ley Marco de Impuestos Nacionales, Ley del Impuesto de Sociedades)"
+    },
+    "웹사이트 접속 기록: 3개월 (「통신비밀보호법」)": {
+      "en": "Website access logs: 3 months (Protection of Communications Secrets Act)",
+      "zh": "网站访问记录：3个月（《通信秘密保护法》）",
+      "ja": "ウェブサイトの接続記録：3か月（「通信秘密保護法」）",
+      "hi": "वेबसाइट एक्सेस रिकॉर्ड: 3 महीने (संचार गोपनीयता संरक्षण अधिनियम)",
+      "es": "Registros de acceso al sitio web: 3 meses (Ley de Protección del Secreto de las Comunicaciones)"
+    },
+    "제4조 개인정보의 제3자 제공": {
+      "en": "Article 4 Provision to third parties",
+      "zh": "第4条 向第三方提供个人信息",
+      "ja": "第4条 個人情報の第三者提供",
+      "hi": "अनुच्छेद 4 तृतीय पक्षों को प्रदान करना",
+      "es": "Artículo 4. Cesión a terceros"
+    },
+    "회사는 정보주체의 개인정보를 제1조의 목적 범위에서만 처리하며, 정보주체의 동의가 있거나 법률에 특별한 규정이 있는 경우 등 「개인정보 보호법」 제17조 및 제18조에 해당하는 경우에만 제3자에게 제공합니다. 현재 제3자에게 제공하는 개인정보는 없습니다.": {
+      "en": "The Company processes personal information only within the purposes in Article 1 and provides it to third parties only in the cases set out in Articles 17 and 18 of the Personal Information Protection Act, such as with the data subject's consent or where specifically required by law. No personal information is currently provided to third parties.",
+      "zh": "本公司仅在第1条目的范围内处理信息主体的个人信息，仅在取得信息主体同意或法律有特别规定等符合《个人信息保护法》第17条及第18条的情况下向第三方提供。目前未向第三方提供任何个人信息。",
+      "ja": "当社は情報主体の個人情報を第1条の目的の範囲内でのみ処理し、情報主体の同意がある場合や法律に特別な規定がある場合など「個人情報保護法」第17条および第18条に該当する場合にのみ第三者に提供します。現在、第三者に提供している個人情報はありません。",
+      "hi": "कंपनी व्यक्तिगत जानकारी को केवल अनुच्छेद 1 के उद्देश्यों के भीतर संसाधित करती है और केवल व्यक्तिगत जानकारी संरक्षण अधिनियम के अनुच्छेद 17 और 18 के मामलों में, जैसे डेटा विषय की सहमति या कानूनी प्रावधान होने पर, तृतीय पक्षों को प्रदान करती है। वर्तमान में कोई व्यक्तिगत जानकारी तृतीय पक्षों को नहीं दी जाती।",
+      "es": "La Empresa trata los datos personales solo dentro de las finalidades del artículo 1 y los cede a terceros únicamente en los casos de los artículos 17 y 18 de la Ley de Protección de Información Personal, como con el consentimiento del interesado o por disposición legal. Actualmente no se ceden datos personales a terceros."
+    },
+    "제5조 개인정보 처리업무의 위탁": {
+      "en": "Article 5 Outsourcing of processing",
+      "zh": "第5条 个人信息处理业务的委托",
+      "ja": "第5条 個人情報処理業務の委託",
+      "hi": "अनुच्छेद 5 प्रसंस्करण का आउटसोर्सिंग",
+      "es": "Artículo 5. Encargo del tratamiento"
+    },
+    "회사는 원활한 업무 처리를 위해 다음과 같이 개인정보 처리업무를 위탁할 수 있으며, 위탁 계약 시 「개인정보 보호법」 제26조에 따라 위탁 업무 외 처리 금지, 기술적·관리적 보호조치, 재위탁 제한, 수탁자 관리·감독, 손해배상 책임 등을 문서로 정하고 수탁자가 개인정보를 안전하게 처리하는지 감독합니다.": {
+      "en": "The Company may outsource the processing of personal information as follows for smooth operations. When outsourcing, it specifies in writing, in accordance with Article 26 of the Personal Information Protection Act, a prohibition on processing beyond the outsourced work, technical and administrative safeguards, restrictions on re-outsourcing, supervision of the processor and liability for damages, and supervises whether the processor handles personal information securely.",
+      "zh": "为顺利处理业务，本公司可能如下委托个人信息处理业务。签订委托合同时，依据《个人信息保护法》第26条以书面形式规定禁止委托业务以外的处理、技术·管理保护措施、限制再委托、对受托方的管理·监督及损害赔偿责任等，并监督受托方是否安全处理个人信息。",
+      "ja": "当社は円滑な業務処理のため、次のとおり個人情報処理業務を委託することがあります。委託契約時には「個人情報保護法」第26条に基づき、委託業務以外の処理の禁止、技術的・管理的保護措置、再委託の制限、受託者の管理・監督、損害賠償責任などを文書で定め、受託者が個人情報を安全に処理しているか監督します。",
+      "hi": "सुचारु संचालन के लिए कंपनी निम्नानुसार प्रसंस्करण आउटसोर्स कर सकती है। आउटसोर्सिंग करते समय व्यक्तिगत जानकारी संरक्षण अधिनियम के अनुच्छेद 26 के अनुसार, आउटसोर्स कार्य से बाहर प्रसंस्करण पर रोक, तकनीकी और प्रशासनिक सुरक्षा उपाय, उप-आउटसोर्सिंग पर प्रतिबंध, प्रोसेसर की निगरानी और क्षतिपूर्ति दायित्व लिखित रूप में तय किए जाते हैं, और प्रोसेसर के सुरक्षित प्रसंस्करण की निगरानी की जाती है।",
+      "es": "Para el buen funcionamiento, la Empresa puede encargar el tratamiento de datos personales como se indica. Al hacerlo, establece por escrito, conforme al artículo 26 de la Ley de Protección de Información Personal, la prohibición de tratar datos fuera del encargo, las medidas técnicas y administrativas de protección, las limitaciones a la subcontratación, la supervisión del encargado y la responsabilidad por daños, y supervisa que el encargado trate los datos de forma segura."
+    },
+    "수탁자": {
+      "en": "Processor",
+      "zh": "受托方",
+      "ja": "受託者",
+      "hi": "प्रोसेसर",
+      "es": "Encargado"
+    },
+    "위탁 업무": {
+      "en": "Outsourced work",
+      "zh": "委托业务",
+      "ja": "委託業務",
+      "hi": "आउटसोर्स कार्य",
+      "es": "Servicio encargado"
+    },
+    "Cloudflare, Inc.": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "홈페이지 호스팅·전송(CDN)과 보안(악성 트래픽 차단, 문의·채팅의 자동 입력 방지)": {
+      "en": "Website hosting and delivery (CDN) and security (blocking malicious traffic, bot protection for the inquiry form and chat)",
+      "zh": "网站托管与传输（CDN）及安全（拦截恶意流量、咨询表单和聊天的自动输入防护）",
+      "ja": "ウェブサイトのホスティング・配信（CDN）とセキュリティ（悪意あるトラフィックの遮断、お問い合わせ・チャットの自動入力防止）",
+      "hi": "वेबसाइट होस्टिंग और वितरण (CDN) तथा सुरक्षा (दुर्भावनापूर्ण ट्रैफ़िक रोकना, पूछताछ फ़ॉर्म और चैट के लिए बॉट सुरक्षा)",
+      "es": "Alojamiento y distribución del sitio web (CDN) y seguridad (bloqueo de tráfico malicioso y protección contra bots en el formulario y el chat)"
+    },
+    "Google LLC": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "홈페이지 문의 내용 및 첨부파일의 메일 전달과 문의 목록·첨부파일 보관 (Google Apps Script·Gmail·Google 스프레드시트·Google 드라이브)": {
+      "en": "Forwarding website inquiries and attachments by email, and storing the inquiry list and attachments (Google Apps Script, Gmail, Google Sheets, Google Drive)",
+      "zh": "将网站咨询内容及附件转发至邮箱，并保存咨询列表·附件（Google Apps Script·Gmail·Google表格·Google云端硬盘）",
+      "ja": "ウェブサイトのお問い合わせ内容と添付ファイルのメール転送、お問い合わせ一覧・添付ファイルの保管（Google Apps Script・Gmail・Googleスプレッドシート・Googleドライブ）",
+      "hi": "वेबसाइट पूछताछ और अटैचमेंट को ईमेल से अग्रेषित करना और पूछताछ सूची व अटैचमेंट संग्रहीत करना (Google Apps Script, Gmail, Google Sheets, Google Drive)",
+      "es": "Reenvío por correo de las consultas y adjuntos del sitio web, y conservación de la lista de consultas y adjuntos (Google Apps Script, Gmail, Hojas de cálculo de Google, Google Drive)"
+    },
+    "위탁 업무의 내용이나 수탁자가 바뀌는 경우 지체 없이 이 개인정보처리방침에 공개합니다.": {
+      "en": "Any change in outsourced work or processors will be disclosed in this Privacy Policy without delay.",
+      "zh": "委托业务内容或受托方变更时，将及时在本隐私政策中公开。",
+      "ja": "委託業務の内容や受託者が変わる場合は、遅滞なく本プライバシーポリシーで公開します。",
+      "hi": "आउटसोर्स कार्य या प्रोसेसर में किसी भी परिवर्तन को बिना देरी इस गोपनीयता नीति में प्रकाशित किया जाएगा।",
+      "es": "Cualquier cambio en los servicios encargados o en los encargados se publicará sin demora en esta Política de privacidad."
+    },
+    "제6조 개인정보의 국외 이전": {
+      "en": "Article 6 Overseas transfer of personal information",
+      "zh": "第6条 个人信息的跨境转移",
+      "ja": "第6条 個人情報の国外移転",
+      "hi": "अनुच्छेद 6 व्यक्तिगत जानकारी का विदेश स्थानांतरण",
+      "es": "Artículo 6. Transferencia internacional de datos personales"
+    },
+    "회사는 홈페이지 제공과 문의 처리를 위해 「개인정보 보호법」 제28조의8에 따라 다음과 같이 개인정보를 국외로 이전합니다.": {
+      "en": "To provide the website and handle inquiries, the Company transfers personal information overseas as follows, in accordance with Article 28-8 of the Personal Information Protection Act.",
+      "zh": "为提供网站服务和处理咨询，本公司依据《个人信息保护法》第28条之8，将个人信息如下转移至境外。",
+      "ja": "当社は、ウェブサイトの提供とお問い合わせ対応のため、「個人情報保護法」第28条の8に基づき、次のとおり個人情報を国外に移転します。",
+      "hi": "वेबसाइट उपलब्ध कराने और पूछताछ संभालने के लिए कंपनी व्यक्तिगत जानकारी संरक्षण अधिनियम के अनुच्छेद 28-8 के अनुसार व्यक्तिगत जानकारी निम्नानुसार विदेश स्थानांतरित करती है।",
+      "es": "Para ofrecer el sitio web y atender las consultas, la Empresa transfiere datos personales al extranjero como se indica, conforme al artículo 28-8 de la Ley de Protección de Información Personal."
+    },
+    "홈페이지 호스팅·보안": {
+      "en": "Website hosting and security",
+      "zh": "网站托管与安全",
+      "ja": "ウェブサイトのホスティング・セキュリティ",
+      "hi": "वेबसाइट होस्टिंग और सुरक्षा",
+      "es": "Alojamiento y seguridad del sitio web"
+    },
+    "이전받는 자": {
+      "en": "Recipient",
+      "zh": "接收方",
+      "ja": "移転先",
+      "hi": "प्राप्तकर्ता",
+      "es": "Destinatario"
+    },
+    "Cloudflare, Inc. (개인정보 관련 문의: https://www.cloudflare.com/privacypolicy/)": {
+      "en": "Cloudflare, Inc. (privacy inquiries: https://www.cloudflare.com/privacypolicy/)",
+      "zh": "Cloudflare, Inc.（个人信息相关咨询：https://www.cloudflare.com/privacypolicy/）",
+      "ja": "Cloudflare, Inc.（個人情報に関するお問い合わせ：https://www.cloudflare.com/privacypolicy/）",
+      "hi": "Cloudflare, Inc. (गोपनीयता पूछताछ: https://www.cloudflare.com/privacypolicy/)",
+      "es": "Cloudflare, Inc. (consultas sobre privacidad: https://www.cloudflare.com/privacypolicy/)"
+    },
+    "이전되는 국가": {
+      "en": "Destination countries",
+      "zh": "转移国家",
+      "ja": "移転先の国",
+      "hi": "गंतव्य देश",
+      "es": "Países de destino"
+    },
+    "미국 등 Cloudflare 데이터센터가 있는 국가": {
+      "en": "The United States and other countries where Cloudflare data centers are located",
+      "zh": "美国等Cloudflare数据中心所在国家",
+      "ja": "米国などCloudflareのデータセンターがある国",
+      "hi": "संयुक्त राज्य अमेरिका और अन्य देश जहाँ Cloudflare डेटा सेंटर हैं",
+      "es": "Estados Unidos y otros países con centros de datos de Cloudflare"
+    },
+    "이전 일시·방법": {
+      "en": "Time and method of transfer",
+      "zh": "转移时间·方式",
+      "ja": "移転の時期・方法",
+      "hi": "स्थानांतरण का समय और तरीक़ा",
+      "es": "Momento y forma de la transferencia"
+    },
+    "홈페이지에 접속하거나 문의·채팅에서 자동 입력 방지 확인을 할 때 암호화된 네트워크(HTTPS)로 전송": {
+      "en": "Transmitted over an encrypted network (HTTPS) when you visit the website or complete the bot check in the inquiry form or chat",
+      "zh": "访问网站或在咨询表单、聊天中进行自动输入防护验证时，通过加密网络（HTTPS）传输",
+      "ja": "ウェブサイトへのアクセス時、またはお問い合わせ・チャットで自動入力防止の確認を行う際に、暗号化されたネットワーク（HTTPS）で送信",
+      "hi": "वेबसाइट पर आने पर या पूछताछ फ़ॉर्म या चैट में बॉट जाँच पूरी करते समय एन्क्रिप्टेड नेटवर्क (HTTPS) से प्रेषित",
+      "es": "Transmisión por red cifrada (HTTPS) al visitar el sitio web o al completar la verificación antibots del formulario o el chat"
+    },
+    "이전 항목": {
+      "en": "Items transferred",
+      "zh": "转移项目",
+      "ja": "移転する項目",
+      "hi": "स्थानांतरित जानकारी",
+      "es": "Datos transferidos"
+    },
+    "접속 IP 주소, 접속 일시, 브라우저·기기 정보 등 접속 기록과 자동 입력 방지 확인 정보": {
+      "en": "Access records such as IP address, access time and browser/device information, and bot-check data",
+      "zh": "IP地址、访问时间、浏览器·设备信息等访问记录及自动输入防护验证信息",
+      "ja": "IPアドレス、アクセス日時、ブラウザ・端末情報などのアクセス記録と自動入力防止の確認情報",
+      "hi": "IP पता, पहुँच का समय, ब्राउज़र/डिवाइस जानकारी जैसे एक्सेस रिकॉर्ड और बॉट-जाँच डेटा",
+      "es": "Registros de acceso como la dirección IP, la fecha y hora de acceso y la información del navegador o dispositivo, y los datos de la verificación antibots"
+    },
+    "이전 목적": {
+      "en": "Purpose of transfer",
+      "zh": "转移目的",
+      "ja": "移転の目的",
+      "hi": "स्थानांतरण का उद्देश्य",
+      "es": "Finalidad de la transferencia"
+    },
+    "홈페이지 전송(호스팅·CDN), 악성 트래픽 차단, 문의·채팅의 자동 입력 방지": {
+      "en": "Delivering the website (hosting and CDN), blocking malicious traffic, and bot protection for the inquiry form and chat",
+      "zh": "网站传输（托管·CDN）、拦截恶意流量、咨询表单和聊天的自动输入防护",
+      "ja": "ウェブサイトの配信（ホスティング・CDN）、悪意あるトラフィックの遮断、お問い合わせ・チャットの自動入力防止",
+      "hi": "वेबसाइट वितरण (होस्टिंग और CDN), दुर्भावनापूर्ण ट्रैफ़िक रोकना, और पूछताछ फ़ॉर्म व चैट के लिए बॉट सुरक्षा",
+      "es": "Distribución del sitio web (alojamiento y CDN), bloqueo de tráfico malicioso y protección contra bots en el formulario y el chat"
+    },
+    "보유·이용 기간": {
+      "en": "Retention and use period",
+      "zh": "保留·使用期限",
+      "ja": "保有・利用期間",
+      "hi": "प्रतिधारण और उपयोग अवधि",
+      "es": "Plazo de conservación y uso"
+    },
+    "서비스 제공에 필요한 기간 동안 보관하며, 위탁 계약이 끝나면 파기": {
+      "en": "Kept only as long as needed to provide the service and destroyed when the outsourcing contract ends",
+      "zh": "仅在提供服务所需期间内保存，委托合同终止时销毁",
+      "ja": "サービス提供に必要な期間のみ保管し、委託契約の終了時に破棄",
+      "hi": "सेवा प्रदान करने के लिए आवश्यक अवधि तक रखा जाता है और आउटसोर्सिंग अनुबंध समाप्त होने पर नष्ट कर दिया जाता है",
+      "es": "Se conservan solo el tiempo necesario para prestar el servicio y se destruyen al finalizar el contrato de encargo"
+    },
+    "거부 방법 및 효과": {
+      "en": "How to refuse and consequences",
+      "zh": "拒绝方法及后果",
+      "ja": "拒否の方法と影響",
+      "hi": "अस्वीकार करने का तरीक़ा और परिणाम",
+      "es": "Cómo oponerse y consecuencias"
+    },
+    "홈페이지는 Cloudflare를 거쳐 제공되므로, 국외 이전을 원하지 않으시면 홈페이지 대신 전화(031-419-6700)나 이메일(ltz@lichtzen.com)로 문의하실 수 있습니다. 이 경우 홈페이지를 이용할 수 없습니다.": {
+      "en": "The website is delivered through Cloudflare, so if you do not want your data transferred overseas, you can contact us by phone (+82-31-419-6700) or email (ltz@lichtzen.com) instead. In that case you cannot use the website.",
+      "zh": "本网站经由Cloudflare提供，如不希望跨境转移，可改用电话（+82-31-419-6700）或邮箱（ltz@lichtzen.com）咨询。此时无法使用本网站。",
+      "ja": "当ウェブサイトはCloudflareを経由して提供されるため、国外移転を望まない場合は、ウェブサイトの代わりに電話（+82-31-419-6700）またはメール（ltz@lichtzen.com）でお問い合わせいただけます。この場合、ウェブサイトはご利用いただけません。",
+      "hi": "वेबसाइट Cloudflare के माध्यम से प्रदान की जाती है, इसलिए यदि आप विदेश स्थानांतरण नहीं चाहते, तो वेबसाइट के बजाय फ़ोन (+82-31-419-6700) या ईमेल (ltz@lichtzen.com) से संपर्क कर सकते हैं। ऐसे में वेबसाइट का उपयोग नहीं किया जा सकता।",
+      "es": "El sitio web se ofrece a través de Cloudflare; si no desea la transferencia internacional, puede consultarnos por teléfono (+82-31-419-6700) o correo (ltz@lichtzen.com) en lugar del sitio web. En ese caso no podrá usar el sitio web."
+    },
+    "홈페이지 문의 전달·보관": {
+      "en": "Forwarding and storing website inquiries",
+      "zh": "网站咨询的转发与保管",
+      "ja": "ウェブサイトのお問い合わせの転送・保管",
+      "hi": "वेबसाइट पूछताछ को अग्रेषित करना और संग्रहीत करना",
+      "es": "Reenvío y conservación de las consultas del sitio web"
+    },
+    "Google LLC (개인정보 관련 문의: https://support.google.com/policies)": {
+      "en": "Google LLC (privacy inquiries: https://support.google.com/policies)",
+      "zh": "Google LLC（个人信息相关咨询：https://support.google.com/policies）",
+      "ja": "Google LLC（個人情報に関するお問い合わせ：https://support.google.com/policies）",
+      "hi": "Google LLC (गोपनीयता पूछताछ: https://support.google.com/policies)",
+      "es": "Google LLC (consultas sobre privacidad: https://support.google.com/policies)"
+    },
+    "미국 등 Google 데이터센터가 있는 국가": {
+      "en": "The United States and other countries where Google data centers are located",
+      "zh": "美国等Google数据中心所在国家",
+      "ja": "米国などGoogleのデータセンターがある国",
+      "hi": "संयुक्त राज्य अमेरिका और अन्य देश जहाँ Google डेटा सेंटर हैं",
+      "es": "Estados Unidos y otros países con centros de datos de Google"
+    },
+    "홈페이지 문의를 제출할 때 암호화된 네트워크(HTTPS)로 전송": {
+      "en": "Transmitted over an encrypted network (HTTPS) when a website inquiry is submitted",
+      "zh": "提交网站咨询时通过加密网络（HTTPS）传输",
+      "ja": "ウェブサイトのお問い合わせ送信時に暗号化されたネットワーク（HTTPS）で送信",
+      "hi": "वेबसाइट पूछताछ सबमिट करते समय एन्क्रिप्टेड नेटवर्क (HTTPS) से प्रेषित",
+      "es": "Transmisión por red cifrada (HTTPS) al enviar una consulta en el sitio web"
+    },
+    "이메일, 회사명, 성명, 연락처, 문의 내용, 첨부파일, 접수 시각": {
+      "en": "Email, company name, name, contact number, inquiry details, attachments, time received",
+      "zh": "邮箱、公司名称、姓名、联系电话、咨询内容、附件、受理时间",
+      "ja": "メールアドレス、会社名、氏名、連絡先、お問い合わせ内容、添付ファイル、受付日時",
+      "hi": "ईमेल, कंपनी का नाम, नाम, संपर्क नंबर, पूछताछ विवरण, अटैचमेंट, प्राप्ति समय",
+      "es": "Correo electrónico, empresa, nombre, teléfono, contenido de la consulta, adjuntos, hora de recepción"
+    },
+    "문의 내용을 회사 메일로 전달, 접수 확인 메일 발송, 문의 목록·첨부파일 보관": {
+      "en": "Forwarding inquiries to the Company's email, sending confirmation emails, and storing the inquiry list and attachments",
+      "zh": "将咨询内容转发至公司邮箱、发送受理确认邮件、保存咨询列表·附件",
+      "ja": "お問い合わせ内容の当社メールへの転送、受付確認メールの送信、お問い合わせ一覧・添付ファイルの保管",
+      "hi": "पूछताछ को कंपनी ईमेल पर भेजना, पुष्टि ईमेल भेजना और पूछताछ सूची व अटैचमेंट संग्रहीत करना",
+      "es": "Reenviar las consultas al correo de la Empresa, enviar correos de confirmación y conservar la lista de consultas y adjuntos"
+    },
+    "제3조의 문의·상담 보유 기간 동안 회사 메일함과 문의 목록(스프레드시트·드라이브)에 보관한 뒤 파기": {
+      "en": "Kept in the Company's mailbox and inquiry list (spreadsheet and Drive) for the inquiry retention period in Article 3, then destroyed",
+      "zh": "在第3条咨询·商谈保留期限内保存于公司邮箱和咨询列表（表格·云端硬盘）后销毁",
+      "ja": "第3条のお問い合わせ・相談の保有期間中、当社のメールボックスとお問い合わせ一覧（スプレッドシート・ドライブ）に保管した後に破棄",
+      "hi": "अनुच्छेद 3 की पूछताछ प्रतिधारण अवधि तक कंपनी मेलबॉक्स और पूछताछ सूची (स्प्रेडशीट और ड्राइव) में रखकर फिर नष्ट",
+      "es": "Se conservan en el buzón de la Empresa y en la lista de consultas (hoja de cálculo y Drive) durante el plazo del artículo 3 y luego se destruyen"
+    },
+    "국외 이전을 원하지 않으시면 홈페이지 문의 대신 전화(031-419-6700)나 이메일(ltz@lichtzen.com)로 문의하실 수 있습니다. 이 경우 홈페이지 문의 양식과 채팅은 이용할 수 없습니다.": {
+      "en": "If you do not want your data transferred overseas, you can contact us by phone (+82-31-419-6700) or email (ltz@lichtzen.com) instead of the website. In that case the website inquiry form and chat cannot be used.",
+      "zh": "如不希望跨境转移，可不通过网站而改用电话（+82-31-419-6700）或邮箱（ltz@lichtzen.com）咨询。此时无法使用网站咨询表单和聊天。",
+      "ja": "国外移転を望まない場合は、ウェブサイトの代わりに電話（+82-31-419-6700）またはメール（ltz@lichtzen.com）でお問い合わせいただけます。この場合、ウェブサイトのお問い合わせフォームとチャットはご利用いただけません。",
+      "hi": "यदि आप विदेश स्थानांतरण नहीं चाहते, तो वेबसाइट के बजाय फ़ोन (+82-31-419-6700) या ईमेल (ltz@lichtzen.com) से संपर्क कर सकते हैं। ऐसे में वेबसाइट पूछताछ फ़ॉर्म और चैट का उपयोग नहीं किया जा सकता।",
+      "es": "Si no desea la transferencia internacional, puede consultarnos por teléfono (+82-31-419-6700) o correo (ltz@lichtzen.com) en lugar del sitio web. En ese caso no podrá usar el formulario ni el chat del sitio web."
+    },
+    "제7조 개인정보의 파기 절차 및 방법": {
+      "en": "Article 7 Destruction procedures and methods",
+      "zh": "第7条 个人信息的销毁程序及方法",
+      "ja": "第7条 個人情報の破棄手続きおよび方法",
+      "hi": "अनुच्छेद 7 नष्ट करने की प्रक्रिया और तरीक़ा",
+      "es": "Artículo 7. Procedimiento y método de destrucción"
+    },
+    "파기 절차:": {
+      "en": "Procedure:",
+      "zh": "销毁程序：",
+      "ja": "破棄手続き：",
+      "hi": "प्रक्रिया:",
+      "es": "Procedimiento:"
+    },
+    "보유 기간이 지나거나 처리 목적이 달성된 개인정보는 지체 없이(5일 이내) 파기합니다. 법령에 따라 계속 보존해야 하는 경우에는 다른 개인정보와 분리해 보관합니다.": {
+      "en": "Personal information whose retention period has expired or whose purpose has been achieved is destroyed without delay (within 5 days). Where it must be kept under law, it is stored separately from other personal information.",
+      "zh": "保留期限届满或处理目的已实现的个人信息将及时（5日内）销毁。依法需继续保存的，与其他个人信息分开保存。",
+      "ja": "保有期間が経過したか処理目的が達成された個人情報は、遅滞なく（5日以内）破棄します。法令により引き続き保存が必要な場合は、他の個人情報と分離して保管します。",
+      "hi": "जिस व्यक्तिगत जानकारी की प्रतिधारण अवधि समाप्त हो गई हो या उद्देश्य पूरा हो गया हो, उसे बिना देरी (5 दिनों में) नष्ट किया जाता है। कानून द्वारा रखना आवश्यक हो तो अन्य जानकारी से अलग रखा जाता है।",
+      "es": "Los datos personales cuyo plazo haya vencido o cuya finalidad se haya cumplido se destruyen sin demora (en 5 días). Si la ley exige conservarlos, se guardan separados de otros datos."
+    },
+    "파기 방법:": {
+      "en": "Method:",
+      "zh": "销毁方法：",
+      "ja": "破棄方法：",
+      "hi": "तरीक़ा:",
+      "es": "Método:"
+    },
+    "전자적 파일은 복구·재생할 수 없는 기술적 방법으로 삭제하고, 종이 문서는 분쇄하거나 소각합니다.": {
+      "en": "Electronic files are deleted using technical methods that prevent recovery, and paper documents are shredded or incinerated.",
+      "zh": "电子文件以无法恢复·再现的技术方法删除，纸质文件粉碎或焚烧。",
+      "ja": "電子ファイルは復元・再生できない技術的方法で削除し、紙の文書は裁断または焼却します。",
+      "hi": "इलेक्ट्रॉनिक फ़ाइलें ऐसे तकनीकी तरीक़ों से हटाई जाती हैं जिनसे पुनर्प्राप्ति संभव न हो, और कागज़ी दस्तावेज़ों को श्रेड या जलाया जाता है।",
+      "es": "Los archivos electrónicos se eliminan con métodos técnicos que impiden su recuperación, y los documentos en papel se trituran o incineran."
+    },
+    "제8조 정보주체와 법정대리인의 권리·의무 및 행사 방법": {
+      "en": "Article 8 Rights and obligations of data subjects and legal representatives and how to exercise them",
+      "zh": "第8条 信息主体及法定代理人的权利·义务及行使方法",
+      "ja": "第8条 情報主体と法定代理人の権利・義務および行使方法",
+      "hi": "अनुच्छेद 8 डेटा विषयों और कानूनी प्रतिनिधियों के अधिकार, दायित्व और उनका प्रयोग",
+      "es": "Artículo 8. Derechos y obligaciones de los interesados y representantes legales y cómo ejercerlos"
+    },
+    "정보주체는 회사에 언제든지 개인정보 열람, 정정·삭제, 처리정지, 동의 철회를 요구할 수 있습니다.": {
+      "en": "Data subjects may at any time request access to, correction or deletion of, suspension of processing of their personal information, or withdraw consent.",
+      "zh": "信息主体可随时要求本公司查阅、更正·删除、停止处理个人信息或撤回同意。",
+      "ja": "情報主体は当社に対し、いつでも個人情報の閲覧、訂正・削除、処理停止、同意の撤回を求めることができます。",
+      "hi": "डेटा विषय किसी भी समय अपनी व्यक्तिगत जानकारी देखने, सुधारने या हटाने, प्रसंस्करण रोकने या सहमति वापस लेने का अनुरोध कर सकते हैं।",
+      "es": "El interesado puede solicitar en cualquier momento el acceso, la rectificación o supresión, la limitación del tratamiento de sus datos o retirar su consentimiento."
+    },
+    "권리 행사는 서면, 전화, 이메일로 할 수 있으며 회사는 지체 없이(10일 이내) 조치합니다.": {
+      "en": "Rights may be exercised in writing, by phone or by email, and the Company will act without delay (within 10 days).",
+      "zh": "可通过书面、电话、邮件行使权利，本公司将及时（10日内）处理。",
+      "ja": "権利の行使は書面、電話、メールで行うことができ、当社は遅滞なく（10日以内）対応します。",
+      "hi": "अधिकारों का प्रयोग लिखित, फ़ोन या ईमेल द्वारा किया जा सकता है, और कंपनी बिना देरी (10 दिनों में) कार्रवाई करेगी।",
+      "es": "Los derechos pueden ejercerse por escrito, por teléfono o por correo, y la Empresa actuará sin demora (en 10 días)."
+    },
+    "법정대리인이나 위임을 받은 자를 통해서도 권리를 행사할 수 있으며, 이 경우 위임장을 제출해야 합니다.": {
+      "en": "Rights may also be exercised through a legal representative or an authorized person, in which case a power of attorney must be submitted.",
+      "zh": "也可通过法定代理人或受委托人行使权利，此时须提交委托书。",
+      "ja": "法定代理人や委任を受けた者を通じて権利を行使することもでき、その場合は委任状を提出する必要があります。",
+      "hi": "कानूनी प्रतिनिधि या अधिकृत व्यक्ति के माध्यम से भी अधिकारों का प्रयोग किया जा सकता है; इस स्थिति में मुख़्तारनामा जमा करना होगा।",
+      "es": "También pueden ejercerse mediante un representante legal o una persona autorizada, que deberá presentar un poder."
+    },
+    "법령에서 수집 대상으로 명시한 개인정보는 삭제를 요구할 수 없으며, 다른 법률에 특별한 규정이 있는 경우 등에는 열람·처리정지 요구가 제한될 수 있습니다.": {
+      "en": "Deletion cannot be requested for personal information that laws require to be collected, and requests for access or suspension may be limited where other laws specifically provide.",
+      "zh": "法律明确规定收集的个人信息不得要求删除；其他法律有特别规定等情况下，查阅·停止处理的要求可能受到限制。",
+      "ja": "法令で収集対象として明示された個人情報は削除を求めることができず、他の法律に特別な規定がある場合などは閲覧・処理停止の要求が制限されることがあります。",
+      "hi": "कानूनन संग्रह आवश्यक व्यक्तिगत जानकारी को हटाने का अनुरोध नहीं किया जा सकता, और अन्य कानूनों में विशेष प्रावधान होने पर देखने या प्रसंस्करण रोकने के अनुरोध सीमित हो सकते हैं।",
+      "es": "No puede solicitarse la supresión de datos cuya recogida exija la ley, y las solicitudes de acceso o limitación pueden restringirse cuando otras leyes así lo dispongan."
+    },
+    "회사는 권리 행사를 요구한 자가 본인 또는 정당한 대리인인지 확인합니다.": {
+      "en": "The Company verifies that the person making a request is the data subject or a legitimate representative.",
+      "zh": "本公司将确认提出权利行使要求者是否为本人或合法代理人。",
+      "ja": "当社は権利行使を求めた者が本人または正当な代理人であるかを確認します。",
+      "hi": "कंपनी पुष्टि करती है कि अनुरोधकर्ता स्वयं डेटा विषय या वैध प्रतिनिधि है।",
+      "es": "La Empresa verifica que quien ejerce el derecho sea el interesado o su representante legítimo."
+    },
+    "회사는 만 14세 미만 아동의 개인정보를 수집하지 않습니다.": {
+      "en": "The Company does not collect personal information of children under 14.",
+      "zh": "本公司不收集未满14周岁儿童的个人信息。",
+      "ja": "当社は14歳未満の児童の個人情報を収集しません。",
+      "hi": "कंपनी 14 वर्ष से कम आयु के बच्चों की व्यक्तिगत जानकारी एकत्र नहीं करती।",
+      "es": "La Empresa no recoge datos personales de menores de 14 años."
+    },
+    "제9조 개인정보의 안전성 확보 조치": {
+      "en": "Article 9 Measures to ensure the security of personal information",
+      "zh": "第9条 确保个人信息安全的措施",
+      "ja": "第9条 個人情報の安全性確保措置",
+      "hi": "अनुच्छेद 9 व्यक्तिगत जानकारी की सुरक्षा के उपाय",
+      "es": "Artículo 9. Medidas de seguridad de los datos personales"
+    },
+    "관리적 조치:": {
+      "en": "Administrative measures:",
+      "zh": "管理措施：",
+      "ja": "管理的措置：",
+      "hi": "प्रशासनिक उपाय:",
+      "es": "Medidas administrativas:"
+    },
+    "내부관리계획 수립·시행, 개인정보 취급 직원의 최소화와 정기 교육": {
+      "en": "establishing and implementing an internal management plan, minimizing and regularly training staff who handle personal information",
+      "zh": "制定·实施内部管理计划，最少化处理个人信息的员工并定期培训",
+      "ja": "内部管理計画の策定・実施、個人情報取扱者の最小化と定期教育",
+      "hi": "आंतरिक प्रबंधन योजना बनाना और लागू करना, जानकारी संभालने वाले कर्मचारियों को न्यूनतम रखना और नियमित प्रशिक्षण",
+      "es": "elaboración y aplicación de un plan de gestión interna, minimización y formación periódica del personal que trata datos personales"
+    },
+    "기술적 조치:": {
+      "en": "Technical measures:",
+      "zh": "技术措施：",
+      "ja": "技術的措置：",
+      "hi": "तकनीकी उपाय:",
+      "es": "Medidas técnicas:"
+    },
+    "개인정보처리시스템 접근 권한 관리, 접근 통제, 전송 구간 암호화(HTTPS), 보안 프로그램 설치·갱신, 접속 기록 보관": {
+      "en": "access rights management and access control for processing systems, encryption in transit (HTTPS), installing and updating security software, and keeping access logs",
+      "zh": "个人信息处理系统访问权限管理、访问控制、传输加密（HTTPS）、安装·更新安全程序、保存访问记录",
+      "ja": "個人情報処理システムへのアクセス権限管理、アクセス制御、通信区間の暗号化（HTTPS）、セキュリティプログラムの導入・更新、接続記録の保管",
+      "hi": "प्रसंस्करण प्रणालियों की एक्सेस अनुमति प्रबंधन और नियंत्रण, ट्रांज़िट में एन्क्रिप्शन (HTTPS), सुरक्षा सॉफ़्टवेयर की स्थापना और अद्यतन, एक्सेस रिकॉर्ड रखना",
+      "es": "gestión de permisos y control de acceso a los sistemas de tratamiento, cifrado en tránsito (HTTPS), instalación y actualización de software de seguridad y conservación de registros de acceso"
+    },
+    "물리적 조치:": {
+      "en": "Physical measures:",
+      "zh": "物理措施：",
+      "ja": "物理的措置：",
+      "hi": "भौतिक उपाय:",
+      "es": "Medidas físicas:"
+    },
+    "서류·저장매체의 잠금장치 보관, 자료 보관 장소 출입 통제": {
+      "en": "keeping documents and storage media under lock and controlling access to storage areas",
+      "zh": "文件·存储介质加锁保管，限制资料保管场所出入",
+      "ja": "書類・記憶媒体の施錠保管、資料保管場所への出入り管理",
+      "hi": "दस्तावेज़ों और भंडारण माध्यमों को ताले में रखना और भंडारण स्थलों में प्रवेश नियंत्रण",
+      "es": "custodia bajo llave de documentos y soportes, y control de acceso a los lugares de almacenamiento"
+    },
+    "제10조 개인정보 자동 수집 장치의 설치·운영 및 거부": {
+      "en": "Article 10 Installation, operation and refusal of automatic collection devices",
+      "zh": "第10条 个人信息自动收集装置的设置·运营及拒绝",
+      "ja": "第10条 個人情報自動収集装置の設置・運営および拒否",
+      "hi": "अनुच्छेद 10 स्वचालित संग्रह उपकरणों की स्थापना, संचालन और अस्वीकृति",
+      "es": "Artículo 10. Instalación, uso y rechazo de dispositivos de recogida automática"
+    },
+    "회사 홈페이지는 이용자를 식별하거나 광고에 활용하는 쿠키를 사용하지 않습니다. 다만 호스팅·보안 업체(Cloudflare)가 악성 트래픽을 막기 위해 보안용 쿠키를 설정할 수 있으며, 회사는 이 쿠키로 이용자를 식별하거나 광고에 활용하지 않습니다. 선택한 언어 등 화면 설정은 이용자 브라우저에만 저장되며 회사로 전송되지 않습니다. 이용자는 브라우저 설정에서 저장된 정보를 언제든지 삭제하거나 저장을 거부할 수 있습니다. 방문 통계 도구를 도입하는 경우 이 방침에 그 내용과 거부 방법을 공개합니다.": {
+      "en": "The Company's website does not use cookies to identify users or for advertising. However, the hosting and security provider (Cloudflare) may set security cookies to block malicious traffic, and the Company does not use them to identify users or for advertising. Display settings such as the selected language are stored only in the user's browser and are not sent to the Company. Users can delete stored information or refuse storage at any time in their browser settings. If a visitor analytics tool is introduced, its details and how to refuse will be disclosed in this policy.",
+      "zh": "本公司网站不使用识别用户或用于广告的Cookie。但托管·安全服务商（Cloudflare）可能为拦截恶意流量而设置安全Cookie，本公司不会利用该Cookie识别用户或用于广告。所选语言等显示设置仅保存在用户浏览器中，不会发送给本公司。用户可随时在浏览器设置中删除已保存的信息或拒绝保存。如引入访问统计工具，将在本政策中公开其内容和拒绝方法。",
+      "ja": "当社ウェブサイトは、利用者を識別したり広告に利用したりするCookieを使用しません。ただし、ホスティング・セキュリティ事業者（Cloudflare）が悪意あるトラフィックを遮断するためにセキュリティ用Cookieを設定することがあり、当社はこのCookieで利用者を識別したり広告に利用したりしません。選択した言語などの表示設定は利用者のブラウザにのみ保存され、当社には送信されません。利用者はブラウザ設定でいつでも保存された情報を削除したり、保存を拒否したりできます。訪問統計ツールを導入する場合は、その内容と拒否方法を本ポリシーで公開します。",
+      "hi": "कंपनी की वेबसाइट उपयोगकर्ताओं की पहचान या विज्ञापन के लिए कुकीज़ का उपयोग नहीं करती। हालाँकि, होस्टिंग और सुरक्षा प्रदाता (Cloudflare) दुर्भावनापूर्ण ट्रैफ़िक रोकने के लिए सुरक्षा कुकीज़ सेट कर सकता है, और कंपनी इनका उपयोग उपयोगकर्ताओं की पहचान या विज्ञापन के लिए नहीं करती। चुनी गई भाषा जैसी प्रदर्शन सेटिंग्स केवल उपयोगकर्ता के ब्राउज़र में रहती हैं और कंपनी को नहीं भेजी जातीं। उपयोगकर्ता ब्राउज़र सेटिंग्स में कभी भी संग्रहीत जानकारी हटा सकते हैं या संग्रह अस्वीकार कर सकते हैं। यदि विज़िटर एनालिटिक्स टूल अपनाया जाता है, तो इसका विवरण और अस्वीकार करने का तरीक़ा इस नीति में प्रकाशित किया जाएगा।",
+      "es": "El sitio web de la Empresa no utiliza cookies para identificar a los usuarios ni con fines publicitarios. No obstante, el proveedor de alojamiento y seguridad (Cloudflare) puede instalar cookies de seguridad para bloquear tráfico malicioso, y la Empresa no las utiliza para identificar a los usuarios ni con fines publicitarios. Los ajustes de visualización, como el idioma elegido, se guardan solo en el navegador del usuario y no se envían a la Empresa. El usuario puede eliminarlos o rechazar su almacenamiento en cualquier momento desde el navegador. Si se incorpora una herramienta de estadísticas de visitas, se informará en esta política de su contenido y de cómo rechazarla."
+    },
+    "제11조 개인정보 보호책임자": {
+      "en": "Article 11 Privacy officer",
+      "zh": "第11条 个人信息保护负责人",
+      "ja": "第11条 個人情報保護責任者",
+      "hi": "अनुच्छेद 11 गोपनीयता अधिकारी",
+      "es": "Artículo 11. Responsable de privacidad"
+    },
+    "회사는 개인정보 처리에 관한 업무를 총괄해서 책임지고, 관련 불만 처리와 피해 구제를 위해 다음과 같이 개인정보 보호책임자를 지정합니다.": {
+      "en": "The Company designates the following privacy officer, who is responsible for overall personal information processing and for handling related complaints and remedies.",
+      "zh": "本公司指定以下个人信息保护负责人，全面负责个人信息处理相关业务，处理相关投诉并提供救济。",
+      "ja": "当社は個人情報の処理に関する業務を統括して責任を負い、関連する苦情処理と被害救済のため、次のとおり個人情報保護責任者を指定します。",
+      "hi": "कंपनी व्यक्तिगत जानकारी के प्रसंस्करण की समग्र ज़िम्मेदारी और संबंधित शिकायतों व उपचार के लिए निम्नलिखित गोपनीयता अधिकारी नियुक्त करती है।",
+      "es": "La Empresa designa al siguiente responsable de privacidad, encargado de supervisar el tratamiento de datos personales y de atender reclamaciones y reparaciones."
+    },
+    "성정화 사원": {
+      "en": "Seong Jeong-hwa (Staff)",
+      "zh": "Seong Jeong-hwa（职员）",
+      "ja": "Seong Jeong-hwa（社員）",
+      "hi": "Seong Jeong-hwa (स्टाफ़)",
+      "es": "Seong Jeong-hwa (miembro del personal)"
+    },
+    "연락처": {
+      "en": "Phone",
+      "zh": "联系电话",
+      "ja": "電話番号",
+      "hi": "फ़ोन",
+      "es": "Teléfono"
+    },
+    "031-419-6700 · ltz@lichtzen.com": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "주소": {
+      "en": "Address",
+      "zh": "地址",
+      "ja": "住所",
+      "hi": "पता",
+      "es": "Dirección"
+    },
+    "경기도 군포시 구군포3길 2 (당정동) 주식회사 리트젠": {
+      "en": "LICHTZEN Co., Ltd., 2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do (Dangjeong-dong), Korea",
+      "zh": "韩国京畿道军浦市旧军浦3街2号（堂井洞）LICHTZEN Co., Ltd.",
+      "ja": "韓国京畿道軍浦市旧軍浦3ギル2（堂井洞）LICHTZEN Co., Ltd.",
+      "hi": "LICHTZEN Co., Ltd., 2 गुगुनपो 3-गिल, गुनपो-सी, ग्योंगगी-दो (दांगजोंग-दोंग), कोरिया",
+      "es": "LICHTZEN Co., Ltd., 2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do (Dangjeong-dong), Corea"
+    },
+    "제12조 권익침해 구제 방법": {
+      "en": "Article 12 Remedies for infringement of rights",
+      "zh": "第12条 权益侵害救济方法",
+      "ja": "第12条 権益侵害の救済方法",
+      "hi": "अनुच्छेद 12 अधिकारों के उल्लंघन पर उपचार",
+      "es": "Artículo 12. Vías de reparación ante vulneraciones de derechos"
+    },
+    "정보주체는 개인정보 침해로 인한 구제를 받기 위해 다음 기관에 분쟁 해결이나 상담을 신청할 수 있습니다.": {
+      "en": "Data subjects may apply for dispute resolution or consultation regarding infringement of personal information to the following organizations.",
+      "zh": "信息主体可就个人信息侵害向以下机构申请纠纷调解或咨询。",
+      "ja": "情報主体は個人情報の侵害に関する救済を受けるため、次の機関に紛争解決や相談を申請できます。",
+      "hi": "डेटा विषय व्यक्तिगत जानकारी के उल्लंघन के संबंध में निम्नलिखित संस्थानों से विवाद समाधान या परामर्श के लिए आवेदन कर सकते हैं।",
+      "es": "El interesado puede solicitar mediación o asesoramiento sobre vulneraciones de datos personales a los siguientes organismos."
+    },
+    "개인정보분쟁조정위원회: (국번 없이) 1833-6972 · www.kopico.go.kr": {
+      "en": "Personal Information Dispute Mediation Committee: 1833-6972 · www.kopico.go.kr",
+      "zh": "个人信息纠纷调解委员会：1833-6972 · www.kopico.go.kr",
+      "ja": "個人情報紛争調停委員会：1833-6972 · www.kopico.go.kr",
+      "hi": "व्यक्तिगत जानकारी विवाद मध्यस्थता समिति: 1833-6972 · www.kopico.go.kr",
+      "es": "Comité de Mediación de Disputas sobre Información Personal: 1833-6972 · www.kopico.go.kr"
+    },
+    "개인정보침해신고센터: (국번 없이) 118 · privacy.kisa.or.kr": {
+      "en": "Personal Information Infringement Report Center: 118 · privacy.kisa.or.kr",
+      "zh": "个人信息侵害举报中心：118 · privacy.kisa.or.kr",
+      "ja": "個人情報侵害申告センター：118 · privacy.kisa.or.kr",
+      "hi": "व्यक्तिगत जानकारी उल्लंघन रिपोर्ट केंद्र: 118 · privacy.kisa.or.kr",
+      "es": "Centro de Denuncias de Vulneración de Información Personal: 118 · privacy.kisa.or.kr"
+    },
+    "대검찰청: (국번 없이) 1301 · www.spo.go.kr": {
+      "en": "Supreme Prosecutors' Office: 1301 · www.spo.go.kr",
+      "zh": "大检察厅：1301 · www.spo.go.kr",
+      "ja": "大検察庁：1301 · www.spo.go.kr",
+      "hi": "सर्वोच्च अभियोजक कार्यालय: 1301 · www.spo.go.kr",
+      "es": "Fiscalía Suprema: 1301 · www.spo.go.kr"
+    },
+    "경찰청: (국번 없이) 182 · ecrm.police.go.kr": {
+      "en": "Korean National Police Agency: 182 · ecrm.police.go.kr",
+      "zh": "警察厅：182 · ecrm.police.go.kr",
+      "ja": "警察庁：182 · ecrm.police.go.kr",
+      "hi": "कोरियाई राष्ट्रीय पुलिस एजेंसी: 182 · ecrm.police.go.kr",
+      "es": "Agencia Nacional de Policía: 182 · ecrm.police.go.kr"
+    },
+    "제13조 개인정보처리방침의 변경": {
+      "en": "Article 13 Changes to this Privacy Policy",
+      "zh": "第13条 隐私政策的变更",
+      "ja": "第13条 プライバシーポリシーの変更",
+      "hi": "अनुच्छेद 13 इस गोपनीयता नीति में परिवर्तन",
+      "es": "Artículo 13. Cambios en esta Política de privacidad"
+    },
+    "이 개인정보처리방침은 홈페이지 개시일부터 적용됩니다. 내용이 추가·삭제·수정되는 경우 시행 7일 전부터 홈페이지에 알립니다.": {
+      "en": "This Privacy Policy takes effect from the date the website is launched. Any additions, deletions or amendments will be announced on the website at least 7 days before they take effect.",
+      "zh": "本隐私政策自网站正式开通之日起适用。内容如有增加·删除·修改，将在施行7日前在网站上公告。",
+      "ja": "本プライバシーポリシーは、ウェブサイトの公開日から適用されます。内容の追加・削除・修正がある場合は、施行の7日前からウェブサイトでお知らせします。",
+      "hi": "यह गोपनीयता नीति वेबसाइट के शुरू होने की तारीख़ से लागू होती है। किसी भी जोड़, हटाव या संशोधन की सूचना लागू होने से कम से कम 7 दिन पहले वेबसाइट पर दी जाएगी।",
+      "es": "Esta Política de privacidad se aplica desde la fecha de lanzamiento del sitio web. Cualquier adición, supresión o modificación se anunciará en el sitio web al menos 7 días antes de su entrada en vigor."
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

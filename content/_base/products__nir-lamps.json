@@ -1,0 +1,473 @@
+{
+  "tr": {
+    "NIR 램프 | 리트젠 LICHTZEN": {
+      "en": "NIR Lamps | LICHTZEN",
+      "zh": "NIR灯 | LICHTZEN",
+      "ja": "NIRランプ | LICHTZEN",
+      "hi": "NIR लैंप | LICHTZEN",
+      "es": "Lámparas NIR | LICHTZEN"
+    },
+    "NIR(근적외선) 램프. 0.8~1.5μm 단파장으로 공기층을 투과해 물체에 직접 열을 전달하는 고속 가열·건조용 램프입니다. 300~2,000mm.": {
+      "en": "NIR (near-infrared) lamps. Short 0.8–1.5 μm wavelengths pass through the air and transfer heat directly to the object for fast heating and drying. 300–2,000 mm.",
+      "zh": "NIR（近红外）灯。0.8~1.5μm短波穿透空气层，将热量直接传递给物体，用于高速加热·干燥。300~2,000mm。",
+      "ja": "NIR（近赤外線）ランプ。0.8〜1.5μmの短波長が空気層を透過して物体に直接熱を伝える、高速加熱・乾燥用ランプです。300〜2,000mm。",
+      "hi": "NIR (निकट-इन्फ्रारेड) लैंप: 0.8–1.5 μm की लघु तरंगें हवा से गुज़रकर सीधे वस्तु को गर्म करती हैं, तेज़ हीटिंग और ड्रायिंग के लिए। 300–2,000 mm।",
+      "es": "Lámparas NIR (infrarrojo cercano): ondas cortas de 0,8–1,5 μm que atraviesan el aire y transmiten calor directamente al objeto para calentar y secar rápido. 300–2.000 mm."
+    },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "제품 / UV·IR 램프": {
+      "en": "Products / UV·IR lamps",
+      "zh": "产品 / UV·IR灯管",
+      "ja": "製品 / UV・IRランプ",
+      "hi": "उत्पाद / UV·IR लैंप",
+      "es": "Productos / Lámparas UV·IR"
+    },
+    "PRODUCT": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "NIR 램프": {
+      "en": "NIR lamp",
+      "zh": "NIR灯管",
+      "ja": "NIRランプ",
+      "hi": "NIR लैंप",
+      "es": "Lámpara NIR"
+    },
+    "IR": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "UV·IR 램프": {
+      "en": "UV·IR lamps",
+      "zh": "UV·IR灯管",
+      "ja": "UV・IRランプ",
+      "hi": "UV·IR लैंप",
+      "es": "Lámparas UV·IR"
+    },
+    "제품군": {
+      "en": "Product family",
+      "zh": "产品类别",
+      "ja": "製品群",
+      "hi": "उत्पाद श्रेणी",
+      "es": "Familia de productos"
+    },
+    "검토 자료": {
+      "en": "Review materials",
+      "zh": "评估资料",
+      "ja": "検討資料",
+      "hi": "समीक्षा सामग्री",
+      "es": "Material para la evaluación"
+    },
+    "제품 사양 · 적용 조건 · 설치 환경": {
+      "en": "Product specifications · application conditions · installation environment",
+      "zh": "产品规格 · 应用条件 · 安装环境",
+      "ja": "製品仕様・適用条件・設置環境",
+      "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
+      "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+    },
+    "상담 시 준비": {
+      "en": "What to prepare for a consultation",
+      "zh": "咨询前准备",
+      "ja": "ご相談時の準備",
+      "hi": "परामर्श के लिए क्या तैयार रखें",
+      "es": "Qué preparar para la consulta"
+    },
+    "소재·공정 조건 또는 기존 모델명·사진": {
+      "en": "Material and process conditions, or existing model name and photos",
+      "zh": "材料·工艺条件或现有型号·照片",
+      "ja": "材料・工程条件、または既存の型番・写真",
+      "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
+      "es": "Material y condiciones de proceso, o modelo actual y fotos"
+    },
+    "이 제품 문의하기": {
+      "en": "Ask about this product",
+      "zh": "咨询此产品",
+      "ja": "この製品について相談",
+      "hi": "इस उत्पाद के बारे में पूछें",
+      "es": "Consultar este producto"
+    },
+    "제품 상세·사양": {
+      "en": "Details & specifications",
+      "zh": "详情与规格",
+      "ja": "詳細・仕様",
+      "hi": "विवरण और विनिर्देश",
+      "es": "Detalles y especificaciones"
+    },
+    "기술 상담": {
+      "en": "Technical consultation",
+      "zh": "技术咨询",
+      "ja": "技術相談",
+      "hi": "तकनीकी परामर्श",
+      "es": "Consulta técnica"
+    },
+    "전체 제품": {
+      "en": "All products",
+      "zh": "全部产品",
+      "ja": "全製品",
+      "hi": "सभी उत्पाद",
+      "es": "Todos los productos"
+    },
+    "NIR(근적외선)의 개요": {
+      "en": "Overview of NIR (near-infrared)",
+      "zh": "NIR（近红外）概述",
+      "ja": "NIR（近赤外線）の概要",
+      "hi": "NIR (निकट-इन्फ्रारेड) का परिचय",
+      "es": "Qué es el NIR (infrarrojo cercano)"
+    },
+    "근적외선 (NIR : Near Infra-Red) 이란 중적외선과 가시광선 사이의 영역인 0.8~1.5 μm 파장범위의 단파장 광선을\n\t\t\t    의미하며, 발열체의 온도가 1,649 ~ 3,871도의 상태에서 발생되는 태양의 복사열에 가장 가까운 적외선으로서,\n\t\t\t    공기층을 투과하여 물체에만 열이 전달되는 단파장의 광선을 가리킨다.": {
+      "en": "Near-infrared (NIR) refers to short-wave radiation in the 0.8–1.5 μm range between medium-wave infrared and visible light. Produced when the emitter is at 1,649–3,871 °C, it is the infrared closest to the sun's radiant heat, and its short waves pass through the air and transfer heat only to the object.",
+      "zh": "近红外线（NIR：Near Infra-Red）是指介于中红外线与可见光之间、波长范围为0.8~1.5μm的短波光线。它是发热体温度在1,649~3,871度时产生的、最接近太阳辐射热的红外线，是穿透空气层只向物体传热的短波光线。",
+      "ja": "近赤外線（NIR：Near Infra-Red）とは、中赤外線と可視光の間の0.8〜1.5μmの波長域の短波長光線を指し、発熱体の温度が1,649〜3,871度の状態で発生する、太陽の放射熱にもっとも近い赤外線で、空気層を透過して物体だけに熱を伝える短波長の光線です。",
+      "hi": "निकट-इन्फ्रारेड (NIR) मध्यम-तरंग इन्फ्रारेड और दृश्य प्रकाश के बीच 0.8–1.5 μm श्रेणी की लघु तरंग विकिरण है। उत्सर्जक के 1,649–3,871 °C पर उत्पन्न यह सूर्य की विकिरण ऊष्मा के सबसे निकट का इन्फ्रारेड है, और इसकी लघु तरंगें हवा से गुज़रकर केवल वस्तु को गर्मी देती हैं।",
+      "es": "El infrarrojo cercano (NIR) es la radiación de onda corta de 0,8–1,5 μm, entre el infrarrojo medio y la luz visible. Se produce con el emisor a 1.649–3.871 °C, es el infrarrojo más parecido al calor radiante del sol y sus ondas cortas atraviesan el aire y transmiten calor solo al objeto."
+    },
+    "Characteristics Curve": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "NIR(근적외선) 건조기술의 적용분야": {
+      "en": "Applications of NIR drying technology",
+      "zh": "NIR（近红外）干燥技术的应用领域",
+      "ja": "NIR（近赤外線）乾燥技術の用途",
+      "hi": "NIR ड्रायिंग तकनीक के अनुप्रयोग",
+      "es": "Aplicaciones de la tecnología de secado NIR"
+    },
+    "항 목": {
+      "en": "Item",
+      "zh": "项目",
+      "ja": "項目",
+      "hi": "मद",
+      "es": "Concepto"
+    },
+    "사 양": {
+      "en": "Specification",
+      "zh": "规格",
+      "ja": "仕様",
+      "hi": "विनिर्देश",
+      "es": "Especificación"
+    },
+    "에너지 밀도(Density)": {
+      "en": "Energy density",
+      "zh": "能量密度（Density）",
+      "ja": "エネルギー密度（Density）",
+      "hi": "ऊर्जा घनत्व",
+      "es": "Densidad de energía"
+    },
+    "80 W/cm (조건에 따라 다름)": {
+      "en": "80 W/cm (varies with conditions)",
+      "zh": "80 W/cm（视条件而定）",
+      "ja": "80 W/cm（条件により異なる）",
+      "hi": "80 W/cm (शर्तों पर निर्भर)",
+      "es": "80 W/cm (según las condiciones)"
+    },
+    "최대 가열 길이 (Heating Length)": {
+      "en": "Maximum heating length",
+      "zh": "最大加热长度（Heating Length）",
+      "ja": "最大加熱長（Heating Length）",
+      "hi": "अधिकतम हीटिंग लंबाई",
+      "es": "Longitud máxima de calentamiento"
+    },
+    "2000 mm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "필라멘트 온도": {
+      "en": "Filament temperature",
+      "zh": "灯丝温度",
+      "ja": "フィラメント温度",
+      "hi": "फ़िलामेंट तापमान",
+      "es": "Temperatura del filamento"
+    },
+    "1100 ~ 1300 °C": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "피크파장 (Peak Wavelength)": {
+      "en": "Peak wavelength",
+      "zh": "峰值波长（Peak Wavelength）",
+      "ja": "ピーク波長（Peak Wavelength）",
+      "hi": "शिखर तरंगदैर्ध्य",
+      "es": "Longitud de onda pico"
+    },
+    "0.78μm~2μm": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "반사코팅 (Reflect Coating)": {
+      "en": "Reflective coating",
+      "zh": "反射涂层（Reflect Coating）",
+      "ja": "反射コーティング（Reflect Coating）",
+      "hi": "परावर्तक कोटिंग",
+      "es": "Recubrimiento reflectante"
+    },
+    "Gold (Optional) / Sulfide Barium": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "최대 파워 (Max. Power)": {
+      "en": "Maximum power",
+      "zh": "最大功率（Max. Power）",
+      "ja": "最大出力（Max. Power）",
+      "hi": "अधिकतम शक्ति",
+      "es": "Potencia máxima"
+    },
+    "100 kW/m2": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "응답속도 (Response time)": {
+      "en": "Response time",
+      "zh": "响应速度（Response time）",
+      "ja": "応答速度（Response time）",
+      "hi": "प्रतिक्रिया समय",
+      "es": "Tiempo de respuesta"
+    },
+    "1 - 2 Sec": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "리트젠 NIR 에미터 제작사양은 적용분야의 조건에 따라, 다양한 사양으로 제작 되어 집니다.": {
+      "en": "LICHTZEN NIR emitters are made to a variety of specifications depending on the application.",
+      "zh": "LICHTZEN NIR发射器根据应用领域的条件，按多种规格制作。",
+      "ja": "LICHTZEN NIRエミッターは用途の条件に応じてさまざまな仕様で製作されます。",
+      "hi": "LICHTZEN NIR एमिटर अनुप्रयोग के अनुसार विभिन्न विनिर्देशों में बनाए जाते हैं।",
+      "es": "Los emisores NIR de LICHTZEN se fabrican con distintas especificaciones según la aplicación."
+    },
+    "고효율 NIR 건조시스템의 특징 및 장점": {
+      "en": "Features and advantages of high-efficiency NIR drying systems",
+      "zh": "高效NIR干燥系统的特点及优势",
+      "ja": "高効率NIR乾燥システムの特長と利点",
+      "hi": "उच्च-दक्षता NIR ड्रायिंग सिस्टम की विशेषताएँ और लाभ",
+      "es": "Características y ventajas de los sistemas de secado NIR de alta eficiencia"
+    },
+    "근적외선의 응용분야는 매우 다양하며, 지속적으로 그 적용분야가 개발되어지고 있다.": {
+      "en": "Near-infrared has a very wide range of applications, and new ones continue to be developed.",
+      "zh": "近红外线的应用领域非常广泛，并且不断有新的应用被开发出来。",
+      "ja": "近赤外線の用途は非常に多様で、新たな用途が継続的に開発されています。",
+      "hi": "निकट-इन्फ्रारेड के अनुप्रयोग बहुत विविध हैं, और नए अनुप्रयोग लगातार विकसित हो रहे हैं।",
+      "es": "El infrarrojo cercano tiene aplicaciones muy variadas y se siguen desarrollando otras nuevas."
+    },
+    "당사의 적용분야는 근적외선의 급속한 HEATING 특성을 이용한 아래와 같은 산업분야의 적용에 그 주 목적을 두고 있다.": {
+      "en": "Our applications focus mainly on the following industries, using the rapid heating characteristics of near-infrared.",
+      "zh": "本公司的应用主要着眼于利用近红外线快速加热特性的以下行业领域。",
+      "ja": "当社の用途は、近赤外線の急速加熱特性を利用した以下の産業分野を主な対象としています。",
+      "hi": "हमारे अनुप्रयोग मुख्यतः निकट-इन्फ्रारेड की तेज़ हीटिंग विशेषता का उपयोग करने वाले निम्नलिखित उद्योगों पर केंद्रित हैं।",
+      "es": "Nuestras aplicaciones se centran principalmente en los siguientes sectores, aprovechando el calentamiento rápido del infrarrojo cercano."
+    },
+    "가열성형(Thermoforming) 분야": {
+      "en": "Thermoforming",
+      "zh": "热成型（Thermoforming）领域",
+      "ja": "熱成形（Thermoforming）分野",
+      "hi": "थर्मोफ़ॉर्मिंग",
+      "es": "Termoformado"
+    },
+    "유리 가공분야": {
+      "en": "Glass processing",
+      "zh": "玻璃加工领域",
+      "ja": "ガラス加工分野",
+      "hi": "काँच प्रसंस्करण",
+      "es": "Procesamiento de vidrio"
+    },
+    "광학 분야": {
+      "en": "Optics",
+      "zh": "光学领域",
+      "ja": "光学分野",
+      "hi": "प्रकाशिकी",
+      "es": "Óptica"
+    },
+    "제조산업 (제지, 섬유, 목재)": {
+      "en": "Manufacturing (paper, textiles, wood)",
+      "zh": "制造业（造纸、纺织、木材）",
+      "ja": "製造業（製紙、繊維、木材）",
+      "hi": "निर्माण (काग़ज़, वस्त्र, लकड़ी)",
+      "es": "Fabricación (papel, textil, madera)"
+    },
+    "플라스틱 산업": {
+      "en": "Plastics industry",
+      "zh": "塑料产业",
+      "ja": "プラスチック産業",
+      "hi": "प्लास्टिक उद्योग",
+      "es": "Industria del plástico"
+    },
+    "페인트, 분체도장의 경화산업": {
+      "en": "Curing paints and powder coatings",
+      "zh": "油漆·粉末涂装固化行业",
+      "ja": "塗料・粉体塗装の硬化産業",
+      "hi": "पेंट और पाउडर कोटिंग की क्योरिंग",
+      "es": "Curado de pinturas y recubrimientos en polvo"
+    },
+    "반도체 분야": {
+      "en": "Semiconductors",
+      "zh": "半导体领域",
+      "ja": "半導体分野",
+      "hi": "सेमीकंडक्टर",
+      "es": "Semiconductores"
+    },
+    "전자산업": {
+      "en": "Electronics",
+      "zh": "电子行业",
+      "ja": "電子産業",
+      "hi": "इलेक्ट्रॉनिक्स",
+      "es": "Electrónica"
+    },
+    "자동차 산업": {
+      "en": "Automotive industry",
+      "zh": "汽车产业",
+      "ja": "自動車産業",
+      "hi": "ऑटोमोटिव उद्योग",
+      "es": "Industria automotriz"
+    },
+    "스크린 프린팅": {
+      "en": "Screen printing",
+      "zh": "丝网印刷",
+      "ja": "スクリーン印刷",
+      "hi": "स्क्रीन प्रिंटिंग",
+      "es": "Serigrafía"
+    },
+    "농·축·수산물의 건조장치": {
+      "en": "Drying equipment for agricultural, livestock and fishery products",
+      "zh": "农·畜·水产品干燥装置",
+      "ja": "農・畜・水産物の乾燥装置",
+      "hi": "कृषि, पशुधन और मत्स्य उत्पादों के ड्रायिंग उपकरण",
+      "es": "Equipos de secado de productos agrícolas, ganaderos y pesqueros"
+    },
+    "기타 각종 경화 및 건조 산업": {
+      "en": "Other curing and drying industries",
+      "zh": "其他各种固化及干燥行业",
+      "ja": "その他各種の硬化・乾燥産業",
+      "hi": "अन्य क्योरिंग और ड्रायिंग उद्योग",
+      "es": "Otros sectores de curado y secado"
+    },
+    "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.": {
+      "en": "Please confirm application conditions and final specifications with us during consultation.",
+      "zh": "产品的适用条件与最终规格请在咨询时确认。",
+      "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
+      "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
+      "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+    },
+    "공정에 맞는 사양 확인": {
+      "en": "Check specifications for your process",
+      "zh": "确认适合工艺的规格",
+      "ja": "工程に合う仕様を確認",
+      "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
+      "es": "Especificaciones para su proceso"
+    },
+    "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.": {
+      "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
+      "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
+      "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
+      "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
+      "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+    },
+    "기술 상담·견적": {
+      "en": "Consultation & quote",
+      "zh": "技术咨询与报价",
+      "ja": "技術相談・見積",
+      "hi": "परामर्श और कोटेशन",
+      "es": "Consulta y presupuesto"
+    },
+    "031-419-6700": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "국내 영업 · 제품 상담": {
+      "en": "Korea sales & product support",
+      "zh": "韩国销售与产品咨询",
+      "ja": "韓国営業・製品相談",
+      "hi": "कोरिया बिक्री और उत्पाद सहायता",
+      "es": "Ventas y soporte en Corea"
+    },
+    "영상으로 보기": {
+      "en": "Watch the video",
+      "zh": "观看视频",
+      "ja": "動画で見る",
+      "hi": "वीडियो देखें",
+      "es": "Ver el vídeo"
+    },
+    "유튜브 채널 보기 ↗": {
+      "en": "YouTube channel ↗",
+      "zh": "YouTube频道 ↗",
+      "ja": "YouTubeチャンネル ↗",
+      "hi": "YouTube चैनल ↗",
+      "es": "Canal de YouTube ↗"
+    },
+    "NIR 근적외선 건조기": {
+      "en": "NIR dryer",
+      "zh": "NIR近红外干燥机",
+      "ja": "NIR近赤外線乾燥機",
+      "hi": "NIR ड्रायर",
+      "es": "Secador NIR"
+    },
+    "LET’S TALK ABOUT YOUR PROCESS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "다음 공정, 함께 검토하겠습니다.": {
+      "en": "Let's review your next process together.",
+      "zh": "下一道工序，一起来评估。",
+      "ja": "次の工程、一緒に検討しましょう。",
+      "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
+      "es": "Revisemos juntos su próximo proceso."
+    },
+    "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S": {
+      "en": "New systems · light source replacement · technical documents · lamp service",
+      "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
+      "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
+      "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
+      "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+    },
+    "문의하기": {
+      "en": "Contact us",
+      "zh": "咨询",
+      "ja": "お問い合わせ",
+      "hi": "संपर्क करें",
+      "es": "Contacto"
+    },
+    "고객지원 바로가기": {
+      "en": "Go to support",
+      "zh": "前往客户支持",
+      "ja": "サポートへ",
+      "hi": "सहायता पर जाएँ",
+      "es": "Ir a soporte"
+    }
+  }
+}

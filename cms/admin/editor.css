@@ -128,3 +128,8 @@ textarea.stale { background: var(--warn-bg); border-color: #e6c25c; }
   .check, #seo-btn { display: none; }
   .page-pick select { max-width: 200px; }
 }
+
+.hist { border: 1px solid var(--line); border-radius: 10px; padding: 12px; margin: 0 0 10px; display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; align-items: center; }
+.hist-msg { font-size: 14px; font-weight: 600; line-height: 1.4; }
+.hist-meta { font-size: 12px; color: var(--muted); grid-column: 1; }
+.hist-undo { grid-column: 2; grid-row: 1 / span 2; }

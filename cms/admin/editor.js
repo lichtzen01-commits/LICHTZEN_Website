@@ -433,6 +433,7 @@
     });
   }
   function closeDrawer() {
+    $('drawer-apply').hidden = false;
     $('drawer').classList.remove('open');
     $('drawer').setAttribute('aria-hidden', 'true');
     drawerTarget = null;
@@ -657,6 +658,101 @@
       toast('게시하지 못했습니다: ' + e.message);
     });
   }
+  // ------------------------------------------------------------------ history and undo
+  // Every publish is a commit on main. "되돌리기" puts back, item by item, the wording and photos a
+  // publish replaced; items changed again later are left alone and listed.
+  function commitFiles(build, message, n) {
+    n = n || 1;
+    var head;
+    return api('/repos/' + REPO + '/git/ref/heads/' + BRANCH).then(function (r) {
+      head = r.object.sha;
+      return Promise.all([api('/repos/' + REPO + '/git/commits/' + head), build(head)]);
+    }).then(function (r) {
+      if (!r[1].length) return null;
+      return api('/repos/' + REPO + '/git/trees', { method: 'POST', body: { base_tree: r[0].tree.sha, tree: r[1] } }).then(function (t) {
+        return api('/repos/' + REPO + '/git/commits', { method: 'POST', body: { message: message, tree: t.sha, parents: [head] } });
+      }).then(function (c) {
+        return api('/repos/' + REPO + '/git/refs/heads/' + BRANCH, { method: 'PATCH', body: { sha: c.sha, force: false } })
+          .then(function () { return c.sha; });
+      });
+    }).catch(function (e) {
+      if (n < 3 && (e.status === 422 || e.status === 409)) return commitFiles(build, message, n + 1);
+      throw e;
+    });
+  }
+  function when(iso) {
+    var d = new Date(iso), pad = function (x) { return String(x).padStart(2, '0'); };
+    return d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  }
+  function openHistory() {
+    closeDrawer();
+    drawerTarget = { kind: 'history', entries: [] };
+    $('drawer-title').textContent = '고친 기록 · 되돌리기';
+    $('drawer-body').innerHTML = '<p class="muted">불러오는 중…</p>';
+    $('drawer-apply').hidden = true;
+    $('drawer').classList.add('open');
+    $('drawer').setAttribute('aria-hidden', 'false');
+    api('/repos/' + REPO + '/commits?sha=' + BRANCH + '&path=content&per_page=30').then(function (list) {
+      if (!list.length) { $('drawer-body').innerHTML = '<p class="muted">아직 고친 기록이 없습니다.</p>'; return; }
+      $('drawer-body').innerHTML = '<p class="muted">게시할 때마다 기록이 남습니다. "되돌리기"를 누르면 그 게시에서 바꾼 글·사진이 바로 전 모습으로 돌아갑니다. 되돌린 것도 기록에 남아서 다시 되돌릴 수 있습니다.</p>' +
+        list.map(function (c, i) {
+          var msg = c.commit.message.split('\n')[0];
+          var who = (c.author && c.author.login) || c.commit.author.name;
+          return '<div class="hist"><div class="hist-msg">' + esc(msg) + '</div><div class="hist-meta">' + esc(when(c.commit.author.date)) + ' · ' + esc(who) +
+            '</div><button type="button" class="btn btn-ghost hist-undo" data-sha="' + esc(c.sha) + '" data-msg="' + esc(msg) + '">↩ 되돌리기</button></div>';
+        }).join('');
+      $('drawer-body').querySelectorAll('.hist-undo').forEach(function (b) {
+        b.onclick = function () { undo(b.dataset.sha, b.dataset.msg, b); };
+      });
+    }).catch(function (e) { $('drawer-body').innerHTML = '<p class="warn">기록을 불러오지 못했습니다: ' + esc(e.message) + '</p>'; });
+  }
+  function undo(sha, msg, btn) {
+    if (changes.size) { toast('게시하지 않은 수정이 있습니다. 먼저 게시하거나 취소한 뒤 되돌려 주세요.'); return; }
+    if (!confirm('"' + msg + '" 게시를 되돌릴까요?\n그 게시에서 바꾼 글·사진이 바로 전 모습으로 돌아갑니다.')) return;
+    btn.disabled = true;
+    setStatus('되돌리는 중…', 'busy');
+    var skipped = 0, restored = 0;
+    api('/repos/' + REPO + '/commits/' + sha).then(function (c) {
+      var parent = c.parents[0] && c.parents[0].sha;
+      var paths = (c.files || []).map(function (f) { return f.filename; })
+        .filter(function (f) { return /^content\/pages\/[^/]+\.json$/.test(f); });
+      if (!parent || !paths.length) throw new Error('이 기록에는 되돌릴 페이지 문구가 없습니다. 소식·전시회는 전용 편집 화면에서 고쳐 주세요.');
+      return commitFiles(function (head) {
+        restored = 0; skipped = 0;
+        return Promise.all(paths.map(function (path) {
+          return Promise.all([readFile(path, parent), readFile(path, sha), readFile(path, head)]).then(function (t) {
+            var before = JSON.parse(t[0]), after = JSON.parse(t[1]), now = JSON.parse(t[2]);
+            var find = function (d, it) { return (d.items || []).concat(d.orphans || []).filter(function (x) { return x.type === it.type && x.base === it.base; })[0]; };
+            var same = function (a, b) { return a.ko === b.ko && JSON.stringify(a.tr || {}) === JSON.stringify(b.tr || {}); };
+            var touched = false;
+            (after.items || []).concat(after.orphans || []).forEach(function (a) {
+              var b = find(before, a), n = find(now, a);
+              if (!b || !n || same(a, b)) return;            // not changed by that publish
+              if (!same(n, a)) { skipped++; return; }          // changed again later: keep the newer wording
+              n.ko = b.ko;
+              if (b.tr) n.tr = b.tr;
+              restored++;
+              touched = true;
+            });
+            var name = path.replace(/^content\/pages\/|\.json$/g, '');
+            files[name] = now;
+            return touched ? { path: path, mode: '100644', type: 'blob', content: JSON.stringify(now, null, 2) + '\n' } : null;
+          });
+        })).then(function (entries) { return entries.filter(Boolean); });
+      }, '되돌리기: ' + msg);
+    }).then(function (newSha) {
+      if (!newSha) { setStatus(''); toast(skipped ? '그 뒤에 다시 고친 문구라서 되돌리지 않았습니다.' : '이미 되돌려져 있습니다.'); btn.disabled = false; return; }
+      toast(restored + '건을 되돌렸습니다.' + (skipped ? ' (' + skipped + '건은 그 뒤에 다시 고쳐서 그대로 두었습니다)' : ''));
+      closeDrawer();
+      if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); }
+      watchDeploy(newSha);
+    }).catch(function (e) {
+      btn.disabled = false;
+      setStatus('되돌리지 못했습니다', 'bad');
+      toast('되돌리지 못했습니다: ' + e.message);
+    });
+  }
+
   function watchDeploy(sha) {
     var started = Date.now();
     setStatus('게시됨 · 홈페이지에 반영하는 중 (3~5분)…', 'busy');
@@ -720,6 +816,7 @@
   $('drawer-cancel').onclick = closeDrawer;
   $('drawer-apply').onclick = applyDrawer;
   $('publish-btn').onclick = openPublish;
+  $('history-btn').onclick = openHistory;
   $('publish-dlg').addEventListener('close', function () { if ($('publish-dlg').returnValue === 'ok') publish(); });
   $('hint-close').onclick = function () { $('hint').hidden = true; try { localStorage.setItem('ltz-editor-hint-seen', '1'); } catch (e) { /* ignore */ } };
   document.addEventListener('keydown', function (e) {

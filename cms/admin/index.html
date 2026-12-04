@@ -18,6 +18,18 @@
           integrity="sha384-RWRzuHfiZSWCt3nEvG7B0v3cMgM1C2UuJmgBSL92GQh4uXmNSkbcthql/mNBqvjr"
           crossorigin="anonymous"></script>
   <script>
+    // Until the login relay (cms/oauth-worker) is set up, config.yml still has the placeholder address:
+    // explain that instead of sending people to a page that does not exist.
+    fetch('config.yml', { cache: 'no-store' }).then(function (r) { return r.text(); }).then(function (t) {
+      if (t.indexOf('CHANGE-ME') === -1) return;
+      var d = document.createElement('div');
+      d.setAttribute('role', 'alert');
+      d.style.cssText = 'position:fixed;left:0;right:0;top:0;z-index:99999;padding:14px 16px;background:#fff4d6;color:#4a3800;font:15px/1.5 system-ui,sans-serif;text-align:center;border-bottom:1px solid #e8c766';
+      d.textContent = '로그인 준비 중입니다. 관리자가 로그인 서버(Cloudflare Worker) 설정을 마치면 로그인할 수 있습니다. 안내: 저장소의 cms/README.md';
+      document.body.appendChild(d);
+    }).catch(function () {});
+  </script>
+  <script>
     // Site photos are stored as /assets/... (the site root). The editor lives one folder down (/admin/),
     // so show their previews from ../assets/... — this only changes the preview, never the saved value.
     new MutationObserver(function () {

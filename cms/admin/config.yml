@@ -4,7 +4,7 @@ backend:
   repo: lichtzen01-commits/LICHTZEN_Website
   branch: main
   # 로그인 중계 서버 (cms/oauth-worker). Cloudflare에 올린 뒤 주소를 여기에 적습니다.
-  base_url: https://ltz-cms-auth.CHANGE-ME.workers.dev
+  base_url: https://ltz-cms-auth.lichtzen01.workers.dev
   auth_endpoint: auth
   auth_scope: public_repo
   commit_messages:

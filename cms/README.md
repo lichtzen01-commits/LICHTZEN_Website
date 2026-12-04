@@ -98,8 +98,9 @@ Cloudflare → 이 Worker → Settings → Variables and Secrets:
 
 - **한 번의 게시를 되돌리기**: 위쪽 "↩ 고친 기록" → 되돌릴 게시 옆 "되돌리기". 그 게시에서 바꾼 글·사진만 바로 전 모습으로 돌아갑니다. 그 뒤에 다시 고친 문구는 그대로 둡니다. 되돌린 것도 기록에 남아 다시 되돌릴 수 있습니다.
 - **한 문구만 되돌리기**: 그 문구를 눌러 "처음 문구로 되돌리기" (사진은 "처음 사진으로 되돌리기") → 적용 → 게시.
-- **직원 편집을 시작하기 전 홈페이지 전체**: 저장소 태그 `before-staff-edits-2026-12-04`에 보관되어 있습니다.
-  GitHub에서 Code → 태그 선택 → Download ZIP으로 그때 파일을 받을 수 있고, 개발자가 이 태그를 기준으로 전체를 되돌릴 수 있습니다 (`git checkout before-staff-edits-2026-12-04 -- content` 후 커밋).
+- **직원 편집을 시작하기 전 홈페이지 전체**: 커밋 `bcee948` (2026-12-04)에 그대로 보관되어 있습니다.
+  - 파일 받기: https://github.com/lichtzen01-commits/LICHTZEN_Website/archive/bcee9486fef983b63708b39fadda591bfdf11cc5.zip
+  - 전체 되돌리기(개발자): `git checkout bcee948 -- content` 후 커밋하면 직원이 고친 문구·사진이 모두 처음으로 돌아갑니다.
 
 ### 전용 편집 화면 (/admin/cms/, Decap CMS)
 

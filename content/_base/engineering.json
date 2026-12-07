@@ -322,6 +322,13 @@
       "hi": "6 विश्लेषण उदाहरण देखें",
       "es": "Ver 6 casos de análisis"
     },
+    "리트젠 공장에서 조립 중인 경화 장비 라인": {
+      "en": "Curing equipment line being assembled at the LICHTZEN factory",
+      "zh": "在LICHTZEN工厂组装中的固化设备生产线",
+      "ja": "リトゼン工場で組立中の硬化装置ライン",
+      "hi": "LICHTZEN फ़ैक्टरी में असेंबल हो रही क्योरिंग उपकरण लाइन",
+      "es": "Línea de equipos de curado en montaje en la fábrica de LICHTZEN"
+    },
     "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.": {
       "en": "From lamps to equipment, we make everything at our Gunpo head office and factory.",
       "zh": "从灯管到设备，均在军浦总部和工厂自主制造。",
@@ -363,6 +370,13 @@
       "ja": "製造設備を見る",
       "hi": "हमारी सुविधाएँ देखें",
       "es": "Ver nuestras instalaciones"
+    },
+    "광량계로 UV LED 경화기의 광량을 측정하는 모습": {
+      "en": "Measuring the output of a UV LED curing unit with a radiometer",
+      "zh": "用辐照计测量UV LED固化设备的光量",
+      "ja": "光量計でUV LED硬化装置の光量を測定する様子",
+      "hi": "रेडियोमीटर से UV LED क्योरिंग यूनिट का आउटपुट मापना",
+      "es": "Medición de la salida de una unidad de curado UV LED con un radiómetro"
     },
     "광량과 경화 상태를 측정해 조건이 맞는지 확인합니다.": {
       "en": "We measure light output and the cure state to confirm the conditions are met.",

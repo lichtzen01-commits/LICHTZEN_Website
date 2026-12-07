@@ -615,6 +615,25 @@
       }
     },
     {
+      "type": "image",
+      "where": "사진 · 4단계 엔지니어링",
+      "base": "/assets/media/eng/assembly.webp",
+      "ko": "/assets/media/eng/assembly.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 4단계 엔지니어링",
+      "base": "리트젠 공장에서 조립 중인 경화 장비 라인",
+      "ko": "리트젠 공장에서 조립 중인 경화 장비 라인",
+      "tr": {
+        "en": "Curing equipment line being assembled at the LICHTZEN factory",
+        "zh": "在LICHTZEN工厂组装中的固化设备生产线",
+        "ja": "リトゼン工場で組立中の硬化装置ライン",
+        "hi": "LICHTZEN फ़ैक्टरी में असेंबल हो रही क्योरिंग उपकरण लाइन",
+        "es": "Línea de equipos de curado en montaje en la fábrica de LICHTZEN"
+      }
+    },
+    {
       "type": "text",
       "where": "문단 · 4단계 엔지니어링",
       "base": "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.",
@@ -690,6 +709,25 @@
         "ja": "製造設備を見る",
         "hi": "हमारी सुविधाएँ देखें",
         "es": "Ver nuestras instalaciones"
+      }
+    },
+    {
+      "type": "image",
+      "where": "사진 · 4단계 엔지니어링",
+      "base": "/assets/media/eng/verify.webp",
+      "ko": "/assets/media/eng/verify.webp"
+    },
+    {
+      "type": "text",
+      "where": "사진 대체 문구 · 4단계 엔지니어링",
+      "base": "광량계로 UV LED 경화기의 광량을 측정하는 모습",
+      "ko": "광량계로 UV LED 경화기의 광량을 측정하는 모습",
+      "tr": {
+        "en": "Measuring the output of a UV LED curing unit with a radiometer",
+        "zh": "用辐照计测量UV LED固化设备的光量",
+        "ja": "光量計でUV LED硬化装置の光量を測定する様子",
+        "hi": "रेडियोमीटर से UV LED क्योरिंग यूनिट का आउटपुट मापना",
+        "es": "Medición de la salida de una unidad de curado UV LED con un radiómetro"
       }
     },
     {

@@ -2227,7 +2227,7 @@
 "공정에 맞춰 만든": "Construidos para cada proceso:",
 "공정에 맞춰 만든 장비 수행 사례": "Proyectos de equipos construidos para cada proceso",
 "광량 측정과 샘플 테스트로 조건 확인": "Confirmación de condiciones midiendo la luz y probando muestras",
-"광량계로 UV LED 경화기의 광량을 측정하는 모습": "Medición de la salida de un equipo de curado UV LED con un radiómetro",
+"광량계로 UV LED 경화기의 광량을 측정하는 모습": "Medición de la salida de una unidad de curado UV LED con un radiómetro",
 "광량과 경화 상태를 측정해 조건이 맞는지 확인합니다.": "Medimos la luz y el estado de curado para confirmar que se cumplen las condiciones.",
 "광원 기술 자료": "Tecnología de fuentes de luz",
 "광원별 검토 기준 보기": "Ver criterios por fuente de luz",
@@ -2574,5 +2574,6 @@
 "해석 사례 6건 보기": "Ver 6 casos de análisis",
 "해석 역량과 사례": "Capacidades y casos de análisis",
 "해석·설계 상담": "Consulta de análisis y diseño",
-"해석·설계 상담 요청": "Solicitar consulta de análisis y diseño"
+"해석·설계 상담 요청": "Solicitar consulta de análisis y diseño",
+"리트젠 공장에서 조립 중인 경화 장비 라인": "Línea de equipos de curado en montaje en la fábrica de LICHTZEN"
 }

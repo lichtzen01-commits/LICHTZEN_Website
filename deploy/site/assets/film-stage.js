@@ -57,24 +57,27 @@
     raf = 0;
     if (!scrub) return;
     const {start, grown, hold, vh} = marks();
-    const y = scrollY; const vw = document.documentElement.clientWidth;
+    // big screens zoom the whole page (html{zoom}); the frame is sized in zoomed units, so undo it here
+    const z = parseFloat(getComputedStyle(document.documentElement).zoom) || 1;
+    const y = scrollY; const vw = document.documentElement.clientWidth / z;
     const p = Math.min(1, Math.max(0, (y - start) / (grown - start)));
     const e = ease(p);
     // grown size: the largest 16:9 box that fits the whole screen (it covers the header while it plays)
-    const bigW = Math.min(vw, vh * 16 / 9);
+    const vhz = vh / z;
+    const bigW = Math.min(vw, vhz * 16 / 9);
     const bigH = bigW * 9 / 16;
-    const to = {x: (vw - bigW) / 2, y: (vh - bigH) / 2, w: bigW};
+    const to = {x: (vw - bigW) / 2, y: (vhz - bigH) / 2, w: bigW};
     const t = thumb.getBoundingClientRect();
-    const from = {x: t.left, y: t.top, w: t.width || 128};
+    const from = {x: t.left / z, y: t.top / z, w: (t.width / z) || 128};
     let x = from.x + (to.x - from.x) * e, top = from.y + (to.y - from.y) * e;
     const w = from.w + (to.w - from.w) * e;
-    if (y > hold) top -= y - hold;                  // leave with the page after the hold
+    if (y > hold) top -= (y - hold) / z;                  // leave with the page after the hold
     const s = w / bigW;
     frame.style.width = bigW + 'px';
     frame.style.transform = `translate(${x}px, ${top}px) scale(${s})`;
     frame.style.borderRadius = (10 * (1 - e)) / s + 'px';
     frame.style.setProperty('--film-inv', ((0.5 + 0.5 * e) / s).toFixed(3));
-    const onScreen = top < vh && top + bigH * s > 0;
+    const onScreen = top < vhz && top + bigH * s > 0;
     frame.style.visibility = onScreen ? 'visible' : 'hidden';
     frame.classList.toggle('is-grown', p > 0.98);
     backdrop.style.opacity = y < hold ? (e * 0.94).toFixed(3) : 0;

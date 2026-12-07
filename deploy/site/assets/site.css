@@ -2072,3 +2072,10 @@ html:not([lang="ko"]) .news-en{display:none}
 @media(max-width:1200px){.cfd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.cfd-caps{grid-template-columns:minmax(0,1fr)}.cfd-caps li+li{border-left:0;border-top:1px solid #ffffff1a}.cfd-flow{grid-template-columns:repeat(2,minmax(0,1fr))}.cfd-flow li:nth-child(3):after{display:none}.cfd-feature{grid-template-columns:minmax(0,1fr)}.cfd-feature .cfd-media{aspect-ratio:2/1}.cfd-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.cfd-cta{flex-direction:column;align-items:stretch}.cfd-cta .button{justify-content:center}}
 @media(max-width:520px){.cfd-grid{grid-template-columns:minmax(0,1fr)}.cfd-spec div{grid-template-columns:88px minmax(0,1fr)}.cfd-feature-copy{padding:22px 18px}}
+/* Footer bottom row (logo · company · privacy): same width as the footer above, clear of the floating chat buttons */
+html body .contact-footer .footer-bottom{width:calc(100% - 112px);max-width:var(--content);margin:0 auto;padding:24px 0 28px;align-items:center}
+@media(max-width:1200px){html body .contact-footer .footer-bottom{width:calc(100% - 64px)}}
+@media(min-width:701px) and (max-width:1560px){html body .contact-footer .footer-bottom{padding-right:88px}}
+@media(min-width:1561px){html body .contact-footer .footer-bottom{padding-right:0}}
+@media(max-width:700px){html body .contact-footer .footer-bottom{width:calc(100% - 40px);padding:22px 0 96px;gap:14px}}
+@media(max-width:700px){html body .contact-footer>.container{padding-bottom:4px}html body .contact-footer .footer-bottom{flex-direction:column;align-items:flex-start}.contact-footer .footer-company{flex-direction:column;align-items:flex-start;gap:10px}.contact-footer .footer-company img{width:76px}.contact-footer .footer-company p span{white-space:nowrap}.contact-footer .footer-company p strong{display:block;white-space:nowrap}.contact-footer .footer-legal{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;padding:0}}

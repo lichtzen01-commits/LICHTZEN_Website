@@ -133,3 +133,4 @@ textarea.stale { background: var(--warn-bg); border-color: #e6c25c; }
 .hist-msg { font-size: 14px; font-weight: 600; line-height: 1.4; }
 .hist-meta { font-size: 12px; color: var(--muted); grid-column: 1; }
 .hist-undo { grid-column: 2; grid-row: 1 / span 2; }
+.img-prev.icon-prev { max-height: 120px; padding: 16px; }

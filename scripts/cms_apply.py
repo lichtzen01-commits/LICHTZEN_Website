@@ -9,13 +9,15 @@ the LTZ_CMS_I18N environment variable; scripts/i18n_dict.js merges that folder l
 set, so build_langs.py run with the same variable uses them. A Korean edit whose translation was not
 updated is reported and left untranslated rather than shown with the old (now wrong) translation.
 """
+import html
 import json
 import os
 import re
 import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
-import cms_lib as C  # noqa: E402
+import cms_lib as C
+from bs4 import BeautifulSoup  # noqa: E402
 from bs4.element import NavigableString  # noqa: E402
 
 REPORT = []
@@ -35,12 +37,19 @@ def files():
 def changes(data):
     text, image, seo = {}, {}, {}
     for it in data.get("items", []):
+        if it["type"] == "icon":
+            new = (it.get("ko") or "").strip()
+            if new and new != it["base"]:
+                image[it["base"]] = new      # an icon replaced by an uploaded picture
+            continue
         new = (it.get("ko") or "").strip() if it["type"] == "text" else (it.get("ko") or "").strip()
         if new == it["base"]:
             continue
         if it.get("seo"):
             if new:
                 seo[it["seo"]] = new
+                if it["seo"] == "description":
+                    text[it["base"]] = new   # the same sentence shown on the page (intro) changes with it
         elif it["type"] == "text":
             text[it["base"]] = new
         elif new:
@@ -51,6 +60,8 @@ def changes(data):
 def fit_image(site, src):
     """Uploaded photos: shrink big JPEG/PNG to a web-sized WebP next to it. Returns (src, w, h)."""
     path = os.path.join(site, src.lstrip("/"))
+    if src.lower().endswith(".svg") and os.path.exists(path):
+        return src, None, None
     if not os.path.exists(path):
         REPORT.append(f"사진 파일 없음: {src}")
         return src, None, None
@@ -85,6 +96,20 @@ def apply_regions(site, regions, text, image, done):
                     node.replace_with(NavigableString(lead + new + trail))
                 done.add(("text", base))
                 changed = True
+            elif kind == "icon":
+                node[C.ICON_ATTR] = base          # lets the click editor find the icon on the live page
+                if base in image:
+                    src = image[base]
+                    if not os.path.exists(os.path.join(site, src.lstrip("/"))):
+                        REPORT.append(f"아이콘 파일 없음: {src}")
+                    else:
+                        size = node.get("width") or "48"
+                        img = BeautifulSoup(f'<img alt="" class="cms-icon" decoding="async" loading="lazy" src="{html.escape(src)}"'
+                                            f' {C.ICON_ATTR}="{base}" style="width:100%;height:100%;max-width:{html.escape(str(size))}px;object-fit:contain"/>',
+                                            "html.parser").img
+                        node.replace_with(img)
+                        done.add(("image", base))
+                        changed = True
             elif kind == "image" and base in image:
                 src, w, h = fit_image(site, image[base])
                 node["src"] = src
@@ -145,10 +170,11 @@ def main(site, seo_path=None):
         name = C.name_of(url)
         data = all_files.get(name, ({}, {}))[0]
         t, i, _ = changes(data)
-        if not (t or i or ct or ci):
-            continue
         path = os.path.join(site, rel)
-        soup = C.soup_of(open(path, encoding="utf-8").read())
+        raw = open(path, encoding="utf-8").read()
+        if not (t or i or ct or ci) and "<svg" not in raw:
+            continue
+        soup = C.soup_of(raw)
         done = set()
         a = apply_regions(site, C.regions(soup, False), t, i, done)
         b = apply_regions(site, C.regions(soup, True), ct, ci, common_done)
@@ -156,8 +182,9 @@ def main(site, seo_path=None):
             if k not in done:
                 REPORT.append(f"페이지에서 찾지 못함 (레이아웃 변경?) {url}: {k[1][:40]}")
         if a or b:
-            open(path, "w", encoding="utf-8").write(str(soup))
             pages_changed += 1
+        if a or b or soup.find("svg", attrs={C.ICON_ATTR: True}):
+            open(path, "w", encoding="utf-8").write(str(soup))
     for k in set(("text", x) for x in ct) | set(("image", x) for x in ci):
         if k not in common_done:
             REPORT.append(f"공통 영역에서 찾지 못함: {k[1][:40]}")

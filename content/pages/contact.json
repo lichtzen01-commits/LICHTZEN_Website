@@ -252,6 +252,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:00cfcadaf5ab",
+      "ko": "icon:00cfcadaf5ab"
+    },
+    {
       "type": "text",
       "where": "입력란 이름 · 무엇이든 편하게 물어보세요",
       "base": "램프 교체·부품",
@@ -276,6 +282,12 @@
         "hi": "बंद या आयातित लैंप के लिए भी फ़ोटो काफ़ी है",
         "es": "Incluso lámparas descatalogadas o importadas: basta una foto"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:b285cc0a30d3",
+      "ko": "icon:b285cc0a30d3"
     },
     {
       "type": "text",
@@ -304,6 +316,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:f3d26d44f310",
+      "ko": "icon:f3d26d44f310"
+    },
+    {
       "type": "text",
       "where": "입력란 이름 · 무엇이든 편하게 물어보세요",
       "base": "경화·건조 품질 문제",
@@ -328,6 +346,12 @@
         "hi": "कम क्योरिंग, ज़्यादा गर्मी या धब्बे",
         "es": "Curado insuficiente, exceso de calor o manchas"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:fe9c83d30443",
+      "ko": "icon:fe9c83d30443"
     },
     {
       "type": "text",
@@ -356,6 +380,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:a7c9d33517d5",
+      "ko": "icon:a7c9d33517d5"
+    },
+    {
       "type": "text",
       "where": "입력란 이름 · 무엇이든 편하게 물어보세요",
       "base": "자료·도면 요청",
@@ -380,6 +410,12 @@
         "hi": "कैटलॉग, विनिर्देश, ड्रॉइंग",
         "es": "Catálogos, fichas técnicas, planos"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:3990dfffff4f",
+      "ko": "icon:3990dfffff4f"
     },
     {
       "type": "text",
@@ -419,6 +455,12 @@
         "hi": "और बताइए",
         "es": "Cuéntenos más"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 무엇이든 편하게 물어보세요",
+      "base": "icon:2a035c4036eb",
+      "ko": "icon:2a035c4036eb"
     },
     {
       "type": "text",

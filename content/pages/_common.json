@@ -1383,6 +1383,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 바닥글",
+      "base": "icon:b11b22ba2bd3",
+      "ko": "icon:b11b22ba2bd3"
+    },
+    {
       "type": "text",
       "where": "바닥글 · 문구 · 무엇이 고민이신가요?",
       "base": "국내 상담",
@@ -1420,6 +1426,12 @@
         "hi": "",
         "es": ""
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 바닥글",
+      "base": "icon:03d6b70b8c14",
+      "ko": "icon:03d6b70b8c14"
     },
     {
       "type": "text",
@@ -1493,6 +1505,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 바닥글",
+      "base": "icon:5f1b60e22f17",
+      "ko": "icon:5f1b60e22f17"
+    },
+    {
       "type": "text",
       "where": "바닥글 · 링크 · 무엇이 고민이신가요?",
       "base": "YouTube",
@@ -1517,6 +1535,12 @@
         "hi": "",
         "es": ""
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 바닥글",
+      "base": "icon:e599cd022066",
+      "ko": "icon:e599cd022066"
     },
     {
       "type": "text",

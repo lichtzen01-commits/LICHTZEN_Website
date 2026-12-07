@@ -110,7 +110,11 @@ def main(site):
     for f in sorted(os.listdir(C.PAGES_DIR)):
         if f.endswith(".json"):
             d = C.load_json(os.path.join(C.PAGES_DIR, f), {})
-            index.append({"name": f[:-5], "url": d.get("url", ""), "title": d.get("title", "")})
+            u = d.get("url", "")
+            src = os.path.join(site, (u.strip("/") + "/index.html") if u.endswith("/") else u.lstrip("/"))
+            if u not in ("", "*", "/") and os.path.exists(src) and 'http-equiv="refresh"' in open(src, encoding="utf-8").read(2000):
+                continue   # a page that only forwards to another address: nothing to edit
+            index.append({"name": f[:-5], "url": u, "title": d.get("title", "")})
     C.dump_json(os.path.join(C.ROOT, "cms", "admin", "pages.json"), index)
     print(f"cms_sync: {len(keep)} files, {total} editable items")
     for u, b in lost:

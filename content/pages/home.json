@@ -154,6 +154,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:8bb4c970f367",
+      "ko": "icon:8bb4c970f367"
+    },
+    {
       "type": "text",
       "where": "문구 · 광원을 만드는 회사가 장비와 라인을 설계합니",
       "base": "SINCE 1995",
@@ -191,6 +197,12 @@
         "hi": "1995 में UV उपकरणों से शुरुआत करके हमने UV LED क्योरिंग, IR ड्रायिंग और UV-C कीटाणुशोधन तक विस्तार किया है।",
         "es": "Empezamos en 1995 con equipos UV y hemos ampliado al curado UV LED, el secado IR y la desinfección UV-C."
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:86bf3fc8ef33",
+      "ko": "icon:86bf3fc8ef33"
     },
     {
       "type": "text",
@@ -232,6 +244,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:148a3bf1a2cd",
+      "ko": "icon:148a3bf1a2cd"
+    },
+    {
       "type": "text",
       "where": "문구 · 광원을 만드는 회사가 장비와 라인을 설계합니",
       "base": "CUSTOM & SAMPLE TEST",
@@ -269,6 +287,12 @@
         "hi": "बंद हो चुके या आयातित लैंप के विकल्प कम मात्रा में बनाते हैं और सैंपल परीक्षण से पहले क्योरिंग शर्तें जाँचते हैं।",
         "es": "Fabricamos sustitutos de lámparas descatalogadas o importadas en pocas unidades y confirmamos antes las condiciones de curado con muestras."
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:8042d83747cf",
+      "ko": "icon:8042d83747cf"
     },
     {
       "type": "text",
@@ -310,6 +334,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:338d9118aa98",
+      "ko": "icon:338d9118aa98"
+    },
+    {
       "type": "text",
       "where": "문구 · 광원을 만드는 회사가 장비와 라인을 설계합니",
       "base": "LINE INTEGRATION",
@@ -347,6 +377,12 @@
         "hi": "15 मीटर असेंबली लाइन और सहयोगी कंपनी Ohsung Unicon के कन्वेयर व 40 मीटर लाइन असेंबली क्षमता से पूरी उत्पादन लाइन सँभालते हैं।",
         "es": "Con una línea de montaje de 15 m y los transportadores y la capacidad de montaje de líneas de 40 m de nuestra filial Ohsung Unicon, asumimos líneas completas."
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원을 만드는 회사가 장비와 라인을 설계합니",
+      "base": "icon:3371965e7d40",
+      "ko": "icon:3371965e7d40"
     },
     {
       "type": "text",
@@ -453,6 +489,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:cb82d34a8a27",
+      "ko": "icon:cb82d34a8a27"
+    },
+    {
       "type": "text",
       "where": "목록 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
       "base": "STEP 01",
@@ -503,6 +545,12 @@
         "hi": "",
         "es": ""
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:d8ed9c140088",
+      "ko": "icon:d8ed9c140088"
     },
     {
       "type": "text",
@@ -557,6 +605,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:4034cfda5b8b",
+      "ko": "icon:4034cfda5b8b"
+    },
+    {
       "type": "text",
       "where": "목록 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
       "base": "STEP 03",
@@ -607,6 +661,12 @@
         "hi": "",
         "es": ""
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:499968a20177",
+      "ko": "icon:499968a20177"
     },
     {
       "type": "text",
@@ -661,6 +721,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:951217887311",
+      "ko": "icon:951217887311"
+    },
+    {
       "type": "text",
       "where": "목록 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
       "base": "STEP 05",
@@ -711,6 +777,12 @@
         "hi": "",
         "es": ""
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 광원부터 생산라인까지, 한 곳에서 해결하세요",
+      "base": "icon:a9accc85b84e",
+      "ko": "icon:a9accc85b84e"
     },
     {
       "type": "text",

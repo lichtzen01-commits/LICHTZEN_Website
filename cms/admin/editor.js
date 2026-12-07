@@ -174,12 +174,15 @@
     if (src.indexOf(BASE + '/') === 0) src = src.slice(BASE.length);
     return src;
   }
+  function norm(t) { return String(t || '').replace(/\s+/g, ' ').trim(); }
   function index(file) {
-    var text = new Map(), image = new Map(), seo = [];
+    var text = new Map(), image = new Map(), icon = new Map(), seo = [];
     var items = (files[file] && files[file].items) || [];
     items.forEach(function (it) {
-      if (it.seo) { seo.push(it); return; }
+      if (it.seo) seo.push(it);
+      if (it.seo && it.seo !== 'description') return;   // a page's intro sentence often doubles as its search description
       var c = current(file, it);
+      if (it.type === 'icon') { icon.set(it.base, it); return; }
       if (it.type === 'image') {
         [it.base, it.ko, c.ko].forEach(function (s) {
           if (!s) return;
@@ -187,10 +190,10 @@
           image.set(s.replace(/\.(jpe?g|png)$/i, '.webp'), it);
         });
       } else {
-        [it.base, it.ko, c.ko].forEach(function (s) { if (s && !text.has(s.trim())) text.set(s.trim(), it); });
+        [it.base, it.ko, c.ko].forEach(function (s) { if (s && !text.has(norm(s))) text.set(norm(s), it); });
       }
     });
-    return { text: text, image: image, seo: seo };
+    return { text: text, image: image, icon: icon, seo: seo };
   }
   function regionFile(doc, el) {
     var n = el;
@@ -198,6 +201,15 @@
     if (!n || n === doc.body || n === doc.documentElement) return cur.name;
     var tag = n.tagName.toLowerCase();
     return (tag === 'header' || tag === 'footer' || n.classList.contains('ltz-chat') || n.classList.contains('skip')) ? COMMON : cur.name;
+  }
+  // Text as written in the page: count-up numbers (<span data-to="31">0</span>) read as their final value.
+  function finalText(el) {
+    var out = '';
+    el.childNodes.forEach(function (n) {
+      if (n.nodeType === 3) out += n.data;
+      else if (n.nodeType === 1) out += (n.dataset && n.dataset.to != null) ? n.dataset.to : finalText(n);
+    });
+    return out;
   }
   function scan(doc) {
     var idx = {};
@@ -210,9 +222,10 @@
     var walker = doc.createTreeWalker(doc.body, NodeFilter.SHOW_TEXT);
     var node;
     while ((node = walker.nextNode())) {
-      var t = node.data.trim();
+      var t = norm(node.data);
       var el = node.parentElement;
       if (!t || !el || el.closest(SKIP_SEL) || el.closest('#ltz-tip')) continue;
+      if (el.classList.contains('why-num')) continue;   // a count-up number inside a sentence belongs to that sentence
       var file = regionFile(doc, el);
       var it = idx[file].text.get(t);
       if (!it) continue;
@@ -223,8 +236,32 @@
       if (!reg.nodesByKey.has(k)) reg.nodesByKey.set(k, []);
       reg.nodesByKey.get(k).push(node);
     }
+    // Text the page's own scripts split into pieces after loading (e.g. count-up numbers in
+    // "31년의 광기술…"): match the whole element's text instead.
+    doc.body.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li,a,button,strong,em,b,span,td,th,dt,dd,figcaption,label,small,summary,blockquote').forEach(function (el) {
+      if (el.hasAttribute('data-ltz-e') || el.classList.contains('why-num') || el.closest(SKIP_SEL) || el.querySelector('[data-ltz-e],img,svg,br')) return;
+      var t = norm(finalText(el));
+      if (!t || t.length > 600) return;
+      var file = regionFile(doc, el);
+      var it = idx[file].text.get(t);
+      if (!it) return;
+      var k = key(file, it.type, it.base);
+      el.setAttribute('data-ltz-e', '');
+      reg.texts.set(el, [{ node: null, whole: el, file: file, item: it, key: k }]);
+      if (!reg.wholeByKey) reg.wholeByKey = new Map();
+      if (!reg.wholeByKey.has(k)) reg.wholeByKey.set(k, []);
+      reg.wholeByKey.get(k).push(el);
+    });
+    doc.querySelectorAll('svg[data-cms-icon],img[data-cms-icon]').forEach(function (ic) {
+      if (ic.closest(SKIP_SEL.replace('svg,', ''))) return;
+      var file = regionFile(doc, ic);
+      var it = idx[file].icon.get(ic.getAttribute('data-cms-icon'));
+      if (!it) return;
+      ic.setAttribute('data-ltz-img', '');
+      reg.imgs.set(ic, { file: file, item: it, alt: null, icon: true });
+    });
     doc.querySelectorAll('img').forEach(function (img) {
-      if (img.closest(SKIP_SEL)) return;
+      if (img.closest(SKIP_SEL) || img.hasAttribute('data-cms-icon')) return;
       var file = regionFile(doc, img);
       var it = idx[file].image.get(srcKey(img.getAttribute('src')));
       var alt = (img.getAttribute('alt') || '').trim();
@@ -296,7 +333,7 @@
       if (!el) { if (tp) tp.hidden = true; return; }
       el.classList.add(p.kind === 'skip' ? 'ltz-hover-skip' : 'ltz-hover');
       if (tp) {
-        tp.textContent = p.kind === 'skip' ? '🗂 소식·전시회 편집 화면에서 고칩니다 (클릭)' : p.kind === 'image' ? '📷 눌러서 사진 바꾸기' : '✏️ 눌러서 고치기';
+        tp.textContent = p.kind === 'skip' ? '🗂 소식·전시회 편집 화면에서 고칩니다 (클릭)' : p.kind === 'image' ? (p.el.hasAttribute('data-cms-icon') ? '🎨 눌러서 아이콘 바꾸기' : '📷 눌러서 사진 바꾸기') : '✏️ 눌러서 고치기';
         tp.hidden = false;
         var r = el.getBoundingClientRect();
         tp.style.left = Math.max(4, Math.min(r.left, doc.documentElement.clientWidth - 260)) + 'px';
@@ -380,13 +417,21 @@
       var info = reg.imgs.get(p.el);
       drawerTarget = { kind: 'image', el: p.el, info: info, upload: null };
       var h = '';
+      var isIcon = !!info.icon;
+      var word = isIcon ? '아이콘' : '사진';
       if (info.item) {
         var c = current(info.file, info.item);
+        var shown = c.upload ? c.upload.url : p.el.tagName.toLowerCase() === 'svg'
+          ? 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(p.el))
+          : p.el.currentSrc || p.el.src;
         h += '<div class="field"><p class="where">' + esc(info.item.where) + (info.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
-          '<img class="img-prev" id="img-prev" alt="" src="' + esc(c.upload ? c.upload.url : p.el.currentSrc || p.el.src) + '">' +
-          '<div class="row"><label class="btn"><input type="file" id="img-file" accept="image/jpeg,image/png,image/webp" hidden>📷 새 사진 고르기</label>' +
-          (c.ko !== info.item.base ? '<button type="button" class="link-btn" id="img-reset">처음 사진으로 되돌리기</button>' : '') + '</div>' +
-          '<p class="muted">JPG·PNG·WebP. 큰 사진은 가로 1600px로 줄여서 올립니다. 회사가 찍었거나 사용 허락을 받은 사진만 올려 주세요.</p></div>';
+          '<img class="img-prev' + (isIcon ? ' icon-prev' : '') + '" id="img-prev" alt="" src="' + esc(shown) + '">' +
+          '<div class="row"><label class="btn"><input type="file" id="img-file" accept="image/jpeg,image/png,image/webp' + (isIcon ? ',image/svg+xml' : '') + '" hidden>' +
+          (isIcon ? '🎨 새 아이콘 고르기' : '📷 새 사진 고르기') + '</label>' +
+          (c.ko !== info.item.base ? '<button type="button" class="link-btn" id="img-reset">처음 ' + word + '으로 되돌리기</button>' : '') + '</div>' +
+          (isIcon
+            ? '<p class="muted">SVG·PNG·WebP (배경이 투명한 것). 같은 아이콘이 이 페이지의 다른 곳에도 있으면 함께 바뀝니다. 지금 아이콘의 색은 홈페이지 디자인이 정한 색이고, 올린 그림은 그 색 그대로 보입니다.</p></div>'
+            : '<p class="muted">JPG·PNG·WebP. 큰 사진은 가로 1600px로 줄여서 올립니다. 회사가 찍었거나 사용 허락을 받은 사진만 올려 주세요.</p></div>');
       } else {
         h += '<p class="muted">이 사진은 바꿀 수 없고, 설명만 고칠 수 있습니다.</p>';
       }
@@ -395,11 +440,15 @@
         h += textField(entries[0], 0, '사진 설명 (사진을 볼 수 없는 사람과 검색엔진이 읽는 글)');
       }
       body.innerHTML = h;
-      $('drawer-title').textContent = '사진 바꾸기';
+      $('drawer-title').textContent = word + ' 바꾸기';
       var f = $('img-file');
       if (f) f.onchange = function () { if (f.files[0]) prepareImage(f.files[0]); };
       var rs = $('img-reset');
-      if (rs) rs.onclick = function () { drawerTarget.upload = 'reset'; $('img-prev').src = BASE + info.item.base; };
+      if (rs) rs.onclick = function () {
+        drawerTarget.upload = 'reset';
+        if (!isIcon) $('img-prev').src = BASE + info.item.base;
+        else toast('게시하면 처음 아이콘으로 돌아갑니다.');
+      };
     } else {
       var seen = {};
       (reg.texts.get(p.el) || []).forEach(function (e) { if (!seen[e.key]) { seen[e.key] = 1; entries.push(e); } });
@@ -438,21 +487,36 @@
     $('drawer').setAttribute('aria-hidden', 'true');
     drawerTarget = null;
   }
+  function stampName(prefix, ext) {
+    var d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
+    var stamp = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
+    return prefix + '-' + stamp + '-' + Math.random().toString(36).slice(2, 6) + '.' + ext;
+  }
   function prepareImage(file) {
-    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { toast('JPG, PNG, WebP 사진만 올릴 수 있습니다.'); return; }
+    var isIcon = drawerTarget && drawerTarget.info && drawerTarget.info.icon;
+    if (isIcon && file.type === 'image/svg+xml') {
+      file.text().then(function (txt) {
+        if (!/<svg[\s>]/i.test(txt) || /<script|on\w+\s*=|javascript:/i.test(txt)) { toast('이 SVG 파일은 쓸 수 없습니다. 다른 파일로 해 주세요.'); return; }
+        var blob = new Blob([txt], { type: 'image/svg+xml' });
+        var name = stampName('icon', 'svg');
+        drawerTarget.upload = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
+        $('img-prev').src = drawerTarget.upload.url;
+      });
+      return;
+    }
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { toast(isIcon ? 'SVG, PNG, WebP 파일만 올릴 수 있습니다.' : 'JPG, PNG, WebP 사진만 올릴 수 있습니다.'); return; }
+    var max = isIcon ? 512 : 1600;
     setStatus('사진 준비 중…', 'busy');
     createImageBitmap(file).then(function (bmp) {
       var w = bmp.width, h = bmp.height;
-      if (w > 1600) { h = Math.round(h * 1600 / w); w = 1600; }
+      if (w > max) { h = Math.round(h * max / w); w = max; }
       var c = document.createElement('canvas');
       c.width = w; c.height = h;
       c.getContext('2d').drawImage(bmp, 0, 0, w, h);
       return new Promise(function (res) { c.toBlob(function (b) { res(b); }, 'image/webp', 0.85); });
     }).then(function (blob) {
       var ext = blob.type === 'image/webp' ? 'webp' : 'png';
-      var d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
-      var stamp = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
-      var name = 'photo-' + stamp + '-' + Math.random().toString(36).slice(2, 6) + '.' + ext;
+      var name = stampName(isIcon ? 'icon' : 'photo', ext);
       drawerTarget.upload = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
       $('img-prev').src = drawerTarget.upload.url;
       setStatus('');
@@ -484,6 +548,7 @@
         n.data = ko ? m[1] + ko + m[2] : '';
       });
       if (e.attr) e.el.setAttribute(e.attr, ko);
+      ((reg.wholeByKey && reg.wholeByKey.get(e.key)) || []).forEach(function (w) { w.textContent = ko; });
       if (t.kind === 'image' && e.item === (t.info && t.info.alt)) t.el.setAttribute('alt', ko);
       if (before !== ko) reindexText(e, before, ko);
     });
@@ -506,14 +571,26 @@
     if (ko) idx.text.set(ko, e.item);
   }
   function swapImage(info, url) {
-    var k = key(info.file, 'image', info.item.base);
+    var k = key(info.file, info.item.type, info.item.base);
+    var swaps = [];
     reg.imgs.forEach(function (v, img) {
-      if (v.item && key(v.file, 'image', v.item.base) === k) {
+      if (!v.item || key(v.file, v.item.type, v.item.base) !== k) return;
+      if (img.tagName.toLowerCase() === 'svg') {
+        var r = img.getBoundingClientRect();
+        var n = img.ownerDocument.createElement('img');
+        n.src = url;
+        n.alt = '';
+        n.setAttribute('data-cms-icon', img.getAttribute('data-cms-icon'));
+        n.setAttribute('data-ltz-img', '');
+        n.style.cssText = 'width:' + (r.width || 32) + 'px;height:' + (r.height || 32) + 'px;object-fit:contain';
+        swaps.push([img, n, v]);
+      } else {
         img.removeAttribute('srcset');
         img.removeAttribute('sizes');
         img.src = url;
       }
     });
+    swaps.forEach(function (x) { x[0].replaceWith(x[1]); reg.imgs.delete(x[0]); reg.imgs.set(x[1], x[2]); });
   }
   function markChanged() {
     if (!reg || !cur.doc) return;
@@ -522,12 +599,12 @@
       if (list.some(function (e) { return changes.has(e.key); })) el.setAttribute('data-ltz-changed', '');
     });
     reg.imgs.forEach(function (v, img) {
-      if ((v.item && changes.has(key(v.file, 'image', v.item.base))) || (v.alt && changes.has(key(v.file, 'text', v.alt.base)))) {
+      if ((v.item && changes.has(key(v.file, v.item.type, v.item.base))) || (v.alt && changes.has(key(v.file, 'text', v.alt.base)))) {
         img.setAttribute('data-ltz-changed', '');
       }
       if (v.item) {
-        var c = changes.get(key(v.file, 'image', v.item.base));
-        if (c && c.upload && img.src !== c.upload.url) { img.removeAttribute('srcset'); img.src = c.upload.url; }
+        var c = changes.get(key(v.file, v.item.type, v.item.base));
+        if (c && c.upload && img.tagName.toLowerCase() === 'img' && img.src !== c.upload.url) { img.removeAttribute('srcset'); img.src = c.upload.url; }
       }
     });
     // Text changed earlier in this session but not yet published: keep showing the new wording.
@@ -571,7 +648,7 @@
     list.innerHTML = '';
     changes.forEach(function (c) {
       var d = document.createElement('div');
-      var what = c.type === 'image' ? '📷 사진 바꿈' : '<del>' + esc(c.oldKo) + '</del> → <ins>' + esc(c.ko || '(지움)') + '</ins>';
+      var what = c.type === 'image' ? '📷 사진 바꿈' : c.type === 'icon' ? '🎨 아이콘 바꿈' : '<del>' + esc(c.oldKo) + '</del> → <ins>' + esc(c.ko || '(지움)') + '</ins>';
       d.innerHTML = '<div class="pg">' + esc(titleOf(c.file)) + ' · ' + esc(c.where) + '</div>' + what;
       list.appendChild(d);
       if (c.type === 'text' && c.ko && c.ko !== c.oldKo && !c.trTouched) stale++;

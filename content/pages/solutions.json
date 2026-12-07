@@ -445,6 +445,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 자주 묻는 질문",
+      "base": "icon:f42fee41c272",
+      "ko": "icon:f42fee41c272"
+    },
+    {
       "type": "text",
       "where": "펼침 제목 · 자주 묻는 질문",
       "base": "맞춤 설비 상담에는 어떤 정보가 필요한가요?",
@@ -549,6 +555,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 자주 묻는 질문",
+      "base": "icon:57af9b43c705",
+      "ko": "icon:57af9b43c705"
+    },
+    {
       "type": "text",
       "where": "펼침 제목 · 자주 묻는 질문",
       "base": "기존 램프나 부품의 교체도 문의할 수 있나요?",
@@ -625,6 +637,12 @@
         "hi": "प्रकाश स्रोत की फ़ोटो",
         "es": "Foto de la fuente de luz"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 자주 묻는 질문",
+      "base": "icon:efc8d6485ed0",
+      "ko": "icon:efc8d6485ed0"
     },
     {
       "type": "text",
@@ -731,6 +749,12 @@
       }
     },
     {
+      "type": "icon",
+      "where": "아이콘 · 자주 묻는 질문",
+      "base": "icon:8d4f496d0017",
+      "ko": "icon:8d4f496d0017"
+    },
+    {
       "type": "text",
       "where": "펼침 제목 · 자주 묻는 질문",
       "base": "샘플로 경화·건조 테스트를 먼저 해볼 수 있나요?",
@@ -794,6 +818,12 @@
         "hi": "परीक्षण योजना",
         "es": "Plan de prueba"
       }
+    },
+    {
+      "type": "icon",
+      "where": "아이콘 · 자주 묻는 질문",
+      "base": "icon:64f55b217e42",
+      "ko": "icon:64f55b217e42"
     },
     {
       "type": "text",

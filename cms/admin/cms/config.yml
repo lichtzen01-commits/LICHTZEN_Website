@@ -87,6 +87,14 @@ collections:
               - { name: where, label: 위치, widget: hidden }
               - { name: base, label: 원래 사진, widget: hidden }
               - { name: ko, label: 사진, widget: image, choose_url: false, hint: "새 사진을 올리면 이 자리의 사진이 바뀝니다. 가로 1600px 이하 JPG·PNG·WebP를 권장합니다." }
+          - name: icon
+            label: 아이콘
+            widget: object
+            summary: "{{fields.where}} │ 눌러서 고치기 화면(/admin)에서 바꿉니다"
+            fields:
+              - { name: where, label: 위치, widget: hidden }
+              - { name: base, label: 원래 아이콘, widget: hidden }
+              - { name: ko, label: 아이콘, widget: hidden }
       - { name: orphans, label: 보관된 수정, widget: hidden, required: false }
 
   # ------------------------------------------------------------------ 소식 (새 글 쓰기)

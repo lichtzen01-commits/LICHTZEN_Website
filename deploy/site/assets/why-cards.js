@@ -67,7 +67,7 @@
     const node = [...st.childNodes].find(n => n.nodeType === 3 && /\d/.test(n.nodeValue));
     if (!node) return null;
     const txt = node.nodeValue.trim(); const to = +txt.replace(/,/g, '');
-    const span = document.createElement('span'); span.className = 'metric-num'; span.textContent = txt; span.style.minWidth = txt.length + 'ch';
+    const span = document.createElement('span'); span.className = 'metric-num'; span.dataset.to = txt; span.textContent = txt; span.style.minWidth = txt.length + 'ch';
     node.replaceWith(span); return {span, to, txt};
   }).filter(Boolean);
   if (!nums.length || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;

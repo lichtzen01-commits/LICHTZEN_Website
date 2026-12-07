@@ -96,6 +96,23 @@ def norm_src(src):
     return (src or "").split("?")[0]
 
 
+ICON_ATTR = "data-cms-icon"
+
+
+def is_icon(el):
+    """Inline SVG icons inside content (why cards, timeline, contact, FAQ ...), not arrows on buttons."""
+    if el.name != "svg" or el.find_parent("svg") is not None or el.parent is None:
+        return False
+    return any("ico" in c for c in (el.parent.get("class") or []))
+
+
+def icon_key(el):
+    """Stable id of an icon: a hash of its drawing, so the same icon gets the same id on every page."""
+    import hashlib
+    s = re.sub(r'\s' + ICON_ATTR + r'="[^"]*"', "", str(el))
+    return "icon:" + hashlib.sha1(re.sub(r"\s+", " ", s).encode("utf-8")).hexdigest()[:12]
+
+
 def slots(root):
     """Editable things under root, in page order: (kind, base, node_or_el, attr, where)."""
     out = []
@@ -106,6 +123,9 @@ def slots(root):
             t = el.strip()
             if t and HAS_WORD.search(t):
                 out.append(("text", t, el, None, where(el)))
+            continue
+        if getattr(el, "name", None) == "svg" and is_icon(el) and not skipped(el.parent):
+            out.append(("icon", icon_key(el), el, None, "아이콘 · " + where_el(el)))
             continue
         if not getattr(el, "name", None) or skipped(el):
             continue

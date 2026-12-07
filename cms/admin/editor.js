@@ -1085,14 +1085,15 @@
 
   function watchDeploy(sha) {
     var started = Date.now();
-    setStatus('게시됨 · 홈페이지에 반영하는 중 (3~5분)…', 'busy');
+    setStatus('게시됨 · 홈페이지에 반영하는 중 (약 1~2분)…', 'busy');
     (function poll() {
       api('/repos/' + REPO + '/actions/workflows/' + DEPLOY_WORKFLOW + '/runs?head_sha=' + sha + '&per_page=5').then(function (r) {
         var run = (r.workflow_runs || [])[0];
         if (run && run.status === 'completed') {
           if (run.conclusion === 'success') {
-            setStatus('✓ 홈페이지에 반영되었습니다', 'ok');
-            setTimeout(function () { if (!changes.size) reloadFrame(); }, 20000);
+            setStatus('✓ 홈페이지에 반영되었습니다 (' + Math.round((Date.now() - started) / 1000) + '초)', 'ok');
+            if (!changes.size && !editing) reloadFrame();
+            toast('홈페이지에 반영되었습니다. 다른 창에서 예전 화면이 보이면 Ctrl+F5(맥은 Cmd+Shift+R)로 새로고침하세요.');
           } else if (run.conclusion !== 'cancelled') {
             setStatus('반영 중 문제가 생겼습니다', 'bad');
             notice('홈페이지 반영 중 문제가 생겼습니다. 고친 내용은 저장되어 있습니다. <a href="' + esc(run.html_url) + '" target="_blank" rel="noopener">자세히 보기</a> — 관리자에게 알려 주세요.');
@@ -1102,13 +1103,16 @@
           return;
         }
         if (Date.now() - started > 15 * 60 * 1000) { setStatus('반영 확인이 늦어지고 있습니다', 'bad'); return; }
-        setTimeout(poll, 15000);
-      }).catch(function () { setTimeout(poll, 30000); });
+        setTimeout(poll, 5000);
+      }).catch(function () { setTimeout(poll, 10000); });
     })();
   }
   function reloadFrame() {
     var f = $('frame');
-    try { f.contentWindow.location.reload(); } catch (e) { f.src = f.src; }
+    // GitHub Pages lets browsers keep pages for 10 minutes: ask for a fresh copy.
+    var path = '/';
+    try { path = relPath(f.contentWindow); } catch (e) { /* outside the site */ }
+    f.src = BASE + path + '?fresh=' + Date.now();
   }
 
   // ------------------------------------------------------------------ small helpers

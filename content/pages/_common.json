@@ -275,7 +275,7 @@
       "type": "text",
       "where": "메뉴 · 링크",
       "base": "제품",
-      "ko": "제123품",
+      "ko": "제품",
       "tr": {
         "en": "Products",
         "zh": "产品",
@@ -284,7 +284,7 @@
         "es": "Productos"
       },
       "by": "itl@lichtzen.com",
-      "at": "2026-12-07T05:28:03.063Z"
+      "at": "2026-12-07T05:31:23.099Z"
     },
     {
       "type": "image",

@@ -867,6 +867,202 @@
       "ja": "内容を見る",
       "hi": "विवरण देखें",
       "es": "Ver detalles"
+    },
+    "WhatsApp 상담": {
+      "en": "Chat on WhatsApp",
+      "zh": "WhatsApp 咨询",
+      "ja": "WhatsAppで相談",
+      "hi": "WhatsApp पर बात करें",
+      "es": "Escríbenos por WhatsApp"
+    },
+    "WhatsApp 상담 (준비 중)": {
+      "en": "WhatsApp (coming soon)",
+      "zh": "WhatsApp 咨询(即将开通)",
+      "ja": "WhatsApp相談(準備中)",
+      "hi": "WhatsApp (जल्द उपलब्ध)",
+      "es": "WhatsApp (próximamente)"
+    },
+    "첨부할 수 없는 파일입니다. 파일당 10MB, 5개까지 보낼 수 있고 실행 파일은 보낼 수 없어요.": {
+      "en": "That file can't be attached. You can send up to 5 files of 10 MB each; program files are not allowed.",
+      "zh": "无法添加该文件。最多5个文件，每个10MB，且不能发送可执行文件。",
+      "ja": "このファイルは添付できません。1ファイル10MB・5つまで送れます。実行ファイルは送れません。",
+      "hi": "यह फ़ाइल संलग्न नहीं हो सकती। 10 MB तक की 5 फ़ाइलें भेजी जा सकती हैं; प्रोग्राम फ़ाइलें नहीं।",
+      "es": "No se puede adjuntar ese archivo. Hasta 5 archivos de 10 MB; no se admiten programas."
+    },
+    "아래 내용으로 보내드릴까요?": {
+      "en": "Shall we send it as below?",
+      "zh": "按以下内容发送吗？",
+      "ja": "以下の内容で送信しますか？",
+      "hi": "क्या इसे नीचे के अनुसार भेजें?",
+      "es": "¿Lo enviamos así?"
+    },
+    "문의 분야": {
+      "en": "Topic",
+      "zh": "咨询领域",
+      "ja": "お問い合わせ分野",
+      "hi": "विषय",
+      "es": "Tema"
+    },
+    "일반 문의": {
+      "en": "General inquiry",
+      "zh": "一般咨询",
+      "ja": "一般的なお問い合わせ",
+      "hi": "सामान्य पूछताछ",
+      "es": "Consulta general"
+    },
+    "문의 내용": {
+      "en": "Message",
+      "zh": "咨询内容",
+      "ja": "お問い合わせ内容",
+      "hi": "संदेश",
+      "es": "Mensaje"
+    },
+    "첨부 파일": {
+      "en": "Attachments",
+      "zh": "附件",
+      "ja": "添付ファイル",
+      "hi": "अटैचमेंट",
+      "es": "Adjuntos"
+    },
+    "이메일": {
+      "en": "Email",
+      "zh": "电子邮件",
+      "ja": "メール",
+      "hi": "ईमेल",
+      "es": "Correo electrónico"
+    },
+    "회사·성함": {
+      "en": "Company / name",
+      "zh": "公司·姓名",
+      "ja": "会社名・お名前",
+      "hi": "कंपनी / नाम",
+      "es": "Empresa / nombre"
+    },
+    "개인정보 수집·이용에 동의합니다.": {
+      "en": "I agree to the collection and use of my personal information.",
+      "zh": "同意收集和使用个人信息。",
+      "ja": "個人情報の収集・利用に同意します。",
+      "hi": "मैं अपनी व्यक्तिगत जानकारी के संग्रह व उपयोग से सहमत हूँ।",
+      "es": "Acepto la recogida y el uso de mis datos personales."
+    },
+    "제출하기": {
+      "en": "Submit",
+      "zh": "提交",
+      "ja": "送信する",
+      "hi": "सबमिट करें",
+      "es": "Enviar"
+    },
+    "개인정보 수집·이용에 동의해 주세요.": {
+      "en": "Please agree to the use of your personal information.",
+      "zh": "请同意收集和使用个人信息。",
+      "ja": "個人情報の収集・利用に同意してください。",
+      "hi": "कृपया व्यक्तिगत जानकारी के उपयोग से सहमति दें।",
+      "es": "Acepte el uso de sus datos personales."
+    },
+    "보내는 중…": {
+      "en": "Sending…",
+      "zh": "发送中…",
+      "ja": "送信中…",
+      "hi": "भेजा जा रहा है…",
+      "es": "Enviando…"
+    },
+    "전송하지 못했습니다. 잠시 후 다시 시도하시거나 아래로 연락해 주세요.": {
+      "en": "Sending failed. Please try again shortly or contact us below.",
+      "zh": "发送失败。请稍后重试或通过以下方式联系我们。",
+      "ja": "送信できませんでした。しばらくしてから再度お試しいただくか、下記までご連絡ください。",
+      "hi": "भेजा नहीं जा सका। कृपया थोड़ी देर बाद पुनः प्रयास करें या नीचे संपर्क करें।",
+      "es": "No se pudo enviar. Inténtelo más tarde o contáctenos abajo."
+    },
+    "지금은 테스트 사이트라 실제로 전송되지 않았습니다.": {
+      "en": "This is a test site, so nothing was actually sent.",
+      "zh": "目前为测试网站，未实际发送。",
+      "ja": "現在はテストサイトのため、実際には送信されていません。",
+      "hi": "यह परीक्षण साइट है, इसलिए वास्तव में कुछ नहीं भेजा गया।",
+      "es": "Es un sitio de prueba, así que no se ha enviado nada."
+    },
+    "정식 공개 후에는 담당자 메일로 바로 전달됩니다.": {
+      "en": "After launch it will go straight to our team's mailbox.",
+      "zh": "正式上线后将直接发送到负责人邮箱。",
+      "ja": "正式公開後は担当者のメールに直接届きます。",
+      "hi": "लॉन्च के बाद यह सीधे हमारी टीम के मेलबॉक्स में जाएगा।",
+      "es": "Tras el lanzamiento llegará directamente a nuestro equipo."
+    },
+    "문의가 접수되었습니다.": {
+      "en": "Your inquiry has been received.",
+      "zh": "您的咨询已受理。",
+      "ja": "お問い合わせを受け付けました。",
+      "hi": "आपकी पूछताछ प्राप्त हो गई है।",
+      "es": "Hemos recibido su consulta."
+    },
+    "담당자가 확인한 뒤 입력하신 이메일로 답변드리겠습니다.": {
+      "en": "Our team will review it and reply to the email you entered.",
+      "zh": "负责人确认后会通过您填写的邮箱回复。",
+      "ja": "担当者が確認のうえ、ご入力のメールアドレスに返信いたします。",
+      "hi": "हमारी टीम इसे देखकर आपके दिए ईमेल पर जवाब देगी।",
+      "es": "Nuestro equipo la revisará y le responderá al correo indicado."
+    },
+    "새 문의하기": {
+      "en": "New inquiry",
+      "zh": "新的咨询",
+      "ja": "新しいお問い合わせ",
+      "hi": "नई पूछताछ",
+      "es": "Nueva consulta"
+    },
+    "다시 작성": {
+      "en": "Start over",
+      "zh": "重新填写",
+      "ja": "書き直す",
+      "hi": "फिर से लिखें",
+      "es": "Empezar de nuevo"
+    },
+    "궁금하신 내용을 편하게 적어 주세요. 제품명, 수량, 소재나 공정 조건을 함께 알려 주시면 더 정확히 답변드릴 수 있어요.": {
+      "en": "Tell us what you need. Product names, quantities, materials or process conditions help us answer more precisely.",
+      "zh": "请随意写下您的问题。附上产品名称、数量、材料或工艺条件，我们能更准确地回答。",
+      "ja": "ご質問をお気軽にご記入ください。製品名・数量・材料や工程条件もあわせてお知らせいただくと、より正確にお答えできます。",
+      "hi": "अपनी ज़रूरत बताइए। उत्पाद नाम, मात्रा, सामग्री या प्रक्रिया शर्तें बताने से हम बेहतर उत्तर दे सकेंगे।",
+      "es": "Cuéntenos lo que necesita. Nombres de producto, cantidades, materiales o condiciones de proceso nos ayudan a responder mejor."
+    },
+    "사진·도면·사양서가 있으면 클립 버튼으로 첨부해 주세요.": {
+      "en": "Attach photos, drawings, spec sheets, Word or Excel files with the clip button.",
+      "zh": "照片、图纸、规格书、Word或Excel文件可用回形针按钮添加。",
+      "ja": "写真・図面・仕様書、Word・Excelファイルはクリップボタンで添付できます。",
+      "hi": "फ़ोटो, ड्रॉइंग, स्पेक शीट, Word या Excel फ़ाइलें क्लिप बटन से संलग्न करें।",
+      "es": "Adjunte fotos, planos, fichas técnicas o archivos Word y Excel con el botón del clip."
+    },
+    "답변 받으실 이메일 주소를 알려 주세요.": {
+      "en": "What email address should we reply to?",
+      "zh": "请告诉我们接收回复的邮箱地址。",
+      "ja": "返信先のメールアドレスを教えてください。",
+      "hi": "हम किस ईमेल पर जवाब दें?",
+      "es": "¿A qué correo le respondemos?"
+    },
+    "이메일 주소를 다시 확인해 주세요.": {
+      "en": "Please check the email address.",
+      "zh": "请检查邮箱地址。",
+      "ja": "メールアドレスをご確認ください。",
+      "hi": "कृपया ईमेल पता जाँचें।",
+      "es": "Revise la dirección de correo."
+    },
+    "회사명과 성함을 알려 주시면 더 빠르게 연락드릴 수 있어요. (선택)": {
+      "en": "Your company and name help us reach you faster. (optional)",
+      "zh": "告诉我们公司名称和姓名，我们能更快联系您。（可选）",
+      "ja": "会社名とお名前を教えていただくと、より早くご連絡できます。（任意）",
+      "hi": "कंपनी और नाम बताने से हम जल्दी संपर्क कर सकेंगे। (वैकल्पिक)",
+      "es": "Su empresa y nombre nos ayudan a contactarle antes. (opcional)"
+    },
+    "예) 회사명, 성함": {
+      "en": "e.g. Company, name",
+      "zh": "例：公司名称、姓名",
+      "ja": "例）会社名、お名前",
+      "hi": "उदा. कंपनी, नाम",
+      "es": "p. ej. Empresa, nombre"
+    },
+    "건너뛰기": {
+      "en": "Skip",
+      "zh": "跳过",
+      "ja": "スキップ",
+      "hi": "छोड़ें",
+      "es": "Omitir"
     }
   }
 }

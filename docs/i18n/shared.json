@@ -1209,5 +1209,19 @@
   "ja": "フィルム・連続生産の適用装置",
   "es": "Equipo para película y producción continua",
   "hi": "फ़िल्म व निरंतर उत्पादन उपकरण"
+ },
+ "WhatsApp 상담": {
+  "en": "Chat on WhatsApp",
+  "zh": "WhatsApp 咨询",
+  "ja": "WhatsAppで相談",
+  "hi": "WhatsApp पर बात करें",
+  "es": "Escríbenos por WhatsApp"
+ },
+ "WhatsApp 상담 (준비 중)": {
+  "en": "WhatsApp (coming soon)",
+  "zh": "WhatsApp 咨询(即将开通)",
+  "ja": "WhatsApp相談(準備中)",
+  "hi": "WhatsApp (जल्द उपलब्ध)",
+  "es": "WhatsApp (próximamente)"
  }
 }

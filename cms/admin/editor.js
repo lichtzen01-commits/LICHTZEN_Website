@@ -97,7 +97,9 @@
       fillPageSelect();
       $('login').hidden = true;
       $('app').hidden = false;
-      try { if (!localStorage.getItem('ltz-editor-hint-seen')) $('hint').hidden = false; } catch (e) { $('hint').hidden = false; }
+      restoreDraft();
+      updateCount();
+      try { if (!localStorage.getItem('ltz-editor-welcome')) $('welcome').showModal(); } catch (e) { /* ignore */ }
       var want = new URLSearchParams(location.search).get('page') || '/';
       goTo(want);
     });
@@ -105,14 +107,38 @@
 
   // ------------------------------------------------------------------ page frame
   function cleanTitle(p) { return (p.title || '').replace(/\s*\([^)]*\)\s*$/, '').trim() || p.url; }
+  var GROUPS = [['', '첫 화면'], ['products', '제품'], ['solutions', '적용 분야'], ['uvc-disinfection', 'UV-C 살균'],
+    ['engineering', '엔지니어링'], ['projects', '프로젝트'], ['company', '회사소개'], ['news', '소식'], ['exhibitions', '소식'],
+    ['technology', '기술·자료'], ['resources', '기술·자료'], ['selection-guide', '기술·자료'], ['tools', '기술·자료'],
+    ['support', '고객지원'], ['contact', '고객지원'], ['privacy', '고객지원']];
+  function groupOf(p) {
+    var top = p.url.replace(/^\//, '').split('/')[0];
+    var g = GROUPS.filter(function (x) { return x[0] === top; })[0];
+    return g ? g[1] : '기타';
+  }
   function fillPageSelect() {
     var sel = $('page-select');
     sel.innerHTML = '';
+    var order = [], byGroup = {};
     pages.forEach(function (p) {
-      var o = document.createElement('option');
-      o.value = p.url;
-      o.textContent = (p.url === '/' ? '첫 화면' : cleanTitle(p)) + '  ·  ' + p.url;
-      sel.appendChild(o);
+      var g = groupOf(p);
+      if (!byGroup[g]) { byGroup[g] = []; order.push(g); }
+      byGroup[g].push(p);
+    });
+    order.sort(function (a, b) {
+      var ia = GROUPS.map(function (x) { return x[1]; }).indexOf(a), ib = GROUPS.map(function (x) { return x[1]; }).indexOf(b);
+      return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
+    });
+    order.forEach(function (g) {
+      var og = document.createElement('optgroup');
+      og.label = g;
+      byGroup[g].forEach(function (p) {
+        var o = document.createElement('option');
+        o.value = p.url;
+        o.textContent = p.url === '/' ? '첫 화면' : cleanTitle(p);
+        og.appendChild(o);
+      });
+      sel.appendChild(og);
     });
   }
   function goTo(url) {
@@ -211,6 +237,11 @@
     });
     return out;
   }
+  // Labels drawn inside illustrations (<svg><text>) are editable; the rest of an svg is not.
+  function skippedEl(el) {
+    if (el.closest('svg') && el.closest('text')) return !!el.closest('[data-cms-skip],[data-cms-news],script,style');
+    return !!el.closest(SKIP_SEL);
+  }
   function scan(doc) {
     var idx = {};
     idx[cur.name] = index(cur.name);
@@ -224,7 +255,7 @@
     while ((node = walker.nextNode())) {
       var t = norm(node.data);
       var el = node.parentElement;
-      if (!t || !el || el.closest(SKIP_SEL) || el.closest('#ltz-tip')) continue;
+      if (!t || !el || skippedEl(el) || el.closest('#ltz-tip')) continue;
       if (el.classList.contains('why-num')) continue;   // a count-up number inside a sentence belongs to that sentence
       var file = regionFile(doc, el);
       var it = idx[file].text.get(t);
@@ -278,7 +309,135 @@
       inp.setAttribute('data-ltz-ph', '');
       reg.texts.set(inp, [{ node: null, attr: 'placeholder', el: inp, file: file, item: it, key: key(file, it.type, it.base) }]);
     });
+    // Everything the page's files hold, whether or not it shows on screen right now.
+    reg.items = new Map();
+    reg.elByKey = new Map();
+    [cur.name, COMMON].forEach(function (f) {
+      ((files[f] && files[f].items) || []).forEach(function (it) { reg.items.set(key(f, it.type, it.base), { file: f, item: it }); });
+    });
+    var addEl = function (k, el) { if (!reg.elByKey.has(k)) reg.elByKey.set(k, []); reg.elByKey.get(k).push(el); };
+    reg.texts.forEach(function (list, el) { list.forEach(function (e) { addEl(e.key, el); }); });
+    reg.imgs.forEach(function (v, img) {
+      if (v.item) addEl(key(v.file, v.item.type, v.item.base), img);
+      if (v.alt) addEl(key(v.file, 'text', v.alt.base), img);
+    });
     markChanged();
+    renderList();
+  }
+
+  // ------------------------------------------------------------------ side list: every editable thing on the page
+  var listFilter = 'page';
+  function shown(el) {
+    if (!el || !el.isConnected) return false;
+    var r = el.getBoundingClientRect();
+    if (!r.width || !r.height) return false;
+    var cs = el.ownerDocument.defaultView.getComputedStyle(el);
+    return cs.visibility !== 'hidden' && cs.display !== 'none';
+  }
+  function visibleEl(k) {
+    var list = (reg && reg.elByKey.get(k)) || [];
+    for (var i = 0; i < list.length; i++) if (shown(list[i])) return list[i];
+    return null;
+  }
+  function itemText(file, it) {
+    var c = current(file, it);
+    return it.type === 'text' ? (c.ko || '(비어 있음)') : it.type === 'icon' ? '🎨 아이콘' : '📷 ' + (c.ko || '').split('/').pop();
+  }
+  function renderList() {
+    var box = $('side-list');
+    if (!box) return;
+    if (!reg || !cur.name) { box.innerHTML = '<p class="muted pad">한국어 페이지를 열면 고칠 수 있는 문구가 여기에 나옵니다.</p>'; return; }
+    var q = norm($('side-q').value).toLowerCase();
+    var rows = [];
+    if (listFilter === 'changed') {
+      changes.forEach(function (c, k) { rows.push({ k: k, file: c.file, item: reg.items.has(k) ? reg.items.get(k).item : c, changed: true }); });
+    } else {
+      reg.items.forEach(function (v, k) {
+        if (listFilter === 'page' && v.file !== cur.name) return;
+        if (listFilter === 'common' && v.file !== COMMON) return;
+        if (listFilter === 'hidden' && visibleEl(k)) return;
+        rows.push({ k: k, file: v.file, item: v.item, changed: changes.has(k) });
+      });
+    }
+    if (q) {
+      rows = rows.filter(function (r) {
+        var c = current(r.file, r.item);
+        return [c.ko, r.item.base, r.item.where].concat(Object.values(c.tr || {})).join(' ').toLowerCase().indexOf(q) >= 0;
+      });
+    }
+    var help = {
+      page: '이 페이지에만 있는 글·사진입니다. 누르면 그 자리로 가서 고치는 창이 열립니다.',
+      common: '메뉴·바닥글·상담 채팅처럼 모든 페이지에 똑같이 나오는 문구입니다. 한 번 고치면 모든 페이지에 바뀝니다.',
+      hidden: '지금 화면에 안 보이는 문구입니다: 검색 결과 제목·설명, 채팅 대화 중에 나오는 말, 접힌 메뉴, 휴대폰에서만 보이는 글 등.',
+      changed: '아직 게시하지 않은 수정입니다. "취소"를 누르면 그 수정만 없앱니다.'
+    }[listFilter];
+    $('side-help').textContent = help + ' (' + rows.length + '개)';
+    var top = box.scrollTop;
+    var MAX = 400;
+    box.innerHTML = rows.slice(0, MAX).map(function (r) {
+      var on = reg.elByKey.has(r.k) ? '' : ' <span class="tag">화면 밖</span>';
+      return '<div class="li' + (r.changed ? ' is-changed' : '') + '" role="listitem"><button type="button" class="li-btn" data-k="' + esc(r.k) + '">' +
+        '<span class="li-where">' + esc(r.item.where || '') + (r.file === COMMON && listFilter !== 'common' ? ' · 공통' : '') + on + '</span>' +
+        '<span class="li-text">' + esc(itemText(r.file, r.item)).slice(0, 160) + '</span></button>' +
+        (r.changed ? '<button type="button" class="li-undo" data-undo="' + esc(r.k) + '" title="이 수정 취소">취소</button>' : '') + '</div>';
+    }).join('') + (rows.length > MAX ? '<p class="muted pad">' + (rows.length - MAX) + '개 더 있습니다. 위 검색칸에 찾을 문구를 넣어 주세요.</p>' : '') +
+      (!rows.length ? '<p class="muted pad">' + (q ? '찾는 문구가 없습니다.' : listFilter === 'changed' ? '아직 고친 것이 없습니다.' : '없습니다.') + '</p>' : '');
+    box.scrollTop = top;
+  }
+  function flash(el) {
+    el.classList.add('ltz-flash');
+    setTimeout(function () { el.classList.remove('ltz-flash'); }, 1600);
+  }
+  function openItem(k) {
+    var v = reg && reg.items.get(k);
+    if (!v) { var c = changes.get(k); if (c) v = { file: c.file, item: c }; else return; }
+    if (mode !== 'edit') { mode = 'edit'; applyMode(); }
+    var el = visibleEl(k);
+    if (el) {
+      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      flash(el);
+      return openDrawer({ kind: reg.imgs.has(el) ? 'image' : 'text', el: el });
+    }
+    if (v.item.type === 'text') {
+      openDrawer({ kind: 'text', el: null, entries: [{ file: v.file, item: v.item, key: k }], offscreen: true });
+    } else {
+      openDrawer({ kind: 'image', el: null, info: { file: v.file, item: v.item, alt: null, icon: v.item.type === 'icon' }, offscreen: true });
+    }
+  }
+  function discard(k) {
+    var c = changes.get(k);
+    if (!c) return;
+    changes.delete(k);
+    saveDraft();
+    updateCount();
+    var v = reg && reg.items.get(k);
+    if (c.type === 'text' && v) {
+      (reg.nodesByKey.get(k) || []).forEach(function (n) { var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data); n.data = v.item.ko ? m[1] + v.item.ko + m[2] : ''; });
+      ((reg.wholeByKey && reg.wholeByKey.get(k)) || []).forEach(function (w) { w.textContent = v.item.ko; });
+      reg.texts.forEach(function (list, el) { list.forEach(function (e) { if (e.key === k && e.attr) el.setAttribute(e.attr, v.item.ko); }); });
+      markChanged();
+      renderList();
+    } else {
+      reloadFrame();
+    }
+    toast('그 수정을 취소했습니다.');
+  }
+
+  // ------------------------------------------------------------------ unpublished edits survive closing the window
+  var DRAFT_KEY = 'ltz-editor-draft';
+  function saveDraft() {
+    try {
+      var keep = [];
+      changes.forEach(function (c, k) { if (!c.upload) keep.push([k, c]); });
+      if (keep.length) localStorage.setItem(DRAFT_KEY, JSON.stringify(keep)); else localStorage.removeItem(DRAFT_KEY);
+    } catch (e) { /* storage full or blocked: edits stay in this window only */ }
+  }
+  function restoreDraft() {
+    try {
+      var d = JSON.parse(localStorage.getItem(DRAFT_KEY) || '[]');
+      d.forEach(function (x) { if (!changes.has(x[0])) changes.set(x[0], x[1]); });
+      if (d.length) toast('지난번에 게시하지 않은 수정 ' + d.length + '건을 불러왔습니다. 이어서 고치거나 게시하세요.');
+    } catch (e) { /* ignore */ }
   }
 
   // ------------------------------------------------------------------ frame interaction
@@ -289,6 +448,10 @@
     'html.ltz-editing .ltz-hover-skip { outline: 2px dashed #8b5cf6 !important; outline-offset: 3px !important; }',
     'html.ltz-editing.ltz-show-all [data-ltz-e], html.ltz-editing.ltz-show-all [data-ltz-img], html.ltz-editing.ltz-show-all [data-ltz-ph] { outline: 1px dashed rgba(37,99,235,.55) !important; outline-offset: 2px; }',
     '[data-ltz-changed] { outline: 2px solid #f59e0b !important; outline-offset: 3px !important; }',
+    'text[data-ltz-changed] { fill: #b45309 !important; }',
+    'html.ltz-editing text.ltz-hover { fill: #2563eb !important; }',
+    '.ltz-flash { animation: ltzflash 1.5s ease-out; }',
+    '@keyframes ltzflash { 0%, 40% { box-shadow: 0 0 0 6px rgba(245,158,11,.75); background-color: rgba(245,158,11,.18); } 100% { box-shadow: 0 0 0 0 rgba(245,158,11,0); } }',
     '#ltz-tip { position: fixed; z-index: 2147483647; pointer-events: none; background: #1d232b; color: #fff; font: 600 12px/1 system-ui, sans-serif;',
     '  padding: 6px 8px; border-radius: 6px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.25); }'
   ].join('\n');
@@ -314,6 +477,11 @@
       if (el.hasAttribute('data-ltz-img')) return { kind: 'image', el: el };
       if (el.hasAttribute('data-ltz-ph')) return { kind: 'text', el: el };
       if (el.hasAttribute('data-ltz-e')) return { kind: 'text', el: el };
+      // An icon-only button whose label is hidden (e.g. the WhatsApp button's tooltip): edit that label.
+      if (/^(a|button)$/i.test(el.tagName)) {
+        var inner = el.querySelectorAll('[data-ltz-e]');
+        if (inner.length === 1) return { kind: 'text', el: inner[0] };
+      }
     }
     var t = e.target && e.target.closest ? e.target.closest('[data-ltz-e]') : null;
     return t ? { kind: 'text', el: t } : null;
@@ -377,7 +545,6 @@
     $('mode-browse').setAttribute('aria-pressed', String(mode === 'browse'));
     if (!doc || !doc.documentElement) return;
     doc.documentElement.classList.toggle('ltz-editing', mode === 'edit');
-    doc.documentElement.classList.toggle('ltz-show-all', $('show-all').checked);
     if (mode !== 'edit') {
       doc.querySelectorAll('.ltz-hover,.ltz-hover-skip').forEach(function (el) { el.classList.remove('ltz-hover', 'ltz-hover-skip'); });
       var tp = doc.getElementById('ltz-tip');
@@ -398,8 +565,9 @@
     var tr = c.tr || entry.item.tr || {};
     var h = '<div class="field" data-i="' + i + '">' +
       '<p class="where">' + esc(label || entry.item.where) + (entry.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
-      '<label class="lbl" for="ko-' + i + '">한국어</label>' +
-      '<textarea class="ko" id="ko-' + i + '" rows="2">' + esc(c.ko) + '</textarea>' +
+      '<label class="lbl" for="ko-' + i + '">한국어 <small data-len="' + i + '">' + (c.ko || '').length + '자 (원래 ' + entry.item.base.length + '자)</small></label>' +
+      '<textarea class="ko" id="ko-' + i + '" rows="' + Math.min(8, Math.max(2, Math.ceil((c.ko || '').length / 34))) + '">' + esc(c.ko) + '</textarea>' +
+      (c.ko !== entry.item.base ? '<p class="orig">처음 문구: ' + esc(entry.item.base) + '</p>' : '') +
       '<div class="row">' + (c.ko !== entry.item.base ? '<button type="button" class="link-btn" data-reset="' + i + '">처음 문구로 되돌리기</button>' : '') +
       '<span class="muted">비우면 화면에서 이 문구가 사라집니다.</span></div>' +
       '<details class="tr-box"' + (c.ko !== entry.item.base ? ' open' : '') + '><summary>외국어 번역 (영어·중국어·일본어·힌디어·스페인어)</summary>' +
@@ -413,15 +581,16 @@
   function openDrawer(p) {
     var body = $('drawer-body');
     var entries = [];
+    var off = p.offscreen ? '<p class="warn small">이 문구는 지금 화면에 보이지 않는 곳에 있습니다 (채팅 대화, 검색 결과, 접힌 메뉴, 휴대폰 화면 등). 고치면 그 자리에 바뀝니다.</p>' : '';
     if (p.kind === 'image') {
-      var info = reg.imgs.get(p.el);
+      var info = p.info || reg.imgs.get(p.el);
       drawerTarget = { kind: 'image', el: p.el, info: info, upload: null };
       var h = '';
       var isIcon = !!info.icon;
       var word = isIcon ? '아이콘' : '사진';
       if (info.item) {
         var c = current(info.file, info.item);
-        var shown = c.upload ? c.upload.url : p.el.tagName.toLowerCase() === 'svg'
+        var shown = c.upload ? c.upload.url : !p.el ? (isIcon ? '' : BASE + c.ko) : p.el.tagName.toLowerCase() === 'svg'
           ? 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(p.el))
           : p.el.currentSrc || p.el.src;
         h += '<div class="field"><p class="where">' + esc(info.item.where) + (info.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
@@ -439,7 +608,7 @@
         entries.push({ file: info.file, item: info.alt, key: key(info.file, 'text', info.alt.base) });
         h += textField(entries[0], 0, '사진 설명 (사진을 볼 수 없는 사람과 검색엔진이 읽는 글)');
       }
-      body.innerHTML = h;
+      body.innerHTML = off + h;
       $('drawer-title').textContent = word + ' 바꾸기';
       var f = $('img-file');
       if (f) f.onchange = function () { if (f.files[0]) prepareImage(f.files[0]); };
@@ -451,9 +620,9 @@
       };
     } else {
       var seen = {};
-      (reg.texts.get(p.el) || []).forEach(function (e) { if (!seen[e.key]) { seen[e.key] = 1; entries.push(e); } });
+      (p.entries || reg.texts.get(p.el) || []).forEach(function (e) { if (!seen[e.key]) { seen[e.key] = 1; entries.push(e); } });
       drawerTarget = { kind: 'text', el: p.el };
-      body.innerHTML = entries.map(function (e, i) { return textField(e, i, entries.length > 1 ? e.item.where.split(' · ')[0] + ' · ' + (i + 1) + '번째 부분' : null); }).join('');
+      body.innerHTML = off + entries.map(function (e, i) { return textField(e, i, entries.length > 1 ? e.item.where.split(' · ')[0] + ' · ' + (i + 1) + '번째 부분' : null); }).join('');
       $('drawer-title').textContent = entries.length > 1 ? '문구 고치기 (' + entries.length + '개)' : '문구 고치기';
     }
     drawerTarget.entries = entries;
@@ -471,6 +640,8 @@
       var trs = document.querySelectorAll('#drawer-body [data-i="' + i + '"] textarea.tr');
       trs.forEach(function (t) { t.addEventListener('input', function () { touched[t.dataset.lang] = 1; t.classList.remove('stale'); }); });
       ko.addEventListener('input', function () {
+        var len = document.querySelector('[data-len="' + i + '"]');
+        if (len) len.textContent = ko.value.trim().length + '자 (원래 ' + e.item.base.length + '자)';
         var changed = ko.value.trim() !== current(e.file, e.item).ko.trim();
         var note = document.querySelector('[data-note="' + i + '"]');
         if (note) note.hidden = !changed;
@@ -549,7 +720,8 @@
       });
       if (e.attr) e.el.setAttribute(e.attr, ko);
       ((reg.wholeByKey && reg.wholeByKey.get(e.key)) || []).forEach(function (w) { w.textContent = ko; });
-      if (t.kind === 'image' && e.item === (t.info && t.info.alt)) t.el.setAttribute('alt', ko);
+      if (t.kind === 'image' && t.el && e.item === (t.info && t.info.alt)) t.el.setAttribute('alt', ko);
+      reg.texts.forEach(function (list, el) { list.forEach(function (x) { if (x.key === e.key && x.attr) el.setAttribute(x.attr, ko); }); });
       if (before !== ko) reindexText(e, before, ko);
     });
     if (t.kind === 'image' && t.info.item && t.upload) {
@@ -565,6 +737,8 @@
     closeDrawer();
     markChanged();
     updateCount();
+    saveDraft();
+    renderList();
   }
   function reindexText(e, before, ko) {
     var idx = reg.idx[e.file];
@@ -618,22 +792,9 @@
   }
   function updateCount() {
     var n = changes.size;
+    if ($('chg-n')) $('chg-n').textContent = n;
     $('publish-btn').disabled = !n || publishing;
     $('publish-btn').textContent = n ? '게시하기 (' + n + '건)' : '게시하기';
-  }
-
-  // ------------------------------------------------------------------ search result texts (title, description)
-  function openSeo() {
-    if (!cur.name || !reg) { toast('먼저 한국어 페이지를 여세요.'); return; }
-    var entries = reg.idx[cur.name].seo.map(function (it) { return { file: cur.name, item: it, key: key(cur.name, 'text', it.base) }; });
-    if (!entries.length) { toast('이 페이지에는 검색 결과 문구가 없습니다.'); return; }
-    drawerTarget = { kind: 'seo', entries: entries };
-    $('drawer-body').innerHTML = '<p class="muted">구글·네이버 검색 결과에 보이는 제목과 설명입니다. 화면에는 보이지 않습니다.</p>' +
-      entries.map(function (e, i) { return textField(e, i); }).join('');
-    $('drawer-title').textContent = '검색 결과 문구';
-    wireTextFields(entries);
-    $('drawer').classList.add('open');
-    $('drawer').setAttribute('aria-hidden', 'false');
   }
 
   // ------------------------------------------------------------------ publish
@@ -723,6 +884,7 @@
 
     upload.then(function () { return attempt(1); }).then(function (sha) {
       todo.forEach(function (c) { changes.delete(key(c.file, c.type, c.base)); });
+      saveDraft();
       publishing = false;
       updateCount();
       if (missing.length) toast(missing.length + '건은 페이지가 바뀌어 저장하지 못했습니다. 다시 고쳐 주세요.');
@@ -881,21 +1043,45 @@
   $('logout-btn').onclick = function () {
     if (changes.size && !confirm('게시하지 않은 수정 ' + changes.size + '건이 사라집니다. 로그아웃할까요?')) return;
     changes.clear();
+    saveDraft();
     logout();
   };
   $('frame').addEventListener('load', onFrameLoad);
   $('page-select').onchange = function () { goTo(this.value); };
   $('mode-edit').onclick = function () { mode = 'edit'; applyMode(); };
   $('mode-browse').onclick = function () { mode = 'browse'; closeDrawer(); applyMode(); };
-  $('show-all').onchange = applyMode;
-  $('seo-btn').onclick = openSeo;
+  $('side-q').addEventListener('input', renderList);
+  document.querySelectorAll('.chip').forEach(function (b) {
+    b.onclick = function () {
+      listFilter = b.dataset.f;
+      document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === b); });
+      renderList();
+    };
+  });
+  $('side-list').addEventListener('click', function (e) {
+    var u = e.target.closest('[data-undo]');
+    if (u) { discard(u.dataset.undo); return; }
+    var b = e.target.closest('[data-k]');
+    if (b) openItem(b.dataset.k);
+  });
+  $('side-x').onclick = function () { $('side').hidden = true; $('side-open').hidden = false; };
+  $('side-open').onclick = function () { $('side').hidden = false; $('side-open').hidden = true; };
+  function setView(v) {
+    $('frame-wrap').classList.toggle('mobile', v === 'mobile');
+    $('view-pc').classList.toggle('on', v !== 'mobile'); $('view-pc').setAttribute('aria-pressed', String(v !== 'mobile'));
+    $('view-mobile').classList.toggle('on', v === 'mobile'); $('view-mobile').setAttribute('aria-pressed', String(v === 'mobile'));
+    setTimeout(renderList, 400);
+  }
+  $('view-pc').onclick = function () { setView('pc'); };
+  $('view-mobile').onclick = function () { setView('mobile'); };
+  $('welcome').addEventListener('close', function () { try { localStorage.setItem('ltz-editor-welcome', '1'); } catch (e) { /* ignore */ } });
+  $('help-btn').onclick = function () { $('welcome').showModal(); };
   $('drawer-x').onclick = closeDrawer;
   $('drawer-cancel').onclick = closeDrawer;
   $('drawer-apply').onclick = applyDrawer;
   $('publish-btn').onclick = openPublish;
   $('history-btn').onclick = openHistory;
   $('publish-dlg').addEventListener('close', function () { if ($('publish-dlg').returnValue === 'ok') publish(); });
-  $('hint-close').onclick = function () { $('hint').hidden = true; try { localStorage.setItem('ltz-editor-hint-seen', '1'); } catch (e) { /* ignore */ } };
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && $('drawer').classList.contains('open')) closeDrawer();
     if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && $('drawer').classList.contains('open')) applyDrawer();

@@ -273,6 +273,20 @@
       "hi": "3D लैंप डिज़ाइनर खोलें",
       "es": "Abrir el diseñador de lámparas 3D"
     },
+    "조사 폭": {
+      "en": "Irradiation width",
+      "zh": "照射宽度",
+      "ja": "照射幅",
+      "hi": "विकिरण चौड़ाई",
+      "es": "Ancho de irradiación"
+    },
+    "조도 분포": {
+      "en": "Irradiance profile",
+      "zh": "照度分布",
+      "ja": "照度分布",
+      "hi": "इर्रेडियंस प्रोफ़ाइल",
+      "es": "Perfil de irradiancia"
+    },
     "광학 시뮬레이션으로 조사 폭 안의 조도 분포를 미리 확인합니다. (설명용 그림)": {
       "en": "Optical simulation shows the irradiance profile across the irradiation width in advance. (Illustration)",
       "zh": "通过光学仿真预先确认照射宽度内的照度分布。（示意图）",

@@ -156,6 +156,38 @@ def seo_out(all_files, path):
     json.dump(cfg, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def apply_chat(site, common):
+    """Edited chat-window phrases (they live in assets/chatbot.js, not in the page) are written into chatbot.js."""
+    chat = {b for b, _w in C.chat_strings(site)}
+    snap = (C.load_json(os.path.join(C.BASE_DIR, C.COMMON + ".json"), {}) or {}).get("tr", {})
+    out = {}
+    for it in common.get("items", []):
+        b = it["base"]
+        if it["type"] != "text" or b not in chat:
+            continue
+        o = {}
+        ko = (it.get("ko") or "").strip()
+        if ko and ko != b:
+            o["ko"] = ko
+        for l in C.LANGS:
+            v = ((it.get("tr") or {}).get(l) or "").strip()
+            if v and v != snap.get(b, {}).get(l, ""):
+                o[l] = v
+        if o:
+            out[b] = o
+    if out:
+        path = os.path.join(site, C.CHAT_JS)
+        js = open(path, encoding="utf-8").read()
+        mark = re.compile(r"/\*LTZ-CMS-CHAT\*/.*?/\*LTZ-CMS-CHAT-END\*/", re.S)
+        if mark.search(js):
+            blob = json.dumps(out, ensure_ascii=False).replace("</", "<\\/")
+            open(path, "w", encoding="utf-8").write(mark.sub(lambda m: "/*LTZ-CMS-CHAT*/" + blob + "/*LTZ-CMS-CHAT-END*/", js, count=1))
+            print(f"cms_apply: {len(out)} chat phrases edited")
+        else:
+            REPORT.append("채팅 문구 자리(LTZ-CMS-CHAT)를 chatbot.js에서 찾지 못함")
+    return chat
+
+
 def main(site, seo_path=None):
     all_files = files()
     if seo_path:
@@ -185,8 +217,9 @@ def main(site, seo_path=None):
             pages_changed += 1
         if a or b or soup.find("svg", attrs={C.ICON_ATTR: True}):
             open(path, "w", encoding="utf-8").write(str(soup))
+    chat = apply_chat(site, common)
     for k in set(("text", x) for x in ct) | set(("image", x) for x in ci):
-        if k not in common_done:
+        if k not in common_done and k[1] not in chat:
             REPORT.append(f"공통 영역에서 찾지 못함: {k[1][:40]}")
     ov = overlay(all_files)
     d = os.environ.get("LTZ_CMS_I18N")

@@ -490,6 +490,20 @@
       "hi": "वास्तविक उपयोग के अनुसार सुरक्षा डिज़ाइन",
       "es": "Seguridad pensada para el uso real"
     },
+    "인체 감지 · 램프 차단": {
+      "en": "Person detected · lamps off",
+      "zh": "感应到人体 · 灯管断电",
+      "ja": "人体検知・ランプ遮断",
+      "hi": "व्यक्ति पता चला · लैंप बंद",
+      "es": "Persona detectada · lámparas apagadas"
+    },
+    "UV-C 소독 중": {
+      "en": "UV-C disinfecting",
+      "zh": "UV-C消毒中",
+      "ja": "UV-C消毒中",
+      "hi": "UV-C कीटाणुशोधन जारी",
+      "es": "Desinfectando con UV-C"
+    },
     "360° 모션 센서가 사람의 접근을 감지하면 UV 조사 중이라도 램프 전원을 즉시 차단합니다.": {
       "en": "When the 360° motion sensor detects someone approaching, lamp power is cut immediately, even mid-exposure.",
       "zh": "360°动作感应器感应到有人接近时，即使在照射中也会立即切断灯管电源。",

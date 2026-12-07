@@ -69,7 +69,17 @@ def soup_of(text):
     return BeautifulSoup(text, "html.parser")
 
 
+SVG_TEXT = ("text", "tspan", "textpath")
+
+
+def svg_text(el):
+    """A label drawn inside an illustration (<svg><text>…</text></svg>): editable like any other text."""
+    return getattr(el, "name", None) in SVG_TEXT and el.find_parent("svg") is not None
+
+
 def skipped(el):
+    if svg_text(el):
+        return any(getattr(p, "attrs", None) and "data-cms-skip" in p.attrs for p in el.parents)
     for p in [el] + list(el.parents):
         if getattr(p, "attrs", None) and ("data-cms-skip" in p.attrs or p.name in SKIP_TAGS):
             return True
@@ -79,6 +89,10 @@ def skipped(el):
 def where(node):
     """Short Korean label telling the editor where a phrase sits, e.g. '제목 · 생산 설비'."""
     el = node.parent
+    if svg_text(el):
+        head = node.find_previous(["h1", "h2", "h3"])
+        ctx = " ".join(head.get_text(" ", strip=True).split())[:24] if head else ""
+        return "그림 속 글자" + (f" · {ctx}" if ctx else "")
     block = el if el.name in BLOCK else el.find_parent(BLOCK) or el
     kind = TAG_LABEL.get(block.name, TAG_LABEL.get(el.name, "문구"))
     if block.find_parent(["header"]) or block.find_parent(class_=re.compile(r"site-header|mega|gnb")):
@@ -229,3 +243,25 @@ def img_tag(site, src, alt, eager=False, sizes="(max-width: 900px) 100vw, 50vw",
         return f'<img alt="{esc(alt)}" decoding="async" height="{round(h * 640 / w)}" {lazy} src="{s640}" width="640"/>'
     ss = f' sizes="{sizes}" srcset="{s640} 640w, {src} {w}w"' if s640 else ""
     return f'<img alt="{esc(alt)}" decoding="async" height="{h}" {lazy}{ss} src="{src}" width="{w}"/>'
+
+
+CHAT_JS = os.path.join("assets", "chatbot.js")
+CHAT_DATA_ONLY = {"홈페이지 채팅"}   # sent with the inquiry e-mail, never shown
+
+
+def chat_strings(site):
+    """Korean phrases the chat window shows while it talks (written in assets/chatbot.js, not in the page)."""
+    path = os.path.join(site, CHAT_JS)
+    if not os.path.exists(path):
+        return []
+    out, seen = [], set()
+    for line in open(path, encoding="utf-8"):
+        if line.lstrip().startswith("//"):
+            continue
+        for m in re.finditer(r"'((?:[^'\\]|\\.)*)'", line):
+            t = m.group(1)
+            if re.search("[가-힣]", t) and t not in seen and t not in CHAT_DATA_ONLY:
+                seen.add(t)
+                out.append((t, "상담 채팅 · " + ("WhatsApp 버튼 안내" if "WhatsApp" in t else "대화 중에 나오는 말")))
+    return out
+

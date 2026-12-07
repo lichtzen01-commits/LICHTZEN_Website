@@ -31,11 +31,13 @@
           <select id="page-select" aria-label="편집할 페이지"></select>
         </label>
         <div class="mode" role="group" aria-label="모드">
-          <button id="mode-edit" type="button" class="seg on" aria-pressed="true">✏️ 고치기</button>
-          <button id="mode-browse" type="button" class="seg" aria-pressed="false">👆 둘러보기</button>
+          <button id="mode-edit" type="button" class="seg on" aria-pressed="true" title="글·사진을 눌러서 고칩니다">✏️ 고치기</button>
+          <button id="mode-browse" type="button" class="seg" aria-pressed="false" title="링크를 눌러 다른 페이지로 이동합니다">👆 둘러보기</button>
         </div>
-        <label class="check"><input id="show-all" type="checkbox"> 고칠 수 있는 곳 모두 표시</label>
-        <button id="seo-btn" type="button" class="btn btn-ghost">🔎 검색 결과 문구</button>
+        <div class="mode" role="group" aria-label="화면 크기">
+          <button id="view-pc" type="button" class="seg on" aria-pressed="true" title="컴퓨터 화면">💻</button>
+          <button id="view-mobile" type="button" class="seg" aria-pressed="false" title="휴대폰 화면">📱</button>
+        </div>
       </div>
       <div class="bar-right">
         <span id="status" class="status" aria-live="polite"></span>
@@ -46,19 +48,55 @@
           <div class="who-menu">
             <span id="who-name"></span>
             <a href="cms/" target="_blank" rel="noopener">소식·전시회 편집 ↗</a>
+            <button id="help-btn" type="button">사용 방법 다시 보기</button>
             <button id="logout-btn" type="button">로그아웃</button>
           </div>
         </div>
       </div>
     </header>
     <div id="notice" class="notice" hidden></div>
-    <main class="stage">
-      <iframe id="frame" title="홈페이지 미리보기"></iframe>
-      <div id="hint" class="hint" hidden>
-        <b>파란 점선</b>이 생기는 곳을 누르면 고칠 수 있어요. 다른 페이지로 가려면 위쪽에서 페이지를 고르거나 <b>👆 둘러보기</b>로 바꿔 링크를 누르세요.
-        <button id="hint-close" type="button" aria-label="안내 닫기">✕</button>
-      </div>
-    </main>
+    <div class="work">
+      <!-- 왼쪽: 이 페이지에서 고칠 수 있는 것 -->
+      <aside id="side" class="side" aria-label="고칠 수 있는 문구 목록">
+        <div class="side-head">
+          <div class="side-title">
+            <b>이 페이지 문구 목록</b>
+            <button id="side-x" type="button" class="icon-btn" aria-label="목록 접기" title="목록 접기">⟨</button>
+          </div>
+          <input id="side-q" type="search" placeholder="찾을 문구를 입력 (예: 39개국)" aria-label="문구 찾기">
+          <div class="chips" role="group" aria-label="보기">
+            <button type="button" class="chip on" data-f="page">이 페이지</button>
+            <button type="button" class="chip" data-f="common">모든 페이지 공통</button>
+            <button type="button" class="chip" data-f="hidden">숨은 문구</button>
+            <button type="button" class="chip" data-f="changed">고친 것 <span id="chg-n">0</span></button>
+          </div>
+          <p id="side-help" class="side-help"></p>
+        </div>
+        <div id="side-list" class="side-list" role="list"></div>
+      </aside>
+      <button id="side-open" type="button" class="side-open" hidden title="문구 목록 열기">📋 문구 목록</button>
+
+      <main class="stage" id="stage">
+        <div class="frame-wrap" id="frame-wrap">
+          <iframe id="frame" title="홈페이지 미리보기"></iframe>
+        </div>
+      </main>
+    </div>
+
+    <!-- 처음 쓰는 사람 안내 -->
+    <dialog id="welcome" class="dlg welcome">
+      <form method="dialog">
+        <h2>이렇게 고칩니다</h2>
+        <ol class="steps">
+          <li><b>누르기</b> — 홈페이지에서 고칠 글·사진·아이콘을 누릅니다. 마우스를 올리면 <span class="dash">파란 점선</span>이 생깁니다.<br>
+            눌러지지 않는 곳(채팅 대화, 검색 결과 문구, 숨은 메뉴)은 왼쪽 <b>문구 목록</b>에서 찾아 누릅니다.</li>
+          <li><b>고치기</b> — 오른쪽 창에서 한국어를 고치고, 아래 외국어 번역도 고친 뒤 <b>적용</b>. 화면에 바로 보입니다 (주황 테두리 = 아직 게시 전).</li>
+          <li><b>게시하기</b> — 다 고쳤으면 오른쪽 위 <b>게시하기</b>. 3~5분 뒤 홈페이지에 반영됩니다. 잘못 올렸으면 <b>↩ 고친 기록</b>에서 되돌립니다.</li>
+        </ol>
+        <p class="muted">게시 전 수정은 이 컴퓨터에 자동으로 임시 저장됩니다. 창을 닫았다가 다시 열어도 이어서 고칠 수 있습니다 (새로 올린 사진은 제외).</p>
+        <div class="dlg-foot"><button value="ok" class="btn btn-primary">시작하기</button></div>
+      </form>
+    </dialog>
 
     <!-- 고치기 창 -->
     <aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawer-title">
@@ -68,6 +106,7 @@
       </div>
       <div id="drawer-body" class="drawer-body"></div>
       <div class="drawer-foot">
+        <span class="kbd-hint">Ctrl+Enter 적용 · Esc 닫기</span>
         <button id="drawer-cancel" type="button" class="btn btn-ghost">취소</button>
         <button id="drawer-apply" type="button" class="btn btn-primary">적용</button>
       </div>

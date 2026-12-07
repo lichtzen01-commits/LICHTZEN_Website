@@ -7,18 +7,16 @@
   const param = new URLSearchParams(location.search).get('lang');
   const browser = (navigator.languages || [navigator.language || 'ko']).map(l => String(l).toLowerCase().slice(0, 2));
   const lang = param || document.documentElement.dataset.staticLang || (browser[0] === 'ko' ? 'ko' : (browser.find(l => SUPPORTED.includes(l)) || 'en'));
-  const T = k => ((window.LTZ_I18N_EXTRA || {})[k] || (window.LTZ_I18N_PLACEHOLDER || {})[k] || {})[lang] || k;
+  // Staff edits from the /admin editor (content/pages/_common.json), written in at deploy by scripts/cms_apply.py.
+  const CMS = /*LTZ-CMS-CHAT*/{}/*LTZ-CMS-CHAT-END*/;
+  const T = k => (CMS[k] || {})[lang] || ((window.LTZ_I18N_EXTRA || {})[k] || (window.LTZ_I18N_PLACEHOLDER || {})[k] || {})[lang] || (CMS[k] || {}).ko || k;
 
   const fab = root.querySelector('.ltz-chat-fab');
 
   // WhatsApp button above the chat button. Not connected yet: put the number (country code, digits only,
   // e.g. '821012345678') in WA_NUMBER or in data-wa="" on .ltz-chat, and the button opens wa.me.
   const WA_NUMBER = (root.dataset.wa || '').replace(/\D/g, '');
-  const WA_TXT = {
-    ko: ['WhatsApp 상담', 'WhatsApp 상담 (준비 중)'], en: ['Chat on WhatsApp', 'WhatsApp (coming soon)'],
-    zh: ['WhatsApp 咨询', 'WhatsApp 咨询(即将开通)'], ja: ['WhatsAppで相談', 'WhatsApp相談(準備中)'],
-    hi: ['WhatsApp पर बात करें', 'WhatsApp (जल्द उपलब्ध)'], es: ['Escríbenos por WhatsApp', 'WhatsApp (próximamente)']
-  }[lang] || ['Chat on WhatsApp', 'WhatsApp (coming soon)'];
+  const WA_TXT = [T('WhatsApp 상담'), T('WhatsApp 상담 (준비 중)')];
   const wa = document.createElement(WA_NUMBER ? 'a' : 'button');
   wa.className = 'ltz-wa';
   if (WA_NUMBER) { wa.href = 'https://wa.me/' + WA_NUMBER; wa.target = '_blank'; wa.rel = 'noopener noreferrer'; }

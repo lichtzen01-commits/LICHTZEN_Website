@@ -93,6 +93,8 @@ def main(site):
         total += n
         lost += [(url, o["base"][:40]) for o in orph]
     items, _ = collect(site, "index.html", common=True)
+    have = {(k, b) for k, b, _w, _f in items}
+    items += [("text", b, w, None) for b, w in C.chat_strings(site) if ("text", b) not in have]
     n, orph = sync_file(C.COMMON, "*", "★ 모든 페이지 공통: 메뉴 · 바닥글 · 상담 채팅", items, D)
     keep.add(C.COMMON)
     total += n

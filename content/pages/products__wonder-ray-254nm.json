@@ -976,6 +976,32 @@
     },
     {
       "type": "text",
+      "where": "그림 속 글자 · 사용 환경을 고려한 안전 설계",
+      "base": "인체 감지 · 램프 차단",
+      "ko": "인체 감지 · 램프 차단",
+      "tr": {
+        "en": "Person detected · lamps off",
+        "zh": "感应到人体 · 灯管断电",
+        "ja": "人体検知・ランプ遮断",
+        "hi": "व्यक्ति पता चला · लैंप बंद",
+        "es": "Persona detectada · lámparas apagadas"
+      }
+    },
+    {
+      "type": "text",
+      "where": "그림 속 글자 · 사용 환경을 고려한 안전 설계",
+      "base": "UV-C 소독 중",
+      "ko": "UV-C 소독 중",
+      "tr": {
+        "en": "UV-C disinfecting",
+        "zh": "UV-C消毒中",
+        "ja": "UV-C消毒中",
+        "hi": "UV-C कीटाणुशोधन जारी",
+        "es": "Desinfectando con UV-C"
+      }
+    },
+    {
+      "type": "text",
       "where": "사진 설명 · 사용 환경을 고려한 안전 설계",
       "base": "360° 모션 센서가 사람의 접근을 감지하면 UV 조사 중이라도 램프 전원을 즉시 차단합니다.",
       "ko": "360° 모션 센서가 사람의 접근을 감지하면 UV 조사 중이라도 램프 전원을 즉시 차단합니다.",

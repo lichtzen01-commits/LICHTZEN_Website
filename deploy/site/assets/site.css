@@ -2079,3 +2079,7 @@ html body .contact-footer .footer-bottom{width:calc(100% - 112px);max-width:var(
 @media(min-width:1561px){html body .contact-footer .footer-bottom{padding-right:0}}
 @media(max-width:700px){html body .contact-footer .footer-bottom{width:calc(100% - 40px);padding:22px 0 96px;gap:14px}}
 @media(max-width:700px){html body .contact-footer>.container{padding-bottom:4px}html body .contact-footer .footer-bottom{flex-direction:column;align-items:flex-start}.contact-footer .footer-company{flex-direction:column;align-items:flex-start;gap:10px}.contact-footer .footer-company img{width:76px}.contact-footer .footer-company p span{white-space:nowrap}.contact-footer .footer-company p strong{display:block;white-space:nowrap}.contact-footer .footer-legal{flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 16px;margin:0;padding:0}}
+/* Home: the exhibitions strip is one screen like the other sections, so section-by-section scrolling stops on it */
+@media(min-width:901px){.home-page .home-expo{min-height:100vh;display:flex;align-items:center;box-sizing:border-box}.home-page .home-expo>.container{width:calc(100% - 112px)}}
+@media(min-width:901px) and (max-width:1200px){.home-page .home-expo>.container{width:calc(100% - 64px)}}
+@media(min-width:1800px) and (min-height:1050px){.home-page .home-expo{min-height:calc(100vh / var(--z))}}

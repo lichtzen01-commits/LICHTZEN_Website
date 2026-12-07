@@ -66,6 +66,8 @@ collections:
             fields:
               - { name: where, label: 위치, widget: hidden }
               - { name: base, label: 원래 문구, widget: hidden }
+              - { name: by, label: 마지막 수정한 사람, widget: hidden, required: false }
+              - { name: at, label: 마지막 수정 시간, widget: hidden, required: false }
               - { name: seo, label: 검색용, widget: hidden, required: false }
               - { name: ko, label: 한국어, widget: text, required: false, hint: "비우면 화면에서 이 문구가 사라집니다." }
               - name: tr
@@ -86,6 +88,8 @@ collections:
             fields:
               - { name: where, label: 위치, widget: hidden }
               - { name: base, label: 원래 사진, widget: hidden }
+              - { name: by, label: 마지막 수정한 사람, widget: hidden, required: false }
+              - { name: at, label: 마지막 수정 시간, widget: hidden, required: false }
               - { name: ko, label: 사진, widget: image, choose_url: false, hint: "새 사진을 올리면 이 자리의 사진이 바뀝니다. 가로 1600px 이하 JPG·PNG·WebP를 권장합니다." }
           - name: icon
             label: 아이콘
@@ -94,6 +98,8 @@ collections:
             fields:
               - { name: where, label: 위치, widget: hidden }
               - { name: base, label: 원래 아이콘, widget: hidden }
+              - { name: by, label: 마지막 수정한 사람, widget: hidden, required: false }
+              - { name: at, label: 마지막 수정 시간, widget: hidden, required: false }
               - { name: ko, label: 아이콘, widget: hidden }
       - { name: orphans, label: 보관된 수정, widget: hidden, required: false }
 

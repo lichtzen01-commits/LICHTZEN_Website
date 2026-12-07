@@ -29,7 +29,7 @@
   var mode = 'edit';
   var cur = { name: null, doc: null };
   var reg = null;            // per loaded page: what is editable where
-  var drawerTarget = null;
+  var me = '';                // who is logged in (e-mail, or GitHub name)
   var publishing = false;
 
   // ------------------------------------------------------------------ GitHub
@@ -105,8 +105,11 @@
         // The news editor (/admin/cms) reuses this login, so staff log in only once.
         localStorage.setItem('decap-cms-user', JSON.stringify({ backendName: 'github', token: token, login: user.login, name: user.name || user.login, avatar_url: user.avatar_url || '' }));
       } catch (e) { /* ignore */ }
-      $('who-img').src = user.avatar_url || avatar(user.name || user.login);
-      $('who-name').textContent = (user.name || user.login) + ' 님';
+      me = loginMode === 'email' ? (user.email || user.login) : (user.email || user.login);
+      $('who-img').src = user.avatar_url || avatar(me);
+      $('who-name').textContent = (user.name && user.name !== me ? user.name + ' · ' : '') + me;
+      $('who-badge-name').textContent = me;
+      $('who-badge').title = me + ' 계정으로 로그인 중 · 고친 내용에 이 이메일과 시간이 기록됩니다';
       return fetch('pages.json', { cache: 'no-store' }).then(function (r2) { return r2.json(); });
     }).then(function (list) {
       pages = list.filter(function (p) { return p.name !== COMMON; })
@@ -174,7 +177,7 @@
   }
 
   function onFrameLoad() {
-    closeDrawer();
+    editing = null;
     var win = $('frame').contentWindow, doc, path;
     try { doc = win.document; path = relPath(win); } catch (e) {
       cur = { name: null, doc: null }; reg = null;
@@ -187,11 +190,12 @@
     reg = null;
     if (page) $('page-select').value = page.url;
     if (lang) {
-      notice('외국어 페이지는 직접 고치지 않습니다. 한국어 페이지에서 문구를 누르면 아래에 외국어 번역 칸이 함께 나옵니다. ' +
+      notice('외국어 페이지는 직접 고치지 않습니다. 한국어 페이지에서 고치면 영어·중국어·일본어·힌디어·스페인어가 자동으로 함께 바뀝니다. ' +
         '<button type="button" class="link-btn" id="to-ko">한국어 페이지로 가기</button>');
       $('to-ko').onclick = function () { goTo(path.slice(3) || '/'); };
       return;
     }
+    $('page-last').hidden = true;
     if (!page) { notice('이 화면은 편집할 수 없습니다. 위쪽에서 페이지를 골라 주세요.'); return; }
     notice('');
     injectFrameStyle(doc);
@@ -200,6 +204,7 @@
     Promise.all([loadFile(page.name), loadFile(COMMON)]).then(function () {
       if (cur.doc !== doc) return;
       scan(doc);
+      showPageLast();
       setStatus('');
       updateCount();
     }).catch(function (e) { setStatus('불러오기 실패', 'bad'); toast(e.message); });
@@ -218,6 +223,8 @@
     return src;
   }
   function norm(t) { return String(t || '').replace(/\s+/g, ' ').trim(); }
+  // Typed wording: spaces tidied, but line breaks kept (Shift+Enter makes one, as in two-line titles).
+  function tidy(t) { return String(t || '').replace(/\r/g, '').replace(/[ \t\u00a0]+/g, ' ').replace(/ ?\n ?/g, '\n').replace(/\n{3,}/g, '\n\n').trim(); }
   function index(file) {
     var text = new Map(), image = new Map(), icon = new Map(), seo = [];
     var items = (files[file] && files[file].items) || [];
@@ -339,88 +346,19 @@
       if (v.alt) addEl(key(v.file, 'text', v.alt.base), img);
     });
     markChanged();
-    renderList();
   }
 
-  // ------------------------------------------------------------------ side list: every editable thing on the page
-  var listFilter = 'page';
-  function shown(el) {
-    if (!el || !el.isConnected) return false;
-    var r = el.getBoundingClientRect();
-    if (!r.width || !r.height) return false;
-    var cs = el.ownerDocument.defaultView.getComputedStyle(el);
-    return cs.visibility !== 'hidden' && cs.display !== 'none';
+  // ------------------------------------------------------------------ show a wording everywhere it appears on the page
+  function setNodeText(n, ko) { var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data); n.data = ko ? m[1] + ko + m[2] : ''; }
+  function showText(k, ko) {
+    if (!reg) return;
+    ko = ko || '';
+    (reg.nodesByKey.get(k) || []).forEach(function (n) { if (tidy(n.data) !== tidy(ko)) setNodeText(n, ko); });
+    ((reg.wholeByKey && reg.wholeByKey.get(k)) || []).forEach(function (w) { if (!w.hasAttribute('data-ltz-editing') && norm(finalText(w)) !== ko) w.textContent = ko; });
+    reg.texts.forEach(function (list, el) { list.forEach(function (x) { if (x.key === k && x.attr && el !== (editing && editing.host)) el.setAttribute(x.attr, ko); }); });
+    reg.imgs.forEach(function (v, img) { if (v.alt && key(v.file, 'text', v.alt.base) === k) img.setAttribute('alt', ko); });
   }
-  function visibleEl(k) {
-    var list = (reg && reg.elByKey.get(k)) || [];
-    for (var i = 0; i < list.length; i++) if (shown(list[i])) return list[i];
-    return null;
-  }
-  function itemText(file, it) {
-    var c = current(file, it);
-    return it.type === 'text' ? (c.ko || '(비어 있음)') : it.type === 'icon' ? '🎨 아이콘' : '📷 ' + (c.ko || '').split('/').pop();
-  }
-  function renderList() {
-    var box = $('side-list');
-    if (!box) return;
-    if (!reg || !cur.name) { box.innerHTML = '<p class="muted pad">한국어 페이지를 열면 고칠 수 있는 문구가 여기에 나옵니다.</p>'; return; }
-    var q = norm($('side-q').value).toLowerCase();
-    var rows = [];
-    if (listFilter === 'changed') {
-      changes.forEach(function (c, k) { rows.push({ k: k, file: c.file, item: reg.items.has(k) ? reg.items.get(k).item : c, changed: true }); });
-    } else {
-      reg.items.forEach(function (v, k) {
-        if (listFilter === 'page' && v.file !== cur.name) return;
-        if (listFilter === 'common' && v.file !== COMMON) return;
-        if (listFilter === 'hidden' && visibleEl(k)) return;
-        rows.push({ k: k, file: v.file, item: v.item, changed: changes.has(k) });
-      });
-    }
-    if (q) {
-      rows = rows.filter(function (r) {
-        var c = current(r.file, r.item);
-        return [c.ko, r.item.base, r.item.where].concat(Object.values(c.tr || {})).join(' ').toLowerCase().indexOf(q) >= 0;
-      });
-    }
-    var help = {
-      page: '이 페이지에만 있는 글·사진입니다. 누르면 그 자리로 가서 고치는 창이 열립니다.',
-      common: '메뉴·바닥글·상담 채팅처럼 모든 페이지에 똑같이 나오는 문구입니다. 한 번 고치면 모든 페이지에 바뀝니다.',
-      hidden: '지금 화면에 안 보이는 문구입니다: 검색 결과 제목·설명, 채팅 대화 중에 나오는 말, 접힌 메뉴, 휴대폰에서만 보이는 글 등.',
-      changed: '아직 게시하지 않은 수정입니다. "취소"를 누르면 그 수정만 없앱니다.'
-    }[listFilter];
-    $('side-help').textContent = help + ' (' + rows.length + '개)';
-    var top = box.scrollTop;
-    var MAX = 400;
-    box.innerHTML = rows.slice(0, MAX).map(function (r) {
-      var on = reg.elByKey.has(r.k) ? '' : ' <span class="tag">화면 밖</span>';
-      return '<div class="li' + (r.changed ? ' is-changed' : '') + '" role="listitem"><button type="button" class="li-btn" data-k="' + esc(r.k) + '">' +
-        '<span class="li-where">' + esc(r.item.where || '') + (r.file === COMMON && listFilter !== 'common' ? ' · 공통' : '') + on + '</span>' +
-        '<span class="li-text">' + esc(itemText(r.file, r.item)).slice(0, 160) + '</span></button>' +
-        (r.changed ? '<button type="button" class="li-undo" data-undo="' + esc(r.k) + '" title="이 수정 취소">취소</button>' : '') + '</div>';
-    }).join('') + (rows.length > MAX ? '<p class="muted pad">' + (rows.length - MAX) + '개 더 있습니다. 위 검색칸에 찾을 문구를 넣어 주세요.</p>' : '') +
-      (!rows.length ? '<p class="muted pad">' + (q ? '찾는 문구가 없습니다.' : listFilter === 'changed' ? '아직 고친 것이 없습니다.' : '없습니다.') + '</p>' : '');
-    box.scrollTop = top;
-  }
-  function flash(el) {
-    el.classList.add('ltz-flash');
-    setTimeout(function () { el.classList.remove('ltz-flash'); }, 1600);
-  }
-  function openItem(k) {
-    var v = reg && reg.items.get(k);
-    if (!v) { var c = changes.get(k); if (c) v = { file: c.file, item: c }; else return; }
-    if (mode !== 'edit') { mode = 'edit'; applyMode(); }
-    var el = visibleEl(k);
-    if (el) {
-      el.scrollIntoView({ block: 'center', behavior: 'smooth' });
-      flash(el);
-      return openDrawer({ kind: reg.imgs.has(el) ? 'image' : 'text', el: el });
-    }
-    if (v.item.type === 'text') {
-      openDrawer({ kind: 'text', el: null, entries: [{ file: v.file, item: v.item, key: k }], offscreen: true });
-    } else {
-      openDrawer({ kind: 'image', el: null, info: { file: v.file, item: v.item, alt: null, icon: v.item.type === 'icon' }, offscreen: true });
-    }
-  }
+  // Undo one unpublished change (from the publish list).
   function discard(k) {
     var c = changes.get(k);
     if (!c) return;
@@ -429,15 +367,44 @@
     updateCount();
     var v = reg && reg.items.get(k);
     if (c.type === 'text' && v) {
-      (reg.nodesByKey.get(k) || []).forEach(function (n) { var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data); n.data = v.item.ko ? m[1] + v.item.ko + m[2] : ''; });
-      ((reg.wholeByKey && reg.wholeByKey.get(k)) || []).forEach(function (w) { w.textContent = v.item.ko; });
-      reg.texts.forEach(function (list, el) { list.forEach(function (e) { if (e.key === k && e.attr) el.setAttribute(e.attr, v.item.ko); }); });
+      showText(k, v.item.ko);
+      if (v.item.ko) reg.idx[v.file].text.set(norm(v.item.ko), v.item);
       markChanged();
-      renderList();
-    } else {
+    } else if (c.type !== 'text') {
       reloadFrame();
     }
-    toast('그 수정을 취소했습니다.');
+  }
+
+  // ------------------------------------------------------------------ who changed what, and when
+  function when(iso) {
+    if (!iso) return '';
+    var d = new Date(iso);
+    if (isNaN(d)) return '';
+    try {
+      var parts = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit',
+        hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d);
+      var g = function (t) { return (parts.filter(function (x) { return x.type === t; })[0] || {}).value || ''; };
+      return g('year') + '.' + g('month') + '.' + g('day') + ' ' + g('hour') + ':' + g('minute');
+    } catch (e) {
+      var pad = function (x) { return String(x).padStart(2, '0'); };
+      return d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+    }
+  }
+  function lastEdit(file, item) {
+    if (!item) return '';
+    var c = changes.get(key(file, item.type, item.base));
+    if (c) return '게시 전 수정 · ' + (c.by || me) + ' · ' + when(c.at);
+    if (item.by) return '마지막 수정: ' + item.by + ' · ' + when(item.at);
+    return '';
+  }
+  function showPageLast() {
+    var best = null;
+    [cur.name, COMMON].forEach(function (f) {
+      ((files[f] && files[f].items) || []).forEach(function (it) { if (it.at && (!best || it.at > best.at)) best = it; });
+    });
+    var el = $('page-last');
+    el.textContent = best ? '이 페이지 마지막 수정: ' + best.by + ' · ' + when(best.at) : '';
+    el.hidden = !best;
   }
 
   // ------------------------------------------------------------------ unpublished edits survive closing the window
@@ -459,18 +426,28 @@
 
   // ------------------------------------------------------------------ frame interaction
   var FRAME_CSS = [
-    'html.ltz-editing [data-ltz-e], html.ltz-editing [data-ltz-img], html.ltz-editing [data-ltz-ph] { cursor: pointer !important; }',
-    'html.ltz-editing a, html.ltz-editing button { cursor: pointer; }',
+    'html.ltz-editing [data-ltz-e], html.ltz-editing [data-ltz-ph] { cursor: text !important; }',
+    'html.ltz-editing [data-ltz-img] { cursor: pointer !important; }',
     'html.ltz-editing .ltz-hover { outline: 2px dashed #2563eb !important; outline-offset: 3px !important; background-color: rgba(37,99,235,.07) !important; }',
     'html.ltz-editing .ltz-hover-skip { outline: 2px dashed #8b5cf6 !important; outline-offset: 3px !important; }',
-    'html.ltz-editing.ltz-show-all [data-ltz-e], html.ltz-editing.ltz-show-all [data-ltz-img], html.ltz-editing.ltz-show-all [data-ltz-ph] { outline: 1px dashed rgba(37,99,235,.55) !important; outline-offset: 2px; }',
     '[data-ltz-changed] { outline: 2px solid #f59e0b !important; outline-offset: 3px !important; }',
+    '[data-ltz-editing] { outline: 2px solid #2563eb !important; outline-offset: 3px !important; background-color: rgba(37,99,235,.08) !important;',
+    '  cursor: text !important; caret-color: #2563eb; -webkit-user-select: text !important; user-select: text !important; -webkit-user-modify: read-write-plaintext-only; }',
+    '.ltz-inline[data-ltz-editing] { outline-offset: 1px !important; min-width: 1ch; display: inline-block; }',
     'text[data-ltz-changed] { fill: #b45309 !important; }',
     'html.ltz-editing text.ltz-hover { fill: #2563eb !important; }',
-    '.ltz-flash { animation: ltzflash 1.5s ease-out; }',
-    '@keyframes ltzflash { 0%, 40% { box-shadow: 0 0 0 6px rgba(245,158,11,.75); background-color: rgba(245,158,11,.18); } 100% { box-shadow: 0 0 0 0 rgba(245,158,11,0); } }',
-    '#ltz-tip { position: fixed; z-index: 2147483647; pointer-events: none; background: #1d232b; color: #fff; font: 600 12px/1 system-ui, sans-serif;',
-    '  padding: 6px 8px; border-radius: 6px; white-space: nowrap; box-shadow: 0 4px 12px rgba(0,0,0,.25); }'
+    '#ltz-tip { position: fixed; z-index: 2147483647; pointer-events: none; background: #1d232b; color: #fff; font: 600 12px/1.45 system-ui, sans-serif;',
+    '  padding: 6px 9px; border-radius: 6px; white-space: pre; box-shadow: 0 4px 12px rgba(0,0,0,.25); max-width: calc(100vw - 16px); overflow: hidden; text-overflow: ellipsis; }',
+    '#ltz-tip .sub { font-weight: 400; opacity: .8; }',
+    '#ltz-float, #ltz-menu { position: fixed; z-index: 2147483646; background: #fff; border: 1px solid #cfd5df; border-radius: 10px;',
+    '  box-shadow: 0 10px 30px rgba(0,0,0,.22); font: 14px/1.4 system-ui, sans-serif; color: #1d232b; text-align: left; }',
+    '#ltz-float { padding: 10px; display: grid; gap: 6px; }',
+    '#ltz-float span { font-size: 12px; color: #667085; font-weight: 600; }',
+    '#ltz-float small { font-size: 11.5px; color: #667085; }',
+    '#ltz-float input { font: 15px/1.4 system-ui, sans-serif; padding: 8px 10px; border: 2px solid #2563eb; border-radius: 7px; width: 100%; box-sizing: border-box; color: #1d232b; background: #fff; }',
+    '#ltz-menu { padding: 6px; display: grid; min-width: 190px; }',
+    '#ltz-menu button { font: 600 14px/1.3 system-ui, sans-serif; text-align: left; border: 0; background: none; color: #1d232b; padding: 10px 12px; border-radius: 7px; cursor: pointer; }',
+    '#ltz-menu button:hover { background: #eaf1ff; }'
   ].join('\n');
   function injectFrameStyle(doc) {
     if (doc.getElementById('ltz-edit-style')) return;
@@ -483,6 +460,29 @@
     tip.hidden = true;
     doc.body.appendChild(tip);
     applyMode();
+  }
+  function infoOf(p) {
+    if (!p || !reg) return null;
+    if (p.kind === 'image') { var v = reg.imgs.get(p.el); return v ? { file: v.file, item: v.item || v.alt } : null; }
+    var list = reg.texts.get(p.el);
+    return list && list[0] ? { file: list[0].file, item: list[0].item } : null;
+  }
+  function showTip(el, line1, line2) {
+    var tp = el.ownerDocument.getElementById('ltz-tip');
+    if (!tp) return;
+    tp.textContent = line1;
+    if (line2) { var s = el.ownerDocument.createElement('div'); s.className = 'sub'; s.textContent = line2; tp.appendChild(s); }
+    tp.hidden = false;
+    var r = el.getBoundingClientRect(), h = line2 ? 46 : 28;
+    tp.style.left = Math.max(4, Math.min(r.left, el.ownerDocument.documentElement.clientWidth - 280)) + 'px';
+    tp.style.top = (r.top > h + 4 ? r.top - h - 2 : r.bottom + 6) + 'px';
+  }
+  function hideTip() {
+    var tp = cur.doc && cur.doc.getElementById('ltz-tip');
+    if (tp) tp.hidden = true;
+  }
+  function editHint(el, entry) {
+    showTip(el, '✏️ 입력 중 · Enter 저장 · Shift+Enter 줄바꿈 · Esc 취소' + (entry.file === COMMON ? ' · 모든 페이지에 함께 바뀜' : ''), lastEdit(entry.file, entry.item));
   }
   function pick(doc, e) {
     var list = doc.elementsFromPoint ? doc.elementsFromPoint(e.clientX, e.clientY) : [e.target];
@@ -503,29 +503,29 @@
     var t = e.target && e.target.closest ? e.target.closest('[data-ltz-e]') : null;
     return t ? { kind: 'text', el: t } : null;
   }
+  function inEditor(t) {
+    return !!(t && t.closest && (t.closest('#ltz-float') || t.closest('#ltz-menu') || (editing && editing.kind === 'text' && editing.host.contains(t))));
+  }
   function hookFrame(doc) {
     if (doc.__ltzHooked) return;
     doc.__ltzHooked = true;
     var hovered = null;
-    var tip = function () { return doc.getElementById('ltz-tip'); };
     doc.addEventListener('mousemove', function (e) {
       if (mode !== 'edit' || !reg) return;
+      if (editing || doc.getElementById('ltz-menu')) { if (hovered) hovered.classList.remove('ltz-hover', 'ltz-hover-skip'); hovered = null; return; }
       var p = pick(doc, e);
       var el = p ? p.el : null;
       if (hovered && hovered !== el) hovered.classList.remove('ltz-hover', 'ltz-hover-skip');
       hovered = el;
-      var tp = tip();
-      if (!el) { if (tp) tp.hidden = true; return; }
+      if (!el) { hideTip(); return; }
       el.classList.add(p.kind === 'skip' ? 'ltz-hover-skip' : 'ltz-hover');
-      if (tp) {
-        tp.textContent = p.kind === 'skip' ? '🗂 소식·전시회 편집 화면에서 고칩니다 (클릭)' : p.kind === 'image' ? (p.el.hasAttribute('data-cms-icon') ? '🎨 눌러서 아이콘 바꾸기' : '📷 눌러서 사진 바꾸기') : '✏️ 눌러서 고치기';
-        tp.hidden = false;
-        var r = el.getBoundingClientRect();
-        tp.style.left = Math.max(4, Math.min(r.left, doc.documentElement.clientWidth - 260)) + 'px';
-        tp.style.top = (r.top > 30 ? r.top - 28 : r.bottom + 6) + 'px';
-      }
+      var info = infoOf(p);
+      var line = p.kind === 'skip' ? '🗂 소식·전시회 편집 화면에서 고칩니다 (클릭)'
+        : p.kind === 'image' ? (p.el.hasAttribute('data-cms-icon') ? '🎨 눌러서 아이콘 바꾸기' : '📷 눌러서 사진 바꾸기')
+        : '✏️ 눌러서 바로 고치기' + (info && info.file === COMMON ? ' · 모든 페이지 공통' : '');
+      showTip(el, line, info ? lastEdit(info.file, info.item) : '');
     }, true);
-    doc.addEventListener('mouseleave', function () { var tp = tip(); if (tp) tp.hidden = true; });
+    doc.addEventListener('mouseleave', hideTip);
     var block = function (e) {
       if (mode !== 'edit') return;
       e.preventDefault();
@@ -534,24 +534,55 @@
     };
     doc.addEventListener('click', function (e) {
       if (mode !== 'edit') return;
+      var mb = e.target.closest && e.target.closest('#ltz-menu button');
+      if (mb) { block(e); closeMenu(doc); mb.__run(); return; }
+      if (inEditor(e.target)) { e.stopPropagation(); e.stopImmediatePropagation(); if (e.target.closest('a,button,summary,label')) e.preventDefault(); return; }
       block(e);
+      closeMenu(doc);
+      if (editing) finishEdit(true);
       if (!reg) return;
       var p = pick(doc, e);
       if (!p) {
         if (e.target.closest && e.target.closest('a[href]')) toast('다른 페이지로 가려면 위쪽 "👆 둘러보기"를 누르거나 페이지를 고르세요.');
         return;
       }
-      if (hovered) hovered.classList.remove('ltz-hover', 'ltz-hover-skip');
-      if (tip()) tip().hidden = true;
+      if (hovered) { hovered.classList.remove('ltz-hover', 'ltz-hover-skip'); hovered = null; }
+      hideTip();
       if (p.kind === 'skip') return openSkip(p.el);
-      openDrawer(p);
+      if (p.kind === 'image') return startImage(p.el);
+      startText(p.el, e);
     }, true);
-    ['submit', 'auxclick', 'dblclick'].forEach(function (t) { doc.addEventListener(t, block, true); });
+    // While typing: Enter saves, Esc puts the old wording back; the page's own keyboard handlers stay out of it.
+    doc.addEventListener('keydown', function (e) {
+      if (!editing) { if (e.key === 'Escape') closeMenu(doc); return; }
+      if (e.isComposing || e.keyCode === 229) { e.stopPropagation(); return; }
+      if (e.key === 'Enter' && e.shiftKey && editing.kind === 'text') { e.stopPropagation(); return; }
+      if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); finishEdit(true); }
+      else if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); finishEdit(false); }
+      else e.stopPropagation();
+    }, true);
+    ['keyup', 'keypress'].forEach(function (t) { doc.addEventListener(t, function (e) { if (editing) e.stopPropagation(); }, true); });
+    doc.addEventListener('paste', function (e) {
+      if (!editing || editing.kind !== 'text') return;
+      e.preventDefault();
+      var t = norm((e.clipboardData || window.clipboardData).getData('text'));
+      doc.execCommand('insertText', false, t);
+    }, true);
+    doc.addEventListener('drop', function (e) { if (editing) e.preventDefault(); }, true);
+    ['submit', 'auxclick', 'dblclick'].forEach(function (t) { doc.addEventListener(t, function (e) { if (!inEditor(e.target)) block(e); }, true); });
     // Text the page's own scripts add later (menus, sliders) is picked up on the next scan.
     var timer = null;
-    new MutationObserver(function () {
+    var rescan = function () {
       clearTimeout(timer);
-      timer = setTimeout(function () { if (cur.doc === doc && reg && !$('drawer').classList.contains('open')) scan(doc); }, 600);
+      timer = setTimeout(function () {
+        if (cur.doc !== doc || !reg) return;
+        if (editing || doc.getElementById('ltz-menu')) { rescan(); return; }
+        scan(doc);
+      }, 600);
+    };
+    new MutationObserver(function (list) {
+      if (list.every(function (m) { var t = m.target; return t.id === 'ltz-tip' || (t.closest && t.closest('#ltz-tip,#ltz-float,#ltz-menu')); })) return;
+      rescan();
     }).observe(doc.body, { childList: true, subtree: true });
   }
   function applyMode() {
@@ -575,125 +606,276 @@
     window.open(url, '_blank', 'noopener');
   }
 
-  // ------------------------------------------------------------------ drawer
+  // ------------------------------------------------------------------ editing right on the page
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function textField(entry, i, label) {
-    var c = current(entry.file, entry.item);
-    var tr = c.tr || entry.item.tr || {};
-    var h = '<div class="field" data-i="' + i + '">' +
-      '<p class="where">' + esc(label || entry.item.where) + (entry.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
-      '<label class="lbl" for="ko-' + i + '">한국어 <small data-len="' + i + '">' + (c.ko || '').length + '자 (원래 ' + entry.item.base.length + '자)</small></label>' +
-      '<textarea class="ko" id="ko-' + i + '" rows="' + Math.min(8, Math.max(2, Math.ceil((c.ko || '').length / 34))) + '">' + esc(c.ko) + '</textarea>' +
-      (c.ko !== entry.item.base ? '<p class="orig">처음 문구: ' + esc(entry.item.base) + '</p>' : '') +
-      '<div class="row">' + (c.ko !== entry.item.base ? '<button type="button" class="link-btn" data-reset="' + i + '">처음 문구로 되돌리기</button>' : '') +
-      '<span class="muted">비우면 화면에서 이 문구가 사라집니다.</span></div>' +
-      '<details class="tr-box"' + (c.ko !== entry.item.base ? ' open' : '') + '><summary>외국어 번역 (영어·중국어·일본어·힌디어·스페인어)</summary>' +
-      '<p class="tr-note" data-note="' + i + '" hidden>한국어를 고쳤습니다. 번역도 고쳐 주세요. 그대로 두면 외국어 페이지에는 고친 한국어가 보입니다.</p>';
-    LANGS.forEach(function (l) {
-      h += '<label class="lbl" for="tr-' + i + '-' + l[0] + '">' + l[1] + '</label>' +
-        '<textarea class="tr" id="tr-' + i + '-' + l[0] + '" data-lang="' + l[0] + '" rows="1">' + esc(tr[l[0]] || '') + '</textarea>';
-    });
-    return h + '</details></div>';
+  var editing = null;   // the text being typed in: {kind: 'text'|'field'|'float', host, entry, before, ...}
+  function caretNode(doc, x, y) {
+    try {
+      if (doc.caretRangeFromPoint) { var r = doc.caretRangeFromPoint(x, y); return r && r.startContainer; }
+      if (doc.caretPositionFromPoint) { var p = doc.caretPositionFromPoint(x, y); return p && p.offsetNode; }
+    } catch (e) { /* ignore */ }
+    return null;
   }
-  function openDrawer(p) {
-    var body = $('drawer-body');
-    var entries = [];
-    var off = p.offscreen ? '<p class="warn small">이 문구는 지금 화면에 보이지 않는 곳에 있습니다 (채팅 대화, 검색 결과, 접힌 메뉴, 휴대폰 화면 등). 고치면 그 자리에 바뀝니다.</p>' : '';
-    if (p.kind === 'image') {
-      var info = p.info || reg.imgs.get(p.el);
-      drawerTarget = { kind: 'image', el: p.el, info: info, upload: null };
-      var h = '';
-      var isIcon = !!info.icon;
-      var word = isIcon ? '아이콘' : '사진';
-      if (info.item) {
-        var c = current(info.file, info.item);
-        var shown = c.upload ? c.upload.url : !p.el ? (isIcon ? '' : BASE + c.ko) : p.el.tagName.toLowerCase() === 'svg'
-          ? 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(new XMLSerializer().serializeToString(p.el))
-          : p.el.currentSrc || p.el.src;
-        h += '<div class="field"><p class="where">' + esc(info.item.where) + (info.file === COMMON ? ' · <b>모든 페이지에 함께 바뀝니다</b>' : '') + '</p>' +
-          '<img class="img-prev' + (isIcon ? ' icon-prev' : '') + '" id="img-prev" alt="" src="' + esc(shown) + '">' +
-          '<div class="row"><label class="btn"><input type="file" id="img-file" accept="image/jpeg,image/png,image/webp' + (isIcon ? ',image/svg+xml' : '') + '" hidden>' +
-          (isIcon ? '🎨 새 아이콘 고르기' : '📷 새 사진 고르기') + '</label>' +
-          (c.ko !== info.item.base ? '<button type="button" class="link-btn" id="img-reset">처음 ' + word + '으로 되돌리기</button>' : '') + '</div>' +
-          (isIcon
-            ? '<p class="muted">SVG·PNG·WebP (배경이 투명한 것). 같은 아이콘이 이 페이지의 다른 곳에도 있으면 함께 바뀝니다. 지금 아이콘의 색은 홈페이지 디자인이 정한 색이고, 올린 그림은 그 색 그대로 보입니다.</p></div>'
-            : '<p class="muted">JPG·PNG·WebP. 큰 사진은 가로 1600px로 줄여서 올립니다. 회사가 찍었거나 사용 허락을 받은 사진만 올려 주세요.</p></div>');
-      } else {
-        h += '<p class="muted">이 사진은 바꿀 수 없고, 설명만 고칠 수 있습니다.</p>';
-      }
-      if (info.alt) {
-        entries.push({ file: info.file, item: info.alt, key: key(info.file, 'text', info.alt.base) });
-        h += textField(entries[0], 0, '사진 설명 (사진을 볼 수 없는 사람과 검색엔진이 읽는 글)');
-      }
-      body.innerHTML = off + h;
-      $('drawer-title').textContent = word + ' 바꾸기';
-      var f = $('img-file');
-      if (f) f.onchange = function () { if (f.files[0]) prepareImage(f.files[0]); };
-      var rs = $('img-reset');
-      if (rs) rs.onclick = function () {
-        drawerTarget.upload = 'reset';
-        if (!isIcon) $('img-prev').src = BASE + info.item.base;
-        else toast('게시하면 처음 아이콘으로 돌아갑니다.');
-      };
-    } else {
-      var seen = {};
-      (p.entries || reg.texts.get(p.el) || []).forEach(function (e) { if (!seen[e.key]) { seen[e.key] = 1; entries.push(e); } });
-      drawerTarget = { kind: 'text', el: p.el };
-      body.innerHTML = off + entries.map(function (e, i) { return textField(e, i, entries.length > 1 ? e.item.where.split(' · ')[0] + ' · ' + (i + 1) + '번째 부분' : null); }).join('');
-      $('drawer-title').textContent = entries.length > 1 ? '문구 고치기 (' + entries.length + '개)' : '문구 고치기';
+  function entryAt(el, e) {
+    var list = reg.texts.get(el) || [];
+    if (list.length < 2 || !e) return list[0];
+    var n = caretNode(el.ownerDocument, e.clientX, e.clientY);
+    for (var i = 0; i < list.length; i++) if (list[i].node && list[i].node === n) return list[i];
+    return list[0];
+  }
+  function startText(el, e) {
+    var entry = entryAt(el, e);
+    if (!entry) return;
+    var doc = el.ownerDocument;
+    var before = current(entry.file, entry.item).ko || '';
+    if (entry.attr) return editField(el, entry, before);
+    if (el.namespaceURI === 'http://www.w3.org/2000/svg' || el.closest('svg')) {
+      return floatEdit(el, before, '그림 속 글자', function (v) { if (v != null) commitText(entry, v); });
     }
-    drawerTarget.entries = entries;
-    wireTextFields(entries);
-    $('drawer').classList.add('open');
-    $('drawer').setAttribute('aria-hidden', 'false');
-    var first = body.querySelector('textarea.ko');
-    if (first && p.kind !== 'image') { first.focus(); first.setSelectionRange(first.value.length, first.value.length); }
+    var host, keep = null;
+    if (entry.whole) {
+      host = el;
+      keep = el.innerHTML;
+      el.textContent = before;   // count-up numbers and the like become plain text while typing
+    } else {
+      var node = entry.node;
+      if (!node || !node.isConnected) return;
+      var m = /^(\s*)[\s\S]*?(\s*)$/.exec(node.data);
+      host = doc.createElement('span');
+      host.className = 'ltz-inline';
+      host.textContent = node.data.trim();
+      var par = node.parentNode;
+      if (m[1]) par.insertBefore(doc.createTextNode(m[1]), node);
+      par.insertBefore(host, node);
+      if (m[2]) par.insertBefore(doc.createTextNode(m[2]), node);
+      par.removeChild(node);
+    }
+    host.setAttribute('contenteditable', 'plaintext-only');
+    if (host.contentEditable !== 'plaintext-only') host.setAttribute('contenteditable', 'true');
+    host.setAttribute('data-ltz-editing', '');
+    host.spellcheck = false;
+    editing = { kind: 'text', host: host, entry: entry, before: before, keep: keep };
+    host.addEventListener('blur', onEditBlur);
+    host.focus();
+    // Put the cursor where the person clicked.
+    var sel = doc.getSelection(), r = null;
+    try {
+      if (e && doc.caretRangeFromPoint) r = doc.caretRangeFromPoint(e.clientX, e.clientY);
+      else if (e && doc.caretPositionFromPoint) { var cp = doc.caretPositionFromPoint(e.clientX, e.clientY); if (cp) { r = doc.createRange(); r.setStart(cp.offsetNode, cp.offset); } }
+    } catch (x) { r = null; }
+    if (!r || !host.contains(r.startContainer)) { r = doc.createRange(); r.selectNodeContents(host); r.collapse(false); }
+    sel.removeAllRanges();
+    sel.addRange(r);
+    editHint(host, entry);
   }
-  function wireTextFields(entries) {
-    entries.forEach(function (e, i) {
-      var ko = $('ko-' + i);
-      if (!ko) return;
-      var touched = {};
-      var trs = document.querySelectorAll('#drawer-body [data-i="' + i + '"] textarea.tr');
-      trs.forEach(function (t) { t.addEventListener('input', function () { touched[t.dataset.lang] = 1; t.classList.remove('stale'); }); });
-      ko.addEventListener('input', function () {
-        var len = document.querySelector('[data-len="' + i + '"]');
-        if (len) len.textContent = ko.value.trim().length + '자 (원래 ' + e.item.base.length + '자)';
-        var changed = ko.value.trim() !== current(e.file, e.item).ko.trim();
-        var note = document.querySelector('[data-note="' + i + '"]');
-        if (note) note.hidden = !changed;
-        if (changed) ko.closest('.field').querySelector('details').open = true;
-        trs.forEach(function (t) { t.classList.toggle('stale', changed && !touched[t.dataset.lang]); });
+  // Input boxes: their grey hint text (placeholder) is typed into the box itself.
+  function editField(el, entry, before) {
+    el.value = before;
+    el.setAttribute('placeholder', '');
+    el.setAttribute('data-ltz-editing', '');
+    editing = { kind: 'field', host: el, entry: entry, before: before };
+    el.addEventListener('blur', onEditBlur);
+    el.focus();
+    el.select();
+    editHint(el, entry);
+  }
+  // Text that cannot be typed into where it is (letters inside a drawing, a photo's description): a small box right there.
+  function floatEdit(el, before, label, done) {
+    var doc = el.ownerDocument, r = el.getBoundingClientRect();
+    var box = doc.createElement('div');
+    box.id = 'ltz-float';
+    box.innerHTML = '<span></span><input type="text" spellcheck="false"><small>Enter 저장 · Esc 취소</small>';
+    box.firstChild.textContent = label;
+    doc.body.appendChild(box);
+    var w = Math.min(doc.documentElement.clientWidth - 16, Math.max(260, r.width + 40));
+    box.style.width = w + 'px';
+    box.style.left = Math.max(8, Math.min(r.left, doc.documentElement.clientWidth - w - 8)) + 'px';
+    box.style.top = (r.bottom + 90 < doc.documentElement.clientHeight ? r.bottom + 8 : Math.max(8, r.top - 86)) + 'px';
+    var inp = box.querySelector('input');
+    inp.value = before;
+    editing = { kind: 'float', host: inp, box: box, before: before, done: done };
+    inp.addEventListener('blur', onEditBlur);
+    inp.focus();
+    inp.select();
+  }
+  function onEditBlur() { finishEdit(true); }
+  function finishEdit(save) {
+    var ed = editing;
+    if (!ed) return;
+    editing = null;
+    var host = ed.host;
+    host.removeEventListener('blur', onEditBlur);
+    host.removeAttribute('data-ltz-editing');
+    hideTip();
+    if (ed.kind === 'float') {
+      var v = host.value;
+      ed.box.remove();
+      ed.done(save ? v : null);
+      return;
+    }
+    if (ed.kind === 'field') {
+      var typedF = tidy(host.value);
+      host.value = '';
+      host.setAttribute('placeholder', save ? typedF : ed.before);
+      if (save) commitText(ed.entry, typedF);
+      return;
+    }
+    host.removeAttribute('contenteditable');
+    var typed = tidy(host.innerText != null ? host.innerText : host.textContent);
+    if (ed.entry.whole) {
+      if (!save || typed === tidy(ed.before)) host.innerHTML = ed.keep;
+    } else {
+      var n = host.ownerDocument.createTextNode(save ? typed : ed.before);
+      host.replaceWith(n);
+      var list = reg.nodesByKey.get(ed.entry.key) || [];
+      var i = list.indexOf(ed.entry.node);
+      if (i >= 0) list[i] = n; else list.push(n);
+      ed.entry.node = n;
+    }
+    if (save) commitText(ed.entry, typed);
+  }
+  function commitText(entry, ko) {
+    ko = tidy(ko);
+    var k = entry.key, before = current(entry.file, entry.item).ko || '';
+    if (ko === tidy(before)) { showText(k, before); return; }
+    if (!ko && !confirm('이 문구를 지울까요?\n외국어 페이지에서도 함께 사라집니다.')) { showText(k, before); return; }
+    var c = setChange(entry.file, entry.item, ko, null);
+    showText(k, ko);
+    if (ko) reg.idx[entry.file].text.set(norm(ko), entry.item);
+    markChanged();
+    updateCount();
+    saveDraft();
+    if (c) autoTranslate(c); else setStatus('게시된 문구로 되돌렸습니다', 'ok');
+  }
+
+  // ------------------------------------------------------------------ automatic translation
+  // A Korean change is sent to the login Worker (/translate, Workers AI) for the five other languages.
+  // Going back to the original wording takes the original translations again.
+  var baseSnap = {};
+  function snapTr(file, base) {
+    var p = baseSnap[file] || (baseSnap[file] = readFile('content/_base/' + file + '.json').then(JSON.parse).catch(function () { return {}; }));
+    return p.then(function (s) { return (s.tr || {})[base] || null; });
+  }
+  var trSeq = 0;
+  function autoTranslate(c) {
+    if (c.type !== 'text') return Promise.resolve();
+    var mine = c.trJob = ++trSeq;
+    var live = function () { return c.trJob === mine && changes.get(key(c.file, c.type, c.base)) === c; };
+    var done = function (tr) {
+      if (!live()) return;
+      c.tr = tr; c.trState = 'ok'; c.trError = '';
+      saveDraft();
+      setStatus('✓ 외국어 5개 자동 번역 완료', 'ok');
+    };
+    if (!c.ko) { done({ en: '', zh: '', ja: '', hi: '', es: '' }); return Promise.resolve(); }
+    c.trState = 'busy';
+    setStatus('외국어 5개로 자동 번역하는 중…', 'busy');
+    var job = c.ko === c.base ? snapTr(c.file, c.base) : Promise.resolve(null);
+    return job.then(function (orig) {
+      if (orig) return { tr: orig };
+      return fetch(AUTH + '/translate', {
+        method: 'POST', cache: 'no-store',
+        headers: { 'content-type': 'application/json', Authorization: (loginMode === 'email' ? 'Bearer ' : 'token ') + token },
+        body: JSON.stringify({ text: c.ko, langs: LANGS.map(function (l) { return l[0]; }) })
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (d) {
+          if (!r.ok || !d.tr) throw new Error(d.message || ('번역 서버 ' + r.status));
+          return d;
+        });
       });
-      var rb = document.querySelector('[data-reset="' + i + '"]');
-      if (rb) rb.onclick = function () { ko.value = e.item.base; ko.dispatchEvent(new Event('input')); };
+    }).then(function (d) { done(d.tr); }).catch(function (e) {
+      if (!live()) return;
+      c.trState = 'fail';
+      c.trError = e.message === 'Failed to fetch' ? '번역 서버에 연결하지 못했습니다' : e.message;
+      saveDraft();
+      setStatus('자동 번역을 못 했습니다', 'bad');
+      toast('자동 번역을 못 했습니다: ' + c.trError + ' — 게시할 때 한 번 더 시도합니다.');
     });
   }
-  function closeDrawer() {
-    $('drawer-apply').hidden = false;
-    $('drawer').classList.remove('open');
-    $('drawer').setAttribute('aria-hidden', 'true');
-    drawerTarget = null;
+
+  // ------------------------------------------------------------------ photos and icons
+  function startImage(el) {
+    var info = reg.imgs.get(el);
+    if (!info) return;
+    var word = info.icon ? '아이콘' : '사진';
+    var opts = [];
+    if (info.item) opts.push([info.icon ? '🎨 새 아이콘 고르기' : '📷 새 사진 고르기', function () { chooseImage(info); }]);
+    if (info.item && current(info.file, info.item).ko !== info.item.base) {
+      opts.push(['↩ 처음 ' + word + '으로', function () {
+        setChange(info.file, info.item, info.item.base, null);
+        if (!info.icon) swapImage(info, BASE + info.item.base); else toast('게시하면 처음 아이콘으로 돌아갑니다.');
+        afterImage();
+      }]);
+    }
+    if (info.alt) {
+      opts.push(['📝 사진 설명 고치기', function () {
+        var entry = { file: info.file, item: info.alt, key: key(info.file, 'text', info.alt.base) };
+        floatEdit(el, current(info.file, info.alt).ko || '', '사진 설명 (검색엔진과 눈이 불편한 분이 읽는 글)', function (v) { if (v != null) commitText(entry, v); });
+      }]);
+    }
+    if (!opts.length) return;
+    if (opts.length === 1) { opts[0][1](); return; }
+    openMenu(el, opts);
+  }
+  function openMenu(el, opts) {
+    var doc = el.ownerDocument;
+    closeMenu(doc);
+    var m = doc.createElement('div');
+    m.id = 'ltz-menu';
+    opts.forEach(function (o) {
+      var b = doc.createElement('button');
+      b.type = 'button';
+      b.textContent = o[0];
+      b.__run = o[1];
+      m.appendChild(b);
+    });
+    doc.body.appendChild(m);
+    var r = el.getBoundingClientRect();
+    m.style.left = Math.max(8, Math.min(r.left + 8, doc.documentElement.clientWidth - m.offsetWidth - 8)) + 'px';
+    m.style.top = Math.max(8, Math.min(r.top + 8, doc.documentElement.clientHeight - m.offsetHeight - 8)) + 'px';
+  }
+  function closeMenu(doc) {
+    var m = (doc || cur.doc) && (doc || cur.doc).getElementById('ltz-menu');
+    if (m) m.remove();
+  }
+  var imgTarget = null;
+  function chooseImage(info) {
+    imgTarget = info;
+    var f = $('img-file');
+    f.value = '';
+    f.accept = 'image/jpeg,image/png,image/webp' + (info.icon ? ',image/svg+xml' : '');
+    f.click();
   }
   function stampName(prefix, ext) {
     var d = new Date(), pad = function (n) { return String(n).padStart(2, '0'); };
     var stamp = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + '-' + pad(d.getHours()) + pad(d.getMinutes()) + pad(d.getSeconds());
     return prefix + '-' + stamp + '-' + Math.random().toString(36).slice(2, 6) + '.' + ext;
   }
-  function prepareImage(file) {
-    var isIcon = drawerTarget && drawerTarget.info && drawerTarget.info.icon;
-    if (isIcon && file.type === 'image/svg+xml') {
+  function useUpload(info, blob, ext) {
+    var name = stampName(info.icon ? 'icon' : 'photo', ext);
+    var up = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
+    setChange(info.file, info.item, up.src, null, up);
+    swapImage(info, up.url);
+    afterImage();
+    toast((info.icon ? '아이콘' : '사진') + '을 바꿨습니다. 오른쪽 위 "게시하기"를 누르면 홈페이지에 올라갑니다.');
+  }
+  function afterImage() {
+    markChanged();
+    updateCount();
+    saveDraft();
+    setStatus('');
+  }
+  function prepareImage(file, info) {
+    if (!info || !info.item) return;
+    if (info.icon && file.type === 'image/svg+xml') {
       file.text().then(function (txt) {
         if (!/<svg[\s>]/i.test(txt) || /<script|on\w+\s*=|javascript:/i.test(txt)) { toast('이 SVG 파일은 쓸 수 없습니다. 다른 파일로 해 주세요.'); return; }
-        var blob = new Blob([txt], { type: 'image/svg+xml' });
-        var name = stampName('icon', 'svg');
-        drawerTarget.upload = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
-        $('img-prev').src = drawerTarget.upload.url;
+        useUpload(info, new Blob([txt], { type: 'image/svg+xml' }), 'svg');
       });
       return;
     }
-    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { toast(isIcon ? 'SVG, PNG, WebP 파일만 올릴 수 있습니다.' : 'JPG, PNG, WebP 사진만 올릴 수 있습니다.'); return; }
-    var max = isIcon ? 512 : 1600;
+    if (!/^image\/(jpeg|png|webp)$/.test(file.type)) { toast(info.icon ? 'SVG, PNG, WebP 파일만 올릴 수 있습니다.' : 'JPG, PNG, WebP 사진만 올릴 수 있습니다.'); return; }
+    var max = info.icon ? 512 : 1600;
     setStatus('사진 준비 중…', 'busy');
     createImageBitmap(file).then(function (bmp) {
       var w = bmp.width, h = bmp.height;
@@ -703,63 +885,17 @@
       c.getContext('2d').drawImage(bmp, 0, 0, w, h);
       return new Promise(function (res) { c.toBlob(function (b) { res(b); }, 'image/webp', 0.85); });
     }).then(function (blob) {
-      var ext = blob.type === 'image/webp' ? 'webp' : 'png';
-      var name = stampName(isIcon ? 'icon' : 'photo', ext);
-      drawerTarget.upload = { blob: blob, url: URL.createObjectURL(blob), path: 'deploy/site/assets/media/cms/' + name, src: '/assets/media/cms/' + name };
-      $('img-prev').src = drawerTarget.upload.url;
-      setStatus('');
+      useUpload(info, blob, blob.type === 'image/webp' ? 'webp' : 'png');
     }).catch(function () { setStatus(''); toast('사진을 읽지 못했습니다. 다른 사진으로 해 보세요.'); });
   }
 
   function setChange(file, item, ko, tr, upload) {
     var k = key(file, item.type, item.base);
-    var sameKo = ko === item.ko;
-    var sameTr = !tr || LANGS.every(function (l) { return (tr[l[0]] || '') === ((item.tr || {})[l[0]] || ''); });
-    if (sameKo && sameTr && !upload) { changes.delete(k); return; }
-    changes.set(k, { file: file, type: item.type, base: item.base, where: item.where, ko: ko, tr: tr, upload: upload || null,
-      oldKo: item.ko, trTouched: !sameTr });
-  }
-  function applyDrawer() {
-    var t = drawerTarget;
-    if (!t) return;
-    t.entries.forEach(function (e, i) {
-      var koEl = $('ko-' + i);
-      if (!koEl) return;
-      var tr = {};
-      document.querySelectorAll('#drawer-body [data-i="' + i + '"] textarea.tr').forEach(function (x) { tr[x.dataset.lang] = x.value.trim(); });
-      var ko = koEl.value.trim();
-      var before = current(e.file, e.item).ko;
-      setChange(e.file, e.item, ko, tr);
-      // Show it on the page right away.
-      (reg.nodesByKey.get(e.key) || []).forEach(function (n) {
-        var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data);
-        n.data = ko ? m[1] + ko + m[2] : '';
-      });
-      if (e.attr) e.el.setAttribute(e.attr, ko);
-      ((reg.wholeByKey && reg.wholeByKey.get(e.key)) || []).forEach(function (w) { w.textContent = ko; });
-      if (t.kind === 'image' && t.el && e.item === (t.info && t.info.alt)) t.el.setAttribute('alt', ko);
-      reg.texts.forEach(function (list, el) { list.forEach(function (x) { if (x.key === e.key && x.attr) el.setAttribute(x.attr, ko); }); });
-      if (before !== ko) reindexText(e, before, ko);
-    });
-    if (t.kind === 'image' && t.info.item && t.upload) {
-      var it = t.info.item;
-      if (t.upload === 'reset') {
-        setChange(t.info.file, it, it.base, null);
-        swapImage(t.info, BASE + it.base);
-      } else {
-        setChange(t.info.file, it, t.upload.src, null, t.upload);
-        swapImage(t.info, t.upload.url);
-      }
-    }
-    closeDrawer();
-    markChanged();
-    updateCount();
-    saveDraft();
-    renderList();
-  }
-  function reindexText(e, before, ko) {
-    var idx = reg.idx[e.file];
-    if (ko) idx.text.set(ko, e.item);
+    if (ko === item.ko && !upload) { changes.delete(k); return null; }
+    var c = { file: file, type: item.type, base: item.base, where: item.where, ko: ko, tr: tr || null, upload: upload || null,
+      oldKo: item.ko, by: me, at: new Date().toISOString(), trState: item.type === 'text' ? 'wait' : '' };
+    changes.set(k, c);
+    return c;
   }
   function swapImage(info, url) {
     var k = key(info.file, info.item.type, info.item.base);
@@ -799,17 +935,10 @@
       }
     });
     // Text changed earlier in this session but not yet published: keep showing the new wording.
-    changes.forEach(function (c, k) {
-      if (c.type !== 'text' || c.upload) return;
-      (reg.nodesByKey.get(k) || []).forEach(function (n) {
-        var m = /^(\s*)[\s\S]*?(\s*)$/.exec(n.data);
-        if (n.data.trim() !== c.ko) n.data = c.ko ? m[1] + c.ko + m[2] : '';
-      });
-    });
+    changes.forEach(function (c, k) { if (c.type === 'text' && !(editing && editing.entry && editing.entry.key === k)) showText(k, c.ko); });
   }
   function updateCount() {
     var n = changes.size;
-    if ($('chg-n')) $('chg-n').textContent = n;
     $('publish-btn').disabled = !n || publishing;
     $('publish-btn').textContent = n ? '게시하기 (' + n + '건)' : '게시하기';
   }
@@ -821,18 +950,31 @@
     return p ? (p.url === '/' ? '첫 화면' : cleanTitle(p)) : file;
   }
   function openPublish() {
+    if (editing) finishEdit(true);
     var list = $('publish-list');
-    var stale = 0;
     list.innerHTML = '';
-    changes.forEach(function (c) {
+    var noTr = 0;
+    changes.forEach(function (c, k) {
       var d = document.createElement('div');
+      d.className = 'pub-row';
       var what = c.type === 'image' ? '📷 사진 바꿈' : c.type === 'icon' ? '🎨 아이콘 바꿈' : '<del>' + esc(c.oldKo) + '</del> → <ins>' + esc(c.ko || '(지움)') + '</ins>';
-      d.innerHTML = '<div class="pg">' + esc(titleOf(c.file)) + ' · ' + esc(c.where) + '</div>' + what;
+      var tr = '';
+      if (c.type === 'text' && c.ko) {
+        if (c.trState === 'ok' && c.tr) tr = '<div class="pub-tr">🌐 ' + LANGS.map(function (l) { return '<span><b>' + l[0].toUpperCase() + '</b> ' + esc(c.tr[l[0]] || '—') + '</span>'; }).join('') + '</div>';
+        else { noTr++; tr = '<div class="pub-tr wait">🌐 ' + (c.trState === 'busy' ? '번역하는 중…' : '게시할 때 자동 번역합니다') + '</div>'; }
+      }
+      d.innerHTML = '<div class="pg">' + esc(titleOf(c.file)) + ' · ' + esc(c.where) + '</div>' + what + tr +
+        '<div class="pub-meta">' + esc((c.by || me) + ' · ' + when(c.at)) + '</div>';
+      var x = document.createElement('button');
+      x.type = 'button';
+      x.className = 'link-btn pub-undo';
+      x.textContent = '이 수정 취소';
+      x.onclick = function () { discard(k); d.remove(); if (!changes.size) $('publish-dlg').close('cancel'); };
+      d.appendChild(x);
       list.appendChild(d);
-      if (c.type === 'text' && c.ko && c.ko !== c.oldKo && !c.trTouched) stale++;
     });
-    $('publish-warn').hidden = !stale;
-    $('publish-warn').textContent = '외국어 번역을 고치지 않은 문구가 ' + stale + '개 있습니다. 그 문구는 외국어 페이지에 한국어로 보입니다. 지금 게시하고 번역은 나중에 고쳐도 됩니다.';
+    $('publish-warn').hidden = !noTr;
+    $('publish-warn').textContent = '아직 번역되지 않은 문구 ' + noTr + '개는 게시할 때 자동으로 번역합니다.';
     $('publish-dlg').showModal();
   }
   function b64(blob) {
@@ -854,11 +996,14 @@
     var blobs = {};
     var uploads = todo.filter(function (c) { return c.upload; });
     var missing = [];
+    var stamp = new Date().toISOString();
+    var need = todo.filter(function (c) { return c.type === 'text' && c.ko && c.trState !== 'ok'; });
+    var translated = Promise.all(need.map(autoTranslate)).then(function () { setStatus('게시하는 중…', 'busy'); });
     var upload = uploads.reduce(function (p, c) {
       return p.then(function () { return b64(c.upload.blob); }).then(function (data) {
         return api('/repos/' + REPO + '/git/blobs', { method: 'POST', body: { content: data, encoding: 'base64' } });
       }).then(function (r) { blobs[c.upload.path] = r.sha; });
-    }, Promise.resolve());
+    }, translated);
 
     function attempt(n) {
       var head, baseTree;
@@ -877,6 +1022,8 @@
               if (!it) { missing.push(ch); return; }
               it.ko = ch.ko;
               if (ch.tr) it.tr = Object.assign({}, it.tr || {}, ch.tr);
+              it.by = ch.by || me;      // who changed it (e-mail) and when: shown in the editor
+              it.at = ch.at || stamp;
             });
             files[file] = data;
             return { path: path, mode: '100644', type: 'blob', content: JSON.stringify(data, null, 2) + '\n' };
@@ -887,7 +1034,8 @@
         return api('/repos/' + REPO + '/git/trees', { method: 'POST', body: { base_tree: baseTree, tree: tree } });
       }).then(function (t) {
         var names = Object.keys(byFile).map(titleOf);
-        var msg = '홈페이지 편집: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ' 외 ' + (names.length - 3) + '곳' : '') + ' (' + todo.length + '건)';
+        var msg = '홈페이지 편집: ' + names.slice(0, 3).join(', ') + (names.length > 3 ? ' 외 ' + (names.length - 3) + '곳' : '') + ' (' + todo.length + '건)' +
+          (loginMode === 'email' ? '' : '\n\n편집: ' + me);   // e-mail logins: the login Worker adds the e-mail
         return api('/repos/' + REPO + '/git/commits', { method: 'POST', body: { message: msg, tree: t.sha, parents: [head] } });
       }).then(function (c) {
         return api('/repos/' + REPO + '/git/refs/heads/' + BRANCH, { method: 'PATCH', body: { sha: c.sha, force: false } })
@@ -905,8 +1053,10 @@
       publishing = false;
       updateCount();
       if (missing.length) toast(missing.length + '건은 페이지가 바뀌어 저장하지 못했습니다. 다시 고쳐 주세요.');
+      var noTr = todo.filter(function (c) { return c.type === 'text' && c.ko && c.trState !== 'ok'; }).length;
+      if (noTr) toast('게시했습니다. 다만 ' + noTr + '개 문구는 자동 번역을 못 해서 외국어 페이지에는 아직 반영되지 않습니다. 관리자에게 알려 주세요.');
       watchDeploy(sha);
-      if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); markChanged(); }
+      if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); markChanged(); showPageLast(); }
     }).catch(function (e) {
       publishing = false;
       updateCount();
@@ -936,31 +1086,30 @@
       throw e;
     });
   }
-  function when(iso) {
-    var d = new Date(iso), pad = function (x) { return String(x).padStart(2, '0'); };
-    return d.getFullYear() + '.' + pad(d.getMonth() + 1) + '.' + pad(d.getDate()) + ' ' + pad(d.getHours()) + ':' + pad(d.getMinutes());
+  function whoOf(c) {
+    var m = /^편집:\s*(\S+)/m.exec(c.commit.message || '');
+    if (m) return m[1];
+    var e = c.commit.author && c.commit.author.email;
+    if (e && !/noreply|users\.noreply/.test(e)) return e;
+    return (c.author && c.author.login) || (c.commit.author && c.commit.author.name) || '';
   }
   function openHistory() {
-    closeDrawer();
-    drawerTarget = { kind: 'history', entries: [] };
-    $('drawer-title').textContent = '고친 기록 · 되돌리기';
-    $('drawer-body').innerHTML = '<p class="muted">불러오는 중…</p>';
-    $('drawer-apply').hidden = true;
-    $('drawer').classList.add('open');
-    $('drawer').setAttribute('aria-hidden', 'false');
+    if (editing) finishEdit(true);
+    var body = $('history-body');
+    body.innerHTML = '<p class="muted">불러오는 중…</p>';
+    $('history-dlg').showModal();
     api('/repos/' + REPO + '/commits?sha=' + BRANCH + '&path=content&per_page=30').then(function (list) {
-      if (!list.length) { $('drawer-body').innerHTML = '<p class="muted">아직 고친 기록이 없습니다.</p>'; return; }
-      $('drawer-body').innerHTML = '<p class="muted">게시할 때마다 기록이 남습니다. "되돌리기"를 누르면 그 게시에서 바꾼 글·사진이 바로 전 모습으로 돌아갑니다. 되돌린 것도 기록에 남아서 다시 되돌릴 수 있습니다.</p>' +
-        list.map(function (c, i) {
+      if (!list.length) { body.innerHTML = '<p class="muted">아직 고친 기록이 없습니다.</p>'; return; }
+      body.innerHTML = '<p class="muted">게시할 때마다 누가(이메일)·언제(한국 시간) 고쳤는지 기록이 남습니다. "되돌리기"를 누르면 그 게시에서 바꾼 글·사진이 바로 전 모습으로 돌아갑니다.</p>' +
+        list.map(function (c) {
           var msg = c.commit.message.split('\n')[0];
-          var who = (c.author && c.author.login) || c.commit.author.name;
-          return '<div class="hist"><div class="hist-msg">' + esc(msg) + '</div><div class="hist-meta">' + esc(when(c.commit.author.date)) + ' · ' + esc(who) +
-            '</div><button type="button" class="btn btn-ghost hist-undo" data-sha="' + esc(c.sha) + '" data-msg="' + esc(msg) + '">↩ 되돌리기</button></div>';
+          return '<div class="hist"><div class="hist-msg">' + esc(msg) + '</div><div class="hist-meta"><span>👤 ' + esc(whoOf(c)) + '</span><span>🕒 ' +
+            esc(when(c.commit.author.date)) + '</span></div><button type="button" class="btn btn-ghost hist-undo" data-sha="' + esc(c.sha) + '" data-msg="' + esc(msg) + '">↩ 되돌리기</button></div>';
         }).join('');
-      $('drawer-body').querySelectorAll('.hist-undo').forEach(function (b) {
+      body.querySelectorAll('.hist-undo').forEach(function (b) {
         b.onclick = function () { undo(b.dataset.sha, b.dataset.msg, b); };
       });
-    }).catch(function (e) { $('drawer-body').innerHTML = '<p class="warn">기록을 불러오지 못했습니다: ' + esc(e.message) + '</p>'; });
+    }).catch(function (e) { body.innerHTML = '<p class="warn">기록을 불러오지 못했습니다: ' + esc(e.message) + '</p>'; });
   }
   function undo(sha, msg, btn) {
     if (changes.size) { toast('게시하지 않은 수정이 있습니다. 먼저 게시하거나 취소한 뒤 되돌려 주세요.'); return; }
@@ -987,6 +1136,8 @@
               if (!same(n, a)) { skipped++; return; }          // changed again later: keep the newer wording
               n.ko = b.ko;
               if (b.tr) n.tr = b.tr;
+              n.by = me;
+              n.at = new Date().toISOString();
               restored++;
               touched = true;
             });
@@ -995,11 +1146,11 @@
             return touched ? { path: path, mode: '100644', type: 'blob', content: JSON.stringify(now, null, 2) + '\n' } : null;
           });
         })).then(function (entries) { return entries.filter(Boolean); });
-      }, '되돌리기: ' + msg);
+      }, '되돌리기: ' + msg + (loginMode === 'email' ? '' : '\n\n편집: ' + me));
     }).then(function (newSha) {
       if (!newSha) { setStatus(''); toast(skipped ? '그 뒤에 다시 고친 문구라서 되돌리지 않았습니다.' : '이미 되돌려져 있습니다.'); btn.disabled = false; return; }
       toast(restored + '건을 되돌렸습니다.' + (skipped ? ' (' + skipped + '건은 그 뒤에 다시 고쳐서 그대로 두었습니다)' : ''));
-      closeDrawer();
+      $('history-dlg').close();
       if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); }
       watchDeploy(newSha);
     }).catch(function (e) {
@@ -1068,43 +1219,64 @@
   $('frame').addEventListener('load', onFrameLoad);
   $('page-select').onchange = function () { goTo(this.value); };
   $('mode-edit').onclick = function () { mode = 'edit'; applyMode(); };
-  $('mode-browse').onclick = function () { mode = 'browse'; closeDrawer(); applyMode(); };
-  $('side-q').addEventListener('input', renderList);
-  document.querySelectorAll('.chip').forEach(function (b) {
-    b.onclick = function () {
-      listFilter = b.dataset.f;
-      document.querySelectorAll('.chip').forEach(function (x) { x.classList.toggle('on', x === b); });
-      renderList();
-    };
-  });
-  $('side-list').addEventListener('click', function (e) {
-    var u = e.target.closest('[data-undo]');
-    if (u) { discard(u.dataset.undo); return; }
-    var b = e.target.closest('[data-k]');
-    if (b) openItem(b.dataset.k);
-  });
-  $('side-x').onclick = function () { $('side').hidden = true; $('side-open').hidden = false; };
-  $('side-open').onclick = function () { $('side').hidden = false; $('side-open').hidden = true; };
-  function setView(v) {
-    $('frame-wrap').classList.toggle('mobile', v === 'mobile');
-    $('view-pc').classList.toggle('on', v !== 'mobile'); $('view-pc').setAttribute('aria-pressed', String(v !== 'mobile'));
-    $('view-mobile').classList.toggle('on', v === 'mobile'); $('view-mobile').setAttribute('aria-pressed', String(v === 'mobile'));
-    setTimeout(renderList, 400);
+  $('mode-browse').onclick = function () { if (editing) finishEdit(true); closeMenu(); mode = 'browse'; applyMode(); };
+  $('img-file').onchange = function () { var f = $('img-file').files[0]; if (f && imgTarget) prepareImage(f, imgTarget); };
+
+  // Screen sizes: computer, phones, foldables (folded / unfolded / tri-fold) and tablets (iPad, Galaxy Tab).
+  var VIEWS = [
+    ['pc', '컴퓨터', '💻 컴퓨터 (창 전체)', 0, 0],
+    ['phone', '휴대폰', '📱 휴대폰 (아이폰·갤럭시 S) 390×844', 390, 844],
+    ['phone-s', '휴대폰', '📱 작은 휴대폰 (갤럭시 A·플립) 360×780', 360, 780],
+    ['fold-c', '폴더블', '📱 갤럭시 폴드 접은 화면 344×882', 344, 882],
+    ['fold-o', '폴더블', '📖 갤럭시 폴드 펼친 화면 720×830', 720, 830],
+    ['tri', '폴더블', '📖 트라이폴드 펼친 화면 1080×790', 1080, 790],
+    ['ipad-mini', '태블릿', '📲 아이패드 미니 세로 744×1133', 744, 1133],
+    ['ipad-p', '태블릿', '📲 아이패드 세로 820×1180', 820, 1180],
+    ['ipad-l', '태블릿', '📲 아이패드 가로 1180×820', 1180, 820],
+    ['tab-p', '태블릿', '📲 갤럭시 탭 세로 800×1280', 800, 1280],
+    ['tab-l', '태블릿', '📲 갤럭시 탭 가로 1280×800', 1280, 800],
+    ['ipad-pro', '태블릿', '📲 아이패드 프로 13 가로 1376×1032', 1376, 1032]
+  ];
+  var view = VIEWS[0];
+  (function fillViews() {
+    var sel = $('view-size'), groups = {};
+    VIEWS.forEach(function (v) {
+      var g = groups[v[1]];
+      if (!g) { g = groups[v[1]] = document.createElement('optgroup'); g.label = v[1]; sel.appendChild(g); }
+      var o = document.createElement('option');
+      o.value = v[0];
+      o.textContent = v[2];
+      g.appendChild(o);
+    });
+  })();
+  function fitView() {
+    var wrap = $('frame-wrap'), st = $('stage');
+    if (!view[3]) { wrap.className = 'frame-wrap'; wrap.removeAttribute('style'); $('view-note').hidden = true; return; }
+    var pad = 24, s = Math.min(1, (st.clientWidth - pad * 2) / view[3], (st.clientHeight - pad * 2) / view[4]);
+    wrap.className = 'frame-wrap device' + (view[1] === '태블릿' ? ' tablet' : '');
+    wrap.style.width = view[3] + 'px';
+    wrap.style.height = view[4] + 'px';
+    wrap.style.left = Math.max(pad, (st.clientWidth - view[3] * s) / 2) + 'px';
+    wrap.style.top = pad + 'px';
+    wrap.style.transform = 'scale(' + s + ')';
+    $('view-note').hidden = false;
+    $('view-note').textContent = view[3] + '×' + view[4] + (s < 0.995 ? ' · ' + Math.round(s * 100) + '% 크기로 보는 중' : '');
   }
-  $('view-pc').onclick = function () { setView('pc'); };
-  $('view-mobile').onclick = function () { setView('mobile'); };
+  function setView(id) {
+    view = VIEWS.filter(function (v) { return v[0] === id; })[0] || VIEWS[0];
+    $('view-size').value = view[0];
+    try { localStorage.setItem('ltz-editor-view', view[0]); } catch (e) { /* ignore */ }
+    fitView();
+  }
+  $('view-size').onchange = function () { setView(this.value); };
+  window.addEventListener('resize', fitView);
+  try { setView(localStorage.getItem('ltz-editor-view') || 'pc'); } catch (e) { setView('pc'); }
+
   $('welcome').addEventListener('close', function () { try { localStorage.setItem('ltz-editor-welcome', '1'); } catch (e) { /* ignore */ } });
   $('help-btn').onclick = function () { $('welcome').showModal(); };
-  $('drawer-x').onclick = closeDrawer;
-  $('drawer-cancel').onclick = closeDrawer;
-  $('drawer-apply').onclick = applyDrawer;
   $('publish-btn').onclick = openPublish;
   $('history-btn').onclick = openHistory;
   $('publish-dlg').addEventListener('close', function () { if ($('publish-dlg').returnValue === 'ok') publish(); });
-  document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && $('drawer').classList.contains('open')) closeDrawer();
-    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && $('drawer').classList.contains('open')) applyDrawer();
-  });
   window.addEventListener('beforeunload', function (e) {
     if (changes.size) { e.preventDefault(); e.returnValue = ''; }
   });

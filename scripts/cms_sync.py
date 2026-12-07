@@ -66,6 +66,9 @@ def sync_file(name, url, label, items, D):
         p = prev.pop((kind, base), None)
         if p and edited(p, snap):
             it["ko"] = p.get("ko", base)
+            for f in ("by", "at"):   # who last changed it in the editor, and when
+                if p.get(f):
+                    it[f] = p[f]
             if tr is not None:
                 tb = snap.get("tr", {}).get(base, {})
                 it["tr"] = {l: (p["tr"].get(l, "") if p.get("tr", {}).get(l, "") != tb.get(l, "") else tr[l]) for l in C.LANGS}

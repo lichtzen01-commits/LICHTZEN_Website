@@ -21,6 +21,10 @@
 //   ALLOWED_EMAILS        who may edit: "@company.com" for a whole domain and/or full addresses, comma-separated — login 2
 //   GITHUB_TOKEN          company GitHub token for this repository (Secret, only on the main Worker) — login 2
 //   REPO                  owner/name (optional; default below)
+//
+// Automatic translation (POST /translate): when staff change a Korean sentence, the editor asks this Worker for
+// English, Chinese, Japanese, Hindi and Spanish. It needs a Workers AI binding named AI on the main Worker
+// (Settings > Bindings > Add > Workers AI, variable name AI). Only logged-in editors may use it.
 
 const SCOPE = 'public_repo';
 const DEFAULT_REPO = 'lichtzen01-commits/LICHTZEN_Website';
@@ -34,6 +38,7 @@ export default {
       if (url.pathname === '/callback') return await callback(request, url, env);
       if (url.pathname === '/email-login') return await emailLogin(request, env);
       if (url.pathname.startsWith('/gh/')) return await relay(request, url, env);
+      if (url.pathname === '/translate') return await translate(request, env);
     } catch (e) {
       return json(request, env, 500, { message: '로그인 서버 오류: ' + (e && e.message ? e.message : e) });
     }
@@ -207,6 +212,72 @@ async function relay(request, url, env) {
   ['content-type', 'link', 'etag', 'last-modified'].forEach((h) => { const v = gh.headers.get(h); if (v) out.set(h, v); });
   out.set('cache-control', 'no-store');
   return new Response(gh.body, { status: gh.status, headers: out });
+}
+
+// ------------------------------------------------------------------ automatic translation
+const LANG_NAMES = { en: 'English', zh: 'Simplified Chinese', ja: 'Japanese', hi: 'Hindi', es: 'Spanish' };
+const LLM = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+const MT = '@cf/meta/m2m100-1.2b';
+const editorCache = new Map();   // GitHub token -> time it was checked
+
+// Who may translate: an e-mail login pass, or a GitHub login that can edit this repository.
+async function editorCheck(token, env) {
+  if (String(token).split('.').length === 3) return checkPass(token, env);
+  const seen = editorCache.get(token);
+  if (seen && Date.now() - seen < 600e3) return 'github';
+  const r = await fetch(`https://api.github.com/repos/${env.REPO || DEFAULT_REPO}`, {
+    headers: { authorization: `token ${token}`, accept: 'application/vnd.github+json', 'user-agent': 'ltz-cms-relay' },
+  });
+  const d = r.ok ? await r.json() : null;
+  if (!d || !d.permissions || !d.permissions.push) throw new Error('편집 권한이 없습니다. 다시 로그인해 주세요.');
+  editorCache.set(token, Date.now());
+  return 'github';
+}
+
+async function translate(request, env) {
+  if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(request, env) });
+  if (request.method !== 'POST') return json(request, env, 405, { message: 'POST only' });
+  const m = (request.headers.get('authorization') || '').match(/^(?:bearer|token)\s+(.+)$/i);
+  if (!m) return json(request, env, 401, { message: '로그인이 필요합니다.' });
+  try { await editorCheck(m[1], env); } catch (e) { return json(request, env, 401, { message: e.message }); }
+  if (!env.AI) return json(request, env, 501, { message: '자동 번역이 아직 설정되지 않았습니다 (Workers AI 연결 이름 AI). 관리자에게 알려 주세요.' });
+  let data;
+  try { data = await request.json(); } catch (e) { return json(request, env, 400, { message: '요청 내용이 올바르지 않습니다.' }); }
+  const text = String(data.text || '').trim();
+  const langs = (Array.isArray(data.langs) ? data.langs : Object.keys(LANG_NAMES)).filter((l) => LANG_NAMES[l]);
+  if (!text) return json(request, env, 200, { tr: Object.fromEntries(langs.map((l) => [l, ''])) });
+  if (text.length > 3000) return json(request, env, 400, { message: '문구가 너무 깁니다 (3000자까지).' });
+
+  const out = {};
+  // 1) A language model translates all languages at once and keeps product names, model numbers and units.
+  try {
+    const r = await env.AI.run(LLM, {
+      messages: [
+        { role: 'system', content: 'You translate Korean website text for LICHTZEN, a Korean maker of industrial UV curing systems, UV LED lamps, IR heaters and UV-C disinfection equipment, for B2B buyers. ' +
+          'Translate the user text into: ' + langs.map((l) => `${l} (${LANG_NAMES[l]})`).join(', ') + '. ' +
+          'Keep brand names (LICHTZEN, 리트젠 -> LICHTZEN), model numbers, numbers, units, e-mail addresses and URLs unchanged. Natural, concise marketing tone. ' +
+          'Keep the same length style: a short label stays a short label; do not add explanations. ' +
+          'Reply with only a JSON object whose keys are the language codes and whose values are the translations.' },
+        { role: 'user', content: text },
+      ],
+      max_tokens: Math.min(4000, 400 + text.length * 8),
+      temperature: 0.2,
+    });
+    let reply = r && (r.response ?? r.result ?? r);
+    if (typeof reply !== 'string') reply = JSON.stringify(reply);
+    const j = JSON.parse(reply.slice(reply.indexOf('{'), reply.lastIndexOf('}') + 1));
+    langs.forEach((l) => { if (typeof j[l] === 'string' && j[l].trim() && !/[가-힣]/.test(j[l])) out[l] = j[l].trim(); });
+  } catch (e) { /* fall back below */ }
+  // 2) Whatever is still missing: a translation model, one language at a time.
+  for (const l of langs) {
+    if (out[l]) continue;
+    try {
+      const r = await env.AI.run(MT, { text, source_lang: 'ko', target_lang: l });
+      if (r && r.translated_text) out[l] = String(r.translated_text).trim();
+    } catch (e) { /* leave it empty */ }
+  }
+  if (!Object.keys(out).length) return json(request, env, 502, { message: '자동 번역에 실패했습니다. 잠시 뒤 다시 해 주세요.' });
+  return json(request, env, 200, { tr: out });
 }
 
 function origins(env) {

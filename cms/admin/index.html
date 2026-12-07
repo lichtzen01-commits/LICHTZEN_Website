@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex, nofollow">
   <meta name="referrer" content="same-origin">
   <title>리트젠 홈페이지 편집</title>
-  <link rel="stylesheet" href="editor.css?v=20261207">
+  <link rel="stylesheet" href="editor.css?v=20261207b">
 </head>
 <body>
   <!-- 로그인 -->
@@ -49,12 +49,14 @@
           <button id="mode-edit" type="button" class="seg on" aria-pressed="true" title="글·사진을 눌러서 고칩니다">✏️ 고치기</button>
           <button id="mode-browse" type="button" class="seg" aria-pressed="false" title="링크를 눌러 다른 페이지로 이동합니다">👆 둘러보기</button>
         </div>
-        <div class="mode" role="group" aria-label="화면 크기">
-          <button id="view-pc" type="button" class="seg on" aria-pressed="true" title="컴퓨터 화면">💻</button>
-          <button id="view-mobile" type="button" class="seg" aria-pressed="false" title="휴대폰 화면">📱</button>
-        </div>
+        <label class="view-pick" title="휴대폰·폴더블·태블릿 화면 크기로 보기">
+          <span class="sr">화면 크기</span>
+          <select id="view-size" aria-label="화면 크기"></select>
+        </label>
+        <span id="view-note" class="view-note" hidden></span>
       </div>
       <div class="bar-right">
+        <span id="who-badge" class="who-badge" aria-label="로그인한 계정"><span aria-hidden="true">🔒</span> 로그인 중 <b id="who-badge-name"></b></span>
         <span id="status" class="status" aria-live="polite"></span>
         <button id="history-btn" type="button" class="btn btn-ghost">↩ 고친 기록</button>
         <button id="publish-btn" type="button" class="btn btn-primary" disabled>게시하기</button>
@@ -70,26 +72,8 @@
       </div>
     </header>
     <div id="notice" class="notice" hidden></div>
+    <div id="page-last" class="page-last" hidden></div>
     <div class="work">
-      <!-- 왼쪽: 이 페이지에서 고칠 수 있는 것 -->
-      <aside id="side" class="side" aria-label="고칠 수 있는 문구 목록">
-        <div class="side-head">
-          <div class="side-title">
-            <b>이 페이지 문구 목록</b>
-            <button id="side-x" type="button" class="icon-btn" aria-label="목록 접기" title="목록 접기">⟨</button>
-          </div>
-          <input id="side-q" type="search" placeholder="찾을 문구를 입력 (예: 39개국)" aria-label="문구 찾기">
-          <div class="chips" role="group" aria-label="보기">
-            <button type="button" class="chip on" data-f="page">이 페이지</button>
-            <button type="button" class="chip" data-f="common">모든 페이지 공통</button>
-            <button type="button" class="chip" data-f="hidden">숨은 문구</button>
-            <button type="button" class="chip" data-f="changed">고친 것 <span id="chg-n">0</span></button>
-          </div>
-          <p id="side-help" class="side-help"></p>
-        </div>
-        <div id="side-list" class="side-list" role="list"></div>
-      </aside>
-      <button id="side-open" type="button" class="side-open" hidden title="문구 목록 열기">📋 문구 목록</button>
 
       <main class="stage" id="stage">
         <div class="frame-wrap" id="frame-wrap">
@@ -103,29 +87,28 @@
       <form method="dialog">
         <h2>이렇게 고칩니다</h2>
         <ol class="steps">
-          <li><b>누르기</b> — 홈페이지에서 고칠 글·사진·아이콘을 누릅니다. 마우스를 올리면 <span class="dash">파란 점선</span>이 생깁니다.<br>
-            눌러지지 않는 곳(채팅 대화, 검색 결과 문구, 숨은 메뉴)은 왼쪽 <b>문구 목록</b>에서 찾아 누릅니다.</li>
-          <li><b>고치기</b> — 오른쪽 창에서 한국어를 고치고, 아래 외국어 번역도 고친 뒤 <b>적용</b>. 화면에 바로 보입니다 (주황 테두리 = 아직 게시 전).</li>
-          <li><b>게시하기</b> — 다 고쳤으면 오른쪽 위 <b>게시하기</b>. 3~5분 뒤 홈페이지에 반영됩니다. 잘못 올렸으면 <b>↩ 고친 기록</b>에서 되돌립니다.</li>
+          <li><b>누르고 바로 고치기</b> — 홈페이지의 글을 누르면 그 자리에서 바로 지우고 쓸 수 있습니다. <b>Enter</b>(또는 다른 곳 누르기)로 저장, <b>Esc</b>로 취소합니다.</li>
+          <li><b>외국어는 자동</b> — 한국어를 고치면 영어·중국어·일본어·힌디어·스페인어가 자동으로 번역됩니다.</li>
+          <li><b>사진·아이콘</b> — 누르면 바로 파일 고르는 창이 열립니다.</li>
+          <li><b>게시하기</b> — 다 고쳤으면 오른쪽 위 <b>게시하기</b>. 3~5분 뒤 홈페이지에 반영됩니다. 누가(이메일)·언제 고쳤는지 기록되고, 잘못 올렸으면 <b>↩ 고친 기록</b>에서 되돌립니다.</li>
         </ol>
+        <p class="muted">주황 테두리 = 아직 게시 전. 글에 마우스를 올리면 마지막으로 고친 사람과 시간이 보입니다. 휴대폰·폴드·태블릿 화면은 위쪽 화면 크기에서 고릅니다.</p>
         <p class="muted">게시 전 수정은 이 컴퓨터에 자동으로 임시 저장됩니다. 창을 닫았다가 다시 열어도 이어서 고칠 수 있습니다 (새로 올린 사진은 제외).</p>
         <div class="dlg-foot"><button value="ok" class="btn btn-primary">시작하기</button></div>
       </form>
     </dialog>
 
-    <!-- 고치기 창 -->
-    <aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawer-title">
-      <div class="drawer-head">
-        <h2 id="drawer-title">고치기</h2>
-        <button id="drawer-x" type="button" class="icon-btn" aria-label="닫기">✕</button>
-      </div>
-      <div id="drawer-body" class="drawer-body"></div>
-      <div class="drawer-foot">
-        <span class="kbd-hint">Ctrl+Enter 적용 · Esc 닫기</span>
-        <button id="drawer-cancel" type="button" class="btn btn-ghost">취소</button>
-        <button id="drawer-apply" type="button" class="btn btn-primary">적용</button>
-      </div>
-    </aside>
+    <!-- 사진 고르기 (보이지 않음) -->
+    <input id="img-file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+
+    <!-- 고친 기록 -->
+    <dialog id="history-dlg" class="dlg hist-dlg">
+      <form method="dialog">
+        <h2>고친 기록 · 되돌리기</h2>
+        <div id="history-body" class="history-body"></div>
+        <div class="dlg-foot"><button value="close" class="btn btn-ghost">닫기</button></div>
+      </form>
+    </dialog>
 
     <!-- 게시 확인 -->
     <dialog id="publish-dlg" class="dlg">
@@ -143,6 +126,6 @@
   </section>
 
   <div id="toast" class="toast" role="status" hidden></div>
-  <script src="editor.js"></script>
+  <script src="editor.js?v=20261207b"></script>
 </body>
 </html>

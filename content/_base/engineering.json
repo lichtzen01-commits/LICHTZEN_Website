@@ -329,12 +329,12 @@
       "hi": "विकिरण दूरी और डोज़ की समान आधार पर तुलना",
       "es": "Distancia de irradiación y dosis comparadas con el mismo criterio"
     },
-    "광원별 검토 기준 보기": {
-      "en": "See review criteria by light source",
-      "zh": "查看各光源评估标准",
-      "ja": "光源別の検討基準を見る",
-      "hi": "प्रकाश स्रोत के अनुसार मानदंड देखें",
-      "es": "Ver criterios por fuente de luz"
+    "열유동 해석 사례 보기": {
+      "en": "See thermal and flow analysis cases",
+      "zh": "查看热流分析案例",
+      "ja": "熱流動解析の事例を見る",
+      "hi": "थर्मल और फ्लो विश्लेषण के उदाहरण देखें",
+      "es": "Ver casos de análisis térmico y de flujo"
     },
     "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.": {
       "en": "From lamps to equipment, we make everything at our Gunpo head office and factory.",
@@ -419,6 +419,132 @@
       "ja": "サンプルテストのお問い合わせ",
       "hi": "सैंपल परीक्षण के बारे में पूछें",
       "es": "Consultar una prueba de muestra"
+    },
+    "열유동 해석 사례": {
+      "en": "Thermal and flow analysis cases",
+      "zh": "热流分析案例",
+      "ja": "熱流動解析の事例",
+      "hi": "थर्मल और फ्लो विश्लेषण के उदाहरण",
+      "es": "Casos de análisis térmico y de flujo"
+    },
+    "장비를 만들기 전에 기류와 열의 흐름을 계산해, 냉각 구조와 배치를 정합니다.": {
+      "en": "Before building the equipment, we calculate airflow and heat flow to decide the cooling structure and layout.",
+      "zh": "在制造设备之前，我们计算气流和热流，确定冷却结构和布局。",
+      "ja": "装置を作る前に気流と熱の流れを計算し、冷却構造と配置を決めます。",
+      "hi": "उपकरण बनाने से पहले हम वायु प्रवाह और ऊष्मा प्रवाह की गणना करके कूलिंग संरचना और लेआउट तय करते हैं।",
+      "es": "Antes de fabricar el equipo, calculamos el flujo de aire y de calor para definir la estructura de refrigeración y la disposición."
+    },
+    "영상": {
+      "en": "Video",
+      "zh": "视频",
+      "ja": "動画",
+      "hi": "वीडियो",
+      "es": "Vídeo"
+    },
+    "질소 챔버 유동해석": {
+      "en": "Nitrogen chamber flow analysis",
+      "zh": "氮气腔流动分析",
+      "ja": "窒素チャンバーの流動解析",
+      "hi": "नाइट्रोजन चैंबर फ्लो विश्लेषण",
+      "es": "Análisis de flujo de la cámara de nitrógeno"
+    },
+    "질소 챔버 안에서 질소가 퍼지는 흐름을 입자로 확인합니다.": {
+      "en": "Shows, as particles, how nitrogen spreads inside the nitrogen chamber.",
+      "zh": "以粒子形式查看氮气在氮气腔内的扩散流动。",
+      "ja": "窒素チャンバー内で窒素が広がる流れを粒子で確認します。",
+      "hi": "नाइट्रोजन चैंबर के अंदर नाइट्रोजन के फैलाव को कणों के रूप में दिखाता है।",
+      "es": "Muestra con partículas cómo se dispersa el nitrógeno dentro de la cámara de nitrógeno."
+    },
+    "경화기 램프 냉각 해석": {
+      "en": "Curing lamp cooling analysis",
+      "zh": "固化机灯管冷却分析",
+      "ja": "硬化装置ランプの冷却解析",
+      "hi": "क्योरिंग लैंप कूलिंग विश्लेषण",
+      "es": "Análisis de refrigeración de la lámpara de curado"
+    },
+    "램프 하우징 안의 냉각 공기 흐름과 온도 분포를 확인합니다.": {
+      "en": "Shows the cooling airflow and temperature distribution inside the lamp housing.",
+      "zh": "查看灯罩内的冷却气流和温度分布。",
+      "ja": "ランプハウジング内の冷却空気の流れと温度分布を確認します。",
+      "hi": "लैंप हाउसिंग के अंदर ठंडी हवा का प्रवाह और तापमान वितरण दिखाता है।",
+      "es": "Muestra el flujo de aire de refrigeración y la distribución de temperatura dentro de la carcasa de la lámpara."
+    },
+    "UV LED 수냉 해석": {
+      "en": "UV LED water-cooling analysis",
+      "zh": "UV LED 水冷分析",
+      "ja": "UV LED 水冷解析",
+      "hi": "UV LED वॉटर-कूलिंग विश्लेषण",
+      "es": "Análisis de refrigeración por agua de UV LED"
+    },
+    "UV LED 수냉 블록 안의 냉각수 흐름을 확인합니다.": {
+      "en": "Shows the coolant flow inside the UV LED water-cooling block.",
+      "zh": "查看 UV LED 水冷块内的冷却水流动。",
+      "ja": "UV LED 水冷ブロック内の冷却水の流れを確認します。",
+      "hi": "UV LED वॉटर-कूलिंग ब्लॉक के अंदर कूलेंट का प्रवाह दिखाता है।",
+      "es": "Muestra el flujo de refrigerante dentro del bloque de refrigeración por agua del UV LED."
+    },
+    "건조기 열유동해석 결과": {
+      "en": "Dryer thermal-flow analysis result",
+      "zh": "干燥机热流分析结果",
+      "ja": "乾燥機の熱流動解析の結果",
+      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण का परिणाम",
+      "es": "Resultado del análisis termofluido del secador"
+    },
+    "건조기 열유동해석": {
+      "en": "Dryer thermal-flow analysis",
+      "zh": "干燥机热流分析",
+      "ja": "乾燥機の熱流動解析",
+      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण",
+      "es": "Análisis termofluido del secador"
+    },
+    "건조기 안의 열풍 흐름과 온도 분포를 확인합니다.": {
+      "en": "Shows the hot-air flow and temperature distribution inside the dryer.",
+      "zh": "查看干燥机内的热风流动和温度分布。",
+      "ja": "乾燥機内の熱風の流れと温度分布を確認します。",
+      "hi": "ड्रायर के अंदर गर्म हवा का प्रवाह और तापमान वितरण दिखाता है।",
+      "es": "Muestra el flujo de aire caliente y la distribución de temperatura dentro del secador."
+    },
+    "UV LED 수냉 단면 온도 결과": {
+      "en": "UV LED water-cooling cross-section temperature result",
+      "zh": "UV LED 水冷截面温度结果",
+      "ja": "UV LED 水冷断面の温度の結果",
+      "hi": "UV LED वॉटर-कूलिंग क्रॉस-सेक्शन तापमान का परिणाम",
+      "es": "Resultado de temperatura en la sección de refrigeración por agua de UV LED"
+    },
+    "UV LED 수냉 단면 온도": {
+      "en": "UV LED water-cooling cross-section temperature",
+      "zh": "UV LED 水冷截面温度",
+      "ja": "UV LED 水冷断面の温度",
+      "hi": "UV LED वॉटर-कूलिंग क्रॉस-सेक्शन तापमान",
+      "es": "Temperatura en la sección de refrigeración por agua de UV LED"
+    },
+    "수냉 유로 단면에서 열이 퍼지는 모습을 확인합니다.": {
+      "en": "Shows how heat spreads across a section of the water-cooling channel.",
+      "zh": "查看热量在水冷流道截面中的扩散。",
+      "ja": "水冷流路の断面で熱が広がる様子を確認します。",
+      "hi": "वॉटर-कूलिंग चैनल के क्रॉस-सेक्शन में गर्मी कैसे फैलती है, यह दिखाता है।",
+      "es": "Muestra cómo se propaga el calor en una sección del canal de refrigeración por agua."
+    },
+    "UV LED 공냉 해석 결과": {
+      "en": "UV LED air-cooling analysis result",
+      "zh": "UV LED 风冷分析结果",
+      "ja": "UV LED 空冷解析の結果",
+      "hi": "UV LED एयर-कूलिंग विश्लेषण का परिणाम",
+      "es": "Resultado del análisis de refrigeración por aire de UV LED"
+    },
+    "UV LED 공냉 해석": {
+      "en": "UV LED air-cooling analysis",
+      "zh": "UV LED 风冷分析",
+      "ja": "UV LED 空冷解析",
+      "hi": "UV LED एयर-कूलिंग विश्लेषण",
+      "es": "Análisis de refrigeración por aire de UV LED"
+    },
+    "방열판 사이를 지나는 공기 흐름을 확인합니다.": {
+      "en": "Shows the airflow passing between the heat-sink fins.",
+      "zh": "查看流经散热片之间的气流。",
+      "ja": "放熱フィンの間を通る空気の流れを確認します。",
+      "hi": "हीट-सिंक फिन्स के बीच से गुजरने वाला वायु प्रवाह दिखाता है।",
+      "es": "Muestra el flujo de aire que pasa entre las aletas del disipador."
     },
     "PROJECTS": {
       "en": "",

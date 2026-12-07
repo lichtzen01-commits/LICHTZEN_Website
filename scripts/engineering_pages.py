@@ -84,7 +84,7 @@ STEPS = [
     ("analysis", "02", "ANALYSIS", "해석", "광학·열·기류를 미리 계산해 시행착오를 줄입니다.",
      ["광학 시뮬레이션: 원형·선형·링·듀얼 빔 조사 분포", "방열 설계: 유로를 개선해 팬 수와 LED 온도를 낮춤",
       "질소 챔버의 기류와 냉각 해석", "조사 거리·광량 조건을 같은 기준으로 비교"],
-     ANALYSIS_FX, ("/technology/", "광원별 검토 기준 보기")),
+     ANALYSIS_FX, ("#analysis-cases", "열유동 해석 사례 보기")),
     ("manufacturing", "03", "MANUFACTURING", "제작", "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.",
      ["장비 조립: 15m 조립 라인, 2.8톤 호이스트", "판금 가공: 밀링기 14대", "램프 제조: 진공 배기 시스템 11대",
       "컨베이어: 관계사 오성유니콘, 40m 생산 라인 조립 가능"],
@@ -94,6 +94,32 @@ STEPS = [
       "ISO 9001 품질경영·ISO 14001 환경경영", "ERP로 부품 단위 이력 추적"],
      loop("verify-loop", "LED 가열 헤드로 시료를 시험하는 모습", 720, 480), ("/contact/?need=test&amp;product=%EC%83%98%ED%94%8C+%ED%85%8C%EC%8A%A4%ED%8A%B8", "샘플 테스트 문의")),
 ]
+
+
+# analysis cases: LICHTZEN's own thermal/flow simulation results (열유동해석 진행자료). Descriptions only say what is shown.
+CFD = [
+    ("cfd-n2-chamber", "video", "질소 챔버 유동해석", "질소 챔버 안에서 질소가 퍼지는 흐름을 입자로 확인합니다.", 788, 464),
+    ("cfd-lamp-cooling", "video", "경화기 램프 냉각 해석", "램프 하우징 안의 냉각 공기 흐름과 온도 분포를 확인합니다.", 784, 394),
+    ("cfd-led-water", "video", "UV LED 수냉 해석", "UV LED 수냉 블록 안의 냉각수 흐름을 확인합니다.", 624, 344),
+    ("cfd-dryer", "image", "건조기 열유동해석", "건조기 안의 열풍 흐름과 온도 분포를 확인합니다.", 485, 550),
+    ("cfd-led-water-section", "image", "UV LED 수냉 단면 온도", "수냉 유로 단면에서 열이 퍼지는 모습을 확인합니다.", 442, 386),
+    ("cfd-led-air", "image", "UV LED 공냉 해석", "방열판 사이를 지나는 공기 흐름을 확인합니다.", 703, 598),
+]
+
+
+def cfd_cases():
+    cards = []
+    for name, kind, title, text, w, h in CFD:
+        if kind == "video":
+            media = (f'<video aria-label="{e(title)} 영상" autoplay="" class="eng-loop" height="{h}" loop="" muted="" playsinline="" '
+                     f'poster="{M}{name}.webp" preload="none" width="{w}"><source src="{M}{name}.mp4" type="video/mp4"/></video>'
+                     '<span class="cfd-badge">영상</span>')
+        else:
+            media = f'<img alt="{e(title)} 결과" decoding="async" height="{h}" loading="lazy" src="{M}{name}.webp" width="{w}"/>'
+        cards.append(f'<figure class="cfd-card mv"><div class="cfd-media">{media}</div>'
+                     f'<figcaption><strong>{title}</strong><span>{text}</span></figcaption></figure>')
+    return section(head("ANALYSIS", "열유동 해석 사례", "장비를 만들기 전에 기류와 열의 흐름을 계산해, 냉각 구조와 배치를 정합니다.")
+                   + f'<div class="cfd-grid">{"".join(cards)}</div>', "eng-cfd-sec", "analysis-cases")
 
 
 def engineering():
@@ -118,6 +144,7 @@ def engineering():
                 "엔지니어링", img("hero", "장비 제어반을 확인하는 리트젠 엔지니어", 1120, 630, eager=True))
             + section(stats + flow, "eng-intro")
             + section(head("PROCESS", "4단계 엔지니어링", "각 단계의 결과를 다음 단계의 기준으로 넘겨, 처음 정한 공정 조건이 장비까지 이어지게 합니다.") + steps, "eng-steps-sec")
+            + cfd_cases()
             + section(head("PROJECTS", "엔지니어링으로 만든 장비", "디스플레이·반도체·배터리·자동차 공정에 맞춰 수행한 장비 사례입니다.")
                       + f'<div class="eng-cases">{feats}</div><p class="eng-more">{link("/projects/", "프로젝트 전체 보기")}</p>', "pale")
             + section(head("RESOURCES", "설계 전에 먼저 확인해 보세요") + f'<div class="eng-tools">{tools}</div>')

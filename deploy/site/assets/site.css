@@ -2083,3 +2083,20 @@ html body .contact-footer .footer-bottom{width:calc(100% - 112px);max-width:var(
 @media(min-width:901px){.home-page .home-expo{min-height:100vh;display:flex;align-items:center;box-sizing:border-box}.home-page .home-expo>.container{width:calc(100% - 112px)}}
 @media(min-width:901px) and (max-width:1200px){.home-page .home-expo>.container{width:calc(100% - 64px)}}
 @media(min-width:1800px) and (min-height:1050px){.home-page .home-expo{min-height:calc(100vh / var(--z))}}
+/* Home, desktop: cards in the one-screen sections grow with the screen height */
+@media(min-width:901px){
+.home-page{--hv:calc(100vh / var(--z,1))}
+.home-page .home-projects .section-head,.home-page .home-expo .section-head{margin-bottom:clamp(28px,calc(var(--hv) * .05),56px)}
+.home-page .home-projects .section-head h2,.home-page .home-expo .section-head h2{font-size:clamp(28px,calc(var(--hv) * .042),42px)}
+.home-page .home-projects .section-head p,.home-page .home-expo .section-head p{font-size:clamp(15px,calc(var(--hv) * .02),19px)}
+.home-page .home-prj-grid{gap:clamp(16px,calc(var(--hv) * .028),28px)}
+.home-page .home-prj-grid .prj-card{min-height:clamp(240px,calc(var(--hv) * .4),420px);padding:clamp(24px,calc(var(--hv) * .04),40px);gap:clamp(14px,calc(var(--hv) * .024),22px);border-radius:22px}
+.home-page .home-prj-grid .prj-card h3{font-size:clamp(20px,calc(var(--hv) * .03),28px)}
+.home-page .home-prj-grid .prj-card li{font-size:clamp(13px,calc(var(--hv) * .018),16px);padding:6px 11px}
+.home-page .home-prj-grid .prj-light{font-size:clamp(12px,calc(var(--hv) * .015),14px)}
+.home-page .home-prj-grid .inline-link{font-size:clamp(14px,calc(var(--hv) * .018),16px)}
+.home-page .home-expo-list{gap:clamp(14px,calc(var(--hv) * .024),24px)}
+.home-page .home-expo-list li{min-height:clamp(120px,calc(var(--hv) * .19),210px);padding:clamp(20px,calc(var(--hv) * .032),32px);gap:clamp(8px,calc(var(--hv) * .012),12px);border-radius:20px}
+.home-page .home-expo-list strong{font-size:clamp(17px,calc(var(--hv) * .025),23px)}
+.home-page .home-expo-list em,.home-page .home-expo-list .expo-year{font-size:clamp(14px,calc(var(--hv) * .018),16px)}
+}

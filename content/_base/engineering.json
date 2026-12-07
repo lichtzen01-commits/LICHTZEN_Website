@@ -273,26 +273,12 @@
       "hi": "3D लैंप डिज़ाइनर खोलें",
       "es": "Abrir el diseñador de lámparas 3D"
     },
-    "조사 폭": {
-      "en": "Irradiation width",
-      "zh": "照射宽度",
-      "ja": "照射幅",
-      "hi": "विकिरण चौड़ाई",
-      "es": "Ancho de irradiación"
-    },
-    "조도 분포": {
-      "en": "Irradiance profile",
-      "zh": "照度分布",
-      "ja": "照度分布",
-      "hi": "इर्रेडियंस प्रोफ़ाइल",
-      "es": "Perfil de irradiancia"
-    },
-    "광학 시뮬레이션으로 조사 폭 안의 조도 분포를 미리 확인합니다. (설명용 그림)": {
-      "en": "Optical simulation shows the irradiance profile across the irradiation width in advance. (Illustration)",
-      "zh": "通过光学仿真预先确认照射宽度内的照度分布。（示意图）",
-      "ja": "光学シミュレーションで照射幅内の照度分布を事前に確認します。（説明用の図）",
-      "hi": "ऑप्टिकल सिमुलेशन विकिरण चौड़ाई में इर्रेडियंस प्रोफ़ाइल पहले से दिखाता है। (उदाहरण चित्र)",
-      "es": "La simulación óptica muestra de antemano el perfil de irradiancia en el ancho de irradiación. (Ilustración)"
+    "경화기 램프 하우징의 냉각 공기 흐름과 온도 분포 (리트젠 열유동 해석)": {
+      "en": "Cooling airflow and temperature distribution in a curing lamp housing (LICHTZEN thermal-flow analysis)",
+      "zh": "固化机灯罩内的冷却气流与温度分布（LICHTZEN 热流分析）",
+      "ja": "硬化装置ランプハウジングの冷却空気の流れと温度分布（LICHTZEN 熱流動解析）",
+      "hi": "क्योरिंग लैंप हाउसिंग में ठंडी हवा का प्रवाह और तापमान वितरण (LICHTZEN थर्मल-फ्लो विश्लेषण)",
+      "es": "Flujo de aire de refrigeración y distribución de temperatura en una carcasa de lámpara de curado (análisis termofluido de LICHTZEN)"
     },
     "광학·열·기류를 미리 계산해 시행착오를 줄입니다.": {
       "en": "We calculate optics, heat and airflow in advance to cut trial and error.",
@@ -315,26 +301,26 @@
       "hi": "थर्मल डिज़ाइन: बेहतर फ़्लो पाथ से पंखों की संख्या और LED तापमान कम",
       "es": "Diseño térmico: mejores circuitos de flujo reducen ventiladores y temperatura del LED"
     },
-    "질소 챔버의 기류와 냉각 해석": {
-      "en": "Airflow and cooling analysis of nitrogen chambers",
-      "zh": "氮气腔的气流与冷却分析",
-      "ja": "窒素チャンバーの気流と冷却の解析",
-      "hi": "नाइट्रोजन चैंबर का एयरफ़्लो और कूलिंग विश्लेषण",
-      "es": "Análisis de flujo de aire y refrigeración de cámaras de nitrógeno"
+    "열유동 해석: 질소 챔버·램프 하우징·건조기의 기류와 온도": {
+      "en": "Thermal-flow analysis: airflow and temperature in nitrogen chambers, lamp housings and dryers",
+      "zh": "热流分析：氮气腔·灯罩·干燥机的气流与温度",
+      "ja": "熱流動解析：窒素チャンバー・ランプハウジング・乾燥機の気流と温度",
+      "hi": "थर्मल-फ्लो विश्लेषण: नाइट्रोजन चैंबर, लैंप हाउसिंग और ड्रायर में वायु प्रवाह व तापमान",
+      "es": "Análisis termofluido: flujo de aire y temperatura en cámaras de nitrógeno, carcasas de lámpara y secadores"
     },
-    "조사 거리·광량 조건을 같은 기준으로 비교": {
-      "en": "Irradiation distance and dose compared on the same basis",
-      "zh": "以相同标准比较照射距离·光量条件",
-      "ja": "照射距離・光量条件を同じ基準で比較",
-      "hi": "विकिरण दूरी और डोज़ की समान आधार पर तुलना",
-      "es": "Distancia de irradiación y dosis comparadas con el mismo criterio"
+    "UV LED 수냉·공냉 블록의 냉각 구조 검토": {
+      "en": "Cooling design review of water- and air-cooled UV LED blocks",
+      "zh": "UV LED 水冷·风冷模块的冷却结构评估",
+      "ja": "UV LED水冷・空冷ブロックの冷却構造の検討",
+      "hi": "वॉटर- और एयर-कूल्ड UV LED ब्लॉकों की कूलिंग संरचना की समीक्षा",
+      "es": "Revisión de la estructura de refrigeración de bloques UV LED por agua y por aire"
     },
-    "열유동 해석 사례 보기": {
-      "en": "See thermal and flow analysis cases",
-      "zh": "查看热流分析案例",
-      "ja": "熱流動解析の事例を見る",
-      "hi": "थर्मल और फ्लो विश्लेषण के उदाहरण देखें",
-      "es": "Ver casos de análisis térmico y de flujo"
+    "해석 사례 6건 보기": {
+      "en": "See 6 analysis cases",
+      "zh": "查看 6 个分析案例",
+      "ja": "解析事例6件を見る",
+      "hi": "6 विश्लेषण उदाहरण देखें",
+      "es": "Ver 6 casos de análisis"
     },
     "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.": {
       "en": "From lamps to equipment, we make everything at our Gunpo head office and factory.",
@@ -420,40 +406,124 @@
       "hi": "सैंपल परीक्षण के बारे में पूछें",
       "es": "Consultar una prueba de muestra"
     },
-    "열유동 해석 사례": {
-      "en": "Thermal and flow analysis cases",
-      "zh": "热流分析案例",
-      "ja": "熱流動解析の事例",
-      "hi": "थर्मल और फ्लो विश्लेषण के उदाहरण",
-      "es": "Casos de análisis térmico y de flujo"
+    "해석 역량과 사례": {
+      "en": "Analysis capabilities and cases",
+      "zh": "分析能力与案例",
+      "ja": "解析能力と事例",
+      "hi": "विश्लेषण क्षमता और उदाहरण",
+      "es": "Capacidades y casos de análisis"
     },
-    "장비를 만들기 전에 기류와 열의 흐름을 계산해, 냉각 구조와 배치를 정합니다.": {
-      "en": "Before building the equipment, we calculate airflow and heat flow to decide the cooling structure and layout.",
-      "zh": "在制造设备之前，我们计算气流和热流，确定冷却结构和布局。",
-      "ja": "装置を作る前に気流と熱の流れを計算し、冷却構造と配置を決めます。",
-      "hi": "उपकरण बनाने से पहले हम वायु प्रवाह और ऊष्मा प्रवाह की गणना करके कूलिंग संरचना और लेआउट तय करते हैं।",
-      "es": "Antes de fabricar el equipo, calculamos el flujo de aire y de calor para definir la estructura de refrigeración y la disposición."
+    "빛·기류·열을 미리 계산해, 시제품을 만들기 전에 장비 구조를 정합니다.": {
+      "en": "We calculate light, airflow and heat in advance to fix the equipment structure before building a prototype.",
+      "zh": "预先计算光、气流和热，在制作样机前确定设备结构。",
+      "ja": "光・気流・熱を事前に計算し、試作の前に装置構造を決めます。",
+      "hi": "हम प्रकाश, वायु प्रवाह और ऊष्मा की पहले से गणना करके प्रोटोटाइप बनाने से पहले उपकरण की संरचना तय करते हैं।",
+      "es": "Calculamos de antemano la luz, el flujo de aire y el calor para definir la estructura del equipo antes de fabricar un prototipo."
     },
-    "영상": {
-      "en": "Video",
-      "zh": "视频",
-      "ja": "動画",
-      "hi": "वीडियो",
-      "es": "Vídeo"
+    "광학 시뮬레이션": {
+      "en": "Optical simulation",
+      "zh": "光学模拟",
+      "ja": "光学シミュレーション",
+      "hi": "ऑप्टिकल सिमुलेशन",
+      "es": "Simulación óptica"
     },
-    "질소 챔버 유동해석": {
-      "en": "Nitrogen chamber flow analysis",
-      "zh": "氮气腔流动分析",
-      "ja": "窒素チャンバーの流動解析",
-      "hi": "नाइट्रोजन चैंबर फ्लो विश्लेषण",
-      "es": "Análisis de flujo de la cámara de nitrógeno"
+    "원형·선형·링·듀얼 빔 광원의 조사 분포를 계산해 조사 폭과 거리를 정합니다.": {
+      "en": "We calculate irradiation distribution for circular, linear, ring and dual-beam sources to set irradiation width and distance.",
+      "zh": "计算圆形·线形·环形·双光束光源的照射分布，确定照射宽度和距离。",
+      "ja": "円形・線形・リング・デュアルビーム光源の照射分布を計算し、照射幅と距離を決めます。",
+      "hi": "हम गोल, रैखिक, रिंग और ड्यूल-बीम स्रोतों के विकिरण वितरण की गणना करके विकिरण चौड़ाई और दूरी तय करते हैं।",
+      "es": "Calculamos la distribución de irradiación de fuentes circulares, lineales, en anillo y de doble haz para fijar el ancho y la distancia de irradiación."
     },
-    "질소 챔버 안에서 질소가 퍼지는 흐름을 입자로 확인합니다.": {
-      "en": "Shows, as particles, how nitrogen spreads inside the nitrogen chamber.",
-      "zh": "以粒子形式查看氮气在氮气腔内的扩散流动。",
-      "ja": "窒素チャンバー内で窒素が広がる流れを粒子で確認します。",
-      "hi": "नाइट्रोजन चैंबर के अंदर नाइट्रोजन के फैलाव को कणों के रूप में दिखाता है।",
-      "es": "Muestra con partículas cómo se dispersa el nitrógeno dentro de la cámara de nitrógeno."
+    "방열 설계": {
+      "en": "Thermal design",
+      "zh": "散热设计",
+      "ja": "放熱設計",
+      "hi": "हीट-डिसिपेशन डिज़ाइन",
+      "es": "Diseño térmico"
+    },
+    "냉각 유로를 개선해 팬 수와 LED 온도를 낮추는 방향으로 방열 구조를 설계합니다.": {
+      "en": "We design heat-dissipation structures that improve the cooling channels to reduce the number of fans and the LED temperature.",
+      "zh": "通过改进冷却流道来设计散热结构，以减少风扇数量并降低 LED 温度。",
+      "ja": "冷却流路を改善し、ファンの数とLED温度を下げる方向で放熱構造を設計します。",
+      "hi": "हम कूलिंग चैनलों में सुधार करके ऐसी हीट-डिसिपेशन संरचना बनाते हैं जिससे पंखों की संख्या और LED तापमान कम हो।",
+      "es": "Diseñamos estructuras de disipación que mejoran los canales de refrigeración para reducir el número de ventiladores y la temperatura del LED."
+    },
+    "기류·냉각 해석": {
+      "en": "Airflow and cooling analysis",
+      "zh": "气流·冷却分析",
+      "ja": "気流・冷却解析",
+      "hi": "वायु प्रवाह और कूलिंग विश्लेषण",
+      "es": "Análisis de flujo de aire y refrigeración"
+    },
+    "질소 챔버와 램프 하우징의 기류, 건조기의 열풍 흐름을 해석해 배치를 정합니다.": {
+      "en": "We analyse airflow in nitrogen chambers and lamp housings and hot-air flow in dryers to decide the layout.",
+      "zh": "分析氮气腔和灯罩的气流以及干燥机的热风流动，确定布局。",
+      "ja": "窒素チャンバーとランプハウジングの気流、乾燥機の熱風の流れを解析して配置を決めます。",
+      "hi": "हम नाइट्रोजन चैंबर और लैंप हाउसिंग के वायु प्रवाह तथा ड्रायर के गर्म हवा प्रवाह का विश्लेषण करके लेआउट तय करते हैं।",
+      "es": "Analizamos el flujo de aire en cámaras de nitrógeno y carcasas de lámpara y el aire caliente en secadores para definir la disposición."
+    },
+    "3D 모델": {
+      "en": "3D model",
+      "zh": "3D 模型",
+      "ja": "3Dモデル",
+      "hi": "3D मॉडल",
+      "es": "Modelo 3D"
+    },
+    "Inventor·SolidWorks로 만든 장비 모델": {
+      "en": "Equipment model built in Inventor and SolidWorks",
+      "zh": "用 Inventor·SolidWorks 建立的设备模型",
+      "ja": "Inventor・SolidWorksで作成した装置モデル",
+      "hi": "Inventor और SolidWorks में बना उपकरण मॉडल",
+      "es": "Modelo del equipo creado en Inventor y SolidWorks"
+    },
+    "광학·기류·열 계산": {
+      "en": "Optics, airflow and heat calculation",
+      "zh": "光学·气流·热计算",
+      "ja": "光学・気流・熱の計算",
+      "hi": "ऑप्टिक्स, वायु प्रवाह और ऊष्मा की गणना",
+      "es": "Cálculo óptico, de flujo de aire y térmico"
+    },
+    "설계 반영": {
+      "en": "Design update",
+      "zh": "反映到设计",
+      "ja": "設計への反映",
+      "hi": "डिज़ाइन में बदलाव",
+      "es": "Ajuste del diseño"
+    },
+    "유로·팬·배치 수정": {
+      "en": "Adjust channels, fans and layout",
+      "zh": "修改流道·风扇·布局",
+      "ja": "流路・ファン・配置の修正",
+      "hi": "चैनल, पंखे और लेआउट में बदलाव",
+      "es": "Ajuste de canales, ventiladores y disposición"
+    },
+    "실측 확인": {
+      "en": "Measurement check",
+      "zh": "实测确认",
+      "ja": "実測で確認",
+      "hi": "वास्तविक मापन से जाँच",
+      "es": "Comprobación por medición"
+    },
+    "광측정 장비 22대로 측정": {
+      "en": "Measured with 22 optical measuring instruments",
+      "zh": "用 22 台光测量设备测量",
+      "ja": "光測定装置22台で測定",
+      "hi": "22 ऑप्टिकल मापन उपकरणों से मापन",
+      "es": "Medición con 22 equipos de medición óptica"
+    },
+    "CASE 01 · 영상": {
+      "en": "CASE 01 · Video",
+      "zh": "CASE 01 · 视频",
+      "ja": "CASE 01 · 動画",
+      "hi": "CASE 01 · वीडियो",
+      "es": "CASO 01 · Vídeo"
+    },
+    "대표 사례": {
+      "en": "Featured case",
+      "zh": "代表案例",
+      "ja": "代表事例",
+      "hi": "मुख्य उदाहरण",
+      "es": "Caso destacado"
     },
     "경화기 램프 냉각 해석": {
       "en": "Curing lamp cooling analysis",
@@ -462,12 +532,110 @@
       "hi": "क्योरिंग लैंप कूलिंग विश्लेषण",
       "es": "Análisis de refrigeración de la lámpara de curado"
     },
-    "램프 하우징 안의 냉각 공기 흐름과 온도 분포를 확인합니다.": {
-      "en": "Shows the cooling airflow and temperature distribution inside the lamp housing.",
-      "zh": "查看灯罩内的冷却气流和温度分布。",
-      "ja": "ランプハウジング内の冷却空気の流れと温度分布を確認します。",
-      "hi": "लैंप हाउसिंग के अंदर ठंडी हवा का प्रवाह और तापमान वितरण दिखाता है।",
-      "es": "Muestra el flujo de aire de refrigeración y la distribución de temperatura dentro de la carcasa de la lámpara."
+    "해석 대상": {
+      "en": "Subject",
+      "zh": "分析对象",
+      "ja": "解析対象",
+      "hi": "विश्लेषण का विषय",
+      "es": "Objeto"
+    },
+    "UV 경화기 램프 하우징": {
+      "en": "UV curing lamp housing",
+      "zh": "UV 固化机灯罩",
+      "ja": "UV硬化装置のランプハウジング",
+      "hi": "UV क्योरिंग लैंप हाउसिंग",
+      "es": "Carcasa de lámpara de curado UV"
+    },
+    "해석 방법": {
+      "en": "Method",
+      "zh": "分析方法",
+      "ja": "解析方法",
+      "hi": "विश्लेषण विधि",
+      "es": "Método"
+    },
+    "열유동 해석 · 속도 벡터 · 온도 분포": {
+      "en": "Thermal-flow analysis · Velocity vectors · Temperature distribution",
+      "zh": "热流分析 · 速度矢量 · 温度分布",
+      "ja": "熱流動解析 · 速度ベクトル · 温度分布",
+      "hi": "थर्मल-फ्लो विश्लेषण · वेग वेक्टर · तापमान वितरण",
+      "es": "Análisis termofluido · Vectores de velocidad · Distribución de temperatura"
+    },
+    "결과로 보는 것": {
+      "en": "What the result shows",
+      "zh": "结果显示",
+      "ja": "結果で見るもの",
+      "hi": "परिणाम क्या दिखाता है",
+      "es": "Qué muestra el resultado"
+    },
+    "하우징 안의 냉각 공기 흐름과 램프 주위의 온도 분포": {
+      "en": "Cooling airflow inside the housing and temperature distribution around the lamp",
+      "zh": "灯罩内的冷却气流与灯管周围的温度分布",
+      "ja": "ハウジング内の冷却空気の流れとランプ周囲の温度分布",
+      "hi": "हाउसिंग के अंदर ठंडी हवा का प्रवाह और लैंप के आसपास तापमान वितरण",
+      "es": "Flujo de aire de refrigeración en la carcasa y distribución de temperatura alrededor de la lámpara"
+    },
+    "낮음": {
+      "en": "Low",
+      "zh": "低",
+      "ja": "低",
+      "hi": "कम",
+      "es": "Bajo"
+    },
+    "높음": {
+      "en": "High",
+      "zh": "高",
+      "ja": "高",
+      "hi": "अधिक",
+      "es": "Alto"
+    },
+    "결과 그림의 색은 온도 또는 유속의 크기를 나타냅니다.": {
+      "en": "Colours in the results show the magnitude of temperature or flow velocity.",
+      "zh": "结果图中的颜色表示温度或流速的大小。",
+      "ja": "結果図の色は温度または流速の大きさを表します。",
+      "hi": "परिणाम चित्रों के रंग तापमान या प्रवाह वेग का परिमाण दिखाते हैं।",
+      "es": "Los colores de los resultados indican la magnitud de la temperatura o de la velocidad del flujo."
+    },
+    "CASE 02 · 영상": {
+      "en": "CASE 02 · Video",
+      "zh": "CASE 02 · 视频",
+      "ja": "CASE 02 · 動画",
+      "hi": "CASE 02 · वीडियो",
+      "es": "CASO 02 · Vídeo"
+    },
+    "질소 챔버 유동해석": {
+      "en": "Nitrogen chamber flow analysis",
+      "zh": "氮气腔流动分析",
+      "ja": "窒素チャンバーの流動解析",
+      "hi": "नाइट्रोजन चैंबर फ्लो विश्लेषण",
+      "es": "Análisis de flujo de la cámara de nitrógeno"
+    },
+    "유동 해석": {
+      "en": "Flow analysis",
+      "zh": "流动分析",
+      "ja": "流動解析",
+      "hi": "फ्लो विश्लेषण",
+      "es": "Análisis de flujo"
+    },
+    "입자 추적": {
+      "en": "Particle tracking",
+      "zh": "粒子追踪",
+      "ja": "粒子追跡",
+      "hi": "कण ट्रैकिंग",
+      "es": "Seguimiento de partículas"
+    },
+    "공급된 질소가 챔버 안에서 퍼지는 흐름": {
+      "en": "How the supplied nitrogen spreads inside the chamber",
+      "zh": "供入的氮气在腔内扩散的流动",
+      "ja": "供給された窒素がチャンバー内で広がる流れ",
+      "hi": "आपूर्ति की गई नाइट्रोजन चैंबर के अंदर कैसे फैलती है",
+      "es": "Cómo se dispersa el nitrógeno suministrado dentro de la cámara"
+    },
+    "CASE 03 · 영상": {
+      "en": "CASE 03 · Video",
+      "zh": "CASE 03 · 视频",
+      "ja": "CASE 03 · 動画",
+      "hi": "CASE 03 · वीडियो",
+      "es": "CASO 03 · Vídeo"
     },
     "UV LED 수냉 해석": {
       "en": "UV LED water-cooling analysis",
@@ -476,33 +644,19 @@
       "hi": "UV LED वॉटर-कूलिंग विश्लेषण",
       "es": "Análisis de refrigeración por agua de UV LED"
     },
-    "UV LED 수냉 블록 안의 냉각수 흐름을 확인합니다.": {
-      "en": "Shows the coolant flow inside the UV LED water-cooling block.",
-      "zh": "查看 UV LED 水冷块内的冷却水流动。",
-      "ja": "UV LED 水冷ブロック内の冷却水の流れを確認します。",
-      "hi": "UV LED वॉटर-कूलिंग ब्लॉक के अंदर कूलेंट का प्रवाह दिखाता है।",
-      "es": "Muestra el flujo de refrigerante dentro del bloque de refrigeración por agua del UV LED."
+    "유선": {
+      "en": "Streamlines",
+      "zh": "流线",
+      "ja": "流線",
+      "hi": "स्ट्रीमलाइन",
+      "es": "Líneas de corriente"
     },
-    "건조기 열유동해석 결과": {
-      "en": "Dryer thermal-flow analysis result",
-      "zh": "干燥机热流分析结果",
-      "ja": "乾燥機の熱流動解析の結果",
-      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण का परिणाम",
-      "es": "Resultado del análisis termofluido del secador"
-    },
-    "건조기 열유동해석": {
-      "en": "Dryer thermal-flow analysis",
-      "zh": "干燥机热流分析",
-      "ja": "乾燥機の熱流動解析",
-      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण",
-      "es": "Análisis termofluido del secador"
-    },
-    "건조기 안의 열풍 흐름과 온도 분포를 확인합니다.": {
-      "en": "Shows the hot-air flow and temperature distribution inside the dryer.",
-      "zh": "查看干燥机内的热风流动和温度分布。",
-      "ja": "乾燥機内の熱風の流れと温度分布を確認します。",
-      "hi": "ड्रायर के अंदर गर्म हवा का प्रवाह और तापमान वितरण दिखाता है।",
-      "es": "Muestra el flujo de aire caliente y la distribución de temperatura dentro del secador."
+    "냉각수가 블록 안의 유로를 지나는 흐름": {
+      "en": "Coolant flowing through the channels inside the block",
+      "zh": "冷却水流经模块内流道的流动",
+      "ja": "冷却水がブロック内の流路を通る流れ",
+      "hi": "ब्लॉक के अंदर चैनलों से बहता कूलेंट",
+      "es": "Flujo del refrigerante por los canales del bloque"
     },
     "UV LED 수냉 단면 온도 결과": {
       "en": "UV LED water-cooling cross-section temperature result",
@@ -511,6 +665,13 @@
       "hi": "UV LED वॉटर-कूलिंग क्रॉस-सेक्शन तापमान का परिणाम",
       "es": "Resultado de temperatura en la sección de refrigeración por agua de UV LED"
     },
+    "CASE 04": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
     "UV LED 수냉 단면 온도": {
       "en": "UV LED water-cooling cross-section temperature",
       "zh": "UV LED 水冷截面温度",
@@ -518,12 +679,26 @@
       "hi": "UV LED वॉटर-कूलिंग क्रॉस-सेक्शन तापमान",
       "es": "Temperatura en la sección de refrigeración por agua de UV LED"
     },
-    "수냉 유로 단면에서 열이 퍼지는 모습을 확인합니다.": {
-      "en": "Shows how heat spreads across a section of the water-cooling channel.",
-      "zh": "查看热量在水冷流道截面中的扩散。",
-      "ja": "水冷流路の断面で熱が広がる様子を確認します。",
-      "hi": "वॉटर-कूलिंग चैनल के क्रॉस-सेक्शन में गर्मी कैसे फैलती है, यह दिखाता है।",
-      "es": "Muestra cómo se propaga el calor en una sección del canal de refrigeración por agua."
+    "열전달 해석": {
+      "en": "Heat-transfer analysis",
+      "zh": "传热分析",
+      "ja": "伝熱解析",
+      "hi": "हीट-ट्रांसफर विश्लेषण",
+      "es": "Análisis de transferencia de calor"
+    },
+    "온도 분포": {
+      "en": "Temperature distribution",
+      "zh": "温度分布",
+      "ja": "温度分布",
+      "hi": "तापमान वितरण",
+      "es": "Distribución de temperatura"
+    },
+    "LED 쪽에서 냉각수 유로로 열이 퍼지는 단면 온도": {
+      "en": "Cross-section temperature as heat spreads from the LED side to the coolant channels",
+      "zh": "热量从 LED 一侧向冷却水流道扩散的截面温度",
+      "ja": "LED側から冷却水流路へ熱が広がる断面温度",
+      "hi": "LED की ओर से कूलेंट चैनलों तक फैलती गर्मी का क्रॉस-सेक्शन तापमान",
+      "es": "Temperatura en sección mientras el calor pasa del lado del LED a los canales de refrigerante"
     },
     "UV LED 공냉 해석 결과": {
       "en": "UV LED air-cooling analysis result",
@@ -532,6 +707,13 @@
       "hi": "UV LED एयर-कूलिंग विश्लेषण का परिणाम",
       "es": "Resultado del análisis de refrigeración por aire de UV LED"
     },
+    "CASE 05": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
     "UV LED 공냉 해석": {
       "en": "UV LED air-cooling analysis",
       "zh": "UV LED 风冷分析",
@@ -539,12 +721,68 @@
       "hi": "UV LED एयर-कूलिंग विश्लेषण",
       "es": "Análisis de refrigeración por aire de UV LED"
     },
-    "방열판 사이를 지나는 공기 흐름을 확인합니다.": {
-      "en": "Shows the airflow passing between the heat-sink fins.",
-      "zh": "查看流经散热片之间的气流。",
-      "ja": "放熱フィンの間を通る空気の流れを確認します。",
-      "hi": "हीट-सिंक फिन्स के बीच से गुजरने वाला वायु प्रवाह दिखाता है।",
-      "es": "Muestra el flujo de aire que pasa entre las aletas del disipador."
+    "열유동 해석": {
+      "en": "Thermal-flow analysis",
+      "zh": "热流分析",
+      "ja": "熱流動解析",
+      "hi": "थर्मल-फ्लो विश्लेषण",
+      "es": "Análisis termofluido"
+    },
+    "방열판 핀 사이를 지나는 공기 흐름과 방열판 온도": {
+      "en": "Airflow between the heat-sink fins and the heat-sink temperature",
+      "zh": "流经散热片之间的气流与散热器温度",
+      "ja": "放熱フィンの間を通る空気の流れと放熱板の温度",
+      "hi": "हीट-सिंक फिन्स के बीच वायु प्रवाह और हीट-सिंक तापमान",
+      "es": "Flujo de aire entre las aletas del disipador y su temperatura"
+    },
+    "건조기 열유동해석 결과": {
+      "en": "Dryer thermal-flow analysis result",
+      "zh": "干燥机热流分析结果",
+      "ja": "乾燥機の熱流動解析の結果",
+      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण का परिणाम",
+      "es": "Resultado del análisis termofluido del secador"
+    },
+    "CASE 06": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "건조기 열유동해석": {
+      "en": "Dryer thermal-flow analysis",
+      "zh": "干燥机热流分析",
+      "ja": "乾燥機の熱流動解析",
+      "hi": "ड्रायर थर्मल-फ्लो विश्लेषण",
+      "es": "Análisis termofluido del secador"
+    },
+    "속도 벡터": {
+      "en": "Velocity vectors",
+      "zh": "速度矢量",
+      "ja": "速度ベクトル",
+      "hi": "वेग वेक्टर",
+      "es": "Vectores de velocidad"
+    },
+    "건조기 안의 열풍 흐름과 건조 공간의 온도 분포": {
+      "en": "Hot-air flow inside the dryer and temperature distribution in the drying space",
+      "zh": "干燥机内的热风流动与干燥空间的温度分布",
+      "ja": "乾燥機内の熱風の流れと乾燥空間の温度分布",
+      "hi": "ड्रायर के अंदर गर्म हवा का प्रवाह और सुखाने की जगह में तापमान वितरण",
+      "es": "Flujo de aire caliente dentro del secador y distribución de temperatura en la zona de secado"
+    },
+    "소재·조사 폭·발열 조건을 알려 주시면 엔지니어가 해석이 필요한 부분을 함께 검토합니다.": {
+      "en": "Tell us your material, irradiation width and heat load, and our engineers will review which parts need analysis.",
+      "zh": "请告知材料、照射宽度和发热条件，工程师将与您一起评估需要分析的部分。",
+      "ja": "材料・照射幅・発熱条件をお知らせいただければ、エンジニアが解析の必要な部分を一緒に検討します。",
+      "hi": "अपनी सामग्री, विकिरण चौड़ाई और हीट लोड बताएं, हमारे इंजीनियर देखेंगे कि किन हिस्सों का विश्लेषण ज़रूरी है।",
+      "es": "Indíquenos el material, el ancho de irradiación y la carga térmica, y nuestros ingenieros revisarán qué partes requieren análisis."
+    },
+    "해석·설계 상담 요청": {
+      "en": "Request analysis & design consultation",
+      "zh": "申请分析·设计咨询",
+      "ja": "解析・設計の相談を依頼",
+      "hi": "विश्लेषण और डिज़ाइन परामर्श का अनुरोध",
+      "es": "Solicitar consulta de análisis y diseño"
     },
     "PROJECTS": {
       "en": "",

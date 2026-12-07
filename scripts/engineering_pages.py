@@ -61,20 +61,10 @@ def cta(title, text, product):
 # ---------------------------------------------------------------- engineering
 STATS = [("1995", "설립 이후 광원·장비 제조"), ("22대", "광측정 장비"), ("14%", "연구개발 인력 비율"), ("18건", "등록 특허")]
 
-# analysis visual: a drawn irradiance profile (illustration, no measured values)
-ANALYSIS_FX = (
-    '<figure class="eng-fx" aria-label="조사 분포 해석 그림"><svg viewbox="0 0 600 400" role="img" aria-hidden="true">'
-    '<defs><linearGradient id="ef" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8fd14f" stop-opacity=".55"/>'
-    '<stop offset="1" stop-color="#8fd14f" stop-opacity="0"/></linearGradient></defs>'
-    '<rect x="0" y="0" width="600" height="400" rx="22" class="fx-bg"/>'
-    + "".join(f'<line x1="60" x2="560" y1="{y}" y2="{y}" class="fx-grid"/>' for y in (90, 160, 230, 300))
-    + '<rect x="190" y="38" width="220" height="26" rx="13" class="fx-lamp"/>'
-    + "".join(f'<line x1="{300 + dx * 0.25}" y1="64" x2="{300 + dx}" y2="300" class="fx-ray"/>' for dx in (-230, -150, -75, 0, 75, 150, 230))
-    + '<path d="M60 300 C150 296 190 140 300 112 C410 140 450 296 540 300 L540 300 L60 300 Z" fill="url(#ef)"/>'
-    '<path class="fx-curve" d="M60 300 C150 296 190 140 300 112 C410 140 450 296 540 300"/>'
-    '<line x1="60" x2="560" y1="300" y2="300" class="fx-axis"/>'
-    '<text x="300" y="338" class="fx-t">조사 폭</text><text x="300" y="98" class="fx-t">조도 분포</text>'
-    '</svg><figcaption>광학 시뮬레이션으로 조사 폭 안의 조도 분포를 미리 확인합니다. (설명용 그림)</figcaption></figure>')
+ANALYSIS_REAL = ('<figure class="eng-fx eng-fx-real">'
+                 '<video aria-label="경화기 램프 냉각 해석 영상" autoplay="" class="eng-loop" height="394" loop="" muted="" playsinline="" '
+                 f'poster="{M}cfd-lamp-cooling.webp" preload="none" width="784"><source src="{M}cfd-lamp-cooling.mp4" type="video/mp4"/></video>'
+                 '<figcaption>경화기 램프 하우징의 냉각 공기 흐름과 온도 분포 (리트젠 열유동 해석)</figcaption></figure>')
 
 STEPS = [
     ("design", "01", "DESIGN", "설계", "소재와 공정 조건에서 광원과 장비 구성을 정합니다.",
@@ -83,8 +73,8 @@ STEPS = [
      img("design", "3D 설계 화면을 보며 장비 구조를 검토하는 엔지니어", 960, 640), ("/lamp/", "램프 사양 3D 설계 열기")),
     ("analysis", "02", "ANALYSIS", "해석", "광학·열·기류를 미리 계산해 시행착오를 줄입니다.",
      ["광학 시뮬레이션: 원형·선형·링·듀얼 빔 조사 분포", "방열 설계: 유로를 개선해 팬 수와 LED 온도를 낮춤",
-      "질소 챔버의 기류와 냉각 해석", "조사 거리·광량 조건을 같은 기준으로 비교"],
-     ANALYSIS_FX, ("#analysis-cases", "열유동 해석 사례 보기")),
+      "열유동 해석: 질소 챔버·램프 하우징·건조기의 기류와 온도", "UV LED 수냉·공냉 블록의 냉각 구조 검토"],
+     ANALYSIS_REAL, ("#analysis-cases", "해석 사례 6건 보기")),
     ("manufacturing", "03", "MANUFACTURING", "제작", "램프부터 장비까지 군포 본사와 공장에서 직접 만듭니다.",
      ["장비 조립: 15m 조립 라인, 2.8톤 호이스트", "판금 가공: 밀링기 14대", "램프 제조: 진공 배기 시스템 11대",
       "컨베이어: 관계사 오성유니콘, 40m 생산 라인 조립 가능"],
@@ -96,30 +86,72 @@ STEPS = [
 ]
 
 
-# analysis cases: LICHTZEN's own thermal/flow simulation results (열유동해석 진행자료). Descriptions only say what is shown.
+# analysis cases: LICHTZEN's own thermal/flow simulation results (열유동해석 진행자료).
+# Text only states what each result shows (method, quantity displayed); no measured values are claimed.
+# (name, kind, title, target, method tags, what is shown, frame colour of the export)
 CFD = [
-    ("cfd-n2-chamber", "video", "질소 챔버 유동해석", "질소 챔버 안에서 질소가 퍼지는 흐름을 입자로 확인합니다.", 788, 464),
-    ("cfd-lamp-cooling", "video", "경화기 램프 냉각 해석", "램프 하우징 안의 냉각 공기 흐름과 온도 분포를 확인합니다.", 784, 394),
-    ("cfd-led-water", "video", "UV LED 수냉 해석", "UV LED 수냉 블록 안의 냉각수 흐름을 확인합니다.", 624, 344),
-    ("cfd-dryer", "image", "건조기 열유동해석", "건조기 안의 열풍 흐름과 온도 분포를 확인합니다.", 485, 550),
-    ("cfd-led-water-section", "image", "UV LED 수냉 단면 온도", "수냉 유로 단면에서 열이 퍼지는 모습을 확인합니다.", 442, 386),
-    ("cfd-led-air", "image", "UV LED 공냉 해석", "방열판 사이를 지나는 공기 흐름을 확인합니다.", 703, 598),
+    ("cfd-lamp-cooling", "video", "경화기 램프 냉각 해석", "UV 경화기 램프 하우징",
+     ["열유동 해석", "속도 벡터", "온도 분포"], "하우징 안의 냉각 공기 흐름과 램프 주위의 온도 분포", "#575757", 784, 394),
+    ("cfd-n2-chamber", "video", "질소 챔버 유동해석", "질소 퍼지 경화 챔버",
+     ["유동 해석", "입자 추적"], "공급된 질소가 챔버 안에서 퍼지는 흐름", "#575757", 788, 464),
+    ("cfd-led-water", "video", "UV LED 수냉 해석", "UV LED 수냉 블록",
+     ["유동 해석", "유선"], "냉각수가 블록 안의 유로를 지나는 흐름", "#575757", 624, 344),
+    ("cfd-led-water-section", "image", "UV LED 수냉 단면 온도", "UV LED 수냉 블록 단면",
+     ["열전달 해석", "온도 분포"], "LED 쪽에서 냉각수 유로로 열이 퍼지는 단면 온도", "#575757", 442, 386),
+    ("cfd-led-air", "image", "UV LED 공냉 해석", "UV LED 공냉 방열판",
+     ["열유동 해석", "유선", "온도 분포"], "방열판 핀 사이를 지나는 공기 흐름과 방열판 온도", "#c3c9d2", 703, 598),
+    ("cfd-dryer", "image", "건조기 열유동해석", "열풍 건조기 내부",
+     ["열유동 해석", "속도 벡터", "온도 분포"], "건조기 안의 열풍 흐름과 건조 공간의 온도 분포", "#00002a", 485, 550),
+]
+
+CAPS = [
+    ("광학 시뮬레이션", "원형·선형·링·듀얼 빔 광원의 조사 분포를 계산해 조사 폭과 거리를 정합니다."),
+    ("방열 설계", "냉각 유로를 개선해 팬 수와 LED 온도를 낮추는 방향으로 방열 구조를 설계합니다."),
+    ("기류·냉각 해석", "질소 챔버와 램프 하우징의 기류, 건조기의 열풍 흐름을 해석해 배치를 정합니다."),
 ]
 
 
+def cfd_media(name, kind, title, w, h):
+    if kind == "video":
+        return (f'<video aria-label="{e(title)} 영상" autoplay="" class="eng-loop" height="{h}" loop="" muted="" playsinline="" '
+                f'poster="{M}{name}.webp" preload="none" width="{w}"><source src="{M}{name}.mp4" type="video/mp4"/></video>')
+    return f'<img alt="{e(title)} 결과" decoding="async" height="{h}" loading="lazy" src="{M}{name}.webp" width="{w}"/>'
+
+
+def cfd_spec(target, tags, shown):
+    return ('<dl class="cfd-spec">'
+            f'<div><dt>해석 대상</dt><dd>{target}</dd></div>'
+            f'<div><dt>해석 방법</dt><dd>{" · ".join(tags)}</dd></div>'
+            f'<div><dt>결과로 보는 것</dt><dd>{shown}</dd></div></dl>')
+
+
+LEGEND = ('<div class="cfd-legend" aria-hidden="true"><span>낮음</span><i></i><span>높음</span></div>'
+          '<p class="cfd-legend-t">결과 그림의 색은 온도 또는 유속의 크기를 나타냅니다.</p>')
+
+
 def cfd_cases():
-    cards = []
-    for name, kind, title, text, w, h in CFD:
-        if kind == "video":
-            media = (f'<video aria-label="{e(title)} 영상" autoplay="" class="eng-loop" height="{h}" loop="" muted="" playsinline="" '
-                     f'poster="{M}{name}.webp" preload="none" width="{w}"><source src="{M}{name}.mp4" type="video/mp4"/></video>'
-                     '<span class="cfd-badge">영상</span>')
-        else:
-            media = f'<img alt="{e(title)} 결과" decoding="async" height="{h}" loading="lazy" src="{M}{name}.webp" width="{w}"/>'
-        cards.append(f'<figure class="cfd-card mv"><div class="cfd-media">{media}</div>'
-                     f'<figcaption><strong>{title}</strong><span>{text}</span></figcaption></figure>')
-    return section(head("ANALYSIS", "열유동 해석 사례", "장비를 만들기 전에 기류와 열의 흐름을 계산해, 냉각 구조와 배치를 정합니다.")
-                   + f'<div class="cfd-grid">{"".join(cards)}</div>', "eng-cfd-sec", "analysis-cases")
+    caps = "".join(f'<li><b>0{i}</b><strong>{t}</strong><span>{d}</span></li>' for i, (t, d) in enumerate(CAPS, 1))
+    name, kind, title, target, tags, shown, bg, w, h = CFD[0]
+    feat = (f'<article class="cfd-feature mv"><div class="cfd-media" style="background:{bg}">{cfd_media(name, kind, title, w, h)}'
+            f'<span class="cfd-badge">CASE 01 · 영상</span></div><div class="cfd-feature-copy">'
+            f'<span class="cfd-kicker">대표 사례</span><h3>{title}</h3>{cfd_spec(target, tags, shown)}{LEGEND}</div></article>')
+    cards = "".join(
+        f'<figure class="cfd-card mv"><div class="cfd-media" style="background:{bg}">{cfd_media(n, k, t, w, h)}'
+        f'<span class="cfd-badge">CASE 0{i}{" · 영상" if k == "video" else ""}</span></div>'
+        f'<figcaption><strong>{t}</strong><span class="cfd-tags">{"".join(f"<em>{x}</em>" for x in tg)}</span>'
+        f'<span class="cfd-shown">{sh}</span></figcaption></figure>'
+        for i, (n, k, t, tgt, tg, sh, bg, w, h) in enumerate(CFD[1:], 2))
+    flow = ('<ol class="cfd-flow">'
+            + "".join(f'<li><b>{a}</b><span>{b}</span></li>' for a, b in (
+                ("3D 모델", "Inventor·SolidWorks로 만든 장비 모델"), ("해석", "광학·기류·열 계산"),
+                ("설계 반영", "유로·팬·배치 수정"), ("실측 확인", "광측정 장비 22대로 측정")))
+            + "</ol>")
+    return section(head("ANALYSIS", "해석 역량과 사례", "빛·기류·열을 미리 계산해, 시제품을 만들기 전에 장비 구조를 정합니다.")
+                   + f'<ul class="cfd-caps">{caps}</ul>' + flow + feat
+                   + f'<div class="cfd-grid">{cards}</div>'
+                   + f'<div class="cfd-cta"><p>소재·조사 폭·발열 조건을 알려 주시면 엔지니어가 해석이 필요한 부분을 함께 검토합니다.</p>'
+                   + link("/contact/?need=system&amp;product=해석·설계 상담", "해석·설계 상담 요청", "button") + "</div>",
+                   "eng-cfd-sec", "analysis-cases")
 
 
 def engineering():

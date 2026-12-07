@@ -6,10 +6,6 @@ name = "ltz-cms-auth"
 main = "worker.js"
 compatibility_date = "2026-11-01"
 
-# Automatic translation for the editor (POST /translate) uses Workers AI through this binding.
-[ai]
-binding = "AI"
-
 [vars]
 ALLOWED_ORIGIN = "https://lichtzen01-commits.github.io"
 # GITHUB_CLIENT_ID = "set in the dashboard or here (it is not secret)"

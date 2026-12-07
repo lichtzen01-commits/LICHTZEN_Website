@@ -190,7 +190,7 @@
     reg = null;
     if (page) $('page-select').value = page.url;
     if (lang) {
-      notice('외국어 페이지는 직접 고치지 않습니다. 한국어 페이지에서 고치면 영어·중국어·일본어·힌디어·스페인어가 자동으로 함께 바뀝니다. ' +
+      notice('외국어 페이지는 직접 고치지 않습니다. 한국어 페이지에서 고쳐 주세요. ' +
         '<button type="button" class="link-btn" id="to-ko">한국어 페이지로 가기</button>');
       $('to-ko').onclick = function () { goTo(path.slice(3) || '/'); };
       return;
@@ -745,52 +745,7 @@
     markChanged();
     updateCount();
     saveDraft();
-    if (c) autoTranslate(c); else setStatus('게시된 문구로 되돌렸습니다', 'ok');
-  }
-
-  // ------------------------------------------------------------------ automatic translation
-  // A Korean change is sent to the login Worker (/translate, Workers AI) for the five other languages.
-  // Going back to the original wording takes the original translations again.
-  var baseSnap = {};
-  function snapTr(file, base) {
-    var p = baseSnap[file] || (baseSnap[file] = readFile('content/_base/' + file + '.json').then(JSON.parse).catch(function () { return {}; }));
-    return p.then(function (s) { return (s.tr || {})[base] || null; });
-  }
-  var trSeq = 0;
-  function autoTranslate(c) {
-    if (c.type !== 'text') return Promise.resolve();
-    var mine = c.trJob = ++trSeq;
-    var live = function () { return c.trJob === mine && changes.get(key(c.file, c.type, c.base)) === c; };
-    var done = function (tr) {
-      if (!live()) return;
-      c.tr = tr; c.trState = 'ok'; c.trError = '';
-      saveDraft();
-      setStatus('✓ 외국어 5개 자동 번역 완료', 'ok');
-    };
-    if (!c.ko) { done({ en: '', zh: '', ja: '', hi: '', es: '' }); return Promise.resolve(); }
-    c.trState = 'busy';
-    setStatus('외국어 5개로 자동 번역하는 중…', 'busy');
-    var job = c.ko === c.base ? snapTr(c.file, c.base) : Promise.resolve(null);
-    return job.then(function (orig) {
-      if (orig) return { tr: orig };
-      return fetch(AUTH + '/translate', {
-        method: 'POST', cache: 'no-store',
-        headers: { 'content-type': 'application/json', Authorization: (loginMode === 'email' ? 'Bearer ' : 'token ') + token },
-        body: JSON.stringify({ text: c.ko, langs: LANGS.map(function (l) { return l[0]; }) })
-      }).then(function (r) {
-        return r.json().catch(function () { return {}; }).then(function (d) {
-          if (!r.ok || !d.tr) throw new Error(d.message || ('번역 서버 ' + r.status));
-          return d;
-        });
-      });
-    }).then(function (d) { done(d.tr); }).catch(function (e) {
-      if (!live()) return;
-      c.trState = 'fail';
-      c.trError = e.message === 'Failed to fetch' ? '번역 서버에 연결하지 못했습니다' : e.message;
-      saveDraft();
-      setStatus('자동 번역을 못 했습니다', 'bad');
-      toast('자동 번역을 못 했습니다: ' + c.trError + ' — 게시할 때 한 번 더 시도합니다.');
-    });
+    setStatus(c ? '고쳤습니다 · 오른쪽 위 게시하기를 누르면 홈페이지에 올라갑니다' : '게시된 문구로 되돌렸습니다', 'ok');
   }
 
   // ------------------------------------------------------------------ photos and icons
@@ -893,7 +848,7 @@
     var k = key(file, item.type, item.base);
     if (ko === item.ko && !upload) { changes.delete(k); return null; }
     var c = { file: file, type: item.type, base: item.base, where: item.where, ko: ko, tr: tr || null, upload: upload || null,
-      oldKo: item.ko, by: me, at: new Date().toISOString(), trState: item.type === 'text' ? 'wait' : '' };
+      oldKo: item.ko, by: me, at: new Date().toISOString() };
     changes.set(k, c);
     return c;
   }
@@ -949,34 +904,6 @@
     var p = pages.filter(function (x) { return x.name === file; })[0];
     return p ? (p.url === '/' ? '첫 화면' : cleanTitle(p)) : file;
   }
-  function openPublish() {
-    if (editing) finishEdit(true);
-    var list = $('publish-list');
-    list.innerHTML = '';
-    var noTr = 0;
-    changes.forEach(function (c, k) {
-      var d = document.createElement('div');
-      d.className = 'pub-row';
-      var what = c.type === 'image' ? '📷 사진 바꿈' : c.type === 'icon' ? '🎨 아이콘 바꿈' : '<del>' + esc(c.oldKo) + '</del> → <ins>' + esc(c.ko || '(지움)') + '</ins>';
-      var tr = '';
-      if (c.type === 'text' && c.ko) {
-        if (c.trState === 'ok' && c.tr) tr = '<div class="pub-tr">🌐 ' + LANGS.map(function (l) { return '<span><b>' + l[0].toUpperCase() + '</b> ' + esc(c.tr[l[0]] || '—') + '</span>'; }).join('') + '</div>';
-        else { noTr++; tr = '<div class="pub-tr wait">🌐 ' + (c.trState === 'busy' ? '번역하는 중…' : '게시할 때 자동 번역합니다') + '</div>'; }
-      }
-      d.innerHTML = '<div class="pg">' + esc(titleOf(c.file)) + ' · ' + esc(c.where) + '</div>' + what + tr +
-        '<div class="pub-meta">' + esc((c.by || me) + ' · ' + when(c.at)) + '</div>';
-      var x = document.createElement('button');
-      x.type = 'button';
-      x.className = 'link-btn pub-undo';
-      x.textContent = '이 수정 취소';
-      x.onclick = function () { discard(k); d.remove(); if (!changes.size) $('publish-dlg').close('cancel'); };
-      d.appendChild(x);
-      list.appendChild(d);
-    });
-    $('publish-warn').hidden = !noTr;
-    $('publish-warn').textContent = '아직 번역되지 않은 문구 ' + noTr + '개는 게시할 때 자동으로 번역합니다.';
-    $('publish-dlg').showModal();
-  }
   function b64(blob) {
     return new Promise(function (res, rej) {
       var r = new FileReader();
@@ -997,13 +924,11 @@
     var uploads = todo.filter(function (c) { return c.upload; });
     var missing = [];
     var stamp = new Date().toISOString();
-    var need = todo.filter(function (c) { return c.type === 'text' && c.ko && c.trState !== 'ok'; });
-    var translated = Promise.all(need.map(autoTranslate)).then(function () { setStatus('게시하는 중…', 'busy'); });
     var upload = uploads.reduce(function (p, c) {
       return p.then(function () { return b64(c.upload.blob); }).then(function (data) {
         return api('/repos/' + REPO + '/git/blobs', { method: 'POST', body: { content: data, encoding: 'base64' } });
       }).then(function (r) { blobs[c.upload.path] = r.sha; });
-    }, translated);
+    }, Promise.resolve());
 
     function attempt(n) {
       var head, baseTree;
@@ -1053,8 +978,6 @@
       publishing = false;
       updateCount();
       if (missing.length) toast(missing.length + '건은 페이지가 바뀌어 저장하지 못했습니다. 다시 고쳐 주세요.');
-      var noTr = todo.filter(function (c) { return c.type === 'text' && c.ko && c.trState !== 'ok'; }).length;
-      if (noTr) toast('게시했습니다. 다만 ' + noTr + '개 문구는 자동 번역을 못 해서 외국어 페이지에는 아직 반영되지 않습니다. 관리자에게 알려 주세요.');
       watchDeploy(sha);
       if (cur.doc && reg) { reg.idx[cur.name] = index(cur.name); reg.idx[COMMON] = index(COMMON); markChanged(); showPageLast(); }
     }).catch(function (e) {
@@ -1274,9 +1197,8 @@
 
   $('welcome').addEventListener('close', function () { try { localStorage.setItem('ltz-editor-welcome', '1'); } catch (e) { /* ignore */ } });
   $('help-btn').onclick = function () { $('welcome').showModal(); };
-  $('publish-btn').onclick = openPublish;
+  $('publish-btn').onclick = function () { if (editing) finishEdit(true); publish(); };
   $('history-btn').onclick = openHistory;
-  $('publish-dlg').addEventListener('close', function () { if ($('publish-dlg').returnValue === 'ok') publish(); });
   window.addEventListener('beforeunload', function (e) {
     if (changes.size) { e.preventDefault(); e.returnValue = ''; }
   });

@@ -13,10 +13,29 @@
   </style>
 </head>
 <body>
+  <script>
+    // Started by hand so that staff who log in with their company e-mail (Cloudflare Access) go through the
+    // login Worker, which saves with the company GitHub token. GitHub-account logins talk to GitHub directly.
+    window.CMS_MANUAL_INIT = true;
+  </script>
   <!-- Decap CMS, pinned version with an integrity check. Its other files load from the same folder on jsDelivr. -->
   <script src="https://cdn.jsdelivr.net/npm/decap-cms@3.17.3/dist/decap-cms.js"
           integrity="sha384-RWRzuHfiZSWCt3nEvG7B0v3cMgM1C2UuJmgBSL92GQh4uXmNSkbcthql/mNBqvjr"
           crossorigin="anonymous"></script>
+  <script>
+    (function () {
+      var email = false;
+      try { email = localStorage.getItem('ltz-login-mode') === 'email'; } catch (e) { /* storage blocked */ }
+      window.CMS.init(email ? { config: { backend: {
+        name: 'github',
+        repo: 'lichtzen01-commits/LICHTZEN_Website',
+        branch: 'main',
+        base_url: 'https://ltz-cms-login.lichtzen01.workers.dev',
+        auth_endpoint: 'email-login',
+        api_root: 'https://ltz-cms-auth.lichtzen01.workers.dev/gh'
+      } } } : undefined);
+    })();
+  </script>
   <script>
     // Until the login relay (cms/oauth-worker) is set up, config.yml still has the placeholder address:
     // explain that instead of sending people to a page that does not exist.

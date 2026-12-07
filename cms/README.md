@@ -74,9 +74,37 @@ Cloudflare → 이 Worker → Settings → Variables and Secrets:
 - 저장소 Settings → Collaborators에서 **Write** 권한으로 초대합니다. 퇴사하면 바로 제거합니다.
 - 눌러서 고치기 화면은 `main`에 바로 저장합니다. `main`에 승인 필수 보호 규칙을 걸면 이 화면의 게시가 막히니, 걸지 마세요 (기록은 모두 남습니다).
 
+### 6. 회사 이메일로 로그인 (선택, GitHub 계정 없는 직원용)
+
+직원이 회사 이메일로 받은 6자리 코드로 로그인합니다 (Cloudflare Access, 50명까지 무료).
+저장은 회사 GitHub 토큰 하나로 하고, 고친 기록에는 직원 이메일이 남습니다.
+같은 `worker.js`를 Worker 두 개로 올립니다.
+
+1. **Zero Trust 시작**: Cloudflare 대시보드 → Zero Trust → 팀 이름 정하기 → Free 요금제.
+2. **이메일 코드 로그인 켜기**: Zero Trust → Integrations → Identity providers → Add new → **One-time PIN**.
+3. **회사 GitHub 토큰**: GitHub(lichtzen01-commits) → Settings → Developer settings → Fine-grained tokens →
+   저장소는 `LICHTZEN_Website` 하나만, 권한은 Contents·Pull requests·Issues 읽기/쓰기, Actions 읽기.
+   만료일이 지나면 새로 만들어 4번의 `GITHUB_TOKEN`만 바꿉니다.
+4. **기존 Worker `ltz-cms-auth`**: 새 `worker.js`로 바꾸고 변수 추가:
+
+   | 이름 | 값 | 종류 |
+   |---|---|---|
+   | `ACCESS_TEAM` | 1번의 팀 이름 | Text |
+   | `ACCESS_AUD` | 6번의 AUD 값 | Text |
+   | `ALLOWED_EMAILS` | `@회사도메인` 또는 이메일들 (쉼표로 구분) | Text |
+   | `GITHUB_TOKEN` | 3번의 토큰 | **Secret** |
+
+5. **새 Worker `ltz-cms-login`**: 같은 `worker.js`로 만들고 `ALLOWED_ORIGIN`, `ACCESS_TEAM`, `ACCESS_AUD`, `ALLOWED_EMAILS`만 넣습니다 (토큰은 넣지 않음).
+6. **로그인 잠금**: `ltz-cms-login` → Settings → Domains & Routes → workers.dev 옆 **Enable Cloudflare Access** →
+   **Manage Cloudflare Access**에서 정책을 "Emails ending in `@회사도메인`"(또는 직원 이메일), 로그인 방법은 One-time PIN으로 둡니다.
+   같은 화면의 **Application Audience (AUD) Tag**를 4·5번의 `ACCESS_AUD`에 넣습니다.
+
+직원 추가·삭제는 6번 정책(누가 코드를 받을 수 있나)과 `ALLOWED_EMAILS`(누가 저장할 수 있나)에서 합니다.
+
 ## 보안
 
-- 로그인은 GitHub 계정으로만 합니다. 관리 화면에는 비밀번호나 토큰이 저장되지 않습니다.
+- 로그인은 GitHub 계정 또는 회사 이메일 코드(Cloudflare Access)로 합니다. 관리 화면에는 비밀번호나 회사 GitHub 토큰이 저장되지 않습니다.
+- 이메일 로그인의 회사 GitHub 토큰은 Worker의 Secret에만 있습니다. Worker는 Access 로그인 증명(서명·만료·허용 이메일)을 확인한 뒤 이 저장소의 글·사진 저장에 필요한 요청만 대신 보냅니다. 강제 덮어쓰기, `main` 삭제, 저장소 설정·권한 변경은 막습니다.
 - Worker는 GitHub 로그인 코드를 토큰으로 바꿔 관리 화면 창에만 돌려줍니다. 허용한 주소(`ALLOWED_ORIGIN`)가 아니면 보내지 않고, 아무것도 저장하지 않습니다.
 - 권한 범위는 `public_repo`입니다. 저장소에 Write 권한이 없는 사람은 로그인해도 고칠 수 없습니다.
 - 관리 화면은 검색엔진에 노출되지 않습니다 (noindex).

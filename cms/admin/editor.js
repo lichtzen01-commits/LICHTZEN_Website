@@ -9,17 +9,20 @@
 
   var REPO = 'lichtzen01-commits/LICHTZEN_Website';
   var BRANCH = 'main';
-  var AUTH = 'https://ltz-cms-auth.lichtzen01.workers.dev';
+  var AUTH = 'https://ltz-cms-auth.lichtzen01.workers.dev';         // GitHub login + GitHub calls for e-mail logins
+  var EMAIL_LOGIN = 'https://ltz-cms-login.lichtzen01.workers.dev';  // the same Worker behind Cloudflare Access (e-mail code)
   var API = 'https://api.github.com';
   var DEPLOY_WORKFLOW = 'deploy-pages.yml';
   var LANGS = [['en', 'English'], ['zh', '中文'], ['ja', '日本語'], ['hi', 'हिन्दी'], ['es', 'Español']];
   var BASE = location.pathname.replace(/\/admin(\/.*)?$/, '');   // "/LICHTZEN_Website" on GitHub Pages
   var COMMON = '_common';
   var TOKEN_KEY = 'ltz-editor-token';
+  var MODE_KEY = 'ltz-login-mode';   // 'email' or 'github' (shared with /admin/cms)
   var SKIP_SEL = 'script,style,svg,noscript,template,code,pre,title,[data-cms-skip],[data-cms-news]';
 
   var $ = function (id) { return document.getElementById(id); };
   var token = null;
+  var loginMode = 'github';
   var pages = [];            // [{name, url, title}]
   var files = {};            // name -> parsed content/pages/<name>.json (as on main)
   var changes = new Map();   // "file|type|base" -> {file, type, base, where, ko, tr, upload}
@@ -32,8 +35,8 @@
   // ------------------------------------------------------------------ GitHub
   function api(path, opt) {
     opt = opt || {};
-    var headers = Object.assign({ Accept: 'application/vnd.github+json', Authorization: 'token ' + token }, opt.headers || {});
-    return fetch(API + path, { method: opt.method || 'GET', headers: headers, cache: 'no-store',
+    var headers = Object.assign({ Accept: 'application/vnd.github+json', Authorization: (loginMode === 'email' ? 'Bearer ' : 'token ') + token }, opt.headers || {});
+    return fetch((loginMode === 'email' ? AUTH + '/gh' : API) + path, { method: opt.method || 'GET', headers: headers, cache: 'no-store',
       body: opt.body ? JSON.stringify(opt.body) : undefined }).then(function (r) {
       if (r.status === 401) { logout(); throw new Error('로그인이 끝났습니다. 다시 로그인해 주세요.'); }
       if (!r.ok) return r.text().then(function (t) { var e = new Error('GitHub ' + r.status + ': ' + t.slice(0, 200)); e.status = r.status; throw e; });
@@ -51,44 +54,58 @@
   }
 
   // ------------------------------------------------------------------ login
-  function login() {
+  function login(kind) {
+    var origin = kind === 'email' ? EMAIL_LOGIN : AUTH;
     return new Promise(function (resolve, reject) {
-      var w = window.open(AUTH + '/auth?provider=github&site_id=' + encodeURIComponent(location.host) + '&scope=public_repo',
-        'ltz-login', 'width=620,height=740');
+      var w = window.open(kind === 'email' ? EMAIL_LOGIN + '/email-login'
+        : AUTH + '/auth?provider=github&site_id=' + encodeURIComponent(location.host) + '&scope=public_repo',
+        'ltz-login', 'width=520,height=720');
       if (!w) { reject(new Error('팝업이 막혔습니다. 브라우저 주소창 오른쪽에서 팝업을 허용해 주세요.')); return; }
       function onMsg(e) {
-        if (e.origin !== AUTH || typeof e.data !== 'string') return;
+        if (e.origin !== origin || typeof e.data !== 'string') return;
         if (e.data === 'authorizing:github') { w.postMessage('authorizing:github', e.origin); return; }
         var m = /^authorization:github:(success|error):([\s\S]*)$/.exec(e.data);
         if (!m) return;
         window.removeEventListener('message', onMsg);
         var c = {};
         try { c = JSON.parse(m[2]); } catch (err) { /* keep empty */ }
-        if (m[1] === 'success' && c.token) resolve(c.token); else reject(new Error(c.message || '로그인에 실패했습니다.'));
+        if (m[1] === 'success' && c.token) resolve({ token: c.token, mode: kind === 'email' ? 'email' : 'github' }); else reject(new Error(c.message || '로그인에 실패했습니다.'));
       }
       window.addEventListener('message', onMsg);
     });
   }
-  function savedToken() {
-    try { var t = sessionStorage.getItem(TOKEN_KEY); if (t) return t; } catch (e) { /* storage blocked */ }
-    try { var d = JSON.parse(localStorage.getItem('decap-cms-user') || 'null'); if (d && d.token) return d.token; } catch (e) { /* ignore */ }
+  function savedLogin() {
+    var mode = 'github';
+    try { mode = localStorage.getItem(MODE_KEY) === 'email' ? 'email' : 'github'; } catch (e) { /* ignore */ }
+    try { var t = sessionStorage.getItem(TOKEN_KEY); if (t) return { token: t, mode: mode }; } catch (e) { /* storage blocked */ }
+    try { var d = JSON.parse(localStorage.getItem('decap-cms-user') || 'null'); if (d && d.token) return { token: d.token, mode: mode }; } catch (e) { /* ignore */ }
     return null;
   }
   function logout() {
-    try { sessionStorage.removeItem(TOKEN_KEY); localStorage.removeItem('decap-cms-user'); } catch (e) { /* ignore */ }
+    try { sessionStorage.removeItem(TOKEN_KEY); localStorage.removeItem('decap-cms-user'); localStorage.removeItem(MODE_KEY); } catch (e) { /* ignore */ }
     token = null;
     $('app').hidden = true;
     $('login').hidden = false;
   }
+  function avatar(name) {
+    var ch = (String(name || '?').trim()[0] || '?').toUpperCase();
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 28 28"><circle cx="14" cy="14" r="14" fill="#5f9e2f"/><text x="14" y="19" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="700" fill="#fff">' + ch.replace(/[<&]/g, '') + '</text></svg>');
+  }
   function start(t) {
-    token = t;
+    token = t.token;
+    loginMode = t.mode || 'github';
     return Promise.all([api('/user'), api('/repos/' + REPO)]).then(function (r) {
       var user = r[0], repo = r[1];
       if (!repo.permissions || !repo.permissions.push) {
         throw new Error(user.login + ' 계정에는 편집 권한이 없습니다. 관리자에게 저장소 초대(Write 권한)를 요청해 주세요.');
       }
-      try { sessionStorage.setItem(TOKEN_KEY, t); } catch (e) { /* ignore */ }
-      $('who-img').src = user.avatar_url;
+      try {
+        sessionStorage.setItem(TOKEN_KEY, token);
+        localStorage.setItem(MODE_KEY, loginMode);
+        // The news editor (/admin/cms) reuses this login, so staff log in only once.
+        localStorage.setItem('decap-cms-user', JSON.stringify({ backendName: 'github', token: token, login: user.login, name: user.name || user.login, avatar_url: user.avatar_url || '' }));
+      } catch (e) { /* ignore */ }
+      $('who-img').src = user.avatar_url || avatar(user.name || user.login);
       $('who-name').textContent = (user.name || user.login) + ' 님';
       return fetch('pages.json', { cache: 'no-store' }).then(function (r2) { return r2.json(); });
     }).then(function (list) {
@@ -1036,10 +1053,12 @@
   }
 
   // ------------------------------------------------------------------ wiring
-  $('login-btn').onclick = function () {
+  function doLogin(kind) {
     $('login-msg').textContent = '';
-    login().then(start).catch(function (e) { $('login-msg').textContent = e.message; logout(); $('login-msg').textContent = e.message; });
-  };
+    login(kind).then(start).catch(function (e) { logout(); $('login-msg').textContent = e.message; });
+  }
+  $('login-email').onclick = function () { doLogin('email'); };
+  $('login-btn').onclick = function () { doLogin('github'); };
   $('logout-btn').onclick = function () {
     if (changes.size && !confirm('게시하지 않은 수정 ' + changes.size + '건이 사라집니다. 로그아웃할까요?')) return;
     changes.clear();
@@ -1090,7 +1109,7 @@
     if (changes.size) { e.preventDefault(); e.returnValue = ''; }
   });
 
-  var t0 = savedToken();
+  var t0 = savedLogin();
   if (t0) {
     start(t0).catch(function (e) { logout(); $('login-msg').textContent = e.message; });
   } else {

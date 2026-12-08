@@ -1,6 +1,8 @@
 """Build the India landing pages (/in/ and /in/label-printing/), in English for Indian B2B buyers.
 
-Usage: python3 scripts/india_pages.py deploy/site      (run after build_langs.py: it copies the /en/ page shell)
+The language picker's India item (code "in", set by build_langs.picker) opens /in/; the Hindi site was dropped 2026-12-08.
+
+Usage: python3 scripts/india_pages.py deploy/site      (run after build_langs.py, which writes the English India site /in/)
 
 Layout chosen 2026-12-08 (proposal A + B + C):
 - /in/ : engineering-partner home (A) with a finder, product cards, quick specs, FAQ and a sticky quote form (B).
@@ -15,8 +17,8 @@ import re
 import sys
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261208a" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261208a"></script>'
+CSS = '<link href="/assets/india.css?v=20261208b" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261208b"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 PROFILE = "/assets/legacy/f30181a15503.pdf"
 ARROW = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>'
@@ -47,33 +49,33 @@ PHOTO = {
 PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the finder)
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
-     img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
+     img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/in/products/linear-uv-led/", "label film pcb bonding"),
     ("mercury-uv-lamp", "Mercury UV lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
-     img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
+     img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/in/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
      "UV curing for film and coating lines, combined with your coater.",
-     img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/en/products/roll-to-roll-uv-system/", "film label"),
+     img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/in/products/roll-to-roll-uv-system/", "film label"),
     ("mir-drying-systems", "MIR drying system", ["MIR lamps 2–6 µm", "Conveyor type"],
      "Infrared drying for water-based paints, inks and coatings.",
-     img("/assets/media/mir-700.webp", "MIR conveyor drying system", 1440, 640), "/en/products/mir-drying-systems/", "drying label film"),
+     img("/assets/media/mir-700.webp", "MIR conveyor drying system", 1440, 640), "/in/products/mir-drying-systems/", "drying label film"),
 ]
 
 SPECS = [  # verified ranges only (company_facts.md section 6 and English product pages)
-    ("Linear UV LED", "/en/products/linear-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Length 100–2,100 mm", "3–10 W/cm²"),
-    ("Area UV LED", "/en/products/area-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Working distance 10–50 mm", "3–20 W/cm²"),
-    ("Mercury UV lamp", "/en/products/mercury-uv-lamp/", "Lamp", "365 nm centre", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Metal-halide UV lamp", "/en/products/metal-halide-uv-lamp/", "Lamp", "265–420 nm (365 nm peak)", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Roll-to-roll UV system", "/en/products/roll-to-roll-uv-system/", "Hg / metal halide", "—", "Curing width 300–1,500 mm", "3–16 kW"),
-    ("MIR / NIR lamps", "/en/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
+    ("Linear UV LED", "/in/products/linear-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Length 100–2,100 mm", "3–10 W/cm²"),
+    ("Area UV LED", "/in/products/area-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Working distance 10–50 mm", "3–20 W/cm²"),
+    ("Mercury UV lamp", "/in/products/mercury-uv-lamp/", "Lamp", "365 nm centre", "Custom, up to 2,500 mm", "50–200 W/cm"),
+    ("Metal-halide UV lamp", "/in/products/metal-halide-uv-lamp/", "Lamp", "265–420 nm (365 nm peak)", "Custom, up to 2,500 mm", "50–200 W/cm"),
+    ("Roll-to-roll UV system", "/in/products/roll-to-roll-uv-system/", "Hg / metal halide", "—", "Curing width 300–1,500 mm", "3–16 kW"),
+    ("MIR / NIR lamps", "/in/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
 ]
 
 INDUSTRIES = [  # (name, use, link)
     ("Label &amp; package printing", "UV inks and varnishes, IR drying", "/in/label-printing/"),
-    ("Film &amp; coating", "Roll-to-roll curing of film and optical materials", "/en/solutions/film/"),
-    ("PCB &amp; electronics", "Solder mask, legend ink and coatings", "/en/solutions/pcb-printing/"),
-    ("Bonding &amp; display", "UV adhesives, OCA and OCR", "/en/solutions/bonding/"),
-    ("IR heating &amp; drying", "Water-based paints and coatings", "/en/solutions/ir-drying/"),
+    ("Film &amp; coating", "Roll-to-roll curing of film and optical materials", "/in/solutions/film/"),
+    ("PCB &amp; electronics", "Solder mask, legend ink and coatings", "/in/solutions/pcb-printing/"),
+    ("Bonding &amp; display", "UV adhesives, OCA and OCR", "/in/solutions/bonding/"),
+    ("IR heating &amp; drying", "Water-based paints and coatings", "/in/solutions/ir-drying/"),
 ]
 
 STEPS = [
@@ -133,7 +135,7 @@ def proof_strip():
     cards = "".join(f'<figure class="in-proof-fig">{PHOTO[k]}<figcaption>{c}</figcaption></figure>' for k, c in figs)
     return (f'<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">ENGINEERING BEHIND IT</span>'
             f'<h2>Designed before it is built.</h2></div><div class="in-proof">{cards}</div>'
-            f'<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
+            f'<p class="in-more">{a("/in/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
 
 
 def quote_form():
@@ -151,7 +153,7 @@ def quote_form():
 <label><span>Your material and process *</span><textarea id="in-message" name="message" required="" rows="4"></textarea></label>
 <label><span>Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
-<label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
+<label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/in/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email.</p></div>
@@ -229,11 +231,12 @@ def label():
 
 
 # ------------------------------------------------------------------ shell
-def seo_block(p, org):
+LINK_RE = r'<link href="[^"]*" (?:hreflang="[^"]*" )?rel="(?:canonical|alternate)"/>'
+
+
+def seo_block(p, org, links=None):
     url = DOMAIN + p["path"]
-    links = [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en-IN" rel="alternate"/>']
-    if p["path"] == "/in/":
-        links += [f'<link href="{DOMAIN}/en/" hreflang="en" rel="alternate"/>', f'<link href="{DOMAIN}/en/" hreflang="x-default" rel="alternate"/>']
+    links = links or [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en-IN" rel="alternate"/>']
     title = html.unescape(p["title"])
     graph = [
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": p["desc"], "inLanguage": "en-IN",
@@ -250,16 +253,15 @@ def seo_block(p, org):
     return "<!--seo:start-->" + "".join(links + meta) + f'<script type="application/ld+json">{ld}</script><!--seo:end-->'
 
 
-def build(site, shell, p):
+def build(site, shell, p, links=None):
     h = shell
     h = re.sub(r"<title>.*?</title>", f"<title>{p['title']}</title>", h, count=1, flags=re.S)
     h = re.sub(r'<meta content="[^"]*" name="description"/>', f'<meta content="{e(p["desc"])}" name="description"/>', h, count=1)
     old = re.search(r'<script type="application/ld\+json">(.*?)</script>', h, flags=re.S)
     org = next((n for n in json.loads(old.group(1)).get("@graph", []) if n.get("@type") == "Organization"), None) if old else None
-    h = re.sub(r"<!--seo:start-->.*?<!--seo:end-->", lambda m: seo_block(p, org), h, count=1, flags=re.S)
+    h = re.sub(r"<!--seo:start-->.*?<!--seo:end-->", lambda m: seo_block(p, org, links), h, count=1, flags=re.S)
     h = h.replace("</head>", CSS + JS + "</head>", 1)
     h = h.replace(' aria-current="page"', "")
-    h = re.sub(r'(<a aria-label="LICHTZEN home" class="brand" href=")/en/(")', r"\1/in/\2", h, count=1)
     # Language picker: the India pages have no translated twins, so each language goes to its home page.
     h = re.sub(r'(<a data-language-code="(\w+)" href=")[^"]*(")', lambda m: m.group(1) + ("/" if m.group(2) == "ko" else f"/{m.group(2)}/") + m.group(3), h)
     h = re.sub(r'<main[^>]*>.*?</main>', lambda m: f'<main class="in-page" id="main">{p["main"]}</main>', h, count=1, flags=re.S)
@@ -268,18 +270,11 @@ def build(site, shell, p):
     open(out, "w", encoding="utf-8").write(h)
 
 
-def link_home_pages(site):
-    """Point the home page language cluster at /in/ (hreflang en-IN), and list the India pages in the sitemap."""
-    tag = f'<link href="{DOMAIN}/in/" hreflang="en-IN" rel="alternate"/>'
-    for lang in ("", "en", "zh", "ja", "hi", "es"):
-        fn = os.path.join(site, lang, "index.html")
-        h = open(fn, encoding="utf-8").read()
-        if tag not in h:
-            h = re.sub(r'(<link href="[^"]*" hreflang="x-default" rel="alternate"/>)', tag + r"\1", h, count=1)
-            open(fn, "w", encoding="utf-8").write(h)
+def listings(site):
+    """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
     s = open(sm, encoding="utf-8").read()
-    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/in/", "/in/label-printing/") if f"<loc>{DOMAIN}{u}</loc>" not in s)
+    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/in/label-printing/",) if f"<loc>{DOMAIN}{u}</loc>" not in s)
     if rows:
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
@@ -291,10 +286,14 @@ def link_home_pages(site):
 
 
 def main(site):
-    shell = open(os.path.join(site, "en", "engineering", "index.html"), encoding="utf-8").read()
-    for p in (home(), label()):
-        build(site, shell, p)
-    link_home_pages(site)
+    # /in/ is the English India site written by build_langs.py; this replaces its home page and adds label printing.
+    shell = open(os.path.join(site, "in", "engineering", "index.html"), encoding="utf-8").read()
+    home_html = open(os.path.join(site, "in", "index.html"), encoding="utf-8").read()
+    seo = re.search(r"<!--seo:start-->.*?<!--seo:end-->", home_html, flags=re.S)
+    home_links = re.findall(LINK_RE, seo.group(0)) if seo else None   # keep the home page's canonical and hreflang set
+    build(site, shell, home(), home_links)
+    build(site, shell, label())
+    listings(site)
     print("India pages written: /in/, /in/label-printing/")
 
 

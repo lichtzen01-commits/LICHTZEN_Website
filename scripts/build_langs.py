@@ -1,4 +1,4 @@
-"""Build static foreign-language pages (/en/ /zh/ /ja/ /hi/ /es/) from the Korean pages in deploy/site.
+"""Build static foreign-language pages (/en/ /zh/ /ja/ /es/) from the Korean pages in deploy/site.
 
 Search engines and AI assistants read the HTML a server sends, not text that a
 script swaps in later, so each language is written out as real pages:
@@ -35,11 +35,13 @@ LANG = {  # code: (html lang / hreflang, og:locale, JSON-LD inLanguage)
     "en": ("en", "en_US", "en"),
     "zh": ("zh-Hans", "zh_CN", "zh-Hans"),
     "ja": ("ja", "ja_JP", "ja"),
-    "hi": ("hi", "hi_IN", "hi"),
     "es": ("es", "es_ES", "es"),
+    "in": ("en-IN", "en_IN", "en-IN"),  # India: the English text at /in/ (replaced Hindi 2026-12-08); home page by india_pages.py
 }
+SRC = {"in": "en"}  # dictionary, catalog PDFs and runtime language a site borrows from another
 SKIP_TOP = ("assets/", "tools/", "website/", "in/") + tuple(l + "/" for l in LANG)
 NO_EN = {"404.html"}
+INDIA_LABEL = "English (India)"
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 META_NAMES = {"description", "twitter:title", "twitter:description"}
 META_PROPS = {"og:title", "og:description", "og:site_name", "og:image:alt"}
@@ -114,6 +116,10 @@ def head_links(soup, path):
 def picker(soup, path):
     for a in soup.select("[data-language-code]"):
         code = a["data-language-code"]
+        if code in ("hi", "in"):  # the India item (Hindi until 2026-12-08) now opens the English India site
+            code = a["data-language-code"] = "in"
+            if a.span:
+                a.span.string = INDIA_LABEL
         a["href"] = path if code == "ko" else "/" + code + path
         a["hreflang"] = "ko" if code == "ko" else LANG.get(code, (code,))[0]
 
@@ -146,7 +152,9 @@ def translate_page(D, html, path, missing, lang):
     soup = BeautifulSoup(html, "html.parser")
     root = soup.html
     root["lang"] = LANG[lang][0]
-    root["data-static-lang"] = lang
+    root["data-static-lang"] = SRC.get(lang, lang)
+    if lang in SRC:
+        root["data-site-region"] = lang
 
     # "<strong>(주)리트젠</strong>의 ..." : the translated sentence already names the company,
     # so the separate Korean company-name element would repeat it.
@@ -183,7 +191,7 @@ def translate_page(D, html, path, missing, lang):
                 v = el.get(a)
                 if isinstance(v, str):
                     if a == "href" and v.endswith(".pdf"):
-                        el[a] = local_catalog(v, lang)
+                        el[a] = local_catalog(v, SRC.get(lang, lang))
                     elif internal(v) and not el.has_attr("data-language-code"):
                         el[a] = "/" + lang + tr_query(D, v, missing)
                     elif v.startswith("mailto:ltz@") and not el.find_parent(attrs={"data-mail-keep": True}):
@@ -242,7 +250,7 @@ def llms(site, pages):
     path = os.path.join(site, "llms.txt")
     text = open(path, encoding="utf-8").read()
     text = text.split("\n## English pages")[0].rstrip() + "\n"
-    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. Chinese, Japanese, Hindi and Spanish versions are at /zh/, /ja/, /hi/ and /es/.", ""]
+    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/; pages for buyers in India are at /in/.", ""]
     for p, title, desc in sorted(pages):
         lines.append(f"- [{title}]({DOMAIN}/en{p})" + (f": {desc}" if desc else ""))
     open(path, "w", encoding="utf-8").write(text + "\n".join(lines) + "\n")
@@ -261,7 +269,7 @@ def main(site):
             continue
         sources.append((fn, rel, page_path(rel), html))
     for lang in LANG:
-        D = load_dict(site, lang)
+        D = load_dict(site, SRC.get(lang, lang))
         out_root = os.path.join(site, lang)
         if os.path.exists(out_root):
             shutil.rmtree(out_root)
@@ -276,6 +284,8 @@ def main(site):
                 d = s.find("meta", attrs={"name": "description"})
                 listing.append((path, (s.title.string or path).strip() if s.title else path, d.get("content", "").strip() if d else ""))
         total[lang] = len(missing)
+        if lang in SRC:
+            continue
         miss_file = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "docs", "i18n", lang + "_missing.json")
         if missing:
             json.dump(sorted(missing), open(miss_file, "w", encoding="utf-8"), ensure_ascii=False, indent=0)

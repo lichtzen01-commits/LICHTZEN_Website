@@ -4,6 +4,10 @@
   const form = $('[data-in-quote]');
   const msg = $('#in-message');
   const params = new URLSearchParams(location.search);
+  // These pages are the picker's India item: show its flag and name as the current language.
+  const inFlag = $('[data-language-code="in"] img');
+  document.querySelectorAll('[data-language-name]').forEach(el => { el.textContent = 'English (India)'; });
+  if (inFlag) document.querySelectorAll('[data-language-flag]').forEach(el => { el.src = inFlag.src; });
 
   // ?product=key or ?need=sample (links from cards and the label printing page) prefill the form.
   if (form) {

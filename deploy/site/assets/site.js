@@ -41,7 +41,7 @@ const SITE_TRANSLATIONS=Object.assign({"제품": {"en": "Products", "zh": "产�
 // Static English pages (/en/...) are marked <html data-static-lang="en">; ?lang= still wins for the runtime languages.
 const staticLang=document.documentElement.dataset.staticLang||'';
 const language=new URLSearchParams(window.LTZ_PORTABLE_SEARCH||location.search).get('lang')||staticLang||'ko';
-if(['en','zh','ja','hi','es'].includes(language)){
+if(['en','zh','ja','es'].includes(language)){
  document.documentElement.lang=language==='zh'?'zh-Hans':language;
  const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let node;while(node=walk.nextNode()){if(node.parentElement?.closest('script,style,textarea,option,.lamp-frame'))continue;const key=node.nodeValue.trim();const value=SITE_TRANSLATIONS[key]?.[language];if(value)node.nodeValue=node.nodeValue.replace(key,value);}
  document.querySelectorAll('[placeholder]').forEach(el=>{const v=(window.LTZ_I18N_PLACEHOLDER||{})[el.getAttribute('placeholder')]?.[language];if(v)el.setAttribute('placeholder',v);});
@@ -53,9 +53,11 @@ if(['en','zh','ja','hi','es'].includes(language)){
  if(!staticLang)document.querySelectorAll('a[href^="/"]:not([data-language-code])').forEach(a=>{const u=new URL(a.getAttribute('href'),'https://lichtzen-preview.invalid');u.searchParams.set('lang',language);a.setAttribute('href',u.pathname+u.search+u.hash);});
 }
 
-const labels={ko:'한국어',en:'English',zh:'中文',ja:'日本語',hi:'हिन्दी',es:'Español'};
-document.querySelectorAll('[data-language-name]').forEach(e=>e.textContent=labels[language]||labels.ko);
-document.querySelectorAll('[data-language-flag]').forEach(e=>{const option=document.querySelector('[data-language-code="'+language+'"] img');if(option)e.src=option.src;});
+const labels={ko:'한국어',en:'English',zh:'中文',ja:'日本語',es:'Español',in:'English (India)'};
+// A regional site (India: data-site-region="in") shows its own picker item while reading the English text.
+const shown=document.documentElement.dataset.siteRegion||language;
+document.querySelectorAll('[data-language-name]').forEach(e=>e.textContent=labels[shown]||labels.ko);
+document.querySelectorAll('[data-language-flag]').forEach(e=>{const option=document.querySelector('[data-language-code="'+shown+'"] img');if(option)e.src=option.src;});
 // Links that point at a page (/en/... or the Korean page) are set by scripts/build_en.py; only ?lang= links are rewritten here.
 document.querySelectorAll('[data-language-code]').forEach(link=>{if(!(link.getAttribute('href')||'').startsWith('?'))return;const u=new URL(window.LTZ_PORTABLE_URL||location.href);u.searchParams.set('lang',link.dataset.languageCode);const target=u.pathname+u.search+u.hash;link.setAttribute('href',target);link.addEventListener('click',event=>{event.preventDefault();if(window.LTZPortableNavigate)window.LTZPortableNavigate(target);else location.assign(u.href);});});
 document.querySelectorAll('[data-site-language]').forEach(select=>{select.value=language;select.addEventListener('change',()=>{const u=new URL(window.LTZ_PORTABLE_URL||location.href);u.searchParams.set('lang',select.value);const target=u.pathname+u.search+u.hash;if(window.LTZPortableNavigate)window.LTZPortableNavigate(target);else location.assign(u.href);});});

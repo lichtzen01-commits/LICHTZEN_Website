@@ -3,7 +3,7 @@
 (() => {
   const root = document.querySelector('[data-ltz-chat]');
   if (!root) return;
-  const SUPPORTED = ['en', 'zh', 'ja', 'es', 'hi'];
+  const SUPPORTED = ['en', 'zh', 'ja', 'es'];
   const param = new URLSearchParams(location.search).get('lang');
   const browser = (navigator.languages || [navigator.language || 'ko']).map(l => String(l).toLowerCase().slice(0, 2));
   const lang = param || document.documentElement.dataset.staticLang || (browser[0] === 'ko' ? 'ko' : (browser.find(l => SUPPORTED.includes(l)) || 'en'));

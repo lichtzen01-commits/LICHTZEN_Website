@@ -146,7 +146,7 @@ def main(root, config):
             cfg.setdefault(k, {}).update(v)
     today = datetime.date.today().isoformat()
     pages = sorted(p for p in glob.glob(os.path.join(root, "**", "index.html"), recursive=True)
-                   if f"{os.sep}tools{os.sep}" not in p)
+                   if f"{os.sep}tools{os.sep}" not in p and not os.path.relpath(p, root).startswith("in" + os.sep))
     sitemap = []
     for path in pages:
         url = page_url(root, path)

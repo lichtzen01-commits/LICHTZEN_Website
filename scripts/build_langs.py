@@ -38,7 +38,7 @@ LANG = {  # code: (html lang / hreflang, og:locale, JSON-LD inLanguage)
     "hi": ("hi", "hi_IN", "hi"),
     "es": ("es", "es_ES", "es"),
 }
-SKIP_TOP = ("assets/", "tools/", "website/") + tuple(l + "/" for l in LANG)
+SKIP_TOP = ("assets/", "tools/", "website/", "in/") + tuple(l + "/" for l in LANG)
 NO_EN = {"404.html"}
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 META_NAMES = {"description", "twitter:title", "twitter:description"}

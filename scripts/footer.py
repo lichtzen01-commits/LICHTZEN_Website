@@ -32,7 +32,7 @@ FOOTER = (
 n = 0
 for f in glob.glob(os.path.join(ROOT, "**/*.html"), recursive=True):
     rel = os.path.relpath(f, ROOT)
-    if rel.split(os.sep)[0] in ("en", "zh", "ja", "hi", "es", "website", "tools"):
+    if rel.split(os.sep)[0] in ("en", "zh", "ja", "hi", "es", "in", "website", "tools"):
         continue
     s = open(f, encoding="utf-8").read()
     t = re.sub(r'<footer class="site-footer integrated-footer[^"]*">.*?</footer>', FOOTER, s, count=1, flags=re.S)

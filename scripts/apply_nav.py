@@ -181,7 +181,7 @@ def main(root):
     changed = 0
     for path in sorted(glob.glob(os.path.join(root, "**", "index.html"), recursive=True)):
         rel = os.path.relpath(path, root).replace(os.sep, "/")
-        if rel.startswith("tools/"):
+        if rel.startswith(("tools/", "in/")):
             continue
         url = "/" + rel[: -len("index.html")]
         h = open(path, encoding="utf-8").read()

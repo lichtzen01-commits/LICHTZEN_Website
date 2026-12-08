@@ -50,6 +50,9 @@ jobs:
           # Staff edits from the editor (content/): news, exhibitions, page text and photos, translations.
           # The report ("번역 필요", texts no longer found) is shown on the run's summary page.
           scripts/build_deploy.sh _site
+          # Faster first screen: each page gets the CSS rules it uses inline; site.css loads at the end of <body>.
+          npm install --no-save --no-package-lock beasties@0.3.5
+          for i in 0 1 2 3; do node scripts/critical_css.mjs _site $i 4 & done; wait
           python3 -c "import sys; sys.path.insert(0, 'scripts'); import build_static_site as b; b.rebase('_site', '$SITE_BASE'); print('CSP added to', b.add_security_meta('_site'), 'pages')"
           cp -r deploy/bundle _site/test
           # The editor (/admin). Copied after the CSP step: it loads Decap CMS from jsDelivr.

@@ -357,8 +357,8 @@
     {
       "type": "image",
       "where": "사진 · 관련 광원·시스템",
-      "base": "/assets/legacy/c47e8b6a7d0e.gif",
-      "ko": "/assets/legacy/c47e8b6a7d0e.gif"
+      "base": "/assets/legacy/c47e8b6a7d0e.webp",
+      "ko": "/assets/legacy/c47e8b6a7d0e.webp"
     },
     {
       "type": "text",

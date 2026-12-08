@@ -1232,8 +1232,8 @@
     {
       "type": "image",
       "where": "사진 · 공정에 맞는 조건부터 선택하세요.",
-      "base": "/assets/legacy/c47e8b6a7d0e.gif",
-      "ko": "/assets/legacy/c47e8b6a7d0e.gif"
+      "base": "/assets/legacy/c47e8b6a7d0e.webp",
+      "ko": "/assets/legacy/c47e8b6a7d0e.webp"
     },
     {
       "type": "text",

@@ -47,7 +47,10 @@
   if (lang !== 'ko' && !window.LTZ_I18N_EXTRA) {
     const s = document.createElement('script');
     s.src = (document.querySelector('script[src*="chatbot.js"]') || {src: '/assets/chatbot.js'}).src.replace('chatbot.js', 'i18n.js');
-    s.onload = localize; document.head.appendChild(s);
+    s.onload = localize;
+    // Wait until the page has loaded: the chat text is not needed for the first screen.
+    const add = () => (window.requestIdleCallback || setTimeout)(() => document.head.appendChild(s));
+    if (document.readyState === 'complete') add(); else addEventListener('load', add, {once: true});
   } else if (lang !== 'ko') localize();
 
   const open = on => {

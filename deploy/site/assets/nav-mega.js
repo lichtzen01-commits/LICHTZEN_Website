@@ -54,3 +54,17 @@
   // a plain link (기술) closes the menu if the pointer rests on it, not when it only passes over
   nav.querySelectorAll(':scope > a').forEach(a => a.addEventListener('mouseenter', () => { clearTimeout(timer); timer = setTimeout(() => { groups.forEach(close); nav.classList.remove('is-switching'); }, 250); }));
 })();
+
+// Menu photo cards come with data-src (scripts/defer_menu_images.py): load them when a menu opens,
+// and on large screens once the page has finished loading, so hovering stays instant.
+(() => {
+  const load = root => root.querySelectorAll('.mega-card-img img[data-src]').forEach(img => {
+    img.src = img.dataset.src; img.removeAttribute('data-src');
+  });
+  document.querySelectorAll('.nav-group, .mobile-group, .mobile-nav').forEach(g => {
+    ['pointerenter', 'focusin', 'toggle', 'click'].forEach(ev => g.addEventListener(ev, () => load(g), {once: true}));
+  });
+  document.querySelector('.mobile-menu')?.addEventListener('click', () => load(document), {once: true});
+  const later = () => { if (innerWidth >= 901) setTimeout(() => load(document), 2500); };
+  if (document.readyState === 'complete') later(); else addEventListener('load', later, {once: true});
+})();

@@ -178,3 +178,33 @@
 .in-next ol{margin:6px 0 0;padding-left:18px}
 .in-next li{margin-bottom:4px}
 .in-quote-form input[type=date]{width:100%;min-height:44px}
+/* 2026-12-09 pilot: quote list, photo guide, model cards, replacement-lamp panel */
+.in-modelq-title{flex-basis:100%;font-size:17px}
+.in-modelq-form input[type=number]{width:84px;min-height:44px;padding:6px 8px;border:1px solid #cfd6de;border-radius:6px}
+.in-added{flex-basis:100%;margin:0;color:#1d6b3a;font-weight:600;min-height:1.2em}
+.in-qbar{position:fixed;left:16px;bottom:16px;z-index:900;max-width:calc(100vw - 110px);white-space:nowrap;font-size:15px;padding:12px 18px;border-radius:999px;background:#0b2a4a;color:#fff!important;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.in-qbar[hidden]{display:none}
+.in-qlist{margin:0 0 16px;padding:14px 16px;border:1px solid #cfd6de;border-radius:10px;background:#f6f8fb}
+.in-qlist ul{list-style:none;margin:8px 0;padding:0}
+.in-qlist li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 0;border-top:1px solid #e3e8ee}
+.in-qlist li span{flex:1 1 200px;font-weight:600}
+.in-qlist input{width:72px;min-height:40px;margin-left:6px}
+.in-qlist button{min-height:40px;padding:4px 12px;border:1px solid #cfd6de;border-radius:6px;background:#fff;cursor:pointer}
+.in-qlist p{margin:0;font-size:14px;color:#55606c}
+.in-photo-guide{margin:10px 0 14px;padding:12px 14px;border:1px dashed #9fb0c2;border-radius:10px;background:#fbfcfe}
+.in-photo-guide ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;list-style:none;margin:10px 0;padding:0}
+.in-photo-guide li{display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center;font-size:14px}
+.in-photo-guide svg{width:64px;height:40px}
+.in-photo-guide p{margin:0;font-size:14px;color:#55606c}
+.in-pilot{margin:16px 0;padding:16px 18px;border-left:4px solid #0b2a4a;background:#f6f8fb;border-radius:0 10px 10px 0}
+.in-pilot ol{margin:8px 0 10px;padding-left:22px}
+.in-mcards{display:none;list-style:none;margin:12px 0;padding:0}
+.in-mcard{margin:0 0 12px;padding:12px 14px;border:1px solid #cfd6de;border-radius:10px;background:#fff}
+.in-mcard-head{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:baseline}
+.in-mcard-head strong{font-size:18px}
+.in-mcard dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:8px 0;font-size:14px}
+.in-mcard dt{color:#55606c}.in-mcard dd{margin:0;font-weight:600}
+.in-mcard-add{display:flex;gap:8px;align-items:center;margin-top:10px}
+.in-mcard-add input{width:72px;min-height:44px;padding:6px 8px;border:1px solid #cfd6de;border-radius:6px}
+@media (max-width:700px){table.in-cardtable{display:none}.in-mcards{display:block}.in-modelq-form .button{flex:1 1 auto}}
+.in-pilot-links{display:flex;flex-wrap:wrap;gap:8px 18px}

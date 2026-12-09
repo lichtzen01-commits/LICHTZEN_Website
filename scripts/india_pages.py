@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209b" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209b"></script>'
+CSS = '<link href="/assets/india.css?v=20261209c" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -156,6 +156,7 @@ def quote_form():
 <label class="in-need-opt"><input checked="" name="need" type="radio" value="system"/><span><strong>Discuss a UV / IR system</strong><small>New line or upgrade: tell us your process, width and line speed.</small></span></label>
 <label class="in-need-opt"><input name="need" type="radio" value="lamp"/><span><strong>Find a replacement lamp</strong><small>Send the model name, a nameplate photo or a drawing.</small></span></label>
 </fieldset>
+<div class="in-qlist" data-qlist="" hidden=""></div>
 <div class="in-group" data-need-group="system">
 <label><span>Industry</span><select id="in-industry" name="industry"><option value="">Select</option>{opt([i[0].replace("&amp;", "&") for i in INDUSTRIES] + ["Other"])}</select></label>
 <label><span>Product of interest</span><select id="in-product" name="product"><option value="">Not sure yet</option>{"".join(f'<option value="{p[0]}">{p[1]}</option>' for p in PRODUCTS if p[0] not in LAMP_KEYS)}</select></label>
@@ -187,6 +188,7 @@ def quote_form():
 <label><span>How did you find us?</span><select id="in-source" name="found">{opt(["Select", "Web search", "Referral", "IndiaMART or other directory", "Exhibition", "Existing customer", "Other"])}</select></label>
 <label><span data-label-system="Your material and process *" data-label-lamp="Machine and notes">Your material and process *</span><textarea id="in-message" name="message" rows="4"></textarea></label>
 <label><span data-label-system="Photos or drawings" data-label-lamp="Nameplate photo or drawing">Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
+{photo_guide(' data-need-group="lamp" hidden=""')}
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
 <label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
@@ -221,9 +223,89 @@ def model_names(page):
     return seen
 
 
+PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
+
+PHOTO_GUIDE = [  # what to photograph for a replacement lamp: (label, svg path)
+    ("Whole lamp", '<rect x="6" y="20" width="52" height="8" rx="4"/><path d="M2 24h4M58 24h4"/>'),
+    ("Nameplate or label", '<rect x="12" y="10" width="40" height="28" rx="3"/><path d="M18 18h28M18 24h20M18 30h24"/>'),
+    ("Both ends", '<rect x="4" y="16" width="16" height="16" rx="3"/><rect x="44" y="16" width="16" height="16" rx="3"/><path d="M20 24h8M36 24h8"/><path d="M28 24h8" stroke-dasharray="2 3"/>'),
+    ("Length with a ruler", '<rect x="6" y="12" width="52" height="6" rx="3"/><rect x="6" y="26" width="52" height="12" rx="1"/><path d="M12 26v5M20 26v8M28 26v5M36 26v8M44 26v5M52 26v8"/>'),
+]
+
+
+def photo_guide(attr=""):
+    items = "".join(f'<li><svg aria-hidden="true" viewbox="0 0 64 48">{d}</svg><span>{t}</span></li>' for t, d in PHOTO_GUIDE)
+    return (f'<div class="in-photo-guide"{attr}><strong>Photos that help us match your lamp</strong><ul>{items}</ul>'
+            f'<p>Phone photos are fine. A ruler next to the lamp gives us the length.</p></div>')
+
+
+def table_columns(t):
+    """Column labels of a spec table, joining two header rows (rowspan / colspan) into 'Group · Label'."""
+    head = re.search(r"<thead>(.*?)</thead>", t, re.S)
+    rows = re.findall(r"<tr.*?</tr>", head.group(1) if head else t, re.S)[:2 if head else 1]
+    grid = {}
+    for ri, r in enumerate(rows):
+        ci = 0
+        for attrs, body in re.findall(r"<th([^>]*)>(.*?)</th>", r, re.S):
+            while (ri, ci) in grid:
+                ci += 1
+            txt = html.unescape(re.sub(r"<br\s*/?>", " ", body))
+            txt = re.sub(r"<[^>]+>|\s+", " ", txt).strip()
+            rs = int((re.search(r'rowspan="(\d+)"', attrs) or [0, 1])[1])
+            cs = int((re.search(r'colspan="(\d+)"', attrs) or [0, 1])[1])
+            for dr in range(rs):
+                for dc in range(cs):
+                    grid[(ri + dr, ci + dc)] = (txt, dr == 0 and dc == 0, cs > 1)
+            ci += cs
+    n = max((c for _, c in grid), default=-1) + 1
+    labels = []
+    for c in range(n):
+        top = grid.get((0, c), ("", True, False))
+        low = grid.get((len(rows) - 1, c), top)
+        labels.append(f"{top[0]} · {low[0]}" if top[2] and low[0] != top[0] else top[0])
+    return labels
+
+
+def model_cards(page, key, name, need):
+    """Phone view of a MODEL-column table: one card per model with its values and an 'Add to quote list' control."""
+    prefix = re.search(r"ex\)\s*([A-Z]{1,4})-", page)
+    def conv(t):
+        labels = table_columns(t)
+        if not labels or not re.fullmatch(r"(?i)model", labels[0]):
+            return t
+        body = re.search(r"<tbody>(.*?)</tbody>", t, re.S)
+        cards = []
+        for r in re.findall(r"<tr.*?</tr>", body.group(1) if body else "", re.S):
+            vals = [html.unescape(re.sub(r"<[^>]+>|\s+", " ", c)).strip() for c in re.findall(r"<t[hd][^>]*>(.*?)</t[hd]>", r, re.S)]
+            if not vals or not vals[0]:
+                continue
+            model = f"{prefix.group(1)}-{vals[0]}" if prefix and vals[0].isdigit() else vals[0]
+            rows = "".join(f"<dt>{e(l)}</dt><dd>{e(v)}</dd>" for l, v in zip(labels[1:], vals[1:]) if v)
+            first = " · ".join(f"{e(l.split(' (')[0])} {e(v)}" for l, v in list(zip(labels[1:], vals[1:]))[:2] if v)
+            cards.append(f'<li class="in-mcard" data-qmodel="{e(model)}"><div class="in-mcard-head"><strong>{e(model)}</strong><span>{first}</span></div>'
+                         f'<details><summary>All specifications</summary><dl>{rows}</dl></details>'
+                         f'<div class="in-mcard-add"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
+                         f'<button class="button" data-add-quote="" type="button">Add to quote list</button></div></li>')
+        if not cards:
+            return t
+        return (t.replace("<table", '<table class="in-cardtable"', 1) +
+                f'<ul class="in-mcards" data-qkey="{key}" data-qname="{e(name)}" data-qneed="{need}">{"".join(cards)}</ul>')
+    return re.sub(r"<table(?! class=\"in-cardtable\").*?</table>", lambda m: conv(m.group(0)), page, flags=re.S)
+
+
+def pilot_panel(key):
+    return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
+            '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
+            '<li><strong>Not sure which one?</strong> Send photos instead. We match the lamp from them.</li>'
+            '<li><strong>Add quantities to your quote list.</strong> Add power supplies or reflectors from their pages, then send one request.</li></ol>'
+            '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
+            '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
+
+
 def quote_links(site):
-    """English product pages: 'Ask about this product' opens the India quote form with the product filled in,
-    and pages with a model table get a 'Quote this model' picker that fills in the model as well."""
+    """English product pages: 'Ask about this product' opens the India quote form with the product filled in.
+    Every page gets a quote box (model picker where the page has a model table, quantity, 'Add to quote list');
+    pilot pages also get model cards for phones, the buying steps and the photo guide."""
     root = os.path.join(site, "en", "products")
     done = 0
     for key in sorted(os.listdir(root)):
@@ -237,24 +319,32 @@ def quote_links(site):
         q = urlencode({"need": need, "product": key, "name": name})
         s = re.sub(r'href="/en/contact/\?product=(?!Request)[^"]*"', f'href="/en/?{html.escape(q)}#quote"', s)
         s = re.sub(r'<div class="in-modelq".*?</form></div>', "", s, flags=re.S)
+        s = re.sub(r'<div class="in-pilot">.*?</div></div>', "", s, flags=re.S)
+        s = re.sub(r'<ul class="in-mcards".*?</ul>', "", s, flags=re.S).replace('<table class="in-cardtable"', "<table")
         models = model_names(s)
-        if models:
-            opts = "".join(f'<option value="{e(m)}">{e(m)}</option>' for m in models)
-            hint = "Not listed? Send a photo of the old lamp and its nameplate." if need == "lamp" else "Need another length or output? Tell us your width and line speed."
-            block = (f'<div class="in-modelq"><form action="/en/#quote" class="in-modelq-form" method="get">'
-                     f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
-                     f'<input name="name" type="hidden" value="{e(name)}"/>'
-                     f'<label for="in-modelq-{key}">Quote this model</label><select id="in-modelq-{key}" name="model">{opts}</select>'
-                     f'<button class="button dark" type="submit">Get a quote</button><p>{hint}</p></form></div>')
-            start = s.find(">", s.find('id="details"')) + 1     # inside the details article
-            i = s.find("<table", start)
-            h3 = s.rfind("</h3>", start, i)                         # right under the specification heading, else at the top
-            j = h3 + 5 if h3 > 0 else start
-            s = s[:j] + block + s[j:]
-        if CSS.split("?")[0] not in s:
-            s = s.replace("</head>", CSS + "</head>", 1)
-        else:
-            s = re.sub(r'<link href="/assets/india\.css\?v=[^"]*" rel="stylesheet"/>', CSS, s)
+        opts = "".join(f'<option value="{e(m)}">{e(m)}</option>' for m in models)
+        pick = (f'<label for="in-modelq-{key}">Model</label><select id="in-modelq-{key}" name="model">{opts}</select>' if models else "")
+        hint = ("Not listed? Send a photo of the old lamp and its nameplate." if need == "lamp"
+                else "Need another length or output? Tell us your width and line speed.")
+        block = (f'<div class="in-modelq" data-qkey="{key}" data-qname="{e(name)}" data-qneed="{need}">'
+                 f'<form action="/en/#quote" class="in-modelq-form" method="get">'
+                 f'<strong class="in-modelq-title">{"Quote this model" if models else "Quote this product"}</strong>'
+                 f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
+                 f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
+                 f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
+                 f'<button class="button" data-add-quote="" type="button">Add to quote list</button>'
+                 f'<button class="button dark" type="submit">Get a quote</button><p>{hint}</p>'
+                 f'<p aria-live="polite" class="in-added"></p></form></div>')
+        start = s.find(">", s.find('id="details"')) + 1     # inside the details article
+        i = s.find("<table", start)
+        h3 = s.rfind("</h3>", start, i) if i > 0 else -1
+        j = h3 + 5 if h3 > 0 else start
+        extra = pilot_panel(key) if key in PILOT else ""
+        s = s[:j] + extra + block + s[j:]
+        if key in PILOT:
+            s = model_cards(s, key, name, need)
+        for tag, pat in ((CSS, r'<link href="/assets/india\.css\?v=[^"]*" rel="stylesheet"/>'), (JS, r'<script defer="" src="/assets/india\.js\?v=[^"]*"></script>')):
+            s = re.sub(pat, tag, s) if re.search(pat, s) else s.replace("</head>", tag + "</head>", 1)
         open(f, "w", encoding="utf-8").write(s)
         done += 1
     return done

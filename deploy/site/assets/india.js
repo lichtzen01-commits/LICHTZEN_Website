@@ -5,6 +5,64 @@
   const msg = $('#in-message');
   const params = new URLSearchParams(location.search);
 
+  // Quote list (2026-12-09): products and models collected on product pages, sent together from the /en/ form.
+  // Kept in this browser only (localStorage); everything still works without it.
+  const QKEY = 'ltzQuoteList';
+  const readList = () => { try { return JSON.parse(localStorage.getItem(QKEY) || '[]').filter(i => i && i.key); } catch (_) { return []; } };
+  const saveList = l => { try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {} renderBar(); renderList(); };
+  const esc = t => String(t).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+  const itemName = i => i.name + (i.model ? ' — ' + i.model : '');
+  let bar = null;
+  function renderBar() {
+    const l = readList();
+    if (!l.length || document.querySelector('[data-qlist]')) { if (bar) bar.hidden = true; return; }
+    if (!bar) {
+      bar = document.createElement('a'); bar.className = 'in-qbar'; bar.href = '/en/?list=1#quote';
+      document.body.appendChild(bar);
+    }
+    const n = l.length;
+    bar.hidden = false;
+    bar.textContent = 'Quote list (' + n + ') · Send →';
+  }
+  function renderList() {
+    const box = document.querySelector('[data-qlist]');
+    if (!box) return;
+    const l = readList();
+    box.hidden = !l.length;
+    if (!l.length) { box.innerHTML = ''; return; }
+    box.innerHTML = '<strong>Your quote list</strong><ul>' + l.map((i, n) =>
+      '<li><span>' + esc(itemName(i)) + '</span><label>Qty <input data-qi="' + n + '" inputmode="numeric" min="1" type="number" value="' + esc(i.qty) + '"/></label>'
+      + '<button aria-label="Remove ' + esc(itemName(i)) + '" data-qx="' + n + '" type="button">Remove</button></li>').join('')
+      + '</ul><p>Add more from any product page. Delivery city and dates are asked once, below.</p>';
+  }
+  document.addEventListener('click', e => {
+    const add = e.target.closest && e.target.closest('[data-add-quote]');
+    if (add) {
+      const meta = add.closest('[data-qkey]'), host = add.closest('[data-qmodel]') || meta;
+      if (!meta) return;
+      const sel = host.querySelector('select[name=model]');
+      const model = host.dataset.qmodel || (sel ? sel.value : '');
+      const qin = host.querySelector('input[name=qty]');
+      const qty = Math.max(1, parseInt(qin && qin.value, 10) || 1);
+      const l = readList();
+      const same = l.find(i => i.key === meta.dataset.qkey && i.model === model);
+      if (same) same.qty = (parseInt(same.qty, 10) || 0) + qty;
+      else l.push({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty});
+      saveList(l);
+      const msgEl = (add.closest('form') || meta).querySelector('.in-added') || document.querySelector('.in-modelq .in-added');
+      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Open your quote list at the bottom of the screen.';
+      add.textContent = 'Added ✓'; setTimeout(() => { add.textContent = 'Add to quote list'; }, 1600);
+      return;
+    }
+    const rm = e.target.closest && e.target.closest('[data-qx]');
+    if (rm) { const l = readList(); l.splice(+rm.dataset.qx, 1); saveList(l); }
+  });
+  document.addEventListener('change', e => {
+    const q = e.target.closest && e.target.closest('[data-qi]');
+    if (q) { const l = readList(); if (l[+q.dataset.qi]) { l[+q.dataset.qi].qty = Math.max(1, parseInt(q.value, 10) || 1); saveList(l); } }
+  });
+  renderBar(); renderList();
+
   // Two ways in (2026-12-09): "Discuss a UV / IR system" or "Find a replacement lamp". Each shows its own fields.
   const LAMPS = ['mercury-uv-lamp', 'metal-halide-uv-lamp', 'gallium-uv-lamp', 'mir-lamps', 'nir-lamps'];
   const setNeed = need => {
@@ -23,6 +81,8 @@
     let n = params.get('need');
     if (prod === 'replacement-lamp') n = 'lamp';
     if (!n || n === 'sample') n = LAMPS.includes(prod) ? 'lamp' : 'system';
+    const lst = readList();
+    if (!params.get('need') && !prod && lst.length) n = lst.every(i => i.need === 'lamp') ? 'lamp' : 'system';
     setNeed(n);
     if (n === 'lamp') {
       const lamp = $('#in-lamp');
@@ -34,6 +94,9 @@
       if (sel.querySelector('option[value="' + CSS.escape(prod) + '"]')) sel.value = prod;
     }
     if (model) $('#in-model').value = model;
+    const qty = params.get('qty');
+    if (qty && n === 'lamp' && $('#in-qty')) $('#in-qty').value = qty;
+    else if (qty && +qty > 1 && msg && !msg.value) msg.value = 'Quantity: ' + qty + '\n';
     if (params.get('need') === 'sample' && msg && !msg.value) msg.value = 'Sample test request.\nMaterial / substrate:\nInk or coating:\n';
   }
 
@@ -66,8 +129,9 @@
     const bad = [];
     if (!email.value.trim() || !email.checkValidity()) bad.push(email);
     // A system enquiry needs the process; a lamp enquiry needs at least one way to identify the lamp.
-    if (!lamp && !msg.value.trim()) bad.push(msg);
-    if (lamp && !v('in-model') && !v('in-lamp-len') && !files.length && !msg.value.trim()) bad.push($('#in-model'));
+    const items = readList();
+    if (!lamp && !msg.value.trim() && !items.length) bad.push(msg);
+    if (lamp && !items.length && !v('in-model') && !v('in-lamp-len') && !files.length && !msg.value.trim()) bad.push($('#in-model'));
     if (!consent.checked) bad.push(consent);
     if (bad.length) {
       bad.forEach(el => el.classList.add('is-invalid'));
@@ -87,7 +151,8 @@
       : ['Enquiry: UV / IR system', 'Model: ' + (v('in-model') || '-'), 'Industry: ' + (v('in-industry') || '-'), 'Width / line speed: ' + (v('in-size') || '-'),
         'Site power supply: ' + v('in-power'), 'Press or machine: ' + (v('in-machine') || '-'), 'Project stage: ' + pick('in-stage'),
         'Target installation: ' + (v('in-when') || '-'), 'City, State: ' + (v('in-city') || '-'), 'Found us via: ' + pick('in-source'), '', v('in-message')];
-    const topic = lamp ? 'Replacement lamp' + (v('in-model') ? ': ' + v('in-model') : (lampSel.value ? ': ' + text(lampSel) : ''))
+    if (items.length) lines.unshift('Quote list:', ...items.map((i, n) => (n + 1) + '. ' + itemName(i) + ' × ' + i.qty), '');
+    const topic = items.length ? 'Quote list: ' + items.length + ' item' + (items.length > 1 ? 's' : '') + ' (' + items.map(itemName).join(', ').slice(0, 80) + ')' : lamp ? 'Replacement lamp' + (v('in-model') ? ': ' + v('in-model') : (lampSel.value ? ': ' + text(lampSel) : ''))
       : (prodSel.value ? text(prodSel) : 'India enquiry') + (v('in-model') ? ' (' + v('in-model') + ')' : '');
     const btn = $('button[type=submit]', form);
     btn.disabled = true; status.textContent = 'Sending…';
@@ -99,6 +164,7 @@
       btn.disabled = false;
       if (!r.ok && !r.test) { status.textContent = 'Could not send. Please email itl@lichtzen.com or call +82-70-4088-6117.' + (r.error ? ' (code: ' + r.error + ')' : ''); return; }
       status.textContent = '';
+      if (items.length) saveList([]);
       [...form.children].forEach(el => { if (!el.classList.contains('in-done')) el.style.display = 'none'; });
       const done = $('.in-done', form); done.hidden = false; done.setAttribute('tabindex', '-1'); done.focus();
     });

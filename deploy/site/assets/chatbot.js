@@ -20,7 +20,7 @@
   const WA_TXT = [T('WhatsApp 상담'), T('WhatsApp 상담 (준비 중)')];
   const wa = document.createElement(WA_NUMBER ? 'a' : 'button');
   wa.className = 'ltz-wa';
-  if (WA_NUMBER) { wa.href = 'https://wa.me/' + WA_NUMBER; wa.target = '_blank'; wa.rel = 'noopener noreferrer'; }
+  if (WA_NUMBER) wa.href = 'https://wa.me/' + WA_NUMBER;
   else { wa.type = 'button'; wa.setAttribute('aria-disabled', 'true'); wa.classList.add('is-soon'); }
   wa.setAttribute('aria-label', WA_NUMBER ? WA_TXT[0] : WA_TXT[1]);
   wa.innerHTML = '<svg aria-hidden="true" viewBox="0 0 32 32"><path d="M16 3.2A12.7 12.7 0 0 0 5.1 22.5L3.3 28.8l6.5-1.7A12.7 12.7 0 1 0 16 3.2zm0 23.2a10.5 10.5 0 0 1-5.4-1.5l-.4-.2-3.8 1 1-3.7-.3-.4A10.5 10.5 0 1 1 16 26.4zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7a.6.6 0 0 0 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.4 6.4 0 0 0 1.3 3.4 14.7 14.7 0 0 0 5.6 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg>'
@@ -28,6 +28,28 @@
   wa.querySelector('.ltz-wa-tip').textContent = WA_NUMBER ? WA_TXT[0] : WA_TXT[1];
   if (!WA_NUMBER) wa.addEventListener('click', () => { wa.classList.add('show-tip'); setTimeout(() => wa.classList.remove('show-tip'), 1800); });
   root.insertBefore(wa, fab);
+
+  // Every WhatsApp link (this button, the quote form): open the installed app in this tab, no new window (2026-12-09).
+  // Phones: wa.me opens the app directly. Computers: try the desktop app (whatsapp://); if nothing takes over
+  // the window within 1.5 s, fall back to wa.me in the same tab.
+  const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || (navigator.maxTouchPoints > 1 && /Mac/.test(navigator.platform));
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href^="https://wa.me/"]');
+    if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    e.preventDefault();
+    const num = a.getAttribute('href').replace(/^https:\/\/wa\.me\//, '').replace(/\D/g, '');
+    if (mobile) { location.href = 'https://wa.me/' + num; return; }
+    let left = false;
+    const away = () => { left = true; };
+    window.addEventListener('blur', away, {once: true});
+    document.addEventListener('visibilitychange', away, {once: true});
+    location.href = 'whatsapp://send?phone=' + num;
+    setTimeout(() => {
+      window.removeEventListener('blur', away);
+      document.removeEventListener('visibilitychange', away);
+      if (!left) location.href = 'https://wa.me/' + num;
+    }, 1500);
+  });
   const panel = root.querySelector('.ltz-chat-panel');
   const log = root.querySelector('.ltz-chat-log');
   const chips = root.querySelector('.ltz-chat-chips');

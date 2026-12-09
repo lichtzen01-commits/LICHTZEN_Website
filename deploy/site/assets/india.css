@@ -182,8 +182,6 @@
 .in-modelq-title{flex-basis:100%;font-size:17px}
 .in-modelq-form input[type=number]{width:84px;min-height:44px;padding:6px 8px;border:1px solid #cfd6de;border-radius:6px}
 .in-added{flex-basis:100%;margin:0;color:#1d6b3a;font-weight:600;min-height:1.2em}
-.in-qbar{position:fixed;left:16px;bottom:16px;z-index:900;display:flex;align-items:center;gap:8px;height:56px;padding:0 18px 0 15px;border-radius:999px;background:#0b2a4a;color:#fff!important;font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap;box-shadow:0 6px 18px rgba(0,0,0,.25);animation:in-qin .35s ease-out}
-.in-qbar[hidden]{display:none}
 .in-qlist{margin:0 0 16px;padding:14px 16px;border:1px solid #cfd6de;border-radius:10px;background:#f6f8fb}
 .in-qlist ul{list-style:none;margin:8px 0;padding:0}
 .in-qlist li{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:8px 0;border-top:1px solid #e3e8ee}
@@ -208,13 +206,30 @@
 .in-mcard-add input{width:72px;min-height:44px;padding:6px 8px;border:1px solid #cfd6de;border-radius:6px}
 @media (max-width:700px){table.in-cardtable{display:none}.in-mcards{display:block}.in-modelq-form .button{flex:1 1 auto}}
 .in-pilot-links{display:flex;flex-wrap:wrap;gap:8px 18px}
-@keyframes in-qin{from{transform:translateY(24px);opacity:0}}
-.in-qbar-n{min-width:22px;height:22px;padding:0 6px;border-radius:11px;background:#7cb342;color:#0b2a4a;font-size:13px;line-height:22px;text-align:center}
 .in-qbar-bump{animation:in-qbump .45s cubic-bezier(.3,1.6,.5,1)}
 @keyframes in-qbump{40%{transform:scale(1.15)}}
 .in-qfly{position:fixed;z-index:950;pointer-events:none;max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:8px 12px;border-radius:999px;background:#7cb342;color:#0b2a4a;font-weight:700;font-size:14px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
-@media (max-width:420px){.in-qbar-label{display:none}.in-qbar{padding:0 14px}}
-@media (prefers-reduced-motion:reduce){.in-qbar,.in-qbar-bump{animation:none}}
+@media (prefers-reduced-motion:reduce){.in-qbar-bump{animation:none}}
 .in-optional{margin:6px 0 14px}
 .in-optional>summary{cursor:pointer;font-weight:700;padding:10px 0;color:#0b2a4a}
 .in-has-list>.in-need,.in-has-list>.in-group,.in-has-list>label:has(#in-model){display:none!important}
+.in-cart-wrap{position:relative;display:flex;align-items:center;margin-left:auto}
+.in-cart-wrap+.language-picker{margin-left:0}
+.in-cart{position:relative;display:grid;place-items:center;width:44px;height:44px;border:1px solid #cfd6de;border-radius:50%;background:#fff;color:#0b2a4a;cursor:pointer}
+.in-cart:hover,.in-cart[aria-expanded=true]{border-color:#0b2a4a}
+.in-cart-n{position:absolute;top:-6px;right:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:10px;background:#7cb342;color:#0b2a4a;font-size:12px;line-height:20px;text-align:center}
+.in-cart-n[hidden]{display:none}
+.in-cart-panel{position:absolute;top:calc(100% + 10px);right:0;z-index:60;width:min(360px,calc(100vw - 24px));padding:16px;border:1px solid #cfd6de;border-radius:12px;background:#fff;color:#16202a;box-shadow:0 14px 34px rgba(0,0,0,.18);font-size:15px;text-align:left}
+.in-cart-panel[hidden]{display:none}
+.in-cart-title{display:block;font-size:17px;margin-bottom:6px}
+.in-cart-panel ul{list-style:none;margin:0 0 12px;padding:0;max-height:50vh;overflow:auto}
+.in-cart-panel li{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:10px 0;border-top:1px solid #e3e8ee}
+.in-cart-panel li>span:first-child{font-weight:600;line-height:1.35}
+.in-step{display:inline-flex;align-items:center;border:1px solid #cfd6de;border-radius:8px}
+.in-step button{width:34px;height:34px;border:0;background:none;font-size:18px;cursor:pointer}
+.in-step b{min-width:26px;text-align:center}
+.in-cart-x{width:34px;height:34px;border:0;background:none;font-size:20px;color:#55606c;cursor:pointer}
+.in-cart-panel p{margin:8px 0 0;font-size:13px;color:#55606c}
+.in-cart-go{display:block;text-align:center}
+.in-cart-float{position:fixed;top:12px;right:12px;z-index:60}
+@media (max-width:700px){.in-cart-panel{position:fixed;top:70px;right:12px;left:12px;width:auto}}

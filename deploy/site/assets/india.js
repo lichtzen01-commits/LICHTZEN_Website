@@ -12,34 +12,58 @@
   const saveList = l => { try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {} renderBar(); renderList(); };
   const esc = t => String(t).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const itemName = i => i.name + (i.model ? ' — ' + i.model : '');
-  let bar = null;
-  const ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg>';
+  // Header cart (2026-12-09): a quote-list icon at the top, like a shop's cart, with a mini list that opens under it.
+  let bar = null, panel = null, closeT = 0;
+  const ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>';
+  const sendHref = () => document.querySelector('[data-qlist]') ? '#quote' : '/en/?list=1#quote';
+  function cartButton() {
+    if (bar) return bar;
+    const head = document.querySelector('.site-header .header-inner');
+    bar = document.createElement('button'); bar.type = 'button'; bar.className = 'in-cart';
+    bar.setAttribute('aria-expanded', 'false'); bar.setAttribute('aria-controls', 'in-cart-panel');
+    bar.innerHTML = ICON + '<b class="in-cart-n" hidden=""></b>';
+    panel = document.createElement('div'); panel.className = 'in-cart-panel'; panel.id = 'in-cart-panel'; panel.hidden = true;
+    const wrap = document.createElement('div'); wrap.className = 'in-cart-wrap'; wrap.append(bar, panel);
+    const lang = head && head.querySelector('.language-picker');
+    if (head) head.insertBefore(wrap, lang || null); else { wrap.classList.add('in-cart-float'); document.body.appendChild(wrap); }
+    bar.addEventListener('click', e => { e.stopPropagation(); openCart(panel.hidden); });
+    document.addEventListener('click', e => { if (!panel.hidden && e.target.isConnected && !wrap.contains(e.target)) openCart(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && !panel.hidden) { openCart(false); bar.focus(); } });
+    panel.addEventListener('mouseenter', () => clearTimeout(closeT));
+    return bar;
+  }
+  function openCart(on, auto) {
+    clearTimeout(closeT);
+    panel.hidden = !on; bar.setAttribute('aria-expanded', on ? 'true' : 'false');
+    if (on && auto) closeT = setTimeout(() => openCart(false), 3500);
+  }
   function renderBar() {
-    const l = readList();
-    if (!l.length) { if (bar) bar.hidden = true; return; }
-    if (!bar) {
-      bar = document.createElement('a'); bar.className = 'in-qbar'; bar.href = document.querySelector('[data-qlist]') ? '#quote' : '/en/?list=1#quote';
-      bar.innerHTML = ICON + '<span class="in-qbar-label">Get a quote</span><b class="in-qbar-n"></b>';
-      document.body.appendChild(bar);
-    }
-    bar.hidden = false;
-    bar.querySelector('.in-qbar-n').textContent = l.length;
-    bar.setAttribute('aria-label', 'Get a quote: ' + l.length + (l.length === 1 ? ' item' : ' items') + ' in your list. Enter your details.');
+    const l = readList(); cartButton();
+    const n = bar.querySelector('.in-cart-n');
+    n.hidden = !l.length; n.textContent = l.length;
+    bar.setAttribute('aria-label', 'Quote list: ' + l.length + (l.length === 1 ? ' item' : ' items'));
+    panel.innerHTML = l.length
+      ? '<strong class="in-cart-title">Quote list</strong><ul>' + l.map((i, k) =>
+          '<li><span>' + esc(itemName(i)) + '</span><span class="in-step"><button aria-label="Fewer" data-qd="' + k + '" type="button">−</button><b>' + esc(i.qty) + '</b>'
+          + '<button aria-label="More" data-qu="' + k + '" type="button">+</button></span><button aria-label="Remove ' + esc(itemName(i)) + '" class="in-cart-x" data-qx="' + k + '" type="button">×</button></li>').join('')
+        + '</ul><a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
+        + '<p>No prices are shown online. An engineer replies within 1 business day.</p>'
+      : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Get a quote</b> on any product to add it.</p>';
   }
   function fly(from, label) {
-    if (!bar || !from.getBoundingClientRect || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (bar) bar.classList.add('in-qbar-bump'); return; }
+    if (!bar || !from.getBoundingClientRect || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (bar) { bar.classList.add('in-qbar-bump'); openCart(true, true); } return; }
     const a = from.getBoundingClientRect(), z = bar.getBoundingClientRect();
     const chip = document.createElement('div'); chip.className = 'in-qfly'; chip.textContent = label;
     document.body.appendChild(chip);
-    const x0 = a.left + a.width / 2, y0 = a.top + a.height / 2, x1 = z.left + 26, y1 = z.top + z.height / 2;
+    const x0 = a.left + a.width / 2, y0 = a.top + a.height / 2, x1 = z.left + z.width / 2, y1 = z.top + z.height / 2;
     chip.style.left = x0 + 'px'; chip.style.top = y0 + 'px';
     const dx = x1 - x0, dy = y1 - y0;
     const anim = chip.animate([
       {transform: 'translate(-50%,-50%) scale(1)', opacity: 1},
-      {transform: `translate(calc(-50% + ${dx * .5}px), calc(-50% + ${dy * .5 - 80}px)) scale(.8)`, opacity: 1, offset: .5},
+      {transform: `translate(calc(-50% + ${dx * .5}px), calc(-50% + ${dy * .5 - 60}px)) scale(.75)`, opacity: 1, offset: .5},
       {transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(.25)`, opacity: .4}
     ], {duration: 700, easing: 'cubic-bezier(.5,0,.6,1)'});
-    anim.onfinish = () => { chip.remove(); bar.classList.remove('in-qbar-bump'); void bar.offsetWidth; bar.classList.add('in-qbar-bump'); };
+    anim.onfinish = () => { chip.remove(); bar.classList.remove('in-qbar-bump'); void bar.offsetWidth; bar.classList.add('in-qbar-bump'); openCart(true, true); };
   }
   function renderList() {
     const box = document.querySelector('[data-qlist]');
@@ -76,7 +100,7 @@
       else l.push({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty});
       saveList(l);
       const msgEl = (add.closest('form') || meta).querySelector('.in-added') || document.querySelector('.in-modelq .in-added');
-      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Tap the quote icon to enter your details and send.';
+      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Open the cart icon at the top to send your request.';
       const t = add.dataset.label || (add.dataset.label = add.textContent); add.textContent = 'Added ✓'; setTimeout(() => { add.textContent = t; }, 1600);
       fly(add, itemName({name: meta.dataset.qname, model}) + ' × ' + qty);
     }
@@ -84,6 +108,10 @@
   document.addEventListener('click', e => {
     const rm = e.target.closest && e.target.closest('[data-qx]');
     if (rm) { const l = readList(); l.splice(+rm.dataset.qx, 1); saveList(l); }
+    const st = e.target.closest && e.target.closest('[data-qu],[data-qd]');
+    if (st) { const l = readList(), k = +(st.dataset.qu || st.dataset.qd), it = l[k];
+      if (it) { it.qty = Math.max(1, (parseInt(it.qty, 10) || 1) + (st.dataset.qu ? 1 : -1)); saveList(l); } }
+    if (e.target.closest && e.target.closest('.in-cart-go') && panel) openCart(false);
   });
   document.addEventListener('change', e => {
     const q = e.target.closest && e.target.closest('[data-qi]');

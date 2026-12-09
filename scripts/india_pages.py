@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209e" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209e"></script>'
+CSS = '<link href="/assets/india.css?v=20261209f" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209f"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -302,7 +302,7 @@ def pilot_panel(key):
     return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
             '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
             '<li><strong>Not sure which one?</strong> Send photos instead. We match the lamp from them.</li>'
-            '<li><strong>Press Get a quote for each item.</strong> Add power supplies or reflectors from their pages too, then tap the quote icon and send one request.</li></ol>'
+            '<li><strong>Press Get a quote for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
             '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
             '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
 

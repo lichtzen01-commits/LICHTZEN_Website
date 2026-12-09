@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209f" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209f"></script>'
+CSS = '<link href="/assets/india.css?v=20261209g" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209g"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -53,7 +53,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury UV lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -143,8 +143,8 @@ def proof_strip():
 
 
 # Lamp and part pages: their quote buttons open the "replacement lamp" side of the form (2026-12-09).
-LAMP_TYPES = [("mercury-uv-lamp", "Mercury UV lamp"), ("metal-halide-uv-lamp", "Metal halide UV lamp"), ("gallium-uv-lamp", "Gallium UV lamp"),
-              ("mir-lamps", "MIR lamp"), ("nir-lamps", "NIR lamp"), ("other", "Other lamp or part")]
+LAMP_TYPES = [("mercury-uv-lamp", "Mercury vapour UV curing lamp"), ("metal-halide-uv-lamp", "Metal halide UV lamp"), ("gallium-uv-lamp", "Gallium UV lamp"),
+              ("mir-lamps", "MIR / medium-wave IR lamp"), ("nir-lamps", "NIR / short-wave IR lamp"), ("other", "Other lamp or part")]
 LAMP_KEYS = {k for k, _ in LAMP_TYPES} | {"capillary-gl-lamps", "exposure-lamps", "uv-cleaning-lamps", "far-uvc-lamps", "water-treatment-lamps",
                                           "lamp-accessories", "uv-reflectors", "uv-filters", "uv-power-supplies", "uv-lamp-applications"}
 
@@ -227,6 +227,56 @@ def model_names(page):
             seen.append(m)
     return seen
 
+
+
+# Names Indian buyers search for (2026-12-09, from IndiaMART/TradeIndia category and listing titles).
+# (search title, other names). Only names that describe the product accurately; "carbon IR / CIR" waits for engineering:
+# a carbon-filament emitter is a different construction from a medium-wave quartz emitter.
+AKA = {
+    "mercury-uv-lamp": ("Mercury Vapour UV Curing Lamp", ["UV curing lamp", "UV tube for printing machines", "replacement UV lamp"]),
+    "metal-halide-uv-lamp": ("Metal Halide UV Lamp", ["doped UV curing lamp", "UV exposure lamp"]),
+    "gallium-uv-lamp": ("Gallium-Doped UV Lamp", ["Ga UV curing lamp"]),
+    "mir-lamps": ("Medium-Wave Infrared Lamp (MIR)", ["medium-wave IR heater", "IR emitter", "IR lamp for drying"]),
+    "nir-lamps": ("Short-Wave / Near-Infrared Lamp (NIR)", ["short-wave IR heater", "IR lamp for printing machines"]),
+    "linear-uv-led": ("Linear UV LED Curing Module", ["UV LED curing system", "LED UV lamp for printing machines"]),
+    "mir-drying-systems": ("Medium-Wave IR Drying System", ["IR dryer", "infrared drying machine"]),
+    "uv-power-supplies": ("UV Lamp Power Supply", ["UV lamp ballast", "UV power pack"]),
+    "uv-reflectors": ("UV Lamp Reflector", ["reflector for UV curing lamp"]),
+    "spot-uv-curing": ("Spot UV Curing System", ["UV spot curing machine"]),
+    "handheld-uv-curing": ("Handheld UV Curing Lamp", ["portable UV curing machine"]),
+}
+
+RETIRED_AKA = ["UV Curing Machine, Conveyor Type", "UV LED Curing System, Linear", "IR Dryer, Conveyor Type"]
+
+
+def add_aka(s, key):
+    """Indian search names: in the <title>, a line under the h1, and Product.alternateName in the JSON-LD."""
+    s = re.sub(r'<p class="in-aka">.*?</p>', "", s)
+    for old in RETIRED_AKA:   # names dropped from AKA: take them out of titles written by earlier runs
+        s = s.replace(f"<title>{old} – ", "<title>").replace(f'content="{old} – ', 'content="')
+    if key not in AKA:
+        return s
+    main, others = AKA[key]
+    s = re.sub(r"<title>(?:[^<|]*? – )?", lambda m: f"<title>{main} – ", s, count=1)
+    s = re.sub(r'content="(?:[^"|]*? – )?([^"]*)" property="og:title"', lambda m: f'content="{main} – {m.group(1)}" property="og:title"', s, count=1)
+    s = re.sub(r"(<h1[^>]*>.*?</h1>)", lambda m: m.group(1) + f'<p class="in-aka">Also called: {e(main)} · {" · ".join(e(o) for o in others)}</p>', s, count=1, flags=re.S)
+    def ld(m):
+        try:
+            d = json.loads(m.group(2))
+        except ValueError:
+            return m.group(0)
+        def walk(x):
+            if isinstance(x, dict):
+                if x.get("@type") == "Product":
+                    x["alternateName"] = [main] + others
+                for v in x.values():
+                    walk(v)
+            elif isinstance(x, list):
+                for v in x:
+                    walk(v)
+        walk(d)
+        return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + m.group(3)
+    return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, s, flags=re.S)
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
 
@@ -324,6 +374,7 @@ def quote_links(site):
         q = urlencode({"need": need, "product": key, "name": name})
         s = re.sub(r'href="/en/contact/\?product=(?!Request)[^"]*"', f'href="/en/?{html.escape(q)}#quote"', s)
         s = re.sub(r'<div class="in-modelq".*?</form></div>', "", s, flags=re.S)
+        s = add_aka(s, key)
         s = re.sub(r'<div class="in-pilot">.*?</div></div>', "", s, flags=re.S)
         s = re.sub(r'<ul class="in-mcards".*?</ul>', "", s, flags=re.S).replace('<table class="in-cardtable"', "<table")
         models = model_names(s)

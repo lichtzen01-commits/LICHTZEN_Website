@@ -9,7 +9,7 @@ Layout chosen 2026-12-08 (proposal A + B + C):
 - /en/ : engineering-partner home (A) with a finder, product cards, quick specs, FAQ and a sticky quote form (B).
 - /en/label-printing/ : process story for label and package printing (C).
 Facts come only from docs/reference/company_facts.md and the English product pages (wavelengths, sizes, outputs).
-Not published until confirmed: 50 Hz / 415 V compatibility per model, WhatsApp (no number yet), India customers.
+Not published until confirmed: 50 Hz / 415 V compatibility per model, India customers. WhatsApp +82 10-4271-9995 (2026-12-09).
 """
 import html
 import json
@@ -19,9 +19,10 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209a" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209a"></script>'
+CSS = '<link href="/assets/india.css?v=20261209b" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209b"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
+WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
 ARROW = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>'
 e = html.escape
@@ -150,7 +151,7 @@ LAMP_KEYS = {k for k, _ in LAMP_TYPES} | {"capillary-gl-lamps", "exposure-lamps"
 def quote_form():
     opt = lambda xs: "".join(f'<option value="{x}">{x}</option>' for x in xs)
     return f'''<aside class="in-quote" id="quote"><form class="in-quote-form" data-in-quote="" novalidate="">
-<h2>Get a quote</h2><p class="in-quote-sub">An engineer replies by email, in English.</p>
+<h2>Get a quote</h2><p class="in-quote-sub">An engineer replies within 1 business day (Korea time), by email, in English.</p>
 <fieldset class="in-need"><legend>How can we help?</legend>
 <label class="in-need-opt"><input checked="" name="need" type="radio" value="system"/><span><strong>Discuss a UV / IR system</strong><small>New line or upgrade: tell us your process, width and line speed.</small></span></label>
 <label class="in-need-opt"><input name="need" type="radio" value="lamp"/><span><strong>Find a replacement lamp</strong><small>Send the model name, a nameplate photo or a drawing.</small></span></label>
@@ -160,27 +161,39 @@ def quote_form():
 <label><span>Product of interest</span><select id="in-product" name="product"><option value="">Not sure yet</option>{"".join(f'<option value="{p[0]}">{p[1]}</option>' for p in PRODUCTS if p[0] not in LAMP_KEYS)}</select></label>
 <label><span>Width and line speed</span><input id="in-size" name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <label><span>Site power supply</span><select id="in-power" name="power">{opt(["415 V, 3-phase, 50 Hz", "230 V, 1-phase, 50 Hz", "Other", "Not sure"])}</select></label>
+<label><span>Press or machine model</span><input id="in-machine" name="machine" placeholder="e.g. 8-colour flexo label press" type="text"/></label>
+<label><span>Where is the project?</span><select id="in-stage" name="stage">{opt(["Budget estimate", "Technical evaluation", "Ready to order", "Not sure yet"])}</select></label>
+<label><span>Target installation</span><input id="in-when" name="when" placeholder="e.g. March 2027" type="text"/></label>
 </div>
 <div class="in-group" data-need-group="lamp" hidden="">
 <label><span>Lamp type</span><select id="in-lamp" name="lamp"><option value="">Select</option>{"".join(f'<option value="{k}">{n}</option>' for k, n in LAMP_TYPES)}</select></label>
+<label><span>Quantity</span><input id="in-qty" inputmode="numeric" name="qty" type="text"/></label>
+<label><span>Needed by</span><input id="in-needby" name="need_by" type="date"/></label>
+<label><span>Why are you looking?</span><select id="in-reason" name="reason">{opt(["Current lamp discontinued or hard to get", "Second source for an existing lamp", "Custom size or output", "Other"])}</select></label>
+<details class="in-more-fields"><summary>Lamp dimensions, if you know them</summary>
 <label><span>Arc / heated length and overall length</span><input id="in-lamp-len" name="lamp_len" placeholder="e.g. 250 mm / 370 mm" type="text"/></label>
 <label><span>Power and voltage</span><input id="in-lamp-power" name="lamp_power" placeholder="e.g. 3,000 W, 120 W/cm" type="text"/></label>
+<label><span>Tube diameter or cross-section</span><input id="in-lamp-dia" name="lamp_dia" placeholder="e.g. 25 mm" type="text"/></label>
 <label><span>End cap or lead type</span><input id="in-lamp-cap" name="lamp_cap" placeholder="A photo is enough" type="text"/></label>
-<label><span>Quantity</span><input id="in-qty" inputmode="numeric" name="qty" type="text"/></label>
+<label><span>Reflector coating</span><select id="in-lamp-refl" name="lamp_refl">{opt(["Not sure", "None", "Gold", "White (ceramic)"])}</select></label>
+<label><span>Previous LICHTZEN order no.</span><input id="in-prev" name="prev_order" type="text"/></label>
+</details>
 </div>
 <label><span data-label-system="Model (optional)" data-label-lamp="Lamp model or nameplate text">Model (optional)</span><input id="in-model" name="model" type="text"/></label>
 <label><span>Company</span><input autocomplete="organization" id="in-company" name="company" type="text"/></label>
 <label><span>Email *</span><input autocomplete="email" id="in-email" name="email" required="" type="email"/></label>
 <label><span>Phone / WhatsApp</span><input autocomplete="tel" id="in-phone" name="phone" type="tel"/></label>
 <label><span>City, State</span><input autocomplete="address-level2" id="in-city" name="city" type="text"/></label>
+<label><span>How did you find us?</span><select id="in-source" name="found">{opt(["Select", "Web search", "Referral", "IndiaMART or other directory", "Exhibition", "Existing customer", "Other"])}</select></label>
 <label><span data-label-system="Your material and process *" data-label-lamp="Machine and notes">Your material and process *</span><textarea id="in-message" name="message" rows="4"></textarea></label>
 <label><span data-label-system="Photos or drawings" data-label-lamp="Nameplate photo or drawing">Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
 <label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
-<div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email.</p></div>
-</form><div class="in-quote-alt"><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
+<div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in USD with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
+<div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email within 1 business day (Korea time).</p></div>
+</form><div class="in-quote-alt"><a href="{WA}">WhatsApp {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
 
 
 def model_names(page):

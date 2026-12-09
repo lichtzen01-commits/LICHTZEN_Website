@@ -171,3 +171,10 @@
 .in-modelq-form select{min-width:0;max-width:100%;flex:1 1 180px;padding:9px 10px;border:1px solid #b9c2cc;border-radius:8px;font-size:16px;background:#fff}
 .in-modelq-form .button{margin:0}
 .in-modelq-form p{flex-basis:100%;margin:0;color:#5b6570;font-size:.88rem}
+.in-more-fields{border:1px dashed #cfd6de;border-radius:10px;padding:8px 12px}
+.in-more-fields summary{cursor:pointer;font-weight:700;font-size:.92rem;padding:4px 0}
+.in-more-fields[open]{display:grid;gap:12px}
+.in-next{background:#f6f8fb;border-radius:10px;padding:12px 14px;font-size:.88rem;line-height:1.5}
+.in-next ol{margin:6px 0 0;padding-left:18px}
+.in-next li{margin-bottom:4px}
+.in-quote-form input[type=date]{width:100%;min-height:44px}

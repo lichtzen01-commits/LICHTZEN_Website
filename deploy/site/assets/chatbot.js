@@ -15,7 +15,8 @@
 
   // WhatsApp button above the chat button. Not connected yet: put the number (country code, digits only,
   // e.g. '821012345678') in WA_NUMBER or in data-wa="" on .ltz-chat, and the button opens wa.me.
-  const WA_NUMBER = (root.dataset.wa || '').replace(/\D/g, '');
+  // Number set 2026-12-09 (sales WhatsApp, +82 10-4271-9995); data-wa on .ltz-chat overrides it.
+  const WA_NUMBER = (root.dataset.wa || '821042719995').replace(/\D/g, '');
   const WA_TXT = [T('WhatsApp 상담'), T('WhatsApp 상담 (준비 중)')];
   const wa = document.createElement(WA_NUMBER ? 'a' : 'button');
   wa.className = 'ltz-wa';

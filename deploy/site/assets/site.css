@@ -2139,3 +2139,6 @@ html body.home-page .final-clients .client-logo{width:var(--tile)!important;heig
 html body.home-page .final-clients .client-logo img{width:calc(var(--lw,120) * var(--tile) / 170)!important}
 html body.home-page .final-screen .final-clients{padding-top:clamp(16px,calc(var(--hv) * .03),44px)!important}
 }
+
+/* Language menu: text only, centred (2026-12-09) */
+.language-options a{justify-content:center;text-align:center}

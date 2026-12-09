@@ -13,31 +13,57 @@
   const esc = t => String(t).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const itemName = i => i.name + (i.model ? ' — ' + i.model : '');
   let bar = null;
+  const ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg>';
   function renderBar() {
     const l = readList();
     if (!l.length || document.querySelector('[data-qlist]')) { if (bar) bar.hidden = true; return; }
     if (!bar) {
       bar = document.createElement('a'); bar.className = 'in-qbar'; bar.href = '/en/?list=1#quote';
+      bar.innerHTML = ICON + '<span class="in-qbar-label">Get a quote</span><b class="in-qbar-n"></b>';
       document.body.appendChild(bar);
     }
-    const n = l.length;
     bar.hidden = false;
-    bar.textContent = 'Quote list (' + n + ') · Send →';
+    bar.querySelector('.in-qbar-n').textContent = l.length;
+    bar.setAttribute('aria-label', 'Get a quote: ' + l.length + (l.length === 1 ? ' item' : ' items') + ' in your list. Enter your details.');
+  }
+  function fly(from, label) {
+    if (!bar || !from.getBoundingClientRect || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (bar) bar.classList.add('in-qbar-bump'); return; }
+    const a = from.getBoundingClientRect(), z = bar.getBoundingClientRect();
+    const chip = document.createElement('div'); chip.className = 'in-qfly'; chip.textContent = label;
+    document.body.appendChild(chip);
+    const x0 = a.left + a.width / 2, y0 = a.top + a.height / 2, x1 = z.left + 26, y1 = z.top + z.height / 2;
+    chip.style.left = x0 + 'px'; chip.style.top = y0 + 'px';
+    const dx = x1 - x0, dy = y1 - y0;
+    const anim = chip.animate([
+      {transform: 'translate(-50%,-50%) scale(1)', opacity: 1},
+      {transform: `translate(calc(-50% + ${dx * .5}px), calc(-50% + ${dy * .5 - 80}px)) scale(.8)`, opacity: 1, offset: .5},
+      {transform: `translate(calc(-50% + ${dx}px), calc(-50% + ${dy}px)) scale(.25)`, opacity: .4}
+    ], {duration: 700, easing: 'cubic-bezier(.5,0,.6,1)'});
+    anim.onfinish = () => { chip.remove(); bar.classList.remove('in-qbar-bump'); void bar.offsetWidth; bar.classList.add('in-qbar-bump'); };
   }
   function renderList() {
     const box = document.querySelector('[data-qlist]');
     if (!box) return;
     const l = readList();
     box.hidden = !l.length;
+    const qf = box.closest('form'); if (qf) qf.classList.toggle('in-has-list', !!l.length);
     if (!l.length) { box.innerHTML = ''; return; }
     box.innerHTML = '<strong>Your quote list</strong><ul>' + l.map((i, n) =>
       '<li><span>' + esc(itemName(i)) + '</span><label>Qty <input data-qi="' + n + '" inputmode="numeric" min="1" type="number" value="' + esc(i.qty) + '"/></label>'
       + '<button aria-label="Remove ' + esc(itemName(i)) + '" data-qx="' + n + '" type="button">Remove</button></li>').join('')
       + '</ul><p>Add more from any product page. Delivery city and dates are asked once, below.</p>';
   }
+  document.addEventListener('submit', e => {
+    const f = e.target.closest && e.target.closest('.in-modelq-form');
+    if (f) { e.preventDefault(); addFrom(f.querySelector('[data-add-quote]')); }
+  });
   document.addEventListener('click', e => {
     const add = e.target.closest && e.target.closest('[data-add-quote]');
-    if (add) {
+    if (add && add.type === 'submit') return;
+    if (add) { addFrom(add); return; }
+  });
+  function addFrom(add) {
+    {
       const meta = add.closest('[data-qkey]'), host = add.closest('[data-qmodel]') || meta;
       if (!meta) return;
       const sel = host.querySelector('select[name=model]');
@@ -50,10 +76,12 @@
       else l.push({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty});
       saveList(l);
       const msgEl = (add.closest('form') || meta).querySelector('.in-added') || document.querySelector('.in-modelq .in-added');
-      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Open your quote list at the bottom of the screen.';
-      add.textContent = 'Added ✓'; setTimeout(() => { add.textContent = 'Add to quote list'; }, 1600);
-      return;
+      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Tap the quote icon to enter your details and send.';
+      const t = add.dataset.label || (add.dataset.label = add.textContent); add.textContent = 'Added ✓'; setTimeout(() => { add.textContent = t; }, 1600);
+      fly(add, itemName({name: meta.dataset.qname, model}) + ' × ' + qty);
     }
+  }
+  document.addEventListener('click', e => {
     const rm = e.target.closest && e.target.closest('[data-qx]');
     if (rm) { const l = readList(); l.splice(+rm.dataset.qx, 1); saveList(l); }
   });

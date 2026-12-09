@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209c" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209c"></script>'
+CSS = '<link href="/assets/india.css?v=20261209d" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209d"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -158,8 +158,22 @@ def quote_form():
 </fieldset>
 <div class="in-qlist" data-qlist="" hidden=""></div>
 <div class="in-group" data-need-group="system">
-<label><span>Industry</span><select id="in-industry" name="industry"><option value="">Select</option>{opt([i[0].replace("&amp;", "&") for i in INDUSTRIES] + ["Other"])}</select></label>
 <label><span>Product of interest</span><select id="in-product" name="product"><option value="">Not sure yet</option>{"".join(f'<option value="{p[0]}">{p[1]}</option>' for p in PRODUCTS if p[0] not in LAMP_KEYS)}</select></label>
+</div>
+<div class="in-group" data-need-group="lamp" hidden="">
+<label><span>Lamp type</span><select id="in-lamp" name="lamp"><option value="">Select</option>{"".join(f'<option value="{k}">{n}</option>' for k, n in LAMP_TYPES)}</select></label>
+<label><span>Quantity</span><input id="in-qty" inputmode="numeric" name="qty" type="text"/></label>
+</div>
+<label><span data-label-system="Model (optional)" data-label-lamp="Lamp model or nameplate text">Model (optional)</span><input id="in-model" name="model" type="text"/></label>
+<label><span>Email *</span><input autocomplete="email" id="in-email" name="email" required="" type="email"/></label>
+<label><span>Company</span><input autocomplete="organization" id="in-company" name="company" type="text"/></label>
+<label><span>City, State</span><input autocomplete="address-level2" id="in-city" name="city" type="text"/></label>
+<label><span data-label-system="What do you need? *" data-label-lamp="Notes">What do you need? *</span><textarea id="in-message" name="message" placeholder="e.g. UV curing for a 330 mm label press, 60 m/min" rows="3"></textarea></label>
+<label><span data-label-system="Photos or drawings" data-label-lamp="Nameplate photo or drawing">Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
+{photo_guide(' data-need-group="lamp" hidden=""')}
+<details class="in-more-fields in-optional"><summary>More details (optional)</summary>
+<div class="in-group" data-need-group="system">
+<label><span>Industry</span><select id="in-industry" name="industry"><option value="">Select</option>{opt([i[0].replace("&amp;", "&") for i in INDUSTRIES] + ["Other"])}</select></label>
 <label><span>Width and line speed</span><input id="in-size" name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <label><span>Site power supply</span><select id="in-power" name="power">{opt(["415 V, 3-phase, 50 Hz", "230 V, 1-phase, 50 Hz", "Other", "Not sure"])}</select></label>
 <label><span>Press or machine model</span><input id="in-machine" name="machine" placeholder="e.g. 8-colour flexo label press" type="text"/></label>
@@ -167,28 +181,18 @@ def quote_form():
 <label><span>Target installation</span><input id="in-when" name="when" placeholder="e.g. March 2027" type="text"/></label>
 </div>
 <div class="in-group" data-need-group="lamp" hidden="">
-<label><span>Lamp type</span><select id="in-lamp" name="lamp"><option value="">Select</option>{"".join(f'<option value="{k}">{n}</option>' for k, n in LAMP_TYPES)}</select></label>
-<label><span>Quantity</span><input id="in-qty" inputmode="numeric" name="qty" type="text"/></label>
 <label><span>Needed by</span><input id="in-needby" name="need_by" type="date"/></label>
 <label><span>Why are you looking?</span><select id="in-reason" name="reason">{opt(["Current lamp discontinued or hard to get", "Second source for an existing lamp", "Custom size or output", "Other"])}</select></label>
-<details class="in-more-fields"><summary>Lamp dimensions, if you know them</summary>
 <label><span>Arc / heated length and overall length</span><input id="in-lamp-len" name="lamp_len" placeholder="e.g. 250 mm / 370 mm" type="text"/></label>
 <label><span>Power and voltage</span><input id="in-lamp-power" name="lamp_power" placeholder="e.g. 3,000 W, 120 W/cm" type="text"/></label>
 <label><span>Tube diameter or cross-section</span><input id="in-lamp-dia" name="lamp_dia" placeholder="e.g. 25 mm" type="text"/></label>
 <label><span>End cap or lead type</span><input id="in-lamp-cap" name="lamp_cap" placeholder="A photo is enough" type="text"/></label>
 <label><span>Reflector coating</span><select id="in-lamp-refl" name="lamp_refl">{opt(["Not sure", "None", "Gold", "White (ceramic)"])}</select></label>
 <label><span>Previous LICHTZEN order no.</span><input id="in-prev" name="prev_order" type="text"/></label>
-</details>
 </div>
-<label><span data-label-system="Model (optional)" data-label-lamp="Lamp model or nameplate text">Model (optional)</span><input id="in-model" name="model" type="text"/></label>
-<label><span>Company</span><input autocomplete="organization" id="in-company" name="company" type="text"/></label>
-<label><span>Email *</span><input autocomplete="email" id="in-email" name="email" required="" type="email"/></label>
 <label><span>Phone / WhatsApp</span><input autocomplete="tel" id="in-phone" name="phone" type="tel"/></label>
-<label><span>City, State</span><input autocomplete="address-level2" id="in-city" name="city" type="text"/></label>
 <label><span>How did you find us?</span><select id="in-source" name="found">{opt(["Select", "Web search", "Referral", "IndiaMART or other directory", "Exhibition", "Existing customer", "Other"])}</select></label>
-<label><span data-label-system="Your material and process *" data-label-lamp="Machine and notes">Your material and process *</span><textarea id="in-message" name="message" rows="4"></textarea></label>
-<label><span data-label-system="Photos or drawings" data-label-lamp="Nameplate photo or drawing">Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
-{photo_guide(' data-need-group="lamp" hidden=""')}
+</details>
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
 <label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
@@ -267,7 +271,7 @@ def table_columns(t):
 
 
 def model_cards(page, key, name, need):
-    """Phone view of a MODEL-column table: one card per model with its values and an 'Add to quote list' control."""
+    """Phone view of a MODEL-column table: one card per model with its values and an 'Get a quote' button."""
     prefix = re.search(r"ex\)\s*([A-Z]{1,4})-", page)
     def conv(t):
         labels = table_columns(t)
@@ -285,7 +289,7 @@ def model_cards(page, key, name, need):
             cards.append(f'<li class="in-mcard" data-qmodel="{e(model)}"><div class="in-mcard-head"><strong>{e(model)}</strong><span>{first}</span></div>'
                          f'<details><summary>All specifications</summary><dl>{rows}</dl></details>'
                          f'<div class="in-mcard-add"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                         f'<button class="button" data-add-quote="" type="button">Add to quote list</button></div></li>')
+                         f'<button class="button dark" data-add-quote="" type="button">Get a quote</button></div></li>')
         if not cards:
             return t
         return (t.replace("<table", '<table class="in-cardtable"', 1) +
@@ -297,14 +301,14 @@ def pilot_panel(key):
     return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
             '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
             '<li><strong>Not sure which one?</strong> Send photos instead. We match the lamp from them.</li>'
-            '<li><strong>Add quantities to your quote list.</strong> Add power supplies or reflectors from their pages, then send one request.</li></ol>'
+            '<li><strong>Press Get a quote for each item.</strong> Add power supplies or reflectors from their pages too, then tap the quote icon and send one request.</li></ol>'
             '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
             '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
 
 
 def quote_links(site):
     """English product pages: 'Ask about this product' opens the India quote form with the product filled in.
-    Every page gets a quote box (model picker where the page has a model table, quantity, 'Add to quote list');
+    Every page gets a quote box (model picker where the page has a model table, quantity, 'Get a quote' adds it to the quote list);
     pilot pages also get model cards for phones, the buying steps and the photo guide."""
     root = os.path.join(site, "en", "products")
     done = 0
@@ -332,8 +336,7 @@ def quote_links(site):
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
                  f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                 f'<button class="button" data-add-quote="" type="button">Add to quote list</button>'
-                 f'<button class="button dark" type="submit">Get a quote</button><p>{hint}</p>'
+                 f'<button class="button dark" data-add-quote="" type="submit">Get a quote</button><p>{hint}</p>'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
         i = s.find("<table", start)

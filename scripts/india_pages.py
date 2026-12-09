@@ -1,12 +1,13 @@
-"""Build the India landing pages (/in/ and /in/label-printing/), in English for Indian B2B buyers.
+"""Build the India-targeted English home (/en/) and /en/label-printing/ for Indian B2B buyers.
 
-The language picker's India item (code "in", set by build_langs.picker) opens /in/; the Hindi site was dropped 2026-12-08.
+Decided 2026-12-08: the English site is aimed at the Indian market (one English in the language menu, no flags,
+no Hindi). The other /en/ pages stay the translations written by build_langs.py.
 
-Usage: python3 scripts/india_pages.py deploy/site      (run after build_langs.py, which writes the English India site /in/)
+Usage: python3 scripts/india_pages.py deploy/site      (run after build_langs.py: it replaces the translated /en/ home)
 
 Layout chosen 2026-12-08 (proposal A + B + C):
-- /in/ : engineering-partner home (A) with a finder, product cards, quick specs, FAQ and a sticky quote form (B).
-- /in/label-printing/ : process story for label and package printing (C).
+- /en/ : engineering-partner home (A) with a finder, product cards, quick specs, FAQ and a sticky quote form (B).
+- /en/label-printing/ : process story for label and package printing (C).
 Facts come only from docs/reference/company_facts.md and the English product pages (wavelengths, sizes, outputs).
 Not published until confirmed: 50 Hz / 415 V compatibility per model, WhatsApp (no number yet), India customers.
 """
@@ -17,8 +18,8 @@ import re
 import sys
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261208b" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261208b"></script>'
+CSS = '<link href="/assets/india.css?v=20261208c" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261208c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 PROFILE = "/assets/legacy/f30181a15503.pdf"
 ARROW = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>'
@@ -49,33 +50,33 @@ PHOTO = {
 PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the finder)
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
-     img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/in/products/linear-uv-led/", "label film pcb bonding"),
+     img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
     ("mercury-uv-lamp", "Mercury UV lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
-     img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/in/products/mercury-uv-lamp/", "label film pcb"),
+     img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
      "UV curing for film and coating lines, combined with your coater.",
-     img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/in/products/roll-to-roll-uv-system/", "film label"),
+     img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/en/products/roll-to-roll-uv-system/", "film label"),
     ("mir-drying-systems", "MIR drying system", ["MIR lamps 2–6 µm", "Conveyor type"],
      "Infrared drying for water-based paints, inks and coatings.",
-     img("/assets/media/mir-700.webp", "MIR conveyor drying system", 1440, 640), "/in/products/mir-drying-systems/", "drying label film"),
+     img("/assets/media/mir-700.webp", "MIR conveyor drying system", 1440, 640), "/en/products/mir-drying-systems/", "drying label film"),
 ]
 
 SPECS = [  # verified ranges only (company_facts.md section 6 and English product pages)
-    ("Linear UV LED", "/in/products/linear-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Length 100–2,100 mm", "3–10 W/cm²"),
-    ("Area UV LED", "/in/products/area-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Working distance 10–50 mm", "3–20 W/cm²"),
-    ("Mercury UV lamp", "/in/products/mercury-uv-lamp/", "Lamp", "365 nm centre", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Metal-halide UV lamp", "/in/products/metal-halide-uv-lamp/", "Lamp", "265–420 nm (365 nm peak)", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Roll-to-roll UV system", "/in/products/roll-to-roll-uv-system/", "Hg / metal halide", "—", "Curing width 300–1,500 mm", "3–16 kW"),
-    ("MIR / NIR lamps", "/in/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
+    ("Linear UV LED", "/en/products/linear-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Length 100–2,100 mm", "3–10 W/cm²"),
+    ("Area UV LED", "/en/products/area-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Working distance 10–50 mm", "3–20 W/cm²"),
+    ("Mercury UV lamp", "/en/products/mercury-uv-lamp/", "Lamp", "365 nm centre", "Custom, up to 2,500 mm", "50–200 W/cm"),
+    ("Metal-halide UV lamp", "/en/products/metal-halide-uv-lamp/", "Lamp", "265–420 nm (365 nm peak)", "Custom, up to 2,500 mm", "50–200 W/cm"),
+    ("Roll-to-roll UV system", "/en/products/roll-to-roll-uv-system/", "Hg / metal halide", "—", "Curing width 300–1,500 mm", "3–16 kW"),
+    ("MIR / NIR lamps", "/en/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
 ]
 
 INDUSTRIES = [  # (name, use, link)
-    ("Label &amp; package printing", "UV inks and varnishes, IR drying", "/in/label-printing/"),
-    ("Film &amp; coating", "Roll-to-roll curing of film and optical materials", "/in/solutions/film/"),
-    ("PCB &amp; electronics", "Solder mask, legend ink and coatings", "/in/solutions/pcb-printing/"),
-    ("Bonding &amp; display", "UV adhesives, OCA and OCR", "/in/solutions/bonding/"),
-    ("IR heating &amp; drying", "Water-based paints and coatings", "/in/solutions/ir-drying/"),
+    ("Label &amp; package printing", "UV inks and varnishes, IR drying", "/en/label-printing/"),
+    ("Film &amp; coating", "Roll-to-roll curing of film and optical materials", "/en/solutions/film/"),
+    ("PCB &amp; electronics", "Solder mask, legend ink and coatings", "/en/solutions/pcb-printing/"),
+    ("Bonding &amp; display", "UV adhesives, OCA and OCR", "/en/solutions/bonding/"),
+    ("IR heating &amp; drying", "Water-based paints and coatings", "/en/solutions/ir-drying/"),
 ]
 
 STEPS = [
@@ -135,7 +136,7 @@ def proof_strip():
     cards = "".join(f'<figure class="in-proof-fig">{PHOTO[k]}<figcaption>{c}</figcaption></figure>' for k, c in figs)
     return (f'<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">ENGINEERING BEHIND IT</span>'
             f'<h2>Designed before it is built.</h2></div><div class="in-proof">{cards}</div>'
-            f'<p class="in-more">{a("/in/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
+            f'<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
 
 
 def quote_form():
@@ -153,7 +154,7 @@ def quote_form():
 <label><span>Your material and process *</span><textarea id="in-message" name="message" required="" rows="4"></textarea></label>
 <label><span>Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
-<label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/in/privacy/">View details</a></span></label>
+<label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email.</p></div>
@@ -184,7 +185,7 @@ def home():
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
-<div class="in-cards">{product_cards(PRODUCTS, "/in/")}</div></section>
+<div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div></section>
 <section class="in-sec" id="specs"><div class="in-head"><span class="in-eyebrow">QUICK SPECS</span><h2>Ranges we build to</h2></div>
 <div class="in-table-wrap"><table class="in-table"><thead><tr><th scope="col">Product</th><th scope="col">Source</th><th scope="col">Wavelength</th><th scope="col">Size</th><th scope="col">Output</th></tr></thead><tbody>{specs}</tbody></table></div>
 <p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting.</p></section>
@@ -193,13 +194,13 @@ def home():
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}
 <section class="in-sec in-sec-alt" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
-    return dict(path="/in/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
+    return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Free sample test and quote by email.",
-                image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("India", "/in/")])
+                image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
 
 
 def label():
-    tabs = "".join(f'<a class="in-tab{" is-on" if l == "/in/label-printing/" else ""}" href="{l}"{" aria-current=\"page\"" if l == "/in/label-printing/" else ""}>{n}</a>' for n, _, l in INDUSTRIES)
+    tabs = "".join(f'<a class="in-tab{" is-on" if l == "/en/label-printing/" else ""}" href="{l}"{" aria-current=\"page\"" if l == "/en/label-printing/" else ""}>{n}</a>' for n, _, l in INDUSTRIES)
     flow = [("Unwind", "Substrate in", False), ("Print", "Flexo or offset", False), ("UV curing", "LICHTZEN UV LED or UV lamp", True),
             ("IR drying", "LICHTZEN MIR / NIR, for water-based inks", True), ("Rewind", "Finished roll", False)]
     line = "".join(f'<li class="{"is-ltz" if on else ""}"><strong>{t}</strong><span>{s}</span></li>' for t, s, on in flow)
@@ -212,22 +213,22 @@ def label():
     story = "".join(f'<div class="in-story-row"><span>{k}</span><div><h3>{h}</h3><p>{p}</p></div></div>' for k, h, p in rows)
     picks = [p for p in PRODUCTS if p[0] in ("linear-uv-led", "mercury-uv-lamp", "mir-drying-systems")]
     main = f'''<section class="in-story-top"><div class="container">
-<nav aria-label="Breadcrumb" class="in-crumb"><a href="/in/">India</a><span>Label &amp; package printing</span></nav>
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>Label &amp; package printing</span></nav>
 <span class="in-eyebrow">CHOOSE YOUR PROCESS</span><h1>Every line is different. Start with yours.</h1>
 <nav aria-label="Industries" class="in-tabs">{tabs}</nav></div></section>
 <section class="in-sec"><div class="container in-story"><div class="in-story-img">{PHOTO["lamps"]}</div><div>
 <span class="in-eyebrow">LABEL &amp; PACKAGE PRINTING</span><h2>UV inks and varnishes that cure fully at your press speed.</h2>{story}
-<div class="in-actions">{a("/in/?need=sample#quote", "Send a sample for testing")}{a("/in/#specs", "See spec ranges", "in-btn in-btn-line")}</div></div></div></section>
+<div class="in-actions">{a("/en/?need=sample#quote", "Send a sample for testing")}{a("/en/#specs", "See spec ranges", "in-btn in-btn-line")}</div></div></div></section>
 <section class="in-sec in-sec-alt"><div class="container"><div class="in-head"><span class="in-eyebrow">WHERE WE FIT IN YOUR LINE</span><h2>Printing line, step by step</h2></div><ol class="in-line">{line}</ol></div></section>
-<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR THIS PROCESS</span><h2>Systems and lamps for label presses</h2></div><div class="in-cards in-cards-3">{product_cards(picks, "/in/")}</div></div></section>
+<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR THIS PROCESS</span><h2>Systems and lamps for label presses</h2></div><div class="in-cards in-cards-3">{product_cards(picks, "/en/")}</div></div></section>
 {proof_strip()}
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Label printing questions</h2></div>{faq_html(FAQ_LABEL)}</div></section>
 <section class="in-sec"><div class="container"><div class="in-band"><div><h2>Send us your ink and substrate.</h2><p>We test the cure in our lab and reply with a proposal for your press.</p></div>
-<div class="in-actions">{a("/in/?need=sample#quote", "Request a sample test")}{a(PROFILE, "Company profile (PDF)", "in-btn in-btn-line in-btn-dark")}</div></div></div></section>'''
-    return dict(path="/in/label-printing/", title="UV Curing for Label &amp; Package Printing in India | LICHTZEN",
+<div class="in-actions">{a("/en/?need=sample#quote", "Request a sample test")}{a(PROFILE, "Company profile (PDF)", "in-btn in-btn-line in-btn-dark")}</div></div></div></section>'''
+    return dict(path="/en/label-printing/", title="UV Curing for Label &amp; Package Printing in India | LICHTZEN",
                 desc="UV LED modules, mercury UV lamps and IR drying for label and package printing presses. Sample test on your ink and substrate, lamps made to your length. LICHTZEN, Korea, since 1995.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_LABEL,
-                crumbs=[("India", "/in/"), ("Label & package printing", "/in/label-printing/")])
+                crumbs=[("Home", "/en/"), ("Label & package printing", "/en/label-printing/")])
 
 
 # ------------------------------------------------------------------ shell
@@ -236,17 +237,17 @@ LINK_RE = r'<link href="[^"]*" (?:hreflang="[^"]*" )?rel="(?:canonical|alternate
 
 def seo_block(p, org, links=None):
     url = DOMAIN + p["path"]
-    links = links or [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en-IN" rel="alternate"/>']
+    links = links or [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en" rel="alternate"/>']
     title = html.unescape(p["title"])
     graph = [
-        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": p["desc"], "inLanguage": "en-IN",
+        {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": p["desc"], "inLanguage": "en",
          "about": {"@id": DOMAIN + "/#organization"}, "publisher": {"@id": DOMAIN + "/#organization"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": DOMAIN + u}
                                                          for i, (n, u) in enumerate(p["crumbs"], 1)]},
         faq_ld(p["faq"]),
     ] + ([org] if org else [])
     meta = [f'<meta content="website" property="og:type"/>', '<meta content="LICHTZEN" property="og:site_name"/>',
-            '<meta content="en_IN" property="og:locale"/>', f'<meta content="{e(title)}" property="og:title"/>',
+            '<meta content="en_US" property="og:locale"/>', f'<meta content="{e(title)}" property="og:title"/>',
             f'<meta content="{e(p["desc"])}" property="og:description"/>', f'<meta content="{url}" property="og:url"/>',
             f'<meta content="{DOMAIN}{p["image"]}" property="og:image"/>', '<meta content="summary_large_image" name="twitter:card"/>']
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
@@ -274,27 +275,27 @@ def listings(site):
     """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
     s = open(sm, encoding="utf-8").read()
-    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/in/label-printing/",) if f"<loc>{DOMAIN}{u}</loc>" not in s)
+    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/",) if f"<loc>{DOMAIN}{u}</loc>" not in s)
     if rows:
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
     t = open(lf, encoding="utf-8").read().split("\n## India pages")[0].rstrip() + "\n"
-    t += ("\n## India pages\n\nEnglish pages for buyers in India: systems, spec ranges, FAQ and a quote form.\n\n"
-          f"- [UV curing and IR drying systems for India]({DOMAIN}/in/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.\n"
-          f"- [UV curing for label and package printing]({DOMAIN}/in/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n")
+    t += ("\n## India pages\n\nThe English home page is written for buyers in India: systems, spec ranges, FAQ and a quote form.\n\n"
+          f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.\n"
+          f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n")
     open(lf, "w", encoding="utf-8").write(t)
 
 
 def main(site):
-    # /in/ is the English India site written by build_langs.py; this replaces its home page and adds label printing.
-    shell = open(os.path.join(site, "in", "engineering", "index.html"), encoding="utf-8").read()
-    home_html = open(os.path.join(site, "in", "index.html"), encoding="utf-8").read()
+    # /en/ is written by build_langs.py; this replaces its home page and adds label printing.
+    shell = open(os.path.join(site, "en", "engineering", "index.html"), encoding="utf-8").read()
+    home_html = open(os.path.join(site, "en", "index.html"), encoding="utf-8").read()
     seo = re.search(r"<!--seo:start-->.*?<!--seo:end-->", home_html, flags=re.S)
     home_links = re.findall(LINK_RE, seo.group(0)) if seo else None   # keep the home page's canonical and hreflang set
     build(site, shell, home(), home_links)
     build(site, shell, label())
     listings(site)
-    print("India pages written: /in/, /in/label-printing/")
+    print("India pages written: /en/, /en/label-printing/")
 
 
 if __name__ == "__main__":

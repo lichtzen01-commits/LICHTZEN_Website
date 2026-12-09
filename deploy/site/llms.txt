@@ -16,7 +16,7 @@
 
 ## English pages
 
-LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/; pages for buyers in India are at /in/.
+LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/.
 
 - [UV Curing Systems, Custom Equipment & Conveyors | LICHTZEN](https://www.lichtzen.com/en/): Korean maker of UV/IR light sources and curing and drying equipment since 1995: UV lamps, UV LEDs, MIR lamps, custom UV curing systems and conveyors.
 - [About LICHTZEN | LICHTZEN](https://www.lichtzen.com/en/company/): LICHTZEN, founded 1995 in Gunpo, Korea, makes UV/IR light sources and curing equipment, with head office, factory and R&D center on one site.
@@ -96,7 +96,7 @@ LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and 
 
 ## India pages
 
-English pages for buyers in India: systems, spec ranges, FAQ and a quote form.
+The English home page is written for buyers in India: systems, spec ranges, FAQ and a quote form.
 
-- [UV curing and IR drying systems for India](https://www.lichtzen.com/in/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.
-- [UV curing for label and package printing](https://www.lichtzen.com/in/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.
+- [UV curing and IR drying systems for India](https://www.lichtzen.com/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.
+- [UV curing for label and package printing](https://www.lichtzen.com/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.

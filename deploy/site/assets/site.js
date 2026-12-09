@@ -53,7 +53,7 @@ if(['en','zh','ja','es'].includes(language)){
  if(!staticLang)document.querySelectorAll('a[href^="/"]:not([data-language-code])').forEach(a=>{const u=new URL(a.getAttribute('href'),'https://lichtzen-preview.invalid');u.searchParams.set('lang',language);a.setAttribute('href',u.pathname+u.search+u.hash);});
 }
 
-const labels={ko:'한국어',en:'English',zh:'中文',ja:'日本語',es:'Español',in:'English (India)'};
+const labels={ko:'한국어',en:'English',zh:'中文',ja:'日本語',es:'Español'};
 // A regional site (India: data-site-region="in") shows its own picker item while reading the English text.
 const shown=document.documentElement.dataset.siteRegion||language;
 document.querySelectorAll('[data-language-name]').forEach(e=>e.textContent=labels[shown]||labels.ko);

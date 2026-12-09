@@ -1,13 +1,9 @@
-// India landing pages (/in/): process finder and the quote form. Sends through window.LTZSendInquiry (inquiry.js).
+// India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form. Sends through window.LTZSendInquiry (inquiry.js).
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const form = $('[data-in-quote]');
   const msg = $('#in-message');
   const params = new URLSearchParams(location.search);
-  // These pages are the picker's India item: show its flag and name as the current language.
-  const inFlag = $('[data-language-code="in"] img');
-  document.querySelectorAll('[data-language-name]').forEach(el => { el.textContent = 'English (India)'; });
-  if (inFlag) document.querySelectorAll('[data-language-flag]').forEach(el => { el.src = inFlag.src; });
 
   // ?product=key or ?need=sample (links from cards and the label printing page) prefill the form.
   if (form) {

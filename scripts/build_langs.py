@@ -36,12 +36,10 @@ LANG = {  # code: (html lang / hreflang, og:locale, JSON-LD inLanguage)
     "zh": ("zh-Hans", "zh_CN", "zh-Hans"),
     "ja": ("ja", "ja_JP", "ja"),
     "es": ("es", "es_ES", "es"),
-    "in": ("en-IN", "en_IN", "en-IN"),  # India: the English text at /in/ (replaced Hindi 2026-12-08); home page by india_pages.py
 }
-SRC = {"in": "en"}  # dictionary, catalog PDFs and runtime language a site borrows from another
+SRC = {}  # code -> language whose dictionary, catalog PDFs and runtime text a site borrows (none at the moment)
 SKIP_TOP = ("assets/", "tools/", "website/", "in/") + tuple(l + "/" for l in LANG)
 NO_EN = {"404.html"}
-INDIA_LABEL = "English (India)"
 ATTRS = ("alt", "aria-label", "title", "placeholder")
 META_NAMES = {"description", "twitter:title", "twitter:description"}
 META_PROPS = {"og:title", "og:description", "og:site_name", "og:image:alt"}
@@ -114,12 +112,14 @@ def head_links(soup, path):
 
 
 def picker(soup, path):
+    # Text only, no flags (2026-12-08); one English, aimed at India. Hindi and the India item were dropped.
+    for img in soup.select("[data-language-flag], [data-language-code] img"):
+        img.decompose()
     for a in soup.select("[data-language-code]"):
         code = a["data-language-code"]
-        if code in ("hi", "in"):  # the India item (Hindi until 2026-12-08) now opens the English India site
-            code = a["data-language-code"] = "in"
-            if a.span:
-                a.span.string = INDIA_LABEL
+        if code not in LANG and code != "ko":
+            a.decompose()
+            continue
         a["href"] = path if code == "ko" else "/" + code + path
         a["hreflang"] = "ko" if code == "ko" else LANG.get(code, (code,))[0]
 
@@ -250,7 +250,7 @@ def llms(site, pages):
     path = os.path.join(site, "llms.txt")
     text = open(path, encoding="utf-8").read()
     text = text.split("\n## English pages")[0].rstrip() + "\n"
-    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/; pages for buyers in India are at /in/.", ""]
+    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/.", ""]
     for p, title, desc in sorted(pages):
         lines.append(f"- [{title}]({DOMAIN}/en{p})" + (f": {desc}" if desc else ""))
     open(path, "w", encoding="utf-8").write(text + "\n".join(lines) + "\n")

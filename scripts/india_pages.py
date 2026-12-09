@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209d" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209d"></script>'
+CSS = '<link href="/assets/india.css?v=20261209e" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209e"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -125,9 +125,10 @@ def product_cards(items, link_base):
     out = []
     for key, name, chips, text, photo, link, ind in items:
         out.append(
-            f'<article class="in-card" data-ind="{ind}"><div class="in-card-img">{photo}</div><div class="in-card-body">'
+            f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
+            f'<div class="in-card-img">{photo}</div><div class="in-card-body">'
             f'<h3>{name}</h3><ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
-            f'<div class="in-card-act">{a(f"{link_base}?product={key}#quote", "Get quote", "in-btn in-btn-sm")}'
+            f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get quote</a>'
             f'{a(link, "Details", "in-btn in-btn-sm in-btn-line")}</div></div></article>')
     return "".join(out)
 

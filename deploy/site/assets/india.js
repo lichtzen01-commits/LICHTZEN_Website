@@ -16,9 +16,9 @@
   const ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17.5" rx="2"/><path d="M9 3.5h6v3H9zM8.5 11h7M8.5 14.5h7M8.5 18h4"/></svg>';
   function renderBar() {
     const l = readList();
-    if (!l.length || document.querySelector('[data-qlist]')) { if (bar) bar.hidden = true; return; }
+    if (!l.length) { if (bar) bar.hidden = true; return; }
     if (!bar) {
-      bar = document.createElement('a'); bar.className = 'in-qbar'; bar.href = '/en/?list=1#quote';
+      bar = document.createElement('a'); bar.className = 'in-qbar'; bar.href = document.querySelector('[data-qlist]') ? '#quote' : '/en/?list=1#quote';
       bar.innerHTML = ICON + '<span class="in-qbar-label">Get a quote</span><b class="in-qbar-n"></b>';
       document.body.appendChild(bar);
     }
@@ -60,7 +60,7 @@
   document.addEventListener('click', e => {
     const add = e.target.closest && e.target.closest('[data-add-quote]');
     if (add && add.type === 'submit') return;
-    if (add) { addFrom(add); return; }
+    if (add) { e.preventDefault(); addFrom(add); return; }
   });
   function addFrom(add) {
     {

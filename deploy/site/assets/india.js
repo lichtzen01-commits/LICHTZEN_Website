@@ -1,14 +1,39 @@
-// India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form. Sends through window.LTZSendInquiry (inquiry.js).
+// India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form (system or replacement lamp, 2026-12-09). Sends through window.LTZSendInquiry (inquiry.js).
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const form = $('[data-in-quote]');
   const msg = $('#in-message');
   const params = new URLSearchParams(location.search);
 
-  // ?product=key or ?need=sample (links from cards and the label printing page) prefill the form.
+  // Two ways in (2026-12-09): "Discuss a UV / IR system" or "Find a replacement lamp". Each shows its own fields.
+  const LAMPS = ['mercury-uv-lamp', 'metal-halide-uv-lamp', 'gallium-uv-lamp', 'mir-lamps', 'nir-lamps'];
+  const setNeed = need => {
+    if (!form) return;
+    const r = form.querySelector('input[name=need][value="' + need + '"]');
+    if (r) r.checked = true;
+    form.querySelectorAll('[data-need-group]').forEach(g => { g.hidden = g.dataset.needGroup !== need; });
+    form.querySelectorAll('[data-label-' + need + ']').forEach(el => { el.textContent = el.getAttribute('data-label-' + need); });
+  };
+  const need = () => ((form && form.querySelector('input[name=need]:checked')) || {}).value || 'system';
+  if (form) form.querySelectorAll('input[name=need]').forEach(r => r.addEventListener('change', () => setNeed(r.value)));
+
+  // Links from cards and product pages: ?need=lamp|system|sample, ?product=key, ?name=Product name, ?model=Model.
   if (form) {
-    const prod = params.get('product');
-    if (prod && $('#in-product option[value="' + CSS.escape(prod) + '"]')) $('#in-product').value = prod;
+    const prod = params.get('product') || '', name = params.get('name') || '', model = params.get('model') || '';
+    let n = params.get('need');
+    if (prod === 'replacement-lamp') n = 'lamp';
+    if (!n || n === 'sample') n = LAMPS.includes(prod) ? 'lamp' : 'system';
+    setNeed(n);
+    if (n === 'lamp') {
+      const lamp = $('#in-lamp');
+      if (prod) lamp.value = LAMPS.includes(prod) ? prod : 'other';
+      if (prod && !LAMPS.includes(prod) && name && msg && !msg.value) msg.value = 'Product: ' + name + '\n';
+    } else if (prod) {
+      const sel = $('#in-product');
+      if (!sel.querySelector('option[value="' + CSS.escape(prod) + '"]') && name) sel.add(new Option(name, prod));
+      if (sel.querySelector('option[value="' + CSS.escape(prod) + '"]')) sel.value = prod;
+    }
+    if (model) $('#in-model').value = model;
     if (params.get('need') === 'sample' && msg && !msg.value) msg.value = 'Sample test request.\nMaterial / substrate:\nInk or coating:\n';
   }
 
@@ -35,23 +60,37 @@
     e.preventDefault();
     form.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
     const email = $('#in-email'), consent = $('#in-consent');
+    const v = id => (($('#' + id) || {}).value || '').trim();
+    const lamp = need() === 'lamp';
+    const files = [...($('#in-files').files || [])];
     const bad = [];
     if (!email.value.trim() || !email.checkValidity()) bad.push(email);
-    if (!msg.value.trim()) bad.push(msg);
+    // A system enquiry needs the process; a lamp enquiry needs at least one way to identify the lamp.
+    if (!lamp && !msg.value.trim()) bad.push(msg);
+    if (lamp && !v('in-model') && !v('in-lamp-len') && !files.length && !msg.value.trim()) bad.push($('#in-model'));
     if (!consent.checked) bad.push(consent);
-    if (bad.length) { bad.forEach(el => el.classList.add('is-invalid')); status.textContent = 'Please check the fields marked in red.'; bad[0].focus(); return; }
-    const files = [...($('#in-files').files || [])];
+    if (bad.length) {
+      bad.forEach(el => el.classList.add('is-invalid'));
+      status.textContent = lamp && bad.includes($('#in-model')) ? 'Give the lamp model, its lengths or a nameplate photo.' : 'Please check the fields marked in red.';
+      bad[0].focus(); return;
+    }
     if (files.length && window.LTZCheckFiles && !window.LTZCheckFiles(files)) { status.textContent = 'Up to 5 files, 10 MB each; programs cannot be attached.'; return; }
-    const v = id => ($('#' + id) || {}).value || '';
-    const prodSel = $('#in-product');
-    const lines = [v('in-message'), '', 'Industry: ' + (v('in-industry') || '-'), 'Width / line speed: ' + (v('in-size') || '-'),
-      'Site power supply: ' + v('in-power'), 'City, State: ' + (v('in-city') || '-')];
+    const prodSel = $('#in-product'), lampSel = $('#in-lamp');
+    const text = s => s.options[s.selectedIndex] ? s.options[s.selectedIndex].text : '';
+    const lines = lamp
+      ? ['Enquiry: replacement lamp', 'Lamp type: ' + (lampSel.value ? text(lampSel) : '-'), 'Model / nameplate: ' + (v('in-model') || '-'),
+        'Arc or heated length / overall length: ' + (v('in-lamp-len') || '-'), 'Power and voltage: ' + (v('in-lamp-power') || '-'),
+        'End cap or lead: ' + (v('in-lamp-cap') || '-'), 'Quantity: ' + (v('in-qty') || '-'), 'City, State: ' + (v('in-city') || '-'), '', v('in-message')]
+      : ['Enquiry: UV / IR system', 'Model: ' + (v('in-model') || '-'), 'Industry: ' + (v('in-industry') || '-'), 'Width / line speed: ' + (v('in-size') || '-'),
+        'Site power supply: ' + v('in-power'), 'City, State: ' + (v('in-city') || '-'), '', v('in-message')];
+    const topic = lamp ? 'Replacement lamp' + (v('in-model') ? ': ' + v('in-model') : (lampSel.value ? ': ' + text(lampSel) : ''))
+      : (prodSel.value ? text(prodSel) : 'India enquiry') + (v('in-model') ? ' (' + v('in-model') + ')' : '');
     const btn = $('button[type=submit]', form);
     btn.disabled = true; status.textContent = 'Sending…';
     (window.LTZSendInquiry || (async () => ({ok: false, test: true})))({
-      source: 'India page (/in/)', category: 'system', topic: prodSel.value ? prodSel.options[prodSel.selectedIndex].text : 'India enquiry',
+      source: 'India page (/en/)', category: lamp ? 'lamp' : 'system', topic,
       message: lines.join('\n'), email: v('in-email'), company: v('in-company'), phone: v('in-phone'),
-      product: prodSel.value, files, captcha, lang: 'en', bot: form.botcheck.checked,
+      product: lamp ? (lampSel.value || 'replacement-lamp') : prodSel.value, files, captcha, lang: 'en', bot: form.botcheck.checked,
     }).then(r => {
       btn.disabled = false;
       if (!r.ok && !r.test) { status.textContent = 'Could not send. Please email itl@lichtzen.com or call +82-70-4088-6117.' + (r.error ? ' (code: ' + r.error + ')' : ''); return; }

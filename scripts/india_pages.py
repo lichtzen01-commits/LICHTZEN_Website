@@ -16,10 +16,11 @@ import json
 import os
 import re
 import sys
+from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261208c" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261208c"></script>'
+CSS = '<link href="/assets/india.css?v=20261209a" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261209a"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 PROFILE = "/assets/legacy/f30181a15503.pdf"
 ARROW = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>'
@@ -139,26 +140,111 @@ def proof_strip():
             f'<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
 
 
+# Lamp and part pages: their quote buttons open the "replacement lamp" side of the form (2026-12-09).
+LAMP_TYPES = [("mercury-uv-lamp", "Mercury UV lamp"), ("metal-halide-uv-lamp", "Metal halide UV lamp"), ("gallium-uv-lamp", "Gallium UV lamp"),
+              ("mir-lamps", "MIR lamp"), ("nir-lamps", "NIR lamp"), ("other", "Other lamp or part")]
+LAMP_KEYS = {k for k, _ in LAMP_TYPES} | {"capillary-gl-lamps", "exposure-lamps", "uv-cleaning-lamps", "far-uvc-lamps", "water-treatment-lamps",
+                                          "lamp-accessories", "uv-reflectors", "uv-filters", "uv-power-supplies", "uv-lamp-applications"}
+
+
 def quote_form():
     opt = lambda xs: "".join(f'<option value="{x}">{x}</option>' for x in xs)
     return f'''<aside class="in-quote" id="quote"><form class="in-quote-form" data-in-quote="" novalidate="">
 <h2>Get a quote</h2><p class="in-quote-sub">An engineer replies by email, in English.</p>
+<fieldset class="in-need"><legend>How can we help?</legend>
+<label class="in-need-opt"><input checked="" name="need" type="radio" value="system"/><span><strong>Discuss a UV / IR system</strong><small>New line or upgrade: tell us your process, width and line speed.</small></span></label>
+<label class="in-need-opt"><input name="need" type="radio" value="lamp"/><span><strong>Find a replacement lamp</strong><small>Send the model name, a nameplate photo or a drawing.</small></span></label>
+</fieldset>
+<div class="in-group" data-need-group="system">
+<label><span>Industry</span><select id="in-industry" name="industry"><option value="">Select</option>{opt([i[0].replace("&amp;", "&") for i in INDUSTRIES] + ["Other"])}</select></label>
+<label><span>Product of interest</span><select id="in-product" name="product"><option value="">Not sure yet</option>{"".join(f'<option value="{p[0]}">{p[1]}</option>' for p in PRODUCTS if p[0] not in LAMP_KEYS)}</select></label>
+<label><span>Width and line speed</span><input id="in-size" name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
+<label><span>Site power supply</span><select id="in-power" name="power">{opt(["415 V, 3-phase, 50 Hz", "230 V, 1-phase, 50 Hz", "Other", "Not sure"])}</select></label>
+</div>
+<div class="in-group" data-need-group="lamp" hidden="">
+<label><span>Lamp type</span><select id="in-lamp" name="lamp"><option value="">Select</option>{"".join(f'<option value="{k}">{n}</option>' for k, n in LAMP_TYPES)}</select></label>
+<label><span>Arc / heated length and overall length</span><input id="in-lamp-len" name="lamp_len" placeholder="e.g. 250 mm / 370 mm" type="text"/></label>
+<label><span>Power and voltage</span><input id="in-lamp-power" name="lamp_power" placeholder="e.g. 3,000 W, 120 W/cm" type="text"/></label>
+<label><span>End cap or lead type</span><input id="in-lamp-cap" name="lamp_cap" placeholder="A photo is enough" type="text"/></label>
+<label><span>Quantity</span><input id="in-qty" inputmode="numeric" name="qty" type="text"/></label>
+</div>
+<label><span data-label-system="Model (optional)" data-label-lamp="Lamp model or nameplate text">Model (optional)</span><input id="in-model" name="model" type="text"/></label>
 <label><span>Company</span><input autocomplete="organization" id="in-company" name="company" type="text"/></label>
 <label><span>Email *</span><input autocomplete="email" id="in-email" name="email" required="" type="email"/></label>
 <label><span>Phone / WhatsApp</span><input autocomplete="tel" id="in-phone" name="phone" type="tel"/></label>
 <label><span>City, State</span><input autocomplete="address-level2" id="in-city" name="city" type="text"/></label>
-<label><span>Industry</span><select id="in-industry" name="industry"><option value="">Select</option>{opt([i[0].replace("&amp;", "&") for i in INDUSTRIES] + ["Other"])}</select></label>
-<label><span>Product of interest</span><select id="in-product" name="product"><option value="">Not sure yet</option>{"".join(f'<option value="{p[0]}">{p[1]}</option>' for p in PRODUCTS)}<option value="replacement-lamp">Replacement lamp</option></select></label>
-<label><span>Width and line speed</span><input id="in-size" name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
-<label><span>Site power supply</span><select id="in-power" name="power">{opt(["415 V, 3-phase, 50 Hz", "230 V, 1-phase, 50 Hz", "Other", "Not sure"])}</select></label>
-<label><span>Your material and process *</span><textarea id="in-message" name="message" required="" rows="4"></textarea></label>
-<label><span>Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
+<label><span data-label-system="Your material and process *" data-label-lamp="Machine and notes">Your material and process *</span><textarea id="in-message" name="message" rows="4"></textarea></label>
+<label><span data-label-system="Photos or drawings" data-label-lamp="Nameplate photo or drawing">Photos or drawings</span><input id="in-files" multiple="" name="attachments[]" type="file"/></label>
 <input aria-hidden="true" class="in-hp" name="botcheck" tabindex="-1" type="checkbox"/>
 <label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email.</p></div>
 </form><div class="in-quote-alt"><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
+
+
+def model_names(page):
+    """Model names from a product page's spec tables: a 'Model | X' table per model, or a table whose first column is MODEL."""
+    cells = lambda r: [html.unescape(re.sub(r"<[^>]+>|\s+", " ", c)).strip() for c in re.findall(r"<t[hd][^>]*>.*?</t[hd]>", r, re.S)]
+    prefix = re.search(r"ex\)\s*([A-Z]{1,4})-", page)          # e.g. "ex) LH-100 / 800-A": the MODEL column holds the arc length
+    out = []
+    for t in re.findall(r"<table.*?</table>", page, re.S):
+        rows = re.findall(r"<tr.*?</tr>", t, re.S)
+        if not rows:
+            continue
+        head = cells(rows[0])
+        if len(head) == 2 and head[0].lower() == "model":
+            out.append(head[1])
+        elif head and re.fullmatch(r"(?i)model(\s*name)?", head[0]):
+            body = re.search(r"<tbody>(.*?)</tbody>", t, re.S)
+            for r in re.findall(r"<tr.*?</tr>", body.group(1) if body else t, re.S):
+                c = cells(r)
+                if c and c[0] and c[0].lower() != "model":
+                    out.append(f"{prefix.group(1)}-{c[0]}" if prefix and c[0].isdigit() else c[0])
+    seen = []
+    for m in out:
+        if re.search(r"\d", m) and m not in seen:
+            seen.append(m)
+    return seen
+
+
+def quote_links(site):
+    """English product pages: 'Ask about this product' opens the India quote form with the product filled in,
+    and pages with a model table get a 'Quote this model' picker that fills in the model as well."""
+    root = os.path.join(site, "en", "products")
+    done = 0
+    for key in sorted(os.listdir(root)):
+        f = os.path.join(root, key, "index.html")
+        if not os.path.isfile(f):
+            continue
+        s = open(f, encoding="utf-8").read()
+        h1 = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
+        name = html.unescape(re.sub(r"<[^>]+>|\s+", " ", h1.group(1))).strip() if h1 else key
+        need = "lamp" if key in LAMP_KEYS else "system"
+        q = urlencode({"need": need, "product": key, "name": name})
+        s = re.sub(r'href="/en/contact/\?product=(?!Request)[^"]*"', f'href="/en/?{html.escape(q)}#quote"', s)
+        s = re.sub(r'<div class="in-modelq".*?</form></div>', "", s, flags=re.S)
+        models = model_names(s)
+        if models:
+            opts = "".join(f'<option value="{e(m)}">{e(m)}</option>' for m in models)
+            hint = "Not listed? Send a photo of the old lamp and its nameplate." if need == "lamp" else "Need another length or output? Tell us your width and line speed."
+            block = (f'<div class="in-modelq"><form action="/en/#quote" class="in-modelq-form" method="get">'
+                     f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
+                     f'<input name="name" type="hidden" value="{e(name)}"/>'
+                     f'<label for="in-modelq-{key}">Quote this model</label><select id="in-modelq-{key}" name="model">{opts}</select>'
+                     f'<button class="button dark" type="submit">Get a quote</button><p>{hint}</p></form></div>')
+            start = s.find(">", s.find('id="details"')) + 1     # inside the details article
+            i = s.find("<table", start)
+            h3 = s.rfind("</h3>", start, i)                         # right under the specification heading, else at the top
+            j = h3 + 5 if h3 > 0 else start
+            s = s[:j] + block + s[j:]
+        if CSS.split("?")[0] not in s:
+            s = s.replace("</head>", CSS + "</head>", 1)
+        else:
+            s = re.sub(r'<link href="/assets/india\.css\?v=[^"]*" rel="stylesheet"/>', CSS, s)
+        open(f, "w", encoding="utf-8").write(s)
+        done += 1
+    return done
 
 
 # ------------------------------------------------------------------ pages
@@ -295,7 +381,8 @@ def main(site):
     build(site, shell, home(), home_links)
     build(site, shell, label())
     listings(site)
-    print("India pages written: /en/, /en/label-printing/")
+    n = quote_links(site)
+    print(f"India pages written: /en/, /en/label-printing/; quote links on {n} product pages")
 
 
 if __name__ == "__main__":

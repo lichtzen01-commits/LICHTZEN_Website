@@ -154,3 +154,20 @@
   .in-story-row{grid-template-columns:1fr;gap:4px}
   .in-util .container>span:first-child{display:none}
 }
+/* Quote form: replacement lamp or system (2026-12-09) */
+.in-need{border:0;padding:0;margin:0 0 6px;display:grid;gap:8px}
+.in-need legend{font-weight:700;font-size:.95rem;margin-bottom:6px;padding:0}
+.in-need-opt{display:flex!important;gap:10px;align-items:flex-start;border:1.5px solid #cfd6de;border-radius:10px;padding:10px 12px;cursor:pointer;background:#fff}
+.in-need-opt input{margin-top:4px;accent-color:#0b3d91;flex:none}
+.in-need-opt strong{display:block;font-size:.95rem}
+.in-need-opt small{display:block;color:#5b6570;font-size:.82rem;line-height:1.4;font-weight:400}
+.in-need-opt:has(input:checked){border-color:#0b3d91;background:#f1f5fc}
+.in-group{display:grid;gap:inherit}
+.in-group[hidden]{display:none}
+/* Product pages: quote a model from the spec table */
+.in-modelq{margin:14px 0 18px;padding:14px 16px;border:1px solid #cfd6de;border-radius:10px;background:#f6f8fb}
+.in-modelq-form{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.in-modelq-form label{font-weight:700}
+.in-modelq-form select{min-width:0;max-width:100%;flex:1 1 180px;padding:9px 10px;border:1px solid #b9c2cc;border-radius:8px;font-size:16px;background:#fff}
+.in-modelq-form .button{margin:0}
+.in-modelq-form p{flex-basis:100%;margin:0;color:#5b6570;font-size:.88rem}

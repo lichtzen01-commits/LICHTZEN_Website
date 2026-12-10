@@ -121,9 +121,22 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
       a.querySelector('[data-lf-n]').textContent = n ? n + ' record' + (n > 1 ? 's' : '') : 'Send your code';
       a.classList.toggle('lf-brand-empty', !n);
     });
-    // brands that only arrive with the lamp DB get a tile too
-    const grid = $('.lf-brand-grid'), have = new Set([...box.querySelectorAll('[data-lf-brand]')].map(a => a.dataset.lfBrand));
-    BR().filter(b => !have.has(b.id)).forEach(b => grid.insertAdjacentHTML('beforeend', `<li><a class="lf-brand-tile" data-lf-brand="${esc(b.id)}" href="#brand=${esc(b.id)}"><strong>${esc(b.name)}</strong><small>${esc(b.kind)}</small><span class="lf-brand-n" data-lf-n="">${b.lamps + b.equipment} records</span></a></li>`));
+    // brands that only arrive with the lamp DB get a tile in their letter
+    const have = new Set([...box.querySelectorAll('[data-lf-brand]')].map(a => a.dataset.lfBrand));
+    BR().filter(b => !have.has(b.id)).forEach(b => {
+      const c = /^[a-z]/i.test(b.name) ? b.name[0].toUpperCase() : '#';
+      let g = box.querySelector(`[data-lf-group="${c}"]`);
+      if (!g) {
+        const groups = $('[data-lf-groups]'), next = [...groups.children].find(x => x.dataset.lfGroup > c);
+        groups.insertBefore(Object.assign(document.createElement('div'), {className: 'lf-az-group', id: 'lf-az-' + c,
+          innerHTML: `<h3>${esc(c)}</h3><ul class="lf-brand-grid"></ul>`}), next || null).dataset.lfGroup = c;
+        g = box.querySelector(`[data-lf-group="${c}"]`);
+        const z = box.querySelector(`.lf-az [data-lf-az="${c}"]`);
+        if (z && z.tagName === 'SPAN') z.outerHTML = `<a href="#lf-az-${c}" data-lf-az="${c}">${c}</a>`;
+      }
+      const n = b.lamps + b.equipment;
+      g.querySelector('ul').insertAdjacentHTML('beforeend', `<li><a class="lf-brand-tile" data-lf-brand="${esc(b.id)}" href="#brand=${esc(b.id)}"><span class="lf-logo"><span aria-hidden="true" class="lf-logo-ini">${esc(c)}</span></span><span class="lf-brand-txt"><strong>${esc(b.name)}</strong><small>${esc(b.kind)}</small><span class="lf-brand-n" data-lf-n="">${n} record${n === 1 ? '' : 's'}</span></span></a></li>`);
+    });
   }
 
   function showBrand(id) {
@@ -134,7 +147,8 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
     const lamps = db.lamps.filter(l => b.names.includes(String(l.issuer || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
     const eqs = (db.equipment || []).filter(e => b.names.includes(String(e.maker || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
     const ask = '/en/?need=lamp&model=' + encodeURIComponent(b.name + ': ') + '#quote';
-    let h = `<div class="lf-brand-head"><h2>${esc(b.name)}</h2><p>${esc(b.kind)}${b.src.length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p>
+    const flags = (b.country || []).map(c => `<img alt="${esc(c.toUpperCase())}" class="lf-flag" height="18" src="${esc(href('/assets/flags/' + c + '.svg'))}" width="24"/>`).join('');
+    let h = `<div class="lf-brand-head"><h2>${flags}${esc(b.name)}</h2><p>${esc(b.kind)}${b.src.length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p>
 <a class="lf-back" href="#brands">← All manufacturers</a></div>`;
     if (lamps.length || eqs.length) {
       h += `<p class="lf-count">${lamps.length} lamp${lamps.length === 1 ? '' : 's'}${eqs.length ? ` and ${eqs.length} machine${eqs.length === 1 ? '' : 's'}` : ''}</p><ul class="lf-list">`
@@ -155,6 +169,12 @@ ${priceTag({})}</div>`;
     else if (location.hash === '#brands') { $('[data-lf-results]').innerHTML = ''; box.querySelectorAll('[data-lf-brand]').forEach(a => a.setAttribute('aria-current', 'false')); $('[data-lf-brands]').scrollIntoView({behavior: 'smooth', block: 'start'}); }
   }
   root.addEventListener('hashchange', route);
+  box.addEventListener('click', e => {
+    const z = e.target.closest('a[data-lf-az]');
+    if (!z) return;
+    e.preventDefault();
+    box.querySelector('#lf-az-' + z.dataset.lfAz).scrollIntoView({behavior: 'smooth', block: 'start'});
+  });
 
   function equipmentCard(e, reason) {
     const lamps = e.lamps.map(x => ({x, l: db.lamps.find(l => l.id === x.id)})).filter(o => o.l);

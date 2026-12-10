@@ -306,3 +306,26 @@
 .lf-results{scroll-margin-top:90px}
 @media (max-width:560px){.lf-brand-grid{grid-template-columns:1fr 1fr}.lf-brand-tile{padding:12px}}
 .in-story-top .lf-lead{padding-bottom:0}
+/* Manufacturer logos and A-Z (2026-12-10) */
+.lf-brand-tile{flex-direction:row;align-items:flex-start;gap:12px}
+.lf-brand-txt{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1;height:100%}
+.lf-logo{flex:0 0 44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;background:#f1f4f6;border:1px solid var(--line);overflow:hidden}
+.lf-logo-img{width:38px;height:auto;display:block}
+.lf-logo-ini{font-weight:800;font-size:19px;color:#3b4a57}
+.lf-brand-own{margin-bottom:18px}
+.lf-brand-own .lf-brand-tile{border-color:var(--green)}
+.lf-az{position:sticky;top:70px;z-index:2;display:flex;flex-wrap:wrap;gap:2px;padding:8px 0;background:var(--paper,#f4f6f8);border-bottom:1px solid var(--line)}
+.lf-az a,.lf-az span{min-width:30px;min-height:32px;display:inline-flex;align-items:center;justify-content:center;border-radius:8px;font-weight:700;font-size:14px}
+.lf-az a{color:var(--ink);text-decoration:none;background:#fff;border:1px solid var(--line)}
+.lf-az a:hover{border-color:var(--green);color:var(--green-dark)}
+.lf-az span{color:#b6bec6}
+.lf-az-group{scroll-margin-top:130px;margin-top:16px}
+.lf-az-group h3{margin:0 0 8px;font-size:18px;color:var(--green-dark)}
+.lf-az-group .lf-brand-grid{margin-top:0}
+@media (max-width:560px){.lf-az{top:60px}.lf-az a,.lf-az span{min-width:26px;min-height:30px;font-size:13px}.lf-logo{flex-basis:36px;height:36px}}
+.lf-logo-flags{background:#fff;flex-direction:column;gap:3px}
+.lf-flag{width:28px;height:21px;display:block;border-radius:3px;box-shadow:0 0 0 1px rgba(16,29,36,.12)}
+.lf-logo-flags .lf-flag:nth-child(2){width:22px;height:16.5px}
+.lf-brand-head h2{display:flex;align-items:center;gap:8px}.lf-brand-head h2 .lf-flag{width:30px;height:22.5px}
+@media (max-width:560px){.lf-az{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.lf-az::-webkit-scrollbar{display:none}.lf-az a,.lf-az span{flex:0 0 auto;min-width:32px}.lf-brand-grid{grid-template-columns:1fr}}
+.lf-brands,.lf-results,.lf-specbox,.lf-search{min-width:0}.lf-az{max-width:100%}

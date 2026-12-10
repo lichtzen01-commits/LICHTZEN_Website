@@ -249,21 +249,23 @@ def import_workbooks(db_path, sup_path, dry=False):
 
 
 
-# Manufacturers buyers can browse (2026-12-10). Each one appears in the sources of the brief; brand names identify the
-# original lamp or the equipment only. Issuers and equipment makers from the imported DB are added automatically.
+# Lamp manufacturers buyers can browse (2026-12-10): only companies that make UV lamps themselves, each seen in the
+# sources of the brief. Equipment-only makers (coating lines, conveyors) are left out, and so are makers not yet
+# confirmed to produce their own lamps (GEW, Miltec). Lamp issuers from the imported DB are added automatically.
 BRANDS = [  # id, name, other spellings, what they make, evidence source IDs
-    ("lichtzen", "LICHTZEN", [], "UV lamp maker (Korea)", ["ltz-mercury-uv-lamp"]),
+    ("lichtzen", "LICHTZEN", [], "UV lamp maker", ["ltz-mercury-uv-lamp"]),
     ("ist-metz", "IST METZ", ["IST", "IST UV"], "UV system and lamp maker", ["src-017", "src-027"]),
-    ("gew", "GEW", ["GEW (EC) Ltd"], "UV system maker", ["src-051"]),
     ("excelitas", "Excelitas / Heraeus Noblelight", ["Excelitas", "Heraeus", "Noblelight", "OmniCure"], "UV lamp and spot-curing maker", ["src-029", "src-040"]),
     ("ushio", "Ushio", ["USHIO"], "UV lamp maker", ["src-054"]),
     ("eye-iwasaki", "EYE Graphics / Iwasaki", ["EYE", "Iwasaki", "EYE Graphics", "Iwasaki Electric"], "UV lamp and system maker", ["src-043", "src-049", "src-050"]),
-    ("ccs", "CCS", ["CCS Inc."], "UV conveyor maker", ["src-005"]),
-    ("cefla", "Cefla", [], "Coating line maker", ["src-045"]),
-    ("giardina", "Giardina", [], "Coating line maker", ["src-044"]),
-    ("alpha-cure", "Alpha-Cure", ["Alphacure"], "Replacement lamp maker (UK)", ["src-015", "src-053"]),
-    ("miltec", "Miltec UV", ["Miltec"], "UV system maker", ["src-028"]),
+    ("alpha-cure", "Alpha-Cure", ["Alphacure"], "Replacement lamp maker", ["src-015", "src-053"]),
 ]
+
+
+# Home country of each brand (head office), shown as a flag on its tile instead of the company's logo.
+# Flags: /assets/flags/*.svg from flag-icons (MIT). Excelitas (US) owns Heraeus Noblelight (Germany), so both show.
+COUNTRY = {"lichtzen": ["kr"], "ist-metz": ["de"], "excelitas": ["us", "de"], "ushio": ["jp"], "eye-iwasaki": ["jp"], "alpha-cure": ["gb"]}
+COUNTRY_NAME = {"kr": "Korea", "de": "Germany", "gb": "United Kingdom", "us": "USA", "jp": "Japan"}
 
 
 def brand_list(lamps, equipment):
@@ -271,11 +273,11 @@ def brand_list(lamps, equipment):
     out = []
     for bid, name, alias, kind, src in BRANDS:
         names = {norm(name)} | {norm(a) for a in alias}
-        out.append({"id": bid, "name": name, "kind": kind, "src": src, "names": sorted(names)})
+        out.append({"id": bid, "name": name, "kind": kind, "src": src, "names": sorted(names), "country": COUNTRY.get(bid, [])})
     known = set().union(*[set(b["names"]) for b in out])
-    for n in sorted({x.get("issuer") for x in lamps} | {e.get("maker") for e in equipment}):
+    for n in sorted({x.get("issuer") for x in lamps}):
         if n and norm(n) not in known:
-            out.append({"id": "b-" + norm(n), "name": n, "kind": "From the lamp DB", "src": [], "names": [norm(n)]})
+            out.append({"id": "b-" + norm(n), "name": n, "kind": "UV lamp maker (lamp DB)", "src": [], "names": [norm(n)], "country": []})
             known.add(norm(n))
     for b in out:
         b["lamps"] = sum(norm(x.get("issuer")) in b["names"] for x in lamps)

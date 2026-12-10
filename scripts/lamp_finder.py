@@ -255,7 +255,8 @@ def import_workbooks(db_path, sup_path, dry=False):
 BRANDS = [  # id, name, other spellings, what they make, evidence source IDs
     ("lichtzen", "LICHTZEN", [], "UV lamp maker", ["ltz-mercury-uv-lamp"]),
     ("ist-metz", "IST METZ", ["IST", "IST UV"], "UV system and lamp maker", ["src-017", "src-027"]),
-    ("excelitas", "Excelitas / Heraeus Noblelight", ["Excelitas", "Heraeus", "Noblelight", "OmniCure"], "UV lamp and spot-curing maker", ["src-029", "src-040"]),
+    ("excelitas", "Excelitas", ["Excelitas Technologies", "OmniCure"], "UV lamp and spot-curing maker", ["src-029"]),
+    ("heraeus", "Heraeus Noblelight", ["Heraeus", "Noblelight"], "UV and IR lamp maker", []),
     ("ushio", "Ushio", ["USHIO"], "UV lamp maker", ["src-054"]),
     ("eye-iwasaki", "EYE Graphics / Iwasaki", ["EYE", "Iwasaki", "EYE Graphics", "Iwasaki Electric"], "UV lamp and system maker", ["src-043", "src-049", "src-050"]),
     ("alpha-cure", "Alpha-Cure", ["Alphacure"], "Replacement lamp maker", ["src-015", "src-053"]),
@@ -263,8 +264,8 @@ BRANDS = [  # id, name, other spellings, what they make, evidence source IDs
 
 
 # Home country of each brand (head office), shown as a flag on its tile instead of the company's logo.
-# Flags: /assets/flags/*.svg from flag-icons (MIT). Excelitas (US) owns Heraeus Noblelight (Germany), so both show.
-COUNTRY = {"lichtzen": ["kr"], "ist-metz": ["de"], "excelitas": ["us", "de"], "ushio": ["jp"], "eye-iwasaki": ["jp"], "alpha-cure": ["gb"]}
+# Flags: /assets/flags/*.svg from flag-icons (MIT). One flag per brand.
+COUNTRY = {"lichtzen": ["kr"], "ist-metz": ["de"], "excelitas": ["us"], "heraeus": ["de"], "ushio": ["jp"], "eye-iwasaki": ["jp"], "alpha-cure": ["gb"]}
 COUNTRY_NAME = {"kr": "Korea", "de": "Germany", "gb": "United Kingdom", "us": "USA", "jp": "Japan"}
 
 

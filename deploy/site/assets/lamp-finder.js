@@ -115,28 +115,44 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
   }
 
   const BR = () => db.brands || [];
+  const flagImg = b => (b.country || []).slice(0, 1).map(c => `<img alt="${esc(c.toUpperCase())}" class="lf-flag" height="15" src="${esc(href('/assets/flags/' + c + '.svg'))}" width="20"/>`).join('');
+  const normName = t => String(t || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+
   function brandCounts() {
-    box.querySelectorAll('[data-lf-brand]').forEach(a => {
-      const b = BR().find(x => x.id === a.dataset.lfBrand), n = b ? b.lamps + b.equipment : 0;
-      a.querySelector('[data-lf-n]').textContent = n ? n + ' record' + (n > 1 ? 's' : '') : 'Send your code';
-      a.classList.toggle('lf-brand-empty', !n);
-    });
-    // brands that only arrive with the lamp DB get a tile in their letter
+    // brands that only arrive with the lamp DB go into their letter
     const have = new Set([...box.querySelectorAll('[data-lf-brand]')].map(a => a.dataset.lfBrand));
     BR().filter(b => !have.has(b.id)).forEach(b => {
       const c = /^[a-z]/i.test(b.name) ? b.name[0].toUpperCase() : '#';
       let g = box.querySelector(`[data-lf-group="${c}"]`);
       if (!g) {
         const groups = $('[data-lf-groups]'), next = [...groups.children].find(x => x.dataset.lfGroup > c);
-        groups.insertBefore(Object.assign(document.createElement('div'), {className: 'lf-az-group', id: 'lf-az-' + c,
-          innerHTML: `<h3>${esc(c)}</h3><ul class="lf-brand-grid"></ul>`}), next || null).dataset.lfGroup = c;
-        g = box.querySelector(`[data-lf-group="${c}"]`);
+        g = document.createElement('div');
+        g.className = 'lf-az-group'; g.id = 'lf-az-' + c; g.dataset.lfGroup = c;
+        g.innerHTML = `<h3>${esc(c)}</h3><ul class="lf-dir"></ul>`;
+        groups.insertBefore(g, next || null);
         const z = box.querySelector(`.lf-az [data-lf-az="${c}"]`);
         if (z && z.tagName === 'SPAN') z.outerHTML = `<a href="#lf-az-${c}" data-lf-az="${c}">${c}</a>`;
       }
-      const n = b.lamps + b.equipment;
-      g.querySelector('ul').insertAdjacentHTML('beforeend', `<li><a class="lf-brand-tile" data-lf-brand="${esc(b.id)}" href="#brand=${esc(b.id)}"><span class="lf-logo"><span aria-hidden="true" class="lf-logo-ini">${esc(c)}</span></span><span class="lf-brand-txt"><strong>${esc(b.name)}</strong><small>${esc(b.kind)}</small><span class="lf-brand-n" data-lf-n="">${n} record${n === 1 ? '' : 's'}</span></span></a></li>`);
+      const ul = g.querySelector('ul'), li = document.createElement('li');
+      li.innerHTML = `<a class="lf-dir-item" data-lf-brand="${esc(b.id)}" href="#brand=${esc(b.id)}">${flagImg(b)}<span class="lf-dir-name">${esc(b.name)}</span><span class="lf-brand-n" data-lf-n=""></span></a>`;
+      ul.insertBefore(li, [...ul.children].find(x => x.textContent.toLowerCase() > b.name.toLowerCase()) || null);
     });
+    box.querySelectorAll('[data-lf-brand]').forEach(a => {
+      const b = BR().find(x => x.id === a.dataset.lfBrand), n = b ? b.lamps + b.equipment : 0;
+      a.querySelector('[data-lf-n]').textContent = n ? String(n) : '';
+      a.classList.toggle('lf-brand-empty', !n);
+    });
+  }
+
+  // A manufacturer's lamps as a part-number table, like a replacement-lamp catalogue.
+  function lampRow(l) {
+    const p = (db.prices || {}).from_usd || {}, usd = l.ltz ? (l.family === 'Hg' ? p.Hg : l.family === 'MH' ? p.MH : null) : null;
+    const s = (l.specs || []).map(x => `${x.v} ${x.u}`).join(', ') || '—';
+    return `<tr data-id="${esc(l.id)}"><th scope="row" data-l="Part number"><button class="lf-code-btn" data-lf-open="${esc(l.id)}" type="button">${esc(l.code)}</button></th>
+<td data-l="Lamp type">${esc(famLabel(l))}</td><td data-l="Specification">${esc(s)}</td>
+<td data-l="Price">${usd ? `<span class="lf-tprice">from USD ${usd}</span>` : 'On request'}</td>
+<td data-l="Qty"><input aria-label="Quantity for ${esc(l.code)}" inputmode="numeric" min="1" name="qty" type="number" value="1"/></td>
+<td><button class="button dark lf-tbtn" data-lf-add="" type="button">Get a quote</button></td></tr>`;
   }
 
   function showBrand(id) {
@@ -144,18 +160,22 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
     if (!b) return;
     box.querySelectorAll('[data-lf-brand]').forEach(a => a.setAttribute('aria-current', a.dataset.lfBrand === id ? 'true' : 'false'));
     lastQ = b.name;
-    const lamps = db.lamps.filter(l => b.names.includes(String(l.issuer || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
-    const eqs = (db.equipment || []).filter(e => b.names.includes(String(e.maker || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
+    const lamps = db.lamps.filter(l => b.names.includes(normName(l.issuer)));
+    const eqs = (db.equipment || []).filter(e => b.names.includes(normName(e.maker)));
     const ask = '/en/?need=lamp&model=' + encodeURIComponent(b.name + ': ') + '#quote';
-    const flags = (b.country || []).map(c => `<img alt="${esc(c.toUpperCase())}" class="lf-flag" height="18" src="${esc(href('/assets/flags/' + c + '.svg'))}" width="24"/>`).join('');
-    let h = `<div class="lf-brand-head"><h2>${flags}${esc(b.name)}</h2><p>${esc(b.kind)}${b.src.length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p>
-<a class="lf-back" href="#brands">← All manufacturers</a></div>`;
-    if (lamps.length || eqs.length) {
-      h += `<p class="lf-count">${lamps.length} lamp${lamps.length === 1 ? '' : 's'}${eqs.length ? ` and ${eqs.length} machine${eqs.length === 1 ? '' : 's'}` : ''}</p><ul class="lf-list">`
-        + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + lamps.map(l => lampCard(l, b.name + ' lamp')).join('') + '</ul>';
-    } else {
-      h += `<div class="lf-none"><strong>We have not listed ${esc(b.name)} part numbers yet.</strong>
-<p>Type the code from your ${esc(b.name)} lamp or machine in the search box, or send photos of the label, both ends and the machine nameplate. An engineer replies within 1 business day with a LICHTZEN equivalent and price.</p>
+    const where = (b.country || []).slice(0, 1).map(c => ({kr: 'Korea', de: 'Germany', gb: 'United Kingdom', us: 'USA', jp: 'Japan'}[c] || c.toUpperCase()));
+    let h = `<nav aria-label="Breadcrumb" class="lf-bc"><a href="#brands">All manufacturers</a><span>${esc(b.name)}</span></nav>
+<div class="lf-brand-head"><h2>${flagImg(b)}${esc(b.name)} ${b.id === 'lichtzen' ? 'UV lamps' : 'replacement lamps'}</h2><p>${esc(b.kind)}${where.length ? ' · ' + esc(where[0]) : ''}${b.src.filter(srcOf).length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p></div>`;
+    if (lamps.length) {
+      h += `<div class="lf-tfilter"><label for="lf-tf">Filter ${lamps.length} part numbers</label><input data-lf-tf="" id="lf-tf" placeholder="e.g. 250, H08" type="search"/></div>
+<div class="lf-twrap"><table class="lf-table"><thead><tr><th scope="col">Part number</th><th scope="col">Lamp type</th><th scope="col">Specification</th><th scope="col">Price (EXW, per lamp)</th><th scope="col">Qty</th><th scope="col"><span class="sr-only">Quote</span></th></tr></thead>
+<tbody>${lamps.map(lampRow).join('')}</tbody></table></div>
+<p class="lf-note">Prices are indicative, EXW Korea, excluding freight and duties; the exact price depends on length, power and quantity. Click a part number for its specifications and sources.</p>`;
+    }
+    if (eqs.length) h += `<h3 class="lf-sub">${esc(b.name)} machines</h3><ul class="lf-list">` + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + '</ul>';
+    if (!lamps.length && !eqs.length) {
+      h += `<div class="lf-none"><strong>Have a ${esc(b.name)} lamp? Send us its code.</strong>
+<p>We are still adding ${esc(b.name)} part numbers. Type the code from the lamp label in the search box, or send photos of the label, both ends and the machine nameplate. An engineer replies within 1 business day with a LICHTZEN replacement and its price.</p>
 <div class="lf-act"><a class="button dark" href="${esc(href(ask))}">Send the ${esc(b.name)} code</a><button class="button" data-lf-spec="" type="button">Search by size and power</button></div>
 ${priceTag({})}</div>`;
     }
@@ -169,6 +189,11 @@ ${priceTag({})}</div>`;
     else if (location.hash === '#brands') { $('[data-lf-results]').innerHTML = ''; box.querySelectorAll('[data-lf-brand]').forEach(a => a.setAttribute('aria-current', 'false')); $('[data-lf-brands]').scrollIntoView({behavior: 'smooth', block: 'start'}); }
   }
   root.addEventListener('hashchange', route);
+  box.addEventListener('input', e => {
+    if (!e.target.matches('[data-lf-tf]')) return;
+    const k = key2(e.target.value);
+    box.querySelectorAll('.lf-table tbody tr').forEach(tr => { tr.hidden = !!k && !key2(tr.textContent).includes(k); });
+  });
   box.addEventListener('click', e => {
     const z = e.target.closest('a[data-lf-az]');
     if (!z) return;
@@ -222,12 +247,14 @@ ${priceTag({})}</div>`;
     const add = e.target.closest('[data-lf-add]');
     if (add) {
       const card = add.closest('[data-id]'), l = db.lamps.find(x => x.id === card.dataset.id);
-      const qty = Math.max(1, parseInt(card.querySelector('input[name=qty]').value, 10) || 1);
+      const qty = Math.max(1, parseInt((card.querySelector('input[name=qty]') || {}).value, 10) || 1);
       if (root.LTZQuote) root.LTZQuote.add({key: 'lamp-finder:' + l.id, name: (l.issuer ? l.issuer + ' ' : '') + famLabel(l) + ' lamp', need: 'lamp', model: l.code, qty, q: lastQ}, add);
       return;
     }
     const open = e.target.closest('[data-lf-open]');
-    if (open) { $('[data-lf-q]').value = db.lamps.find(x => x.id === open.dataset.lfOpen).code; show($('[data-lf-q]').value); return; }
+    if (open) { $('[data-lf-q]').value = db.lamps.find(x => x.id === open.dataset.lfOpen).code; show($('[data-lf-q]').value); $('[data-lf-results]').scrollIntoView({behavior: 'smooth', block: 'start'}); return; }
+    const br = e.target.closest('[data-lf-brand]');
+    if (br && location.hash === '#brand=' + br.dataset.lfBrand) { e.preventDefault(); showBrand(br.dataset.lfBrand); return; }
     if (e.target.closest('[data-lf-spec]')) { const d = $('[data-lf-specbox]'); d.open = true; d.scrollIntoView({behavior: 'smooth', block: 'start'}); }
   });
 

@@ -47,7 +47,7 @@
           '<li><span>' + esc(itemName(i)) + '</span><span class="in-step"><button aria-label="Fewer" data-qd="' + k + '" type="button">−</button><b>' + esc(i.qty) + '</b>'
           + '<button aria-label="More" data-qu="' + k + '" type="button">+</button></span><button aria-label="Remove ' + esc(itemName(i)) + '" class="in-cart-x" data-qx="' + k + '" type="button">×</button></li>').join('')
         + '</ul><a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
-        + '<p>No prices are shown online. An engineer replies within 1 business day.</p>'
+        + '<p>You get an exact price for each item. An engineer replies within 1 business day.</p>'
       : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Get a quote</b> on any product to add it.</p>';
   }
   function fly(from, label) {

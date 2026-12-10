@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261210e" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261210b"></script>'
+CSS = '<link href="/assets/india.css?v=20261210f" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261210c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -516,52 +516,37 @@ FAQ_FINDER = [
 ]
 
 
-LTZ_LOGO = "/assets/legacy/a60690006a79.webp"
 
 
 def flags_html(codes):
     from lamp_finder import COUNTRY_NAME
-    return "".join(f'<img alt="{COUNTRY_NAME[c]}" class="lf-flag" decoding="async" height="18" loading="lazy" src="/assets/flags/{c}.svg" width="24"/>' for c in codes)
+    return "".join(f'<img alt="{COUNTRY_NAME[c]}" class="lf-flag" decoding="async" height="15" loading="lazy" src="/assets/flags/{c}.svg" width="20"/>' for c in codes[:1])
 
 
-def brand_tile(bid, name, kind):
-    """One manufacturer tile. Only LICHTZEN shows its logo: other makers' logos are their trademarks and we have no
-    permission to use them, so their tile shows the flag of the brand's home country (lamp-finder.js builds the same)."""
+def brand_item(bid, name):
+    """One manufacturer in the A-Z directory: home-country flag (not the company's logo, which is its trademark),
+    name and record count. lamp-finder.js builds the same markup for brands that arrive with the lamp DB."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-    from lamp_finder import COUNTRY, COUNTRY_NAME
-    cc = COUNTRY.get(bid, [])
-    if bid == "lichtzen":
-        mark = f'<img alt="" class="lf-logo-img" decoding="async" height="28" loading="lazy" src="{LTZ_LOGO}" width="60"/>'
-    elif cc:
-        mark = flags_html(cc)
-    else:
-        mark = f'<span aria-hidden="true" class="lf-logo-ini">{html.escape(name[:1].upper())}</span>'
-    where = " · ".join(COUNTRY_NAME[c] for c in cc)
-    cls = "lf-logo lf-logo-flags" if cc and bid != "lichtzen" else "lf-logo"
-    return (f'<li><a class="lf-brand-tile" data-lf-brand="{bid}" href="#brand={bid}"><span class="{cls}">{mark}</span>'
-            f'<span class="lf-brand-txt"><strong>{html.escape(name)}</strong><small>{html.escape(kind)}{(" · " + where) if where else ""}</small>'
-            f'<span class="lf-brand-n" data-lf-n=""></span></span></a></li>')
+    from lamp_finder import COUNTRY
+    return (f'<li><a class="lf-dir-item" data-lf-brand="{bid}" href="#brand={bid}">{flags_html(COUNTRY.get(bid, []))}'
+            f'<span class="lf-dir-name">{html.escape(name)}</span><span class="lf-brand-n" data-lf-n=""></span></a></li>')
 
 
 def brand_grid():
-    """Browse-by-manufacturer, A to Z. The list lives in lamp_finder.BRANDS; lamp-finder.js adds counts, adds brands
-    that arrive with the lamp DB to their letter, and opens each one."""
+    """Find a lamp by manufacturer: A-Z letter bar and an alphabetical directory of lamp makers."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     from lamp_finder import BRANDS
-    own = [b for b in BRANDS if b[0] == "lichtzen"]
-    rest = sorted((b for b in BRANDS if b[0] != "lichtzen"), key=lambda b: b[1].lower())
     letters = {}
-    for b in rest:
+    for b in sorted(BRANDS, key=lambda b: b[1].lower()):
         letters.setdefault(b[1][:1].upper() if b[1][:1].isalpha() else "#", []).append(b)
     az = "".join(f'<a href="#lf-az-{c}" data-lf-az="{c}">{c}</a>' if c in letters else f'<span aria-hidden="true" data-lf-az="{c}">{c}</span>'
                  for c in "ABCDEFGHIJKLMNOPQRSTUVWXYZ")
-    groups = "".join(f'<div class="lf-az-group" data-lf-group="{c}" id="lf-az-{c}"><h3>{c}</h3><ul class="lf-brand-grid">'
-                     + "".join(brand_tile(b[0], b[1], b[3]) for b in bs) + '</ul></div>' for c, bs in sorted(letters.items()))
-    return f'''<section aria-labelledby="lf-brands-h" class="lf-brands" data-lf-brands=""><h2 id="lf-brands-h">Browse by lamp manufacturer</h2>
-<p class="lf-note">Pick the brand printed on your lamp. Brand names only identify the original lamp or equipment; LICHTZEN is not affiliated with these companies.</p>
-<ul class="lf-brand-grid lf-brand-own">{"".join(brand_tile(b[0], b[1], b[3]) for b in own)}</ul>
+    groups = "".join(f'<div class="lf-az-group" data-lf-group="{c}" id="lf-az-{c}"><h3>{c}</h3><ul class="lf-dir">'
+                     + "".join(brand_item(b[0], b[1]) for b in bs) + '</ul></div>' for c, bs in sorted(letters.items()))
+    return f'''<section aria-labelledby="lf-brands-h" class="lf-brands" data-lf-brands=""><h2 id="lf-brands-h">Find a lamp by manufacturer</h2>
+<p class="lf-note">Choose the brand printed on your lamp. Flags show each maker's home country. Brand names only identify the original lamp; LICHTZEN is not affiliated with these companies.</p>
 <nav aria-label="Manufacturers A to Z" class="lf-az">{az}</nav>
-<div data-lf-groups="">{groups}</div></section>'''
+<div class="lf-dir-wrap" data-lf-groups="">{groups}</div></section>'''
 
 
 def finder():
@@ -593,7 +578,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> mercury lamps from about USD 80, metal halide and gallium lamps from about USD 130 per piece. {PRICE_LONG} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261210e"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261210f"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

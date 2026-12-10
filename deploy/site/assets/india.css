@@ -329,3 +329,44 @@
 .lf-brand-head h2{display:flex;align-items:center;gap:8px}.lf-brand-head h2 .lf-flag{width:30px;height:22.5px}
 @media (max-width:560px){.lf-az{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.lf-az::-webkit-scrollbar{display:none}.lf-az a,.lf-az span{flex:0 0 auto;min-width:32px}.lf-brand-grid{grid-template-columns:1fr}}
 .lf-brands,.lf-results,.lf-specbox,.lf-search{min-width:0}.lf-az{max-width:100%}
+/* Find a lamp by manufacturer: directory and part-number table (2026-12-10b) */
+.lf-dir-wrap{columns:3 220px;column-gap:28px;margin-top:6px}
+.lf-dir-wrap .lf-az-group{break-inside:avoid;margin-top:14px}
+.lf-dir{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.lf-dir li{border-bottom:1px solid var(--line)}
+.lf-dir-item{display:flex;align-items:center;gap:10px;min-height:46px;padding:8px 6px;color:var(--ink);text-decoration:none;font-weight:600;border-radius:8px;transition:background .15s}
+.lf-dir-item:hover,.lf-dir-item[aria-current=true]{background:#fff;color:var(--green-dark)}
+.lf-dir-item .lf-flag{flex:0 0 20px;width:20px;height:15px;border-radius:2px;box-shadow:0 0 0 1px rgba(16,29,36,.15)}
+.lf-dir-name{flex:1;min-width:0}
+.lf-dir-item .lf-brand-n{margin:0;padding:0 8px;min-width:28px;text-align:center;border-radius:999px;background:var(--green);color:#10200a;font-size:12px;line-height:22px}
+.lf-dir-item .lf-brand-n:empty{display:none}
+.lf-dir-item::after{content:"›";color:#9aa5af;font-size:20px;line-height:1}
+.lf-bc{display:flex;flex-wrap:wrap;gap:6px;font-size:14px;color:var(--muted);margin:4px 0 6px}
+.lf-bc a{color:var(--green-dark);font-weight:700}.lf-bc span::before{content:"›";margin-right:6px}
+.lf-brand-head h2 .lf-flag{width:28px;height:21px;border-radius:3px;box-shadow:0 0 0 1px rgba(16,29,36,.15)}
+.lf-tfilter{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0}
+.lf-tfilter label{font-weight:700;font-size:14px}
+.lf-tfilter input{min-height:42px;border:1px solid #cfd6dd;border-radius:10px;padding:8px 12px;font:inherit;flex:1 1 200px;max-width:320px}
+.lf-twrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+.lf-table{width:100%;border-collapse:collapse;font-size:14.5px}
+.lf-table th,.lf-table td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
+.lf-table thead th{background:#f4f6f8;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.lf-table tbody tr:hover{background:#fafcf7}
+.lf-table input[name=qty]{width:64px;min-height:38px;border:1px solid #cfd6dd;border-radius:8px;padding:6px 8px;font:inherit}
+.lf-code-btn{background:none;border:0;padding:0;font:inherit;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px;cursor:pointer}
+.lf-tprice{font-weight:800;color:var(--green-dark);white-space:nowrap}
+.lf-tbtn{min-height:38px;padding:6px 14px;font-size:14px;white-space:nowrap}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:640px){
+ .lf-twrap{border:0;background:none;overflow:visible}
+ .lf-table thead{display:none}
+ .lf-table,.lf-table tbody,.lf-table tr,.lf-table th,.lf-table td{display:block}
+ .lf-table tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;padding:10px 12px;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+ .lf-table th,.lf-table td{border:0;padding:2px 0}
+ .lf-table th[scope=row]{grid-column:1/-1;font-size:17px}
+ .lf-table td[data-l]::before{content:attr(data-l);display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+ .lf-table td:last-child{grid-column:1/-1}.lf-tbtn{width:100%}
+}
+.lf-table tr[hidden]{display:none!important}
+@media (min-width:561px){.lf-az{flex-wrap:nowrap;justify-content:space-between}.lf-az a,.lf-az span{min-width:0;flex:1 1 0;max-width:34px;font-size:13px}}
+.lf-brand-head{flex-direction:column;align-items:flex-start}.lf-brand-head p{flex:none}

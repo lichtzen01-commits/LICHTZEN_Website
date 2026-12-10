@@ -100,3 +100,4 @@ The English home page is written for buyers in India: systems, spec ranges, FAQ 
 
 - [UV curing and IR drying systems for India](https://www.lichtzen.com/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.
 - [UV curing for label and package printing](https://www.lichtzen.com/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.
+- [UV Lamp Finder](https://www.lichtzen.com/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.

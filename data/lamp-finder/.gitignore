@@ -1,0 +1,4 @@
+# The lamp DB workbooks hold customer and order data: never commit them to this public repository.
+*.xlsx
+*.xls
+private/

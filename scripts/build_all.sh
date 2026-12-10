@@ -16,4 +16,5 @@ python3 scripts/footer.py $S
 python3 scripts/selection_guide.py $S
 python3 scripts/build_langs.py $S
 python3 scripts/india_pages.py $S
+python3 scripts/lamp_finder.py build $S
 python3 scripts/cms_sync.py $S

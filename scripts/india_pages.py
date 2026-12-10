@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261209g" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261209g"></script>'
+CSS = '<link href="/assets/india.css?v=20261210a" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261210a"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -199,7 +199,7 @@ def quote_form():
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in USD with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
-<div class="in-done" hidden=""><strong>Thank you.</strong><p>An engineer will reply to your email within 1 business day (Korea time).</p></div>
+<div class="in-done" hidden=""><strong>Thank you.</strong><p>Your receipt number is <b data-ref=""></b>. An engineer will reply to your email within 1 business day (Korea time).</p></div>
 </form><div class="in-quote-alt"><a href="{WA}">WhatsApp {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
 
 
@@ -278,6 +278,22 @@ def add_aka(s, key):
         return m.group(1) + json.dumps(d, ensure_ascii=False, separators=(",", ":")) + m.group(3)
     return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, s, flags=re.S)
 
+
+# Indicative lamp prices (2026-12-10, draft from recent export invoices, EXW Korea, USD per piece).
+# One place to change them. Sales confirms before the site goes live.
+PRICE_NOTE = "EXW Korea, per piece, excluding freight, import duty and GST. The exact price depends on length, power and quantity."
+PRICES = {
+    "mercury-uv-lamp": "Mercury (Hg) replacement lamps from about USD 80",
+    "metal-halide-uv-lamp": "Metal halide (Fe) replacement lamps from about USD 130",
+    "gallium-uv-lamp": "Gallium (Ga) replacement lamps from about USD 130",
+}
+PRICE_LONG = "Long, high-power lamps (over 1 m) are typically USD 300–400."
+
+
+def price_line(key):
+    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}. {PRICE_LONG} '
+            f'<small>{PRICE_NOTE} Exact quote within 1 business day.</small></p>') if key in PRICES else ""
+
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
 
 PHOTO_GUIDE = [  # what to photograph for a replacement lamp: (label, svg path)
@@ -351,7 +367,7 @@ def model_cards(page, key, name, need):
 def pilot_panel(key):
     return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
             '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
-            '<li><strong>Not sure which one?</strong> Send photos instead. We match the lamp from them.</li>'
+            '<li><strong>Have another maker\'s code?</strong> Search it in the <a href="/en/lamp-finder/">Lamp Finder</a>, or send photos. We match the lamp from them.</li>'
             '<li><strong>Press Get a quote for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
             '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
             '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
@@ -380,7 +396,7 @@ def quote_links(site):
         models = model_names(s)
         opts = "".join(f'<option value="{e(m)}">{e(m)}</option>' for m in models)
         pick = (f'<label for="in-modelq-{key}">Model</label><select id="in-modelq-{key}" name="model">{opts}</select>' if models else "")
-        hint = ("Not listed? Send a photo of the old lamp and its nameplate." if need == "lamp"
+        hint = ('Not listed? Search any lamp code in the <a href="/en/lamp-finder/">Lamp Finder</a>, or send a photo of the old lamp and its nameplate.' if need == "lamp"
                 else "Need another length or output? Tell us your width and line speed.")
         block = (f'<div class="in-modelq" data-qkey="{key}" data-qname="{e(name)}" data-qneed="{need}">'
                  f'<form action="/en/#quote" class="in-modelq-form" method="get">'
@@ -388,7 +404,7 @@ def quote_links(site):
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
                  f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                 f'<button class="button dark" data-add-quote="" type="submit">Get a quote</button><p>{hint}</p>'
+                 f'<button class="button dark" data-add-quote="" type="submit">Get a quote</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
         i = s.find("<table", start)
@@ -417,7 +433,7 @@ def home():
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span>UV curing · IR drying systems and lamps, made in Korea since 1995</span>
-<span class="in-util-links"><a href="mailto:{MAIL}">{MAIL}</a><a href="{PROFILE}">Company profile (PDF)</a><a href="#quote">Get a quote</a></span></div></div>
+<span class="in-util-links"><a href="mailto:{MAIL}">{MAIL}</a><a href="{PROFILE}">Company profile (PDF)</a><a href="/en/lamp-finder/">Lamp Finder</a><a href="#quote">Get a quote</a></span></div></div>
 <section class="in-hero"><div class="container in-hero-grid"><div>
 <span class="in-eyebrow">UV CURING · IR DRYING · LIGHT SOURCES</span>
 <h1>Curing and drying systems, engineered for your production line.</h1>
@@ -475,6 +491,50 @@ def label():
                 crumbs=[("Home", "/en/"), ("Label & package printing", "/en/label-printing/")])
 
 
+
+FAQ_FINDER = [
+    ("What can I search?", "The code printed on the lamp, the equipment model, the equipment maker's part number, or another supplier's replacement code. Spaces, hyphens, upper or lower case and full-width characters are all accepted."),
+    ("Does a match mean the lamp fits my machine?", "No. A match shows the record and where each value comes from. An engineer confirms the lamp for your machine before we quote."),
+    ("My code is not listed. What now?", "Send photos of the label, the whole lamp, both ends and the machine nameplate. We identify the lamp from them and reply within 1 business day."),
+    ("Which lamps are covered?", "Electrode-type UV curing lamps: mercury (Hg), metal halide (iron-doped) and gallium-doped lamps. UV LED, electrodeless, excimer and germicidal lamps are not matched here."),
+    ("How much does a replacement lamp cost?", "Indicative prices: mercury lamps from about USD 80 and metal halide or gallium lamps from about USD 130 per piece; long, high-power lamps are typically USD 300–400. " + PRICE_NOTE),
+]
+
+
+def finder():
+    fam = "".join(f'<option value="{v}">{t}</option>' for v, t in (("", "Any"), ("Hg", "Mercury (Hg)"), ("MH", "Metal halide (any dopant)"), ("Ga", "Gallium-doped (Ga)")))
+    basis = "".join(f'<option value="{v}">{t}</option>' for v, t in (("arc_mm", "Arc length"), ("emit_mm", "Emitting length"), ("overall_mm", "Overall length")))
+    main = f'''<section class="in-story-top"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>UV Lamp Finder</span></nav>
+<span class="in-eyebrow">REPLACEMENT UV LAMPS</span><h1>UV Lamp Finder</h1>
+<p class="lf-lead">Type the code on your lamp, your machine model, or another supplier's part number.</p></div></section>
+<section class="in-sec"><div class="container lf" data-lamp-finder="">
+<form class="lf-search" role="search"><label class="lf-label" for="lf-q">Lamp code, machine model or part number</label>
+<div class="lf-row"><input autocomplete="off" data-lf-q="" id="lf-q" placeholder="e.g. LH-250, H04-L41, ECS-4011GX" type="search"/><button class="button dark" type="submit">Search</button></div>
+<p class="lf-status" data-lf-status="">Loading the lamp list…</p></form>
+<details class="lf-specbox" data-lf-specbox=""><summary>Search by size and power</summary>
+<form class="lf-specform" data-lf-specform="">
+<label>Lamp type <select name="family">{fam}</select></label>
+<label>Brand <select name="maker"><option value="">Any</option></select></label>
+<fieldset><legend>Rated lamp power</legend><input aria-label="Minimum power" inputmode="decimal" name="pmin" placeholder="min" type="number"/>
+<input aria-label="Maximum power" inputmode="decimal" name="pmax" placeholder="max" type="number"/><select aria-label="Power unit" name="unit"><option>W</option><option>kW</option></select></fieldset>
+<fieldset><legend>Length</legend><select aria-label="Which length" name="basis">{basis}</select>
+<input aria-label="Minimum length in mm" inputmode="decimal" name="lmin" placeholder="min mm" type="number"/><input aria-label="Maximum length in mm" inputmode="decimal" name="lmax" placeholder="max mm" type="number"/></fieldset>
+<button class="button" type="submit">Find candidates</button>
+<p class="lf-note">Only the length you choose is compared. A close size does not mean two lamps are interchangeable.</p></form></details>
+<div aria-live="polite" class="lf-results" data-lf-results=""></div>
+<aside class="lf-side"><h2>Can't find it?</h2><p>Send photos. An engineer identifies the lamp and replies within 1 business day.</p>{photo_guide()}
+<p><a class="button dark" href="/en/?need=lamp#quote">Send photos</a></p>
+<p class="in-price"><strong>Indicative prices:</strong> mercury lamps from about USD 80, metal halide and gallium lamps from about USD 130 per piece. {PRICE_LONG} <small>{PRICE_NOTE}</small></p></aside>
+</div></section>
+<section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
+<script defer="" src="/assets/lamp-finder.js?v=20261210a"></script>'''
+    return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
+                desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
+                image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,
+                crumbs=[("Home", "/en/"), ("UV Lamp Finder", "/en/lamp-finder/")])
+
+
 # ------------------------------------------------------------------ shell
 LINK_RE = r'<link href="[^"]*" (?:hreflang="[^"]*" )?rel="(?:canonical|alternate)"/>'
 
@@ -519,14 +579,15 @@ def listings(site):
     """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
     s = open(sm, encoding="utf-8").read()
-    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/",) if f"<loc>{DOMAIN}{u}</loc>" not in s)
+    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/", "/en/lamp-finder/") if f"<loc>{DOMAIN}{u}</loc>" not in s)
     if rows:
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
     t = open(lf, encoding="utf-8").read().split("\n## India pages")[0].rstrip() + "\n"
     t += ("\n## India pages\n\nThe English home page is written for buyers in India: systems, spec ranges, FAQ and a quote form.\n\n"
           f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.\n"
-          f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n")
+          f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n"
+          f"- [UV Lamp Finder]({DOMAIN}/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.\n")
     open(lf, "w", encoding="utf-8").write(t)
 
 
@@ -538,9 +599,10 @@ def main(site):
     home_links = re.findall(LINK_RE, seo.group(0)) if seo else None   # keep the home page's canonical and hreflang set
     build(site, shell, home(), home_links)
     build(site, shell, label())
+    build(site, shell, finder())
     listings(site)
     n = quote_links(site)
-    print(f"India pages written: /en/, /en/label-printing/; quote links on {n} product pages")
+    print(f"India pages written: /en/, /en/label-printing/, /en/lamp-finder/; quote links on {n} product pages")
 
 
 if __name__ == "__main__":

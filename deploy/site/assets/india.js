@@ -86,24 +86,30 @@
     if (add && add.type === 'submit') return;
     if (add) { e.preventDefault(); addFrom(add); return; }
   });
-  function addFrom(add) {
-    {
-      const meta = add.closest('[data-qkey]'), host = add.closest('[data-qmodel]') || meta;
-      if (!meta) return;
-      const sel = host.querySelector('select[name=model]');
-      const model = host.dataset.qmodel || (sel ? sel.value : '');
-      const qin = host.querySelector('input[name=qty]');
-      const qty = Math.max(1, parseInt(qin && qin.value, 10) || 1);
-      const l = readList();
-      const same = l.find(i => i.key === meta.dataset.qkey && i.model === model);
-      if (same) same.qty = (parseInt(same.qty, 10) || 0) + qty;
-      else l.push({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty});
-      saveList(l);
-      const msgEl = (add.closest('form') || meta).querySelector('.in-added') || document.querySelector('.in-modelq .in-added');
-      if (msgEl) msgEl.textContent = 'Added: ' + itemName({name: meta.dataset.qname, model}) + ' × ' + qty + '. Open the cart icon at the top to send your request.';
-      const t = add.dataset.label || (add.dataset.label = add.textContent); add.textContent = 'Added ✓'; setTimeout(() => { add.textContent = t; }, 1600);
-      fly(add, itemName({name: meta.dataset.qname, model}) + ' × ' + qty);
+  function addItem(it, el) {
+    const l = readList();
+    const same = l.find(i => i.key === it.key && i.model === it.model);
+    if (same) same.qty = (parseInt(same.qty, 10) || 0) + it.qty;
+    else l.push(it);
+    saveList(l);
+    const label = itemName(it) + ' × ' + it.qty;
+    if (el) {
+      const t = el.dataset.label || (el.dataset.label = el.textContent); el.textContent = 'Added ✓'; setTimeout(() => { el.textContent = t; }, 1600);
+      fly(el, label);
     }
+    return label;
+  }
+  window.LTZQuote = {add: addItem};   // used by the lamp finder
+  function addFrom(add) {
+    const meta = add.closest('[data-qkey]'), host = add.closest('[data-qmodel]') || meta;
+    if (!meta) return;
+    const sel = host.querySelector('select[name=model]');
+    const model = host.dataset.qmodel || (sel ? sel.value : '');
+    const qin = host.querySelector('input[name=qty]');
+    const qty = Math.max(1, parseInt(qin && qin.value, 10) || 1);
+    const label = addItem({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty}, add);
+    const msgEl = (add.closest('form') || meta).querySelector('.in-added');
+    if (msgEl) msgEl.textContent = 'Added: ' + label + '. Open the cart icon at the top to send your request.';
   }
   document.addEventListener('click', e => {
     const rm = e.target.closest && e.target.closest('[data-qx]');
@@ -207,13 +213,23 @@
       : ['Enquiry: UV / IR system', 'Model: ' + (v('in-model') || '-'), 'Industry: ' + (v('in-industry') || '-'), 'Width / line speed: ' + (v('in-size') || '-'),
         'Site power supply: ' + v('in-power'), 'Press or machine: ' + (v('in-machine') || '-'), 'Project stage: ' + pick('in-stage'),
         'Target installation: ' + (v('in-when') || '-'), 'City, State: ' + (v('in-city') || '-'), 'Found us via: ' + pick('in-source'), '', v('in-message')];
-    if (items.length) lines.unshift('Quote list:', ...items.map((i, n) => (n + 1) + '. ' + itemName(i) + ' × ' + i.qty), '');
+    if (items.length) lines.unshift('Quote list:', ...items.map((i, n) => (n + 1) + '. ' + itemName(i) + ' × ' + i.qty + (i.q ? ' (searched: ' + i.q + ')' : '')), '');
     const topic = items.length ? 'Quote list: ' + items.length + ' item' + (items.length > 1 ? 's' : '') + ' (' + items.map(itemName).join(', ').slice(0, 80) + ')' : lamp ? 'Replacement lamp' + (v('in-model') ? ': ' + v('in-model') : (lampSel.value ? ': ' + text(lampSel) : ''))
       : (prodSel.value ? text(prodSel) : 'India enquiry') + (v('in-model') ? ' (' + v('in-model') + ')' : '');
+    // Receipt number: the same content sent again (a retry) keeps the same number, so staff can spot a duplicate.
+    const fp = v('in-email') + '|' + lines.join('|');
+    let ref = '';
+    try { const o = JSON.parse(sessionStorage.getItem('ltzRef') || '{}'); if (o.fp === fp) ref = o.ref; } catch (_) {}
+    if (!ref) {
+      const d = new Date(), p2 = n => String(n).padStart(2, '0');
+      ref = 'LTZ-' + String(d.getFullYear()).slice(2) + p2(d.getMonth() + 1) + p2(d.getDate()) + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+      try { sessionStorage.setItem('ltzRef', JSON.stringify({fp, ref})); } catch (_) {}
+    }
+    lines.unshift('Receipt no.: ' + ref);
     const btn = $('button[type=submit]', form);
     btn.disabled = true; status.textContent = 'Sending…';
     (window.LTZSendInquiry || (async () => ({ok: false, test: true})))({
-      source: 'India page (/en/)', category: lamp ? 'lamp' : 'system', topic,
+      source: 'India page (/en/)', category: lamp ? 'lamp' : 'system', topic: '[' + ref + '] ' + topic,
       message: lines.join('\n'), email: v('in-email'), company: v('in-company'), phone: v('in-phone'),
       product: lamp ? (lampSel.value || 'replacement-lamp') : prodSel.value, files, captcha, lang: 'en', bot: form.botcheck.checked,
     }).then(r => {
@@ -222,7 +238,9 @@
       status.textContent = '';
       if (items.length) saveList([]);
       [...form.children].forEach(el => { if (!el.classList.contains('in-done')) el.style.display = 'none'; });
-      const done = $('.in-done', form); done.hidden = false; done.setAttribute('tabindex', '-1'); done.focus();
+      const done = $('.in-done', form); done.hidden = false;
+      const rn = $('[data-ref]', done); if (rn) rn.textContent = ref;
+      try { sessionStorage.removeItem('ltzRef'); } catch (_) {} done.setAttribute('tabindex', '-1'); done.focus();
     });
   });
 })();

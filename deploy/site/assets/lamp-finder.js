@@ -98,13 +98,63 @@
     const head = [spec(l, 'power_w') && spec(l, 'power_w') + ' W', spec(l, 'arc_mm') && 'arc ' + spec(l, 'arc_mm') + ' mm', spec(l, 'overall_mm') && 'overall ' + spec(l, 'overall_mm') + ' mm'].filter(Boolean).join(' · ');
     return `<li class="lf-card" data-id="${esc(l.id)}"><div class="lf-top"><div><strong class="lf-code">${esc(l.code)}</strong>
 <span class="lf-brand">${esc(l.issuer || 'Brand not confirmed')}</span></div><span class="lf-fam">${esc(famLabel(l))}</span></div>
-<p class="lf-why">${esc(reason)}</p>${head ? `<p class="lf-head">${esc(head)}</p>` : ''}
+<p class="lf-why">${esc(reason)}</p>${head ? `<p class="lf-head">${esc(head)}</p>` : ''}${priceTag(l)}
 <details><summary>Specifications and sources</summary><table class="lf-specs"><thead><tr><th>Field</th><th>Value</th><th>Source</th></tr></thead><tbody>${specs}${unk}</tbody></table>
 ${eqs.length ? `<p><strong>Listed for:</strong> ${eqs.map(e => esc((e.maker ? e.maker + ' ' : '') + e.code)).join(', ')}</p>` : ''}
 ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="${esc(href(l.url))}">Product page</a>` : ''}</p>` : '<p class="lf-ltz">LICHTZEN equivalent: not registered. We can still review your lamp from photos.</p>'}
 </details><div class="lf-act"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
 <button class="button dark" data-lf-add="" type="button">Get a quote</button></div></li>`;
   }
+
+  // Indicative price (EXW Korea, per lamp) from the build; another maker's lamp shows what we would quote instead.
+  function priceTag(l) {
+    const p = (db.prices || {}).from_usd || {};
+    const usd = l.ltz ? (l.family === 'Hg' ? p.Hg : l.family === 'MH' ? p.MH : null) : null;
+    if (usd) return `<p class="lf-price"><span class="in-price-tag">From about USD ${usd}</span><small>per lamp, EXW Korea · exact price by length, power and quantity</small></p>`;
+    return '<p class="lf-price"><small>LICHTZEN equivalent: price on request (mercury from about USD ' + (p.Hg || 80) + ', metal halide from about USD ' + (p.MH || 130) + ')</small></p>';
+  }
+
+  const BR = () => db.brands || [];
+  function brandCounts() {
+    box.querySelectorAll('[data-lf-brand]').forEach(a => {
+      const b = BR().find(x => x.id === a.dataset.lfBrand), n = b ? b.lamps + b.equipment : 0;
+      a.querySelector('[data-lf-n]').textContent = n ? n + ' record' + (n > 1 ? 's' : '') : 'Send your code';
+      a.classList.toggle('lf-brand-empty', !n);
+    });
+    // brands that only arrive with the lamp DB get a tile too
+    const grid = $('.lf-brand-grid'), have = new Set([...box.querySelectorAll('[data-lf-brand]')].map(a => a.dataset.lfBrand));
+    BR().filter(b => !have.has(b.id)).forEach(b => grid.insertAdjacentHTML('beforeend', `<li><a class="lf-brand-tile" data-lf-brand="${esc(b.id)}" href="#brand=${esc(b.id)}"><strong>${esc(b.name)}</strong><small>${esc(b.kind)}</small><span class="lf-brand-n" data-lf-n="">${b.lamps + b.equipment} records</span></a></li>`));
+  }
+
+  function showBrand(id) {
+    const b = BR().find(x => x.id === id), res = $('[data-lf-results]');
+    if (!b) return;
+    box.querySelectorAll('[data-lf-brand]').forEach(a => a.setAttribute('aria-current', a.dataset.lfBrand === id ? 'true' : 'false'));
+    lastQ = b.name;
+    const lamps = db.lamps.filter(l => b.names.includes(String(l.issuer || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
+    const eqs = (db.equipment || []).filter(e => b.names.includes(String(e.maker || '').toLowerCase().replace(/[^a-z0-9]/g, '')));
+    const ask = '/en/?need=lamp&model=' + encodeURIComponent(b.name + ': ') + '#quote';
+    let h = `<div class="lf-brand-head"><h2>${esc(b.name)}</h2><p>${esc(b.kind)}${b.src.length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p>
+<a class="lf-back" href="#brands">← All manufacturers</a></div>`;
+    if (lamps.length || eqs.length) {
+      h += `<p class="lf-count">${lamps.length} lamp${lamps.length === 1 ? '' : 's'}${eqs.length ? ` and ${eqs.length} machine${eqs.length === 1 ? '' : 's'}` : ''}</p><ul class="lf-list">`
+        + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + lamps.map(l => lampCard(l, b.name + ' lamp')).join('') + '</ul>';
+    } else {
+      h += `<div class="lf-none"><strong>We have not listed ${esc(b.name)} part numbers yet.</strong>
+<p>Type the code from your ${esc(b.name)} lamp or machine in the search box, or send photos of the label, both ends and the machine nameplate. An engineer replies within 1 business day with a LICHTZEN equivalent and price.</p>
+<div class="lf-act"><a class="button dark" href="${esc(href(ask))}">Send the ${esc(b.name)} code</a><button class="button" data-lf-spec="" type="button">Search by size and power</button></div>
+${priceTag({})}</div>`;
+    }
+    res.innerHTML = h;
+    res.scrollIntoView({behavior: 'smooth', block: 'start'});
+  }
+
+  function route() {
+    const m = /^#brand=([\w-]+)$/.exec(location.hash);
+    if (m && db) showBrand(m[1]);
+    else if (location.hash === '#brands') { $('[data-lf-results]').innerHTML = ''; box.querySelectorAll('[data-lf-brand]').forEach(a => a.setAttribute('aria-current', 'false')); $('[data-lf-brands]').scrollIntoView({behavior: 'smooth', block: 'start'}); }
+  }
+  root.addEventListener('hashchange', route);
 
   function equipmentCard(e, reason) {
     const lamps = e.lamps.map(x => ({x, l: db.lamps.find(l => l.id === x.id)})).filter(o => o.l);
@@ -166,7 +216,8 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
     const makers = [...new Set(d.lamps.map(l => l.issuer).filter(Boolean))].sort();
     $('[name=maker]').insertAdjacentHTML('beforeend', makers.map(m => `<option>${esc(m)}</option>`).join(''));
     $('[data-lf-status]').textContent = `${d.counts.lamps} lamp records and ${d.counts.equipment} equipment records, from ${d.counts.sources} listed sources.`;
+    brandCounts();
     const q = new URLSearchParams(location.search).get('q');
-    if (q) { $('[data-lf-q]').value = q; show(q); }
+    if (q) { $('[data-lf-q]').value = q; show(q); } else route();
   }).catch(() => { $('[data-lf-status]').textContent = 'The lamp list did not load. Send photos instead and we will identify the lamp.'; });
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -248,7 +248,47 @@ def import_workbooks(db_path, sup_path, dry=False):
         print("written", IMPORTED)
 
 
+
+# Manufacturers buyers can browse (2026-12-10). Each one appears in the sources of the brief; brand names identify the
+# original lamp or the equipment only. Issuers and equipment makers from the imported DB are added automatically.
+BRANDS = [  # id, name, other spellings, what they make, evidence source IDs
+    ("lichtzen", "LICHTZEN", [], "UV lamp maker (Korea)", ["ltz-mercury-uv-lamp"]),
+    ("ist-metz", "IST METZ", ["IST", "IST UV"], "UV system and lamp maker", ["src-017", "src-027"]),
+    ("gew", "GEW", ["GEW (EC) Ltd"], "UV system maker", ["src-051"]),
+    ("excelitas", "Excelitas / Heraeus Noblelight", ["Excelitas", "Heraeus", "Noblelight", "OmniCure"], "UV lamp and spot-curing maker", ["src-029", "src-040"]),
+    ("ushio", "Ushio", ["USHIO"], "UV lamp maker", ["src-054"]),
+    ("eye-iwasaki", "EYE Graphics / Iwasaki", ["EYE", "Iwasaki", "EYE Graphics", "Iwasaki Electric"], "UV lamp and system maker", ["src-043", "src-049", "src-050"]),
+    ("ccs", "CCS", ["CCS Inc."], "UV conveyor maker", ["src-005"]),
+    ("cefla", "Cefla", [], "Coating line maker", ["src-045"]),
+    ("giardina", "Giardina", [], "Coating line maker", ["src-044"]),
+    ("alpha-cure", "Alpha-Cure", ["Alphacure"], "Replacement lamp maker (UK)", ["src-015", "src-053"]),
+    ("miltec", "Miltec UV", ["Miltec"], "UV system maker", ["src-028"]),
+]
+
+
+def brand_list(lamps, equipment):
+    norm = lambda t: re.sub(r"[^a-z0-9]", "", (t or "").lower())
+    out = []
+    for bid, name, alias, kind, src in BRANDS:
+        names = {norm(name)} | {norm(a) for a in alias}
+        out.append({"id": bid, "name": name, "kind": kind, "src": src, "names": sorted(names)})
+    known = set().union(*[set(b["names"]) for b in out])
+    for n in sorted({x.get("issuer") for x in lamps} | {e.get("maker") for e in equipment}):
+        if n and norm(n) not in known:
+            out.append({"id": "b-" + norm(n), "name": n, "kind": "From the lamp DB", "src": [], "names": [norm(n)]})
+            known.add(norm(n))
+    for b in out:
+        b["lamps"] = sum(norm(x.get("issuer")) in b["names"] for x in lamps)
+        b["equipment"] = sum(norm(e.get("maker")) in b["names"] for e in equipment)
+    return sorted(out, key=lambda b: (b["id"] != "lichtzen", b["name"].lower()))
+
 # ------------------------------------------------------------------ public file
+def prices():
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import india_pages as ip
+    return {"from_usd": ip.PRICE_FROM, "note": ip.PRICE_NOTE, "long": ip.PRICE_LONG}
+
+
 def build(site):
     lamps, sources = catalogue(site)
     appendix = json.load(open(os.path.join(DATA, "sources_appendix.json"), encoding="utf-8"))["sources"]
@@ -274,6 +314,7 @@ def build(site):
            "status": "lamp DB import pending" if not imported else f"lamp DB imported {imported['imported']}",
            "counts": {"lamps": len(lamps), "catalogue": sum(x["group"] == "catalogue" for x in lamps),
                       "reference": sum(x["group"] == "reference" for x in lamps), "equipment": len(equipment), "sources": len(src)},
+           "brands": brand_list(lamps, equipment), "prices": prices(),
            "lamps": lamps, "equipment": equipment, "relations": relations, "sources": src}
     path = os.path.join(site, "assets", "lamp-finder.json")
     json.dump(out, open(path, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))

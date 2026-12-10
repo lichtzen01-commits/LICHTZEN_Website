@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261210a" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261210a"></script>'
+CSS = '<link href="/assets/india.css?v=20261210c" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261210b"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -53,7 +53,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From about USD 80", "365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -281,6 +281,7 @@ def add_aka(s, key):
 
 # Indicative lamp prices (2026-12-10, draft from recent export invoices, EXW Korea, USD per piece).
 # One place to change them. Sales confirms before the site goes live.
+PRICE_FROM = {"Hg": 80, "MH": 130}   # USD per piece, EXW Korea; the lamp finder reads this too
 PRICE_NOTE = "EXW Korea, per piece, excluding freight, import duty and GST. The exact price depends on length, power and quantity."
 PRICES = {
     "mercury-uv-lamp": "Mercury (Hg) replacement lamps from about USD 80",
@@ -288,6 +289,16 @@ PRICES = {
     "gallium-uv-lamp": "Gallium (Ga) replacement lamps from about USD 130",
 }
 PRICE_LONG = "Long, high-power lamps (over 1 m) are typically USD 300–400."
+
+
+def price_top(key):
+    """Price right under the product title, where a buyer looks first."""
+    if key not in PRICES:
+        return ""
+    usd = PRICE_FROM["Hg" if key == "mercury-uv-lamp" else "MH"]
+    return (f'<p class="in-price-top"><span class="in-price-tag">From about USD {usd}</span>'
+            f'<span>per lamp, EXW Korea · lamps over 1 m: USD 300–400 · '
+            f'<a href="#details">Quote this model</a></span></p>')
 
 
 def price_line(key):
@@ -391,6 +402,10 @@ def quote_links(site):
         s = re.sub(r'href="/en/contact/\?product=(?!Request)[^"]*"', f'href="/en/?{html.escape(q)}#quote"', s)
         s = re.sub(r'<div class="in-modelq".*?</form></div>', "", s, flags=re.S)
         s = add_aka(s, key)
+        s = re.sub(r'<p class="in-price-top">.*?</p>', "", s, flags=re.S)
+        if key in PRICES:
+            anchor = re.search(r'<p class="in-aka">.*?</p>', s, re.S) or re.search(r"<h1[^>]*>.*?</h1>", s, re.S)
+            s = s[:anchor.end()] + price_top(key) + s[anchor.end():]
         s = re.sub(r'<div class="in-pilot">.*?</div></div>', "", s, flags=re.S)
         s = re.sub(r'<ul class="in-mcards".*?</ul>', "", s, flags=re.S).replace('<table class="in-cardtable"', "<table")
         models = model_names(s)
@@ -501,17 +516,30 @@ FAQ_FINDER = [
 ]
 
 
+def brand_grid():
+    """Browse-by-manufacturer tiles. The list lives in lamp_finder.BRANDS; lamp-finder.js adds counts and opens each one."""
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from lamp_finder import BRANDS
+    order = [b for b in BRANDS if b[0] == "lichtzen"] + sorted((b for b in BRANDS if b[0] != "lichtzen"), key=lambda b: b[1].lower())
+    tiles = "".join(f'<li><a class="lf-brand-tile" data-lf-brand="{bid}" href="#brand={bid}"><strong>{html.escape(name)}</strong><small>{html.escape(kind)}</small><span class="lf-brand-n" data-lf-n=""></span></a></li>' for bid, name, _a, kind, _s in order)
+    return f'''<section aria-labelledby="lf-brands-h" class="lf-brands" data-lf-brands=""><h2 id="lf-brands-h">Browse by manufacturer</h2>
+<p class="lf-note">Pick the brand on your lamp or machine. Brand names only identify the original lamp or equipment; LICHTZEN is not affiliated with these companies.</p>
+<ul class="lf-brand-grid">{tiles}</ul></section>'''
+
+
 def finder():
     fam = "".join(f'<option value="{v}">{t}</option>' for v, t in (("", "Any"), ("Hg", "Mercury (Hg)"), ("MH", "Metal halide (any dopant)"), ("Ga", "Gallium-doped (Ga)")))
     basis = "".join(f'<option value="{v}">{t}</option>' for v, t in (("arc_mm", "Arc length"), ("emit_mm", "Emitting length"), ("overall_mm", "Overall length")))
     main = f'''<section class="in-story-top"><div class="container">
 <nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>UV Lamp Finder</span></nav>
 <span class="in-eyebrow">REPLACEMENT UV LAMPS</span><h1>UV Lamp Finder</h1>
-<p class="lf-lead">Type the code on your lamp, your machine model, or another supplier's part number.</p></div></section>
+<p class="lf-lead">Type the code on your lamp, your machine model, or another supplier's part number. Or pick the manufacturer below.</p>
+<p class="lf-prices"><span class="in-price-tag">Mercury lamps from about USD 80</span><span class="in-price-tag">Metal halide and gallium from about USD 130</span><span class="lf-prices-note">per lamp, EXW Korea</span></p></div></section>
 <section class="in-sec"><div class="container lf" data-lamp-finder="">
 <form class="lf-search" role="search"><label class="lf-label" for="lf-q">Lamp code, machine model or part number</label>
 <div class="lf-row"><input autocomplete="off" data-lf-q="" id="lf-q" placeholder="e.g. LH-250, H04-L41, ECS-4011GX" type="search"/><button class="button dark" type="submit">Search</button></div>
 <p class="lf-status" data-lf-status="">Loading the lamp list…</p></form>
+{brand_grid()}
 <details class="lf-specbox" data-lf-specbox=""><summary>Search by size and power</summary>
 <form class="lf-specform" data-lf-specform="">
 <label>Lamp type <select name="family">{fam}</select></label>
@@ -528,7 +556,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> mercury lamps from about USD 80, metal halide and gallium lamps from about USD 130 per piece. {PRICE_LONG} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261210a"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261210c"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

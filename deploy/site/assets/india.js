@@ -1,5 +1,9 @@
 // India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form (system or replacement lamp, 2026-12-09). Sends through window.LTZSendInquiry (inquiry.js).
+// ₹ per lamp for an arc length from [[arc from mm, ₹], ...] bands; 0 = no price (tested in scripts/test_india_prices.js).
+const bandPrice = (b, arc) => { const a = parseInt(arc, 10); if (!b || !b.length || !(a > 0)) return 0; let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p; };
+if (typeof module !== 'undefined') module.exports = {bandPrice};
 (() => {
+  if (typeof document === 'undefined') return;
   const $ = (s, r = document) => r.querySelector(s);
   const form = $('[data-in-quote]');
   const msg = $('#in-message');
@@ -17,11 +21,7 @@
   const famOf = i => i.fam || FAM[i.key] || '';
   let PR = null;
   const prices = fetch('/assets/india-prices.json').then(r => r.json()).then(j => { PR = j; renderBar(); renderList(); }).catch(() => {});
-  const unit = i => {   // ₹ per lamp; 0 = price on request
-    const b = PR && PR[famOf(i)], a = parseInt(i.arc, 10);
-    if (!b || !(a > 0)) return 0;
-    let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p;
-  };
+  const unit = i => bandPrice(PR && PR[famOf(i)], i.arc);   // 0 = price on request
   const rs = n => '₹' + n.toLocaleString('en-IN');
   const lp = i => unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
   const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="1" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'

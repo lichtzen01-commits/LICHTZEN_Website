@@ -520,7 +520,8 @@ PROOF_ICON = [
           '<path class="d" d="M54 82c1.5-13 8-25 18-25s16.5 12 18 25z"/><path d="M67 58l5 7 5-7M72 65v17"/>'
           '<path d="M86 66q6-6 10-13"/><circle class="d" cx="97" cy="51" r="3.5"/>'
           '<g><animateTransform attributeName="transform" dur="2.4s" repeatCount="indefinite" type="rotate" values="0 97 51;-10 97 51;0 97 51"/>'
-          '<path d="M99 47l7-17" stroke-width="4.5"/><path class="d" d="M101 31l-5-5a8 8 0 0 1 13-5l-4 3 1 5 5 0a8 8 0 0 1-10 6z"/></g>'
+          '<g transform="translate(97 51) rotate(22) scale(.9)"><path class="d" stroke-linejoin="round" d="M-3 5V-24L-7.5-28V-42H-2.5V-33H2.5V-37H7.5V-28L3-24V5A3 3 0 0 1-3 5Z"/>'
+          '<path d="M-2 -27.5h4M-2 -30h4" stroke-width="1.2"/><circle cx="0" cy="0" r="1.4"/></g></g>'
           '<path class="d" d="M34 48s-11-10-11-18a11 11 0 0 1 22 0c0 8-11 18-11 18z"/>'
           '<text fill="currentColor" font-size="8" font-weight="800" stroke="none" text-anchor="middle" x="34" y="33">IN</text></svg>',
     _SV + '<svg height="88" preserveAspectRatio="xMidYMid slice" viewBox="680 120 212 130" width="144">'

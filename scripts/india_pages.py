@@ -19,7 +19,7 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216a" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216b" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261215c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -146,7 +146,7 @@ def india_strip():
     pic = img("/assets/media/expo/icck-award.webp", "LICHTZEN receiving the ICCK Business Awards 2026 Semiconductor & Advanced Manufacturing award",
               1200, 592, ("/assets/media/expo/icck-award-640.webp", 640))
     items = "".join(f"<li><strong>{t}</strong> {x}</li>" for t, x in [
-        ("Service team in India.", "Local engineers support you after delivery."),
+        ("Service team in India.", f'Local engineers support you after delivery. Reach them on <a href="{WA}">WhatsApp</a>.'),
         ("Lamps in 1 week.", "One replacement lamp, from our factory in Korea to India: start with one to test it. Other orders within 2 weeks."),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
         ("Supplied in India.", "Already delivered to customers in India."),
@@ -223,7 +223,7 @@ def quote_form():
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in Indian rupees (₹) or USD, as you prefer, with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
 <div class="in-done" hidden=""><strong>Thank you.</strong><p>Your receipt number is <b data-ref=""></b>. An engineer will reply to your email within 1 business day (Korea time).</p></div>
-</form><div class="in-quote-alt"><a href="{WA}">WhatsApp {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
+</form><div class="in-quote-alt"><a href="{WA}">WhatsApp · sales &amp; service in India {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
 
 
 def model_names(page):

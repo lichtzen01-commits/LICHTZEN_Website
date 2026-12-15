@@ -302,9 +302,9 @@ def add_aka(s, key):
     return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, s, flags=re.S)
 
 
-# Indicative lamp prices (2026-12-15, set by sales): ₹ by overall length, DAP India, per piece.
+# Indicative lamp prices (2026-12-15, set by sales): ₹ by arc (lighted) length, DAP India, per piece.
 # One place to change them; the lamp finder reads these too. Metal halide and gallium: mercury +30%, rounded to ...900.
-HG_BANDS = [(100, 9900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (overall length from, mm), ₹
+HG_BANDS = [(100, 9900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (arc length from, mm), ₹
 MH_BANDS = [(100, 12900), (500, 18900), (1000, 25900), (1500, 31900), (2000, 38900)]  # metal halide and gallium
 
 
@@ -317,7 +317,7 @@ def bands_text(bands):
 
 
 HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
-PRICE_BANDS = (f"By overall length, mercury lamps: {bands_text(HG_BANDS)}. "
+PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
                f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
 PRICE_NOTE = ("Per lamp, delivered to your factory in India (DAP). Import duty and IGST are paid on arrival. "
               "The exact price depends on power and quantity.")
@@ -342,7 +342,7 @@ def price_top(key):
 def price_line(key):
     if key not in PRICES:
         return ""
-    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}. By overall length: {bands_text(BANDS[key])}. '
+    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}. By arc length: {bands_text(BANDS[key])}. '
             f'<small>{PRICE_NOTE} Exact quote within 1 business day.</small></p>')
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
@@ -619,7 +619,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261215b"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261215c"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

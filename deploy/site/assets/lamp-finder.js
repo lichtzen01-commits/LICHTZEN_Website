@@ -173,7 +173,7 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
       h += `<div class="lf-tfilter"><label for="lf-tf">Filter ${lamps.length} part numbers</label><input data-lf-tf="" id="lf-tf" placeholder="e.g. 250, H08" type="search"/></div>
 <div class="lf-twrap"><table class="lf-table"><thead><tr><th scope="col">Part number</th><th scope="col">Lamp type</th><th scope="col">Specification</th><th scope="col">Price (DAP India, per lamp)</th><th scope="col">Qty</th><th scope="col"><span class="sr-only">Quote</span></th></tr></thead>
 <tbody>${lamps.map(lampRow).join('')}</tbody></table></div>
-<p class="lf-note">Prices are indicative, per lamp delivered to India (DAP); import duty and IGST are paid on arrival. Lamps are priced by overall length; the exact price depends on power and quantity. Click a part number for its specifications and sources.</p>`;
+<p class="lf-note">Prices are indicative, per lamp delivered to India (DAP); import duty and IGST are paid on arrival. Lamps are priced by arc (lighted) length; the exact price depends on power and quantity. Click a part number for its specifications and sources.</p>`;
     }
     if (eqs.length) h += `<h3 class="lf-sub">${esc(b.name)} machines</h3><ul class="lf-list">` + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + '</ul>';
     if (!lamps.length && !eqs.length) {

@@ -411,3 +411,6 @@
 .in-pi-status{min-height:1.2em;font-size:14px;margin:10px 0}
 .in-pi-act{display:flex;gap:10px;flex-wrap:wrap}
 @media(max-width:600px){.in-pi{padding:18px}.in-pi-grid{grid-template-columns:1fr}}
+/* proof bar pictures (2026-12-16) */
+.in-proofbar .in-pb-ic{display:block;width:56px;height:42px;margin-bottom:8px;color:#9fd067}
+.in-proofbar span a{color:inherit;text-decoration:underline;text-underline-offset:3px}

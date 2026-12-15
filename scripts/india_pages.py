@@ -19,7 +19,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216d" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216f" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216d"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -485,13 +485,31 @@ def quote_links(site):
 
 
 # ------------------------------------------------------------------ pages
+# Proof bar pictures (2026-12-16), drawn here: service engineer, Korea -> India by air, door to door, our own ISO seals
+# (the ISO logo itself may not be used by certified companies). shortcut: engineer icon until a real photo of the India team exists.
+_SV = '<svg aria-hidden="true" class="in-pb-ic" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 64 48">'
+PROOF_ICON = [
+    _SV + '<path d="M22 20a10 10 0 0 1 20 0"/><path d="M19 20h26"/><path d="M32 10v4"/><circle cx="32" cy="25" r="5"/><path d="M20 44c1-8 6-12 12-12s11 4 12 12"/>'
+          '<path d="M50 30l6-6m-2-2 4 4m-8 2-6 6"/></svg>',
+    _SV + '<circle cx="52" cy="12" r="3"/><circle cx="12" cy="38" r="3"/><path d="M49 14C38 18 26 26 15 36" stroke-dasharray="3 4"/>'
+          '<path d="M31 21l9-5 2 2-5 8 1 6-2 1-3-5-4 2v3l-2 1-1-4-4-2 1-1h3l3-3-5-4 2-1z" fill="currentColor" stroke="none"/>'
+          '<text fill="currentColor" font-size="8" stroke="none" x="44" y="27">KR</text><text fill="currentColor" font-size="8" stroke="none" x="4" y="28">IN</text></svg>',
+    _SV + '<path d="M4 18l10-5 10 5v12l-10 5-10-5z"/><path d="M4 18l10 5 10-5M14 23v12"/><path d="M28 24h10m-4-4 4 4-4 4"/>'
+          '<path d="M42 40V22l8-6v6l8-6v24z"/><path d="M48 40v-7h4v7"/></svg>',
+    _SV + '<circle cx="18" cy="24" r="15"/><circle cx="18" cy="24" r="11" stroke-width="1"/><circle cx="46" cy="24" r="15"/><circle cx="46" cy="24" r="11" stroke-width="1"/>'
+          '<text fill="currentColor" font-size="6" font-weight="700" stroke="none" text-anchor="middle" x="18" y="21">ISO</text><text fill="currentColor" font-size="7" font-weight="700" stroke="none" text-anchor="middle" x="18" y="30">9001</text>'
+          '<text fill="currentColor" font-size="6" font-weight="700" stroke="none" text-anchor="middle" x="46" y="21">ISO</text><text fill="currentColor" font-size="5.6" font-weight="700" stroke="none" text-anchor="middle" x="46" y="30">14001</text></svg>',
+]
+
+
 def home():
     finder_opts = "".join(f'<option value="{k}">{n}</option>' for k, n in
                           [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
-    proof = "".join(f'<div><strong>{t}</strong><span>{s}</span></div>' for t, s in [
-        ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Replacement lamps, from Korea to India"),
-        ("Supplied in India", "Delivered to customers in India"), ("ISO 9001 · 14001", "Quality and environmental management")])
+    proof = "".join(f'<div>{PROOF_ICON[i]}<strong>{t}</strong><span>{s}</span></div>' for i, (t, s) in enumerate([
+        ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Replacement lamps, by air from Korea to India"),
+        ("Door to door", "Delivered to your factory in India (DAP)"),
+        ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))

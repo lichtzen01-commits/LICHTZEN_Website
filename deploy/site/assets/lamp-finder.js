@@ -109,7 +109,7 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
   // Indicative price (DAP India, per lamp) from the build; another maker's lamp shows what we would quote instead.
   function priceTag(l) {
     const p = db.prices || {}, hg = p.hg_from || '₹10,900', mh = p.mh_from || '₹12,900', from = fromPrice(l);
-    if (from) return `<p class="lf-price"><span class="in-price-tag">From ${esc(from)} + GST</span><small>India promotional price · door to door (DAP) · lamps to India in 1 week</small></p>`;
+    if (from) return `<p class="lf-price"><span class="in-price-tag">From ${esc(from)} + GST</span><small>India promotional price · door to door (DAP) · lamps to India in ${esc(p.delivery||'1–2 weeks')}</small></p>`;
     return '<p class="lf-price"><small>LICHTZEN equivalent: quoted in ₹ (mercury lamps from ' + esc(hg) + ', metal halide and gallium from ' + esc(mh) + ')</small></p>';
   }
   function fromPrice(l) {
@@ -251,7 +251,7 @@ ${priceTag({})}</div>`;
     if (add) {
       const card = add.closest('[data-id]'), l = db.lamps.find(x => x.id === card.dataset.id);
       const qty = Math.max(1, parseInt((card.querySelector('input[name=qty]') || {}).value, 10) || 1);
-      if (root.LTZQuote) root.LTZQuote.add({key: 'lamp-finder:' + l.id, name: (l.issuer ? l.issuer + ' ' : '') + famLabel(l) + ' lamp', need: 'lamp', model: l.code, qty, q: lastQ}, add);
+      if (root.LTZQuote) root.LTZQuote.add({key: 'lamp-finder:' + l.id, name: (l.issuer ? l.issuer + ' ' : '') + famLabel(l) + ' lamp', need: 'lamp', model: l.code, qty, q: lastQ, fam: l.family === 'Hg' ? 'hg' : l.family === 'MH' ? 'mh' : '', arc: parseInt(spec(l, 'arc_mm'), 10) || ''}, add);
       return;
     }
     const open = e.target.closest('[data-lf-open]');

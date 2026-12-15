@@ -386,3 +386,28 @@
 .in-page .in-badges{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 24px;padding:0}
 .in-badges li{font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
 .in-btn-wa{background:#25d366;border-color:#25d366;color:#0b2a14}
+/* instant lamp prices and quotation PDF in the quote list (2026-12-16) */
+.in-arc{display:flex;align-items:center;gap:6px;margin-top:6px;font-size:13px;color:var(--muted);font-weight:400}
+.in-arc input{width:82px;padding:4px 6px;border:1px solid var(--line);border-radius:6px;font:inherit;color:var(--ink)}
+.in-lp{display:block;font-size:13px;margin-top:2px}
+.in-lp:empty{display:none}
+.in-qtotal{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:10px 0;padding:10px 12px;border-radius:10px;background:var(--paper,#f4f6f2);font-size:14px}
+.in-qtotal small{flex-basis:100%;color:var(--muted);font-size:12px}
+.in-qtotal button[disabled]{opacity:.45;cursor:not-allowed}
+/* proforma invoice dialog (2026-12-16) */
+.in-pi{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
+.in-pi::backdrop{background:rgba(16,29,36,.55)}
+.in-pi h2{font-size:22px;margin:0 32px 8px 0}
+.in-pi-x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--muted)}
+.in-pi-lead{margin:0 0 12px;font-size:15px}
+.in-pi-lines{list-style:none;margin:0;padding:0}
+.in-pi-lines li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.in-pi-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin-top:14px}
+.in-pi-grid label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
+.in-pi-grid input{padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;color:var(--ink)}
+.in-pi .is-invalid{border-color:#b42318;outline:1px solid #b42318}
+.in-pi-wide{grid-column:1/-1}
+.in-pi-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.in-pi-status{min-height:1.2em;font-size:14px;margin:10px 0}
+.in-pi-act{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:600px){.in-pi{padding:18px}.in-pi-grid{grid-template-columns:1fr}}

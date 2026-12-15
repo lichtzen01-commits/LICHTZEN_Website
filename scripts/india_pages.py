@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216c" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216a"></script>'
+CSS = '<link href="/assets/india.css?v=20261216d" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -49,11 +49,44 @@ PHOTO = {
     "lamps": img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps made by LICHTZEN", 1280, 854, eager=True),
 }
 
+# Lamp prices for India (set by sales in content/prices.json, editable in /admin/cms): ₹ by arc (lighted) length,
+# door to door (DAP India), per piece, + GST. The lamp finder and the quotation PDF (india.js) read the same file.
+PRICE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "prices.json")
+_P = json.load(open(PRICE_FILE, encoding="utf-8"))
+HG_BANDS = [(b["arc_from_mm"], b["inr"]) for b in _P["mercury"]]
+MH_BANDS = [(b["arc_from_mm"], b["inr"]) for b in _P["metal_halide_gallium"]]
+assert HG_BANDS and MH_BANDS and all(a < b for (a, _), (b, _) in zip(HG_BANDS, HG_BANDS[1:])), "price bands must go up by length"
+DELIVERY = _P.get("delivery") or "1–2 weeks"
+
+
+def inr(n):
+    return f"₹{n:,}"   # all bands are under ₹1 lakh, so Western grouping equals Indian grouping
+
+
+def bands_text(bands):
+    return " · ".join(f"{mm:,} mm+ {inr(r)}" for mm, r in bands)
+
+
+HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
+PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
+               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
+PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
+              "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
+              "Import duty and IGST (GST) are paid on arrival. The exact price depends on power and quantity.")
+DOOR = "India promotional price · door to door to your factory"
+BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
+PRICES = {
+    "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
+    "metal-halide-uv-lamp": f"Metal halide (Fe) lamps from {MH_FROM}",
+    "gallium-uv-lamp": f"Gallium (Ga) lamps from {MH_FROM}",
+}
+
+
 PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the finder)
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹10,900 + GST", "Lamps to India in 1 week", "365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", [f"From {HG_FROM} + GST", f"Lamps to India in {DELIVERY}", "365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -100,7 +133,7 @@ FAQ_HOME = [
     ("What do you need from us for a quote?",
      "Your material, the ink or coating, web or part width, line speed, the space available, your power supply and, if possible, photos or drawings of the line."),
     ("How do you work with customers outside Korea?",
-     "Our international sales engineers reply in English by email, and our service team in India supports you after delivery. A single replacement lamp reaches India in 1 week, and other orders within 2 weeks. LICHTZEN has supplied customers in 39 countries since the company was founded in 1995."),
+     "Our international sales engineers reply in English by email, and our service team in India supports you after delivery. Replacement lamps reach India in 1–2 weeks. LICHTZEN has supplied customers in 39 countries since the company was founded in 1995."),
 ]
 
 FAQ_LABEL = [
@@ -148,7 +181,7 @@ def india_strip():
               1200, 592, ("/assets/media/expo/icck-award-640.webp", 640))
     items = "".join(f"<li><strong>{t}</strong> {x}</li>" for t, x in [
         ("Service team in India.", f'Local engineers support you after delivery. Reach them on <a href="{WA}">WhatsApp</a>.'),
-        ("Lamps in 1 week.", "One replacement lamp, from our factory in Korea to India: start with one to test it. Other orders within 2 weeks."),
+        (f"Lamps in {DELIVERY}.", "Replacement lamps, from our factory in Korea to India: start with one to test it."),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
         ("Supplied in India.", "Already delivered to customers in India."),
         ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms."),
@@ -303,42 +336,13 @@ def add_aka(s, key):
     return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, s, flags=re.S)
 
 
-# Indicative lamp prices (2026-12-15, set by sales): ₹ by arc (lighted) length, DAP India, per piece.
-# One place to change them; the lamp finder reads these too. Metal halide and gallium: mercury +30%, rounded to ...900.
-HG_BANDS = [(100, 10900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (arc length from, mm), ₹
-MH_BANDS = [(100, 12900), (500, 18900), (1000, 25900), (1500, 31900), (2000, 38900)]  # metal halide and gallium
-
-
-def inr(n):
-    return f"₹{n:,}"   # all bands are under ₹1 lakh, so Western grouping equals Indian grouping
-
-
-def bands_text(bands):
-    return " · ".join(f"{mm:,} mm+ {inr(r)}" for mm, r in bands)
-
-
-HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
-PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
-               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
-PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
-              "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
-              "Import duty and IGST (GST) are paid on arrival. The exact price depends on power and quantity.")
-DOOR = "India promotional price · door to door to your factory"
-BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
-PRICES = {
-    "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
-    "metal-halide-uv-lamp": f"Metal halide (Fe) lamps from {MH_FROM}",
-    "gallium-uv-lamp": f"Gallium (Ga) lamps from {MH_FROM}",
-}
-
-
 def price_top(key):
     """Price right under the product title, where a buyer looks first."""
     if key not in PRICES:
         return ""
     bands = BANDS[key]
     return (f'<p class="in-price-top"><span class="in-price-tag">From {inr(bands[0][1])} + GST</span>'
-            f'<span>{DOOR} (DAP) · lamps to India in 1 week · {bands_text(bands[1:3])} · '
+            f'<span>{DOOR} (DAP) · lamps to India in {DELIVERY} · {bands_text(bands[1:3])} · '
             f'<a href="#details">Quote this model</a></span></p>')
 
 
@@ -461,7 +465,8 @@ def quote_links(site):
                  f'<strong class="in-modelq-title">{"Quote this model" if models else "Quote this product"}</strong>'
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
-                 f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
+                 + (f'<label>Arc length <input inputmode="numeric" min="1" max="3000" name="arc" placeholder="mm" type="number"/> mm</label>' if key in BANDS and not models else "")
+                 + f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
                  f'<button class="button dark" data-add-quote="" type="submit">Get Best Price</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
@@ -485,7 +490,7 @@ def home():
                           [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div><strong>{t}</strong><span>{s}</span></div>' for t, s in [
-        ("Service team in India", "Local engineers support you after delivery"), ("Lamps in 1 week", "One replacement lamp, from Korea to India"),
+        ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Replacement lamps, from Korea to India"),
         ("Supplied in India", "Delivered to customers in India"), ("ISO 9001 · 14001", "Quality and environmental management")])
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
@@ -515,7 +520,7 @@ def home():
 {proof_strip()}
 <section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
-                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, replacement lamps to India in 1 week, free sample test.",
+                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
 
 
@@ -623,7 +628,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261216a"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261216b"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,
@@ -697,6 +702,8 @@ def main(site):
     build(site, shell, finder())
     listings(site)
     n = quote_links(site)
+    with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
+        json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30)}, f, ensure_ascii=False)
     print(f"India pages written: /en/, /en/label-printing/, /en/lamp-finder/; quote links on {n} product pages")
 
 

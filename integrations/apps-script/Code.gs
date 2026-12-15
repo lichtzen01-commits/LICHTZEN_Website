@@ -103,6 +103,9 @@ function doPost(e) {
         MailApp.sendEmail({to: email, replyTo: to.split(',')[0], name: 'LICHTZEN', subject: t[0], body: t[1].replace('{topic}', String(d.topic || '-').slice(0, 80))});
       }
     } finally { lock.releaseLock(); }
+    // 온라인 PI(인도 램프): 보안 검사를 통과한 요청에만 회사 계좌 정보를 돌려줍니다.
+    // 계좌는 공개 저장소에 두지 않고, 프로젝트 설정 > 스크립트 속성 BANK_DETAILS(여러 줄 영어)에 넣습니다.
+    if (d.kind === 'pi') return json({ok: true, bank: PropertiesService.getScriptProperties().getProperty('BANK_DETAILS') || ''});
     return json({ok: true});
   } catch (err) {
     console.error(err);

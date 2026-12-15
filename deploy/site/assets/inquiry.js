@@ -50,7 +50,7 @@
       // No JSON back usually means a Google sign-in or authorization page: wrong deployment access or missing permission.
       if (!j) return {ok: false, error: /accounts\.google|ServiceLogin|signin/i.test(text) ? 'login' : (/authoriz|권한/i.test(text) ? 'auth' : 'html-' + r.status)};
       if (!j.ok && captcha) captcha.reset();
-      return {ok: !!j.ok, error: j.error ? j.error + (j.detail ? ': ' + j.detail : '') : undefined};
+      return {ok: !!j.ok, bank: j.bank, error: j.error ? j.error + (j.detail ? ': ' + j.detail : '') : undefined};
     } catch (e) { return {ok: false, error: 'network' + (e && e.message ? ': ' + e.message : '')}; }
   };
 })();

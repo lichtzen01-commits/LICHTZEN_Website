@@ -12,6 +12,27 @@
   const saveList = l => { try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {} renderBar(); renderList(); };
   const esc = t => String(t).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
   const itemName = i => i.name + (i.model ? ' — ' + i.model : '');
+  // Instant prices (2026-12-16): lamp lines priced by arc length from /assets/india-prices.json (content/prices.json, set by sales).
+  const FAM = {'mercury-uv-lamp': 'hg', 'metal-halide-uv-lamp': 'mh', 'gallium-uv-lamp': 'mh'};
+  const famOf = i => i.fam || FAM[i.key] || '';
+  let PR = null;
+  const prices = fetch('/assets/india-prices.json').then(r => r.json()).then(j => { PR = j; renderBar(); renderList(); }).catch(() => {});
+  const unit = i => {   // ₹ per lamp; 0 = price on request
+    const b = PR && PR[famOf(i)], a = parseInt(i.arc, 10);
+    if (!b || !(a > 0)) return 0;
+    let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p;
+  };
+  const rs = n => '₹' + n.toLocaleString('en-IN');
+  const lp = i => unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
+  const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="1" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'
+    + '<b class="in-lp">' + lp(i) + '</b>' : '';
+  const totalBox = (l, inPI) => {
+    const priced = l.filter(unit), sum = priced.reduce((t, i) => t + unit(i) * i.qty, 0);
+    if (!l.some(famOf) || !PR) return '';
+    return '<div class="in-qtotal">' + (sum ? '<span>Lamps total <b>' + rs(sum) + ' + GST</b></span>' : '<span>Enter each lamp\'s arc length to see the price.</span>')
+      + (inPI ? '' : '<button class="in-btn in-btn-sm" data-pi="" type="button">Get PI</button>')
+      + '<small>India promotional price, door to door (DAP)' + (inPI ? '' : ', lamps to India in ' + esc(PR.delivery)) + '.</small></div>';
+  };
   // Header cart (2026-12-09): a quote-list icon at the top, like a shop's cart, with a mini list that opens under it.
   let bar = null, panel = null, closeT = 0;
   const ICON = '<svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.2l2.3 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/></svg>';
@@ -44,9 +65,9 @@
     bar.setAttribute('aria-label', 'Quote list: ' + l.length + (l.length === 1 ? ' item' : ' items'));
     panel.innerHTML = l.length
       ? '<strong class="in-cart-title">Quote list</strong><ul>' + l.map((i, k) =>
-          '<li><span>' + esc(itemName(i)) + '</span><span class="in-step"><button aria-label="Fewer" data-qd="' + k + '" type="button">−</button><b>' + esc(i.qty) + '</b>'
+          '<li><span>' + esc(itemName(i)) + arcField(i, k) + '</span><span class="in-step"><button aria-label="Fewer" data-qd="' + k + '" type="button">−</button><b>' + esc(i.qty) + '</b>'
           + '<button aria-label="More" data-qu="' + k + '" type="button">+</button></span><button aria-label="Remove ' + esc(itemName(i)) + '" class="in-cart-x" data-qx="' + k + '" type="button">×</button></li>').join('')
-        + '</ul><a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
+        + '</ul>' + totalBox(l) + '<a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
         + '<p>You get an exact price for each item. An engineer replies within 1 business day.</p>'
         + '<p class="in-cart-perk"><b>Orders over ₹1 lakh:</b> certificate of origin included, 0% import duty (India–Korea CEPA). <b>Over ₹5 lakh:</b> wooden crate packing free. <b>Over ₹10 lakh:</b> free on-site inspection in India and top-priority production. <b>Paid in advance:</b> 1% / 2% / 3% off over ₹1 / 5 / 10 lakh.</p>'
       : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Get Best Price</b> on any product to add it.</p>';
@@ -74,28 +95,45 @@
     const qf = box.closest('form'); if (qf) qf.classList.toggle('in-has-list', !!l.length);
     if (!l.length) { box.innerHTML = ''; return; }
     box.innerHTML = '<strong>Your quote list</strong><ul>' + l.map((i, n) =>
-      '<li><span>' + esc(itemName(i)) + '</span><label>Qty <input data-qi="' + n + '" inputmode="numeric" min="1" type="number" value="' + esc(i.qty) + '"/></label>'
+      '<li><span>' + esc(itemName(i)) + arcField(i, n) + '</span><label>Qty <input data-qi="' + n + '" inputmode="numeric" min="1" type="number" value="' + esc(i.qty) + '"/></label>'
       + '<button aria-label="Remove ' + esc(itemName(i)) + '" data-qx="' + n + '" type="button">Remove</button></li>').join('')
-      + '</ul><p>Add more from any product page. Delivery city and dates are asked once, below.</p>';
+      + '</ul>' + totalBox(l) + '<p>Add more from any product page. Delivery city and dates are asked once, below.</p>';
   }
+  document.addEventListener('click', e => {
+    const b = e.target.closest && e.target.closest('[data-pi]');
+    if (b && b.textContent !== 'Added ✓') { e.preventDefault(); e.stopPropagation(); if (panel) openCart(false); openPI(); }
+  }, true);
   document.addEventListener('submit', e => {
     const f = e.target.closest && e.target.closest('.in-modelq-form');
-    if (f) { e.preventDefault(); addFrom(f.querySelector('[data-add-quote]')); }
+    if (f) { e.preventDefault(); const b = f.querySelector('[data-add-quote]'); if (b) addFrom(b); else openPI(); }
   });
   document.addEventListener('click', e => {
     const add = e.target.closest && e.target.closest('[data-add-quote]');
     if (add && add.type === 'submit') return;
     if (add) { e.preventDefault(); addFrom(add); return; }
   });
+  const arcOf = m => { const x = /^[A-Z]{1,4}-(\d{2,4})\b/.exec(m || ''); return x ? +x[1] : ''; };   // LH-1000 = arc 1000 mm
+  function showPrice(it, el) {   // after Get Best Price on a lamp: the price right away, and the button becomes Get PI
+    const host = el.closest('form') || el.closest('.in-mcard') || el.closest('.in-card-body') || el.closest('[data-id]') || el.parentElement;
+    let m = host.querySelector('.in-added');
+    if (!m) { m = document.createElement('p'); m.className = 'in-added'; m.setAttribute('aria-live', 'polite'); const at = el.parentElement; if (at.tagName === 'TD') at.appendChild(m); else at.after(m); }
+    const u = unit(it), from = PR[famOf(it)][0][1];
+    m.innerHTML = u ? '<b class="in-price-tag">' + rs(u) + ' + GST</b> per lamp × ' + esc(it.qty) + ' = <b>' + rs(u * it.qty) + '</b> · India promotional price, door to door. Press <b>Get PI</b> for your proforma invoice.'
+      : '<b class="in-price-tag">From ' + rs(from) + ' + GST</b> per lamp, by arc length. Press <b>Get PI</b>, enter the arc length and get your proforma invoice.';
+    el.removeAttribute('data-add-quote'); el.removeAttribute('data-lf-add'); el.setAttribute('data-pi', ''); el.type = 'button';
+  }
   function addItem(it, el) {
     const l = readList();
-    const same = l.find(i => i.key === it.key && i.model === it.model);
+    if (famOf(it) && !it.arc) it.arc = arcOf(it.model);
+    const same = l.find(i => i.key === it.key && i.model === it.model && (i.arc || '') === (it.arc || ''));
     if (same) same.qty = (parseInt(same.qty, 10) || 0) + it.qty;
     else l.push(it);
     saveList(l);
     const label = itemName(it) + ' × ' + it.qty;
     if (el) {
-      const t = el.dataset.label || (el.dataset.label = el.textContent); el.textContent = 'Added ✓'; setTimeout(() => { el.textContent = t; }, 1600);
+      const pi = famOf(it) && PR;
+      const t = pi ? 'Get PI' : el.dataset.label || (el.dataset.label = el.textContent); el.textContent = 'Added ✓'; setTimeout(() => { el.textContent = t; }, 1200);
+      if (pi) showPrice(it, el);
       fly(el, label);
     }
     return label;
@@ -106,11 +144,12 @@
     if (!meta) return;
     const sel = host.querySelector('select[name=model]');
     const model = host.dataset.qmodel || (sel ? sel.value : '');
-    const qin = host.querySelector('input[name=qty]');
+    const qin = host.querySelector('input[name=qty]'), ain = host.querySelector('input[name=arc]');
     const qty = Math.max(1, parseInt(qin && qin.value, 10) || 1);
-    const label = addItem({key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty}, add);
+    const it = {key: meta.dataset.qkey, name: meta.dataset.qname, need: meta.dataset.qneed, model, qty, arc: parseInt(ain && ain.value, 10) || ''};
+    const label = addItem(it, add);
     const msgEl = (add.closest('form') || meta).querySelector('.in-added');
-    if (msgEl) msgEl.textContent = 'Added: ' + label + '. Open the cart icon at the top to send your request.';
+    if (msgEl && !(famOf(it) && PR)) msgEl.textContent = 'Added: ' + label + '. Open the cart icon at the top to send your request.';
   }
   document.addEventListener('click', e => {
     const rm = e.target.closest && e.target.closest('[data-qx]');
@@ -120,12 +159,143 @@
       if (it) { it.qty = Math.max(1, (parseInt(it.qty, 10) || 1) + (st.dataset.qu ? 1 : -1)); saveList(l); } }
     if (e.target.closest && e.target.closest('.in-cart-go') && panel) openCart(false);
   });
+  // Arc length: update prices in place while typing (a full re-render would drop focus and the next click).
+  document.addEventListener('input', e => {
+    const ar = e.target.closest && e.target.closest('[data-qa]');
+    if (!ar) return;
+    const l = readList(), k = +ar.dataset.qa, it = l[k];
+    if (!it) return;
+    it.arc = Math.min(3000, Math.max(0, parseInt(ar.value, 10) || 0)) || '';
+    try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {}
+    document.querySelectorAll('[data-qa="' + k + '"]').forEach(x => {
+      if (x !== ar) x.value = it.arc;
+      const b = x.closest('label').nextElementSibling; if (b && b.classList.contains('in-lp')) b.innerHTML = lp(it);
+    });
+    document.querySelectorAll('.in-qtotal').forEach(t => { t.outerHTML = totalBox(l, !!t.closest('.in-pi')); });
+  });
   document.addEventListener('change', e => {
     const q = e.target.closest && e.target.closest('[data-qi]');
     if (q) { const l = readList(); if (l[+q.dataset.qi]) { l[+q.dataset.qi].qty = Math.max(1, parseInt(q.value, 10) || 1); saveList(l); } }
   });
   renderBar(); renderList();
 
+  // Proforma invoice (2026-12-16): buyer details -> a copy goes to LICHTZEN (same channel and bot check as the quote form),
+  // the reply carries the bank details (kept in the Apps Script settings, never in this public code) -> PI PDF made here (jsPDF, self-hosted).
+  const DISPATCH_DAYS = 10;   // dispatch from Korea, counted from the moment the buyer gets the PI (set by sales 2026-12-16)
+  let dlg = null, piCaptcha = null;
+  const BUYER = 'ltzPIBuyer';
+  const FIELDS = [['company', 'Company name', 'organization', 1], ['person', 'Contact person', 'name', 1], ['email', 'Email', 'email', 1],
+    ['phone', 'Phone / WhatsApp', 'tel', 1], ['address', 'Delivery address (factory)', 'street-address', 1], ['city', 'City', 'address-level2', 1],
+    ['state', 'State', 'address-level1', 1], ['pin', 'PIN code', 'postal-code', 1], ['gstin', 'GSTIN (optional)', 'off', 0]];
+  const day = x => x.getDate() + ' ' + x.toLocaleString('en-GB', {month: 'short'}) + ' ' + x.getFullYear();
+  function openPI() {
+    if (!PR) return;
+    if (!dlg) {
+      dlg = document.createElement('dialog'); dlg.className = 'in-pi'; dlg.setAttribute('aria-labelledby', 'in-pi-h');
+      document.body.appendChild(dlg);
+      dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-pi-close]')) dlg.close(); });
+      dlg.addEventListener('submit', e => { e.preventDefault(); makePI(); });
+    }
+    let saved = {}; try { saved = JSON.parse(localStorage.getItem(BUYER) || '{}'); } catch (_) {}
+    const pre = k => saved[k] || ((document.getElementById('in-' + k) || {}).value || '');
+    const l = readList(), lamps = l.map((i, k) => [i, k]).filter(([i]) => famOf(i)), other = l.length - lamps.length;
+    const ship = new Date(Date.now() + DISPATCH_DAYS * 864e5);
+    dlg.innerHTML = '<form novalidate=""><button aria-label="Close" class="in-pi-x" data-pi-close="" type="button">×</button>'
+      + '<h2 id="in-pi-h">Get your proforma invoice (PI)</h2>'
+      + '<p class="in-pi-lead">Get the PI today and your lamps are <b>dispatched from Korea on ' + day(ship) + '</b>, door to door to your factory in India (DAP). LICHTZEN bank details are on the PI.</p>'
+      + (lamps.length ? '<ul class="in-pi-lines">' + lamps.map(([i, k]) => '<li><span>' + esc(itemName(i)) + ' × ' + esc(i.qty) + arcField(i, k) + '</span></li>').join('') + '</ul>' + totalBox(l, true)
+        : '<p>Add a UV lamp first: press Get Best Price on a lamp.</p>')
+      + (other ? '<p class="in-pi-note">' + other + ' other item(s) in your list (systems, parts) are quoted separately by an engineer.</p>' : '')
+      + '<div class="in-pi-grid">' + FIELDS.map(([k, t, ac, req]) => '<label' + (k === 'address' ? ' class="in-pi-wide"' : '') + '><span>' + t + (req ? ' *' : '') + '</span><input autocomplete="' + ac + '" name="' + k + '"'
+        + (k === 'email' ? ' type="email"' : k === 'phone' ? ' type="tel"' : k === 'pin' ? ' inputmode="numeric" maxlength="6"' : k === 'gstin' ? ' maxlength="15"' : ' type="text"') + (req ? ' required=""' : '') + ' value="' + esc(pre(k)) + '"/></label>').join('') + '</div>'
+      + '<p class="in-pi-note">Valid for delivery addresses in India. Import duty and IGST (GST) are paid on arrival.</p>'
+      + '<div class="in-pi-captcha" data-captcha=""></div><p aria-live="polite" class="in-pi-status"></p>'
+      + '<div class="in-pi-act"><button class="in-btn" type="submit"' + (lamps.length ? '' : ' disabled=""') + '>Download PI (PDF)</button><button class="in-btn in-btn-line" data-pi-close="" type="button">Cancel</button></div></form>';
+    piCaptcha = window.LTZCaptcha ? window.LTZCaptcha(dlg.querySelector('[data-captcha]')) : null;
+    dlg.showModal();
+    const first = dlg.querySelector('[data-qa]:placeholder-shown') || dlg.querySelector('input:invalid') || dlg.querySelector('input');
+    if (first) first.focus();
+  }
+  const loadPdf = () => window.jspdf ? Promise.resolve(window.jspdf) : new Promise((ok, no) => {
+    const sc = document.createElement('script'); sc.src = '/assets/vendor/jspdf-2.5.1.umd.min.js';
+    sc.onload = () => ok(window.jspdf); sc.onerror = no; document.head.appendChild(sc);
+  });
+  const latin = t => String(t).replace(/[–—]/g, '-').replace(/₹/g, 'INR ').replace(/[^\x20-\x7e\n]/g, '');   // built-in PDF fonts are Latin-1
+  const inr = n => 'INR ' + n.toLocaleString('en-IN');
+  async function makePI() {
+    const f = dlg.querySelector('form'), st = dlg.querySelector('.in-pi-status'), btn = f.querySelector('button[type=submit]');
+    const b = {}; FIELDS.forEach(([k]) => { b[k] = f.elements[k].value.trim(); });
+    const l = readList(), lamps = l.filter(famOf);
+    f.querySelectorAll('.is-invalid').forEach(x => x.classList.remove('is-invalid'));
+    const bad = FIELDS.filter(([k, , , req]) => req && !b[k]).map(([k]) => f.elements[k]);
+    if (b.email && !f.elements.email.checkValidity()) bad.push(f.elements.email);
+    if (b.pin && !/^\d{6}$/.test(b.pin)) bad.push(f.elements.pin);
+    if (b.gstin && !/^\d{2}[A-Z0-9]{13}$/i.test(b.gstin)) bad.push(f.elements.gstin);
+    dlg.querySelectorAll('[data-qa]').forEach(x => { if (!(parseInt(x.value, 10) > 0)) bad.unshift(x); });
+    if (bad.length) { bad.forEach(x => x.classList.add('is-invalid')); st.textContent = 'Please check the fields marked in red (PIN code: 6 digits; arc length in mm).'; bad[0].focus(); return; }
+    try { localStorage.setItem(BUYER, JSON.stringify(b)); } catch (_) {}
+    btn.disabled = true; st.textContent = 'Preparing your PI…';
+    const now = new Date(), p2 = n => String(n).padStart(2, '0');
+    const no = 'LTZ-PI-' + String(now.getFullYear()).slice(2) + p2(now.getMonth() + 1) + p2(now.getDate()) + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+    const ship = new Date(now.getTime() + DISPATCH_DAYS * 864e5), until = new Date(now.getTime() + (PR.valid_days || 30) * 864e5);
+    const sum = lamps.reduce((t, i) => t + unit(i) * i.qty, 0);
+    const rows = lamps.map((i, n) => (n + 1) + '. ' + itemName(i) + ' | arc ' + i.arc + ' mm | qty ' + i.qty + ' | ' + inr(unit(i)) + ' | ' + inr(unit(i) * i.qty));
+    const msgText = ['Proforma invoice issued online: ' + no, 'Dispatch from Korea: ' + day(ship) + ' (' + DISPATCH_DAYS + ' days from issue)', 'Valid until: ' + day(until), '',
+      ...rows, 'Total (excl. GST): ' + inr(sum), '', 'Buyer: ' + b.company + ' / ' + b.person, 'Address: ' + [b.address, b.city, b.state, b.pin, 'India'].join(', '),
+      'GSTIN: ' + (b.gstin || '-'), 'Phone / WhatsApp: ' + b.phone].join('\n');
+    // A copy to LICHTZEN first: its reply carries the bank details. If it fails, the PI still downloads and says how to get them.
+    let bank = '';
+    try {
+      const r = await Promise.race([new Promise(ok => setTimeout(() => ok(null), 20000)), (window.LTZSendInquiry || (async () => ({ok: false})))({source: 'PI download (/en/)', category: 'lamp', kind: 'pi', topic: '[' + no + '] PI ' + inr(sum) + ' · ' + b.company,
+        message: msgText, email: b.email, company: b.company, person: b.person, phone: b.phone, product: lamps.map(itemName).join(', ').slice(0, 200), captcha: piCaptcha, lang: 'en'})]);
+      bank = (r && r.ok && r.bank) || '';
+    } catch (_) {}
+    try {
+      const lib = await loadPdf();
+      const doc = new lib.jsPDF({unit: 'mm', format: 'a4'}), W = 210, M = 16;
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(17); doc.text('LICHTZEN Co., Ltd.', M, 20);
+      doc.setFontSize(16); doc.text('PROFORMA INVOICE', W - M, 20, {align: 'right'});
+      doc.setFont('helvetica', 'normal'); doc.setFontSize(8.5); doc.setTextColor(90);
+      doc.text(['2 Gugunpo 3-gil, Gunpo-si, Gyeonggi-do 15842, Republic of Korea', 'www.lichtzen.com  |  WhatsApp +82 10-4271-9995'], M, 26);
+      doc.setTextColor(0); doc.setFontSize(9);
+      doc.text(['PI no.  ' + no, 'Date  ' + day(now), 'Valid until  ' + day(until)], W - M, 26, {align: 'right'});
+      doc.setDrawColor(200); doc.line(M, 40, W - M, 40);
+      doc.setFont('helvetica', 'bold'); doc.text('Buyer / consignee', M, 46); doc.text('Shipment', 118, 46); doc.setFont('helvetica', 'normal');
+      const buyer = [b.company, 'Attn: ' + b.person, ...doc.splitTextToSize(latin(b.address), 92), [b.city, b.state, b.pin].join(', ') + ', India', b.gstin ? 'GSTIN: ' + b.gstin.toUpperCase() : '', b.email + '  |  ' + b.phone].filter(Boolean).map(latin);
+      doc.text(buyer, M, 51);
+      doc.text(['Dispatch from Korea: ' + day(ship), 'Incoterm: DAP, buyer\'s address above', 'Door to door to your factory in India', 'Currency: INR'], 118, 51);
+      const cols = [M, M + 8, M + 96, M + 118, M + 132, W - M];
+      let y = 56 + buyer.length * 4.2 + 6;
+      doc.setFillColor(23, 32, 30); doc.rect(M, y - 5, W - 2 * M, 8, 'F'); doc.setTextColor(255); doc.setFont('helvetica', 'bold');
+      doc.text('No', cols[0] + 1, y); doc.text('Description', cols[1], y); doc.text('Arc (mm)', cols[2], y); doc.text('Qty', cols[3], y);
+      doc.text('Unit price', cols[4] + 22, y, {align: 'right'}); doc.text('Amount', cols[5] - 1, y, {align: 'right'});
+      doc.setTextColor(0); doc.setFont('helvetica', 'normal'); y += 9;
+      lamps.forEach((i, n) => {
+        const u = unit(i), desc = doc.splitTextToSize(latin(itemName(i)), cols[2] - cols[1] - 3);
+        doc.text(String(n + 1), cols[0] + 1, y); doc.text(desc, cols[1], y); doc.text(String(i.arc), cols[2], y); doc.text(String(i.qty), cols[3], y);
+        doc.text(inr(u), cols[4] + 22, y, {align: 'right'}); doc.text(inr(u * i.qty), cols[5] - 1, y, {align: 'right'});
+        y += desc.length * 4.2 + 3; doc.setDrawColor(225); doc.line(M, y - 4, W - M, y - 4);
+        if (y > 230) { doc.addPage(); y = 24; }
+      });
+      doc.setFont('helvetica', 'bold'); doc.setFontSize(11);
+      doc.text('Total payable to LICHTZEN (excl. GST)', cols[4] + 22 - 26, y + 2, {align: 'right'}); doc.text(inr(sum), cols[5] - 1, y + 2, {align: 'right'});
+      doc.setFontSize(9); y += 12;
+      doc.text('Bank details for payment (T/T)', M, y); doc.setFont('helvetica', 'normal');
+      const bankLines = bank ? latin(bank).split('\n') : ['Sent to you by LICHTZEN on email or WhatsApp within 1 business day.', 'Please pay only to the bank account LICHTZEN confirms to you directly.'];
+      doc.text(bankLines, M, y + 5); y += bankLines.length * 4.2 + 10;
+      doc.setFont('helvetica', 'bold'); doc.text('Terms', M, y); doc.setFont('helvetica', 'normal');
+      ['India promotional price, per lamp, priced by arc (lighted) length. Valid only for delivery addresses in India.',
+        'Dispatch from Korea on ' + day(ship) + ', ' + DISPATCH_DAYS + ' days from the date of this PI, door to door to the address above (DAP).',
+        'Import duty and IGST (GST) are not included and are paid by the buyer on arrival.',
+        'Please put the PI number in your payment reference. LICHTZEN checks the lamp specification (power, tube diameter, end caps) with you before dispatch.'
+      ].forEach(t => { const w = doc.splitTextToSize('- ' + t, W - 2 * M); doc.text(w, M, y + 5); y += w.length * 4.2 + 1; });
+      doc.setTextColor(90); doc.setFontSize(8);
+      doc.text('Issued online at www.lichtzen.com/en/. Questions: WhatsApp +82 10-4271-9995.', M, 287);
+      doc.save('LICHTZEN-PI-' + no + '.pdf');
+      st.innerHTML = 'PI <b>' + no + '</b> downloaded.' + (bank ? ' LICHTZEN has a copy and will contact you to confirm.' : ' Please send it to us on <a href="https://wa.me/821042719995?text=' + encodeURIComponent('Hi LICHTZEN, my PI is ' + no) + '" rel="noopener" target="_blank">WhatsApp</a> for the bank details.');
+    } catch (_) { st.textContent = 'Could not make the PDF. Please send your request with the quote form or on WhatsApp.'; }
+    btn.disabled = false;
+  }
   // Two ways in (2026-12-09): "Discuss a UV / IR system" or "Find a replacement lamp". Each shows its own fields.
   const LAMPS = ['mercury-uv-lamp', 'metal-halide-uv-lamp', 'gallium-uv-lamp', 'mir-lamps', 'nir-lamps'];
   const setNeed = need => {

@@ -149,7 +149,8 @@ def india_strip():
         ("Service team in India.", "Local engineers support you after delivery."),
         ("Lamps in 1 week.", "One replacement lamp, from our factory in Korea to India. Other orders within 2 weeks."),
         ("Supplied in India.", "Already delivered to customers in India."),
-        ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms.")])
+        ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms."),
+        ("Warranty.", "Mercury UV lamps: 1,000 operating hours.")])
     return (f'<section class="in-sec in-sec-alt" id="india"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR INDIA</span>'
             f'<h2>Working with Indian manufacturers.</h2></div><div class="in-india"><figure class="in-proof-fig">{pic}'
             f'<figcaption>ICCK Business Awards 2026: Semiconductor &amp; Advanced Manufacturing award, organised by the Indian Chamber of Commerce in Korea. '

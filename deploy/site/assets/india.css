@@ -413,10 +413,11 @@
 @media(max-width:600px){.in-pi{padding:18px}.in-pi-grid{grid-template-columns:1fr}}
 /* proof bar pictures (2026-12-16): centred cells, larger drawings with motion */
 .in-proofbar .container>div,.in-proofbar .container>div:first-child{padding:26px 16px 24px;text-align:center}
-.in-proofbar .in-pb-ic{display:block;width:132px;height:88px;margin:0 auto 12px;color:#9fd067;overflow:visible}
+.in-proofbar .in-pb-ic{display:block;width:100%;max-width:200px;height:auto;aspect-ratio:144/88;margin:0 auto 12px;color:#9fd067;overflow:visible}
+.in-pb-ic .d{fill:currentColor;fill-opacity:.16}
 .in-proofbar span a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .in-pb-ic *{transform-box:fill-box;transform-origin:center}
-.in-pb-ic .a-plane-still{display:none}
+.in-pb-ic .a-still{display:none}
 @media(prefers-reduced-motion:no-preference){
 .in-pb-ic .a-gear{animation:pb-spin 6s linear infinite}
 .in-pb-ic .a-wrench{transform-origin:100% 0;animation:pb-wrench 1.8s ease-in-out infinite}
@@ -426,15 +427,15 @@
 .in-pb-ic .a-truck{animation:pb-truck 3s ease-in-out infinite}
 .in-pb-ic .a-road{animation:pb-dash 0.8s linear infinite}
 .in-pb-ic .a-ring{animation:pb-spin 10s linear infinite}
-.in-pb-ic .a-check{stroke-dasharray:14;animation:pb-check 3s ease-in-out infinite}
+.in-pb-ic .a-pin{animation:pb-bob 2.4s ease-in-out infinite}
 }
-@media(prefers-reduced-motion:reduce){.in-pb-ic .a-plane{display:none}.in-pb-ic .a-plane-still{display:inline}}
+@media(prefers-reduced-motion:reduce){.in-pb-ic .a-move{display:none}.in-pb-ic .a-still{display:inline}}
 @keyframes pb-wrench{0%,100%{transform:rotate(0)}50%{transform:rotate(22deg)}}
 @keyframes pb-dash{to{stroke-dashoffset:-14}}
 @keyframes pb-pulse{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.5);opacity:0}}
 @keyframes pb-truck{0%{transform:translateX(-5px)}50%{transform:translateX(2px)}100%{transform:translateX(-5px)}}
 @keyframes pb-spin{to{transform:rotate(360deg)}}
-@keyframes pb-check{0%,15%{stroke-dashoffset:14}40%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:14}}
+@keyframes pb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 /* India pages talk on WhatsApp: the chat bubble is hidden here (it covered text on phones) */
 .ltz-chat-fab{display:none!important}
 /* lamp card selling points, WhatsApp icon, centred buttons (2026-12-16) */

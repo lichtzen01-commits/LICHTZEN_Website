@@ -19,7 +19,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216f" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216h" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216d"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -490,13 +490,13 @@ def quote_links(site):
 _SV = '<svg aria-hidden="true" class="in-pb-ic" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 64 48">'
 PROOF_ICON = [
     _SV + '<path d="M22 20a10 10 0 0 1 20 0"/><path d="M19 20h26"/><path d="M32 10v4"/><circle cx="32" cy="25" r="5"/><path d="M20 44c1-8 6-12 12-12s11 4 12 12"/>'
-          '<path d="M50 30l6-6m-2-2 4 4m-8 2-6 6"/></svg>',
-    _SV + '<circle cx="52" cy="12" r="3"/><circle cx="12" cy="38" r="3"/><path d="M49 14C38 18 26 26 15 36" stroke-dasharray="3 4"/>'
-          '<path d="M31 21l9-5 2 2-5 8 1 6-2 1-3-5-4 2v3l-2 1-1-4-4-2 1-1h3l3-3-5-4 2-1z" fill="currentColor" stroke="none"/>'
+          '<path class="a-wrench" d="M50 30l6-6m-2-2 4 4m-8 2-6 6"/></svg>',
+    _SV + '<circle cx="52" cy="12" r="3"/><circle cx="12" cy="38" r="3"/><path class="a-dash" d="M49 14C38 18 26 26 15 36" stroke-dasharray="3 4"/>'
+          '<path class="a-plane" d="M31 21l9-5 2 2-5 8 1 6-2 1-3-5-4 2v3l-2 1-1-4-4-2 1-1h3l3-3-5-4 2-1z" fill="currentColor" stroke="none"/>'
           '<text fill="currentColor" font-size="8" stroke="none" x="44" y="27">KR</text><text fill="currentColor" font-size="8" stroke="none" x="4" y="28">IN</text></svg>',
-    _SV + '<path d="M4 18l10-5 10 5v12l-10 5-10-5z"/><path d="M4 18l10 5 10-5M14 23v12"/><path d="M28 24h10m-4-4 4 4-4 4"/>'
+    _SV + '<g class="a-box"><path d="M4 18l10-5 10 5v12l-10 5-10-5z"/><path d="M4 18l10 5 10-5M14 23v12"/></g><path class="a-arrow" d="M28 24h10m-4-4 4 4-4 4"/>'
           '<path d="M42 40V22l8-6v6l8-6v24z"/><path d="M48 40v-7h4v7"/></svg>',
-    _SV + '<circle cx="18" cy="24" r="15"/><circle cx="18" cy="24" r="11" stroke-width="1"/><circle cx="46" cy="24" r="15"/><circle cx="46" cy="24" r="11" stroke-width="1"/>'
+    _SV + '<circle cx="18" cy="24" r="15"/><circle class="a-ring" cx="18" cy="24" r="11" stroke-dasharray="4 3" stroke-width="1.2"/><circle cx="46" cy="24" r="15"/><circle class="a-ring" cx="46" cy="24" r="11" stroke-dasharray="4 3" stroke-width="1.2"/>'
           '<text fill="currentColor" font-size="6" font-weight="700" stroke="none" text-anchor="middle" x="18" y="21">ISO</text><text fill="currentColor" font-size="7" font-weight="700" stroke="none" text-anchor="middle" x="18" y="30">9001</text>'
           '<text fill="currentColor" font-size="6" font-weight="700" stroke="none" text-anchor="middle" x="46" y="21">ISO</text><text fill="currentColor" font-size="5.6" font-weight="700" stroke="none" text-anchor="middle" x="46" y="30">14001</text></svg>',
 ]

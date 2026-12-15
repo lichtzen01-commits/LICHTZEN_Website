@@ -16,11 +16,11 @@ import json
 import os
 import re
 import sys
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216b" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261215c"></script>'
+CSS = '<link href="/assets/india.css?v=20261216c" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216a"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -53,7 +53,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹10,900", "365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹10,900 + GST", "Lamps to India in 1 week", "365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -128,7 +128,8 @@ def product_cards(items, link_base):
             f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
             f'<div class="in-card-img">{photo}</div><div class="in-card-body">'
             f'<h3>{name}</h3><ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
-            f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get quote</a>'
+            f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get Best Price</a>'
+            f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">WhatsApp</a>'
             f'{a(link, "Details", "in-btn in-btn-sm in-btn-line")}</div></div></article>')
     return "".join(out)
 
@@ -319,8 +320,10 @@ def bands_text(bands):
 HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
 PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
                f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
-PRICE_NOTE = ("Per lamp, delivered to your factory in India (DAP). Import duty and IGST are paid on arrival. "
-              "The exact price depends on power and quantity.")
+PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
+              "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
+              "Import duty and IGST (GST) are paid on arrival. The exact price depends on power and quantity.")
+DOOR = "India promotional price · door to door to your factory"
 BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
 PRICES = {
     "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
@@ -334,8 +337,8 @@ def price_top(key):
     if key not in PRICES:
         return ""
     bands = BANDS[key]
-    return (f'<p class="in-price-top"><span class="in-price-tag">From {inr(bands[0][1])}</span>'
-            f'<span>per lamp, delivered to India (DAP) · {bands_text(bands[1:3])} · '
+    return (f'<p class="in-price-top"><span class="in-price-tag">From {inr(bands[0][1])} + GST</span>'
+            f'<span>{DOOR} (DAP) · lamps to India in 1 week · {bands_text(bands[1:3])} · '
             f'<a href="#details">Quote this model</a></span></p>')
 
 
@@ -407,7 +410,7 @@ def model_cards(page, key, name, need):
             cards.append(f'<li class="in-mcard" data-qmodel="{e(model)}"><div class="in-mcard-head"><strong>{e(model)}</strong><span>{first}</span></div>'
                          f'<details><summary>All specifications</summary><dl>{rows}</dl></details>'
                          f'<div class="in-mcard-add"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                         f'<button class="button dark" data-add-quote="" type="button">Get a quote</button></div></li>')
+                         f'<button class="button dark" data-add-quote="" type="button">Get Best Price</button></div></li>')
         if not cards:
             return t
         return (t.replace("<table", '<table class="in-cardtable"', 1) +
@@ -419,7 +422,7 @@ def pilot_panel(key):
     return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
             '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
             '<li><strong>Have another maker\'s code?</strong> Search it in the <a href="/en/lamp-finder/">Lamp Finder</a>, or send photos. We match the lamp from them.</li>'
-            '<li><strong>Press Get a quote for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
+            '<li><strong>Press Get Best Price for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
             '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
             '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
 
@@ -459,7 +462,7 @@ def quote_links(site):
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
                  f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                 f'<button class="button dark" data-add-quote="" type="submit">Get a quote</button><p>{hint}</p>{price_line(key)}'
+                 f'<button class="button dark" data-add-quote="" type="submit">Get Best Price</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
         i = s.find("<table", start)
@@ -488,11 +491,12 @@ def home():
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span>UV curing · IR drying systems and lamps, made in Korea since 1995</span>
-<span class="in-util-links"><a href="mailto:{MAIL}">{MAIL}</a><a href="{PROFILE}">Company profile (PDF)</a><a href="/en/lamp-finder/">Lamp Finder</a><a href="#quote">Get a quote</a></span></div></div>
+<span class="in-util-links"><a href="mailto:{MAIL}">{MAIL}</a><a href="{PROFILE}">Company profile (PDF)</a><a href="/en/lamp-finder/">Lamp Finder</a><a href="#quote">Get Best Price</a></span></div></div>
 <section class="in-hero"><div class="container in-hero-grid"><div>
 <span class="in-eyebrow">UV CURING · IR DRYING · LIGHT SOURCES</span>
 <h1>Curing and drying systems, engineered for your production line.</h1>
 <p class="in-lead">We make UV lamps, IR lamps and UV LED modules in our own factory in Korea, then design the system around your material, line speed and space.</p>
+<ul class="in-badges"><li>Since 1995</li><li>ISO 9001 · 14001</li><li>Made in Korea</li><li>Exports to 39 countries</li></ul>
 <form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
@@ -597,7 +601,7 @@ def finder():
 <nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>UV Lamp Finder</span></nav>
 <span class="in-eyebrow">REPLACEMENT UV LAMPS</span><h1>UV Lamp Finder</h1>
 <p class="lf-lead">Type the code on your lamp, your machine model, or another supplier's part number. Or pick the manufacturer below.</p>
-<p class="lf-prices"><span class="in-price-tag">Mercury lamps from {HG_FROM}</span><span class="in-price-tag">Metal halide and gallium from {MH_FROM}</span><span class="lf-prices-note">per lamp, delivered to India (DAP)</span></p></div></section>
+<p class="lf-prices"><span class="in-price-tag">Mercury lamps from {HG_FROM} + GST</span><span class="in-price-tag">Metal halide and gallium from {MH_FROM} + GST</span><span class="lf-prices-note">{DOOR}, per lamp (DAP) · India delivery addresses only</span></p></div></section>
 <section class="in-sec"><div class="container lf" data-lamp-finder="">
 <form class="lf-search" role="search"><label class="lf-label" for="lf-q">Lamp code, machine model or part number</label>
 <div class="lf-row"><input autocomplete="off" data-lf-q="" id="lf-q" placeholder="e.g. LH-250, H04-L41, ECS-4011GX" type="search"/><button class="button dark" type="submit">Search</button></div>
@@ -619,7 +623,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261215d"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261216a"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

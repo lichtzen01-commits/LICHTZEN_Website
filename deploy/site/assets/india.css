@@ -382,3 +382,7 @@
 
 /* Phones: the 5-column spec table becomes one card per product instead of a sideways scroll that cuts text off. */
 @media(max-width:600px){.in-specs{min-width:0}.in-specs thead{display:none}.in-specs tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}.in-specs tbody tr:last-child{border-bottom:0}.in-specs th,.in-specs td{display:block;padding:2px 0;border:0}.in-specs th{margin-bottom:4px}.in-specs td::before{content:attr(data-l) ": ";color:var(--muted)}}
+/* trust badges under the hero lead, WhatsApp card button (2026-12-16) */
+.in-page .in-badges{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin:-12px 0 24px;padding:0}
+.in-badges li{font-size:13px;font-weight:700;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff}
+.in-btn-wa{background:#25d366;border-color:#25d366;color:#0b2a14}

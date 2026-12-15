@@ -19,7 +19,7 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261210f" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261215a" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261210c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -141,6 +141,20 @@ def proof_strip():
             f'<h2>Designed before it is built.</h2></div><div class="in-proof">{cards}</div>'
             f'<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
 
+
+def india_strip():
+    pic = img("/assets/media/expo/icck-award.webp", "LICHTZEN receiving the ICCK Business Awards 2026 Semiconductor & Advanced Manufacturing award",
+              1200, 592, ("/assets/media/expo/icck-award-640.webp", 640))
+    items = "".join(f"<li><strong>{t}</strong> {x}</li>" for t, x in [
+        ("Service team in India.", "Local engineers support you after delivery."),
+        ("Delivery in 2 weeks.", "From our factory in Korea to India."),
+        ("Supplied in India.", "Already delivered to customers in India."),
+        ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms.")])
+    return (f'<section class="in-sec in-sec-alt" id="india"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR INDIA</span>'
+            f'<h2>Working with Indian manufacturers.</h2></div><div class="in-india"><figure class="in-proof-fig">{pic}'
+            f'<figcaption>ICCK Business Awards 2026: Semiconductor &amp; Advanced Manufacturing award, organised by the Indian Chamber of Commerce in Korea. '
+            f'{a("/en/news/icck-business-awards-2026/", "Read the news", "in-link")}</figcaption></figure>'
+            f'<ul class="in-india-list">{items}</ul></div></div></section>')
 
 # Lamp and part pages: their quote buttons open the "replacement lamp" side of the form (2026-12-09).
 LAMP_TYPES = [("mercury-uv-lamp", "Mercury vapour UV curing lamp"), ("metal-halide-uv-lamp", "Metal halide UV lamp"), ("gallium-uv-lamp", "Gallium UV lamp"),
@@ -443,7 +457,7 @@ def home():
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div><strong>{t}</strong><span>{s}</span></div>' for t, s in [
         ("Service team in India", "Local engineers support you after delivery"), ("Delivery in 2 weeks", "To India, from our factory in Korea"),
-        ("Supplied in India", "Systems and lamps for Indian customers"), ("ISO 9001 · 14001", "Quality and environmental management")])
+        ("Supplied in India", "Delivered to customers in India"), ("ISO 9001 · 14001", "Quality and environmental management")])
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td>{s}</td><td>{w}</td><td>{z}</td><td>{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
@@ -467,8 +481,9 @@ def home():
 </div>{quote_form()}</div>
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
+{india_strip()}
 {proof_strip()}
-<section class="in-sec in-sec-alt" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
+<section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, delivery in 2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])

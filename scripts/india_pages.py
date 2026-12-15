@@ -19,7 +19,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216h" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216j" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216d"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -86,7 +86,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", [f"From {HG_FROM} + GST", f"Lamps to India in {DELIVERY}", "365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -154,15 +154,28 @@ def faq_ld(items):
     return {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in items]}
 
 
+WA_ICON = ('<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">'
+           '<path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 2.6 6.5 6.5 6.5l1-1.6-2-1-1 1c-1.2-.5-2.3-1.6-2.9-2.9l1-1-1-2z" fill="currentColor" stroke="none"/></svg>')
+PLANE = ('<svg aria-hidden="true" fill="currentColor" height="16" viewBox="0 0 24 24" width="16"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg>')
+
+
+def card_deal(key):
+    """Lamp cards: the two selling points, price and delivery, as the biggest thing under the title."""
+    if key not in BANDS:
+        return ""
+    return (f'<div class="in-card-deal"><p class="in-card-price"><small>From</small> {inr(BANDS[key][0][1])} <small>+ GST / lamp, door to door</small></p>'
+            f'<span class="in-card-ship">{PLANE}Lamps to India in {DELIVERY}</span></div>')
+
+
 def product_cards(items, link_base):
     out = []
     for key, name, chips, text, photo, link, ind in items:
         out.append(
             f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
             f'<div class="in-card-img">{photo}</div><div class="in-card-body">'
-            f'<h3>{name}</h3><ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
+            f'<h3>{name}</h3>{card_deal(key)}<ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
             f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get Best Price</a>'
-            f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">WhatsApp</a>'
+            f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">{WA_ICON}WhatsApp</a>'
             f'{a(link, "Details", "in-btn in-btn-sm in-btn-line")}</div></div></article>')
     return "".join(out)
 

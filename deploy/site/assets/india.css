@@ -429,3 +429,15 @@
 @keyframes pb-arrow{0%,100%{transform:translateX(0);opacity:.5}50%{transform:translateX(4px);opacity:1}}
 @keyframes pb-spin{to{transform:rotate(360deg)}}
 .in-proofbar span a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+/* lamp card selling points, WhatsApp icon, centred buttons (2026-12-16) */
+.in-card-deal{display:flex;flex-direction:column;gap:8px;padding:12px 14px;border-radius:12px;background:#f1f7e8;border:1px solid #d8e9c2}
+.in-page .in-card-price{margin:0;color:var(--ink);font-size:28px;font-weight:800;line-height:1.1;flex:0}
+.in-card-price small{font-size:13px;font-weight:600;color:var(--muted)}
+.in-card-ship{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;background:var(--ink);color:#fff;font-size:14px;font-weight:700;padding:6px 12px;border-radius:999px}
+.in-card-ship svg{color:#9fd067}
+.in-card-act{justify-content:center}
+.in-btn-wa{display:inline-flex;align-items:center;gap:6px}
+.in-card-price small:last-child{display:block;margin-top:4px}
+.in-card-act{display:grid;grid-template-columns:repeat(3,auto);justify-content:center}
+.in-card-act .in-btn{justify-content:center;white-space:nowrap}
+@media(max-width:600px){.in-card-act{grid-template-columns:repeat(3,1fr)}.in-card-act .in-btn{padding-left:6px;padding-right:6px;font-size:13.5px}.in-btn-wa svg{width:16px;height:16px}}

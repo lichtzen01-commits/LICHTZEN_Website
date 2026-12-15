@@ -419,23 +419,14 @@
 .in-pb-ic *{transform-box:fill-box;transform-origin:center}
 .in-pb-ic .a-still{display:none}
 @media(prefers-reduced-motion:no-preference){
-.in-pb-ic .a-gear{animation:pb-spin 6s linear infinite}
-.in-pb-ic .a-wrench{transform-origin:100% 0;animation:pb-wrench 1.8s ease-in-out infinite}
-.in-pb-ic .a-dash{animation:pb-dash 1.2s linear infinite}
-.in-pb-ic .a-pulse{animation:pb-pulse 2s ease-out infinite}
-.in-pb-ic .a-pulse2{animation-delay:1s}
-.in-pb-ic .a-truck{animation:pb-truck 3s ease-in-out infinite}
-.in-pb-ic .a-road{animation:pb-dash 0.8s linear infinite}
+.in-pb-ic .pb-pulse{animation:pb-pulse 2s ease-out infinite}
+.in-pb-ic .pb-pulse2{animation-delay:1s}
 .in-pb-ic .a-ring{animation:pb-spin 10s linear infinite}
-.in-pb-ic .a-pin{animation:pb-bob 2.4s ease-in-out infinite}
 }
-@media(prefers-reduced-motion:reduce){.in-pb-ic .a-move{display:none}.in-pb-ic .a-still{display:inline}}
-@keyframes pb-wrench{0%,100%{transform:rotate(0)}50%{transform:rotate(22deg)}}
+@media(prefers-reduced-motion:reduce){.in-pb-ic .a-move{display:none}.in-pb-ic .a-still{display:inline}.in-pb-ic .pb-truck{transform:none}.in-pb-ic .pb-done{opacity:1}}
 @keyframes pb-dash{to{stroke-dashoffset:-14}}
 @keyframes pb-pulse{0%{transform:scale(.5);opacity:1}100%{transform:scale(1.5);opacity:0}}
-@keyframes pb-truck{0%{transform:translateX(-5px)}50%{transform:translateX(2px)}100%{transform:translateX(-5px)}}
 @keyframes pb-spin{to{transform:rotate(360deg)}}
-@keyframes pb-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 /* India pages talk on WhatsApp: the chat bubble is hidden here (it covered text on phones) */
 .ltz-chat-fab{display:none!important}
 /* lamp card selling points, WhatsApp icon, centred buttons (2026-12-16) */

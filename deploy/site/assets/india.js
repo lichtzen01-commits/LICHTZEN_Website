@@ -178,6 +178,16 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
     if (q) { const l = readList(); if (l[+q.dataset.qi]) { l[+q.dataset.qi].qty = Math.max(1, parseInt(q.value, 10) || 1); saveList(l); } }
   });
   renderBar(); renderList();
+  // Proof bar: the plane, ship and truck make their trip once, when the bar comes into view, and stay at the destination.
+  const pbar = document.querySelector('.in-proofbar');
+  if (pbar && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const io = new IntersectionObserver(es => {
+      if (!es.some(x => x.isIntersecting)) return;
+      io.disconnect();
+      pbar.querySelectorAll('[begin="indefinite"]').forEach(an => { try { an.beginElementAt(+an.dataset.delay || 0); } catch (_) {} });
+    }, {threshold: .4});
+    io.observe(pbar);
+  }
 
   // Proforma invoice (2026-12-16): buyer details -> a copy goes to LICHTZEN (same channel and bot check as the quote form),
   // the reply carries the bank details (kept in the Apps Script settings, never in this public code) -> PI PDF made here (jsPDF, self-hosted).

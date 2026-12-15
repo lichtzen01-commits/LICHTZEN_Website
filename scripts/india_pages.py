@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216o" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216e"></script>'
+CSS = '<link href="/assets/india.css?v=20261216q" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216g"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -516,32 +516,38 @@ _PLANE = "M8 0L-2-2l-4-7h-2.5l2 7-5 1-2-2.5h-1.5l1 4.5-1 4.5h1.5l2-2.5 5 1-2 7H-
 _SHIP = "M-9-1h18l-3 5h-12z M-5-1v-4h7l2 4 M-2-5v-3h3v3"
 PROOF_ICON = [
     _SV + '<circle class="d" cx="72" cy="46" r="38" stroke="none" opacity=".5"/>'
-          '<g class="a-gear" fill="currentColor" opacity=".7" stroke="none"><polygon points="117.0,26.0 116.8,28.1 113.4,29.1 112.7,30.4 113.8,33.8 112.1,35.1 109.1,33.4 107.6,33.8 106.0,37.0 103.9,36.8 102.9,33.4 101.6,32.7 98.2,33.8 96.9,32.1 98.6,29.1 98.2,27.6 95.0,26.0 95.2,23.9 98.6,22.9 99.3,21.6 98.2,18.2 99.9,16.9 102.9,18.6 104.4,18.2 106.0,15.0 108.1,15.2 109.1,18.6 110.4,19.3 113.8,18.2 115.1,19.9 113.4,22.9 113.8,24.4"/></g><circle cx="106" cy="26" r="3.5" fill="#101d24" stroke="none"/>'
           '<path class="d" d="M56 36a16 16 0 0 1 32 0z"/><path d="M52 36h40M72 20v6M65 22l2 6M79 22l-2 6"/><circle cx="72" cy="44" r="7.5"/>'
           '<path class="d" d="M54 82c1.5-13 8-25 18-25s16.5 12 18 25z"/><path d="M67 58l5 7 5-7M72 65v17"/>'
-          '<path class="d a-pin" d="M34 48s-11-10-11-18a11 11 0 0 1 22 0c0 8-11 18-11 18z"/>'
+          '<path d="M86 66q6-6 10-13"/><circle class="d" cx="97" cy="51" r="3.5"/>'
+          '<g><animateTransform attributeName="transform" dur="2.4s" repeatCount="indefinite" type="rotate" values="0 97 51;-10 97 51;0 97 51"/>'
+          '<path d="M99 47l7-17" stroke-width="4.5"/><path class="d" d="M101 31l-5-5a8 8 0 0 1 13-5l-4 3 1 5 5 0a8 8 0 0 1-10 6z"/></g>'
+          '<path class="d" d="M34 48s-11-10-11-18a11 11 0 0 1 22 0c0 8-11 18-11 18z"/>'
           '<text fill="currentColor" font-size="8" font-weight="800" stroke="none" text-anchor="middle" x="34" y="33">IN</text></svg>',
     _SV + '<svg height="88" preserveAspectRatio="xMidYMid slice" viewBox="680 120 212 130" width="144">'
           '<defs><radialGradient id="pb-fade" cx=".5" cy=".5" r=".56"><stop offset=".45" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>'
           '<mask id="pb-mask"><rect fill="url(#pb-fade)" height="130" width="212" x="680" y="120"/></mask></defs>'
           '<g mask="url(#pb-mask)"><path d="' + _LAND + '" fill="currentColor" opacity=".24"/></g>'
           '<path d="M738 228q3-3 6 0t6 0M814 214q3-3 6 0t6 0M866 182q3-3 6 0t6 0" opacity=".5" stroke-width="1.2"/>'
-          '<path id="pb-air" class="a-dash" d="M855 149Q800 104 714 194" stroke-dasharray="3 4" stroke-width="1.6"/>'
-          '<path id="pb-sea" class="a-dash" d="M858 153C850 175 822 195 815 210S795 240 789 245C780 244 772 236 768 232S745 216 724 214" opacity=".8" stroke-dasharray="1.5 3.5" stroke-width="1.6"/>'
-          '<circle class="a-pulse" cx="855" cy="149" r="8" stroke-width="1.4"/><circle cx="855" cy="149" r="3.4" fill="currentColor" stroke="none"/>'
-          '<circle class="a-pulse a-pulse2" cx="714" cy="194" r="8" stroke-width="1.4"/><circle cx="714" cy="194" r="3.4" fill="currentColor" stroke="none"/>'
+          '<path id="pb-air" d="M855 149Q800 104 714 194" stroke-dasharray="3 4" stroke-width="1.6"/>'
+          '<path id="pb-sea" d="M858 153C850 175 822 195 815 210S795 240 789 245C780 244 772 236 768 232S745 216 724 214" opacity=".8" stroke-dasharray="1.5 3.5" stroke-width="1.6"/>'
+          '<circle class="pb-pulse" cx="855" cy="149" r="8" stroke-width="1.4"/><circle cx="855" cy="149" r="3.4" fill="currentColor" stroke="none"/>'
+          '<circle class="pb-pulse pb-pulse2" cx="714" cy="194" r="8" stroke-width="1.4"/><circle cx="714" cy="194" r="3.4" fill="currentColor" stroke="none"/>'
           '<text fill="currentColor" font-size="9" font-weight="800" letter-spacing=".8" stroke="none" text-anchor="end" x="884" y="140">KOREA</text>'
           '<text fill="currentColor" font-size="9" font-weight="800" letter-spacing=".8" stroke="none" x="690" y="214">INDIA</text>'
-          '<path class="a-move" d="' + _PLANE + '" fill="currentColor" stroke="none"><animateMotion dur="3.4s" repeatCount="indefinite" rotate="auto"><mpath href="#pb-air"/></animateMotion></path>'
-          '<path class="a-move" d="' + _SHIP + '" fill="currentColor" stroke="#101d24" stroke-width=".8"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#pb-sea"/></animateMotion></path>'
-          '<path class="a-still" d="' + _PLANE + '" fill="currentColor" stroke="none" transform="translate(790 126) rotate(165)"/>'
-          '<path class="a-still" d="' + _SHIP + '" fill="currentColor" stroke="none" transform="translate(812 214)"/></svg></svg>',
-    _SV + '<path class="a-road" d="M6 78h132" stroke-dasharray="5 5" opacity=".6"/>'
-          '<path class="d" d="M10 46l12-6 12 6v14l-12 6-12-6z"/><path d="M10 46l12 6 12-6M22 52v14"/>'
-          '<g class="a-truck"><path class="d" d="M44 46h32v24H44z"/><path class="d" d="M76 53h10l7 8v9H76z"/><path d="M80 57h5l4 5h-9z" stroke-width="1.4"/>'
-          '<circle cx="54" cy="72" r="4.5" fill="#101d24"/><circle cx="84" cy="72" r="4.5" fill="#101d24"/><path d="M50 55h14" opacity=".6"/></g>'
-          '<path class="d" d="M102 74V48l10-7v7l10-7v7l10-7v33z"/><path d="M110 74V62h8v12"/><path d="M128 41V28h4v16"/>'
-          '<circle class="d" cx="126" cy="22" r="8"/><path d="M122.5 22l2.5 2.5 4.5-5" stroke-width="1.8"/></svg>',
+          '<path class="a-move" d="' + _PLANE + '" fill="currentColor" stroke="none"><animateMotion begin="indefinite" dur="3.4s" fill="freeze" rotate="auto"><mpath href="#pb-air"/></animateMotion></path>'
+          '<path class="a-move" d="' + _SHIP + '" fill="currentColor" stroke="#101d24" stroke-width=".8"><animateMotion begin="indefinite" dur="6s" fill="freeze"><mpath href="#pb-sea"/></animateMotion></path>'
+          '<path class="a-still" d="' + _PLANE + '" fill="currentColor" stroke="none" transform="translate(722 186) rotate(125)"/>'
+          '<path class="a-still" d="' + _SHIP + '" fill="currentColor" stroke="none" transform="translate(730 216)"/></svg></svg>',
+    _SV + '<path d="M4 76h136" opacity=".35"/>'
+          '<path class="d" d="M6 74V52l8-6v6l8-6v6l8-6v28z"/><path d="M12 74v-8h6v8"/>'
+          '<text fill="currentColor" font-size="7" font-weight="800" letter-spacing=".6" stroke="none" text-anchor="middle" x="18" y="86">KOREA</text>'
+          '<g class="pb-truck" transform="translate(-44 0)"><animateTransform id="pb-drive" attributeName="transform" begin="indefinite" calcMode="spline" dur="2.6s" fill="freeze" keySplines=".25 .1 .25 1" keyTimes="0;1" type="translate" values="-44 0;0 0"/>'
+          '<path class="d" d="M56 48h30v22H56z"/><path class="d" d="M86 54h9l6 7v9H86z"/><path d="M89 57h5l4 5h-9z" stroke-width="1.4"/>'
+          '<circle cx="65" cy="72" r="4.5" fill="#101d24"/><circle cx="93" cy="72" r="4.5" fill="#101d24"/><path d="M61 56h12" opacity=".6"/></g>'
+          '<path class="d" d="M106 74V44l10-7v7l10-7v7l10-7v37z"/><path class="d" d="M114 74V60h10v14"/>'
+          '<text fill="currentColor" font-size="7" font-weight="800" letter-spacing=".6" stroke="none" text-anchor="middle" x="121" y="86">YOUR FACTORY</text>'
+          '<g class="pb-done" opacity="0"><animate attributeName="opacity" begin="indefinite" data-delay="2.6" dur=".4s" fill="freeze" to="1"/>'
+          '<circle cx="121" cy="22" r="10" fill="currentColor" stroke="none"/><path d="M116.5 22l3 3 5.5-6" stroke="#101d24" stroke-width="2.4"/></g></svg>',
     _SV + '<path class="d" d="M37 60l-4 22 9-5 4 7 4-20z M55 60l4 22-9-5-4 7-4-20z"/><polygon class="d" points="46.0,11.0 49.1,14.2 53.0,11.9 55.2,15.8 59.5,14.6 60.6,19.0 65.1,18.9 65.0,23.4 69.4,24.5 68.2,28.8 72.1,31.0 69.8,34.9 73.0,38.0 69.8,41.1 72.1,45.0 68.2,47.2 69.4,51.5 65.0,52.6 65.1,57.1 60.6,57.0 59.5,61.4 55.2,60.2 53.0,64.1 49.1,61.8 46.0,65.0 42.9,61.8 39.0,64.1 36.8,60.2 32.5,61.4 31.4,57.0 26.9,57.1 27.0,52.6 22.6,51.5 23.8,47.2 19.9,45.0 22.2,41.1 19.0,38.0 22.2,34.9 19.9,31.0 23.8,28.8 22.6,24.5 27.0,23.4 26.9,18.9 31.4,19.0 32.5,14.6 36.8,15.8 39.0,11.9 42.9,14.2"/><circle class="a-ring" cx="46" cy="38" r="18" stroke-dasharray="2 3" stroke-width="1.4"/><text fill="currentColor" font-size="8" font-weight="700" letter-spacing="1" stroke="none" text-anchor="middle" x="46" y="35">ISO</text><text fill="currentColor" font-size="10" font-weight="800" stroke="none" text-anchor="middle" x="46" y="46">9001</text><path class="d" d="M89 60l-4 22 9-5 4 7 4-20z M107 60l4 22-9-5-4 7-4-20z"/><polygon class="d" points="98.0,11.0 101.1,14.2 105.0,11.9 107.2,15.8 111.5,14.6 112.6,19.0 117.1,18.9 117.0,23.4 121.4,24.5 120.2,28.8 124.1,31.0 121.8,34.9 125.0,38.0 121.8,41.1 124.1,45.0 120.2,47.2 121.4,51.5 117.0,52.6 117.1,57.1 112.6,57.0 111.5,61.4 107.2,60.2 105.0,64.1 101.1,61.8 98.0,65.0 94.9,61.8 91.0,64.1 88.8,60.2 84.5,61.4 83.4,57.0 78.9,57.1 79.0,52.6 74.6,51.5 75.8,47.2 71.9,45.0 74.2,41.1 71.0,38.0 74.2,34.9 71.9,31.0 75.8,28.8 74.6,24.5 79.0,23.4 78.9,18.9 83.4,19.0 84.5,14.6 88.8,15.8 91.0,11.9 94.9,14.2"/><circle class="a-ring" cx="98" cy="38" r="18" stroke-dasharray="2 3" stroke-width="1.4"/><text fill="currentColor" font-size="8" font-weight="700" letter-spacing="1" stroke="none" text-anchor="middle" x="98" y="35">ISO</text><text fill="currentColor" font-size="8.5" font-weight="800" stroke="none" text-anchor="middle" x="98" y="46">14001</text></svg>',
 ]
 

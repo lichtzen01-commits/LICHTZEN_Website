@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216j" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216d"></script>'
+CSS = '<link href="/assets/india.css?v=20261216k" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216e"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -159,6 +159,12 @@ WA_ICON = ('<svg aria-hidden="true" fill="none" height="18" stroke="currentColor
 PLANE = ('<svg aria-hidden="true" fill="currentColor" height="16" viewBox="0 0 24 24" width="16"><path d="M21 15.5v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V8.5l-8 5v2l8-2.5V18l-2 1.5V21l3.5-1 3.5 1v-1.5L13 18v-5z"/></svg>')
 
 
+# Card photo story (2026-12-16): product -> our assembly -> output check. Plays on hover, and on its own on touch screens.
+CARD_SLIDES = ('<span aria-hidden="true" class="in-card-slides">'
+               '<figure><img alt="" decoding="async" loading="lazy" src="/assets/media/eng/assembly.webp"/><figcaption>Built in our own factory</figcaption></figure>'
+               '<figure><img alt="" decoding="async" loading="lazy" src="/assets/media/eng/verify-640.webp"/><figcaption>UV output measured before shipping</figcaption></figure></span>')
+
+
 def card_deal(key):
     """Lamp cards: the two selling points, price and delivery, as the biggest thing under the title."""
     if key not in BANDS:
@@ -172,7 +178,7 @@ def product_cards(items, link_base):
     for key, name, chips, text, photo, link, ind in items:
         out.append(
             f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
-            f'<div class="in-card-img">{photo}</div><div class="in-card-body">'
+            f'<div class="in-card-img">{photo}{CARD_SLIDES}<span class="in-card-ribbon">Made in our Korea factory</span></div><div class="in-card-body">'
             f'<h3>{name}</h3>{card_deal(key)}<ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
             f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get Best Price</a>'
             f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">{WA_ICON}WhatsApp</a>'
@@ -538,6 +544,13 @@ def home():
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
 <div class="in-hero-img">{PHOTO["led"]}</div></div></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>
+<section class="in-calc" aria-labelledby="in-calc-h"><div class="container"><div class="in-calc-head"><h2 id="in-calc-h">Instant lamp price</h2>
+<span>India promotional price · door to door to your factory · + GST</span></div>
+<form class="in-calc-form" data-in-calc=""><label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
+<option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
+<label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="1" name="arc" type="number" value="500"/></label>
+<label><span>Quantity</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
+<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Get PI</button></form></div></section>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
 <div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div></section>

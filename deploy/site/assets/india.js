@@ -216,6 +216,25 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
     const first = dlg.querySelector('[data-qa]:placeholder-shown') || dlg.querySelector('input:invalid') || dlg.querySelector('input');
     if (first) first.focus();
   }
+  // Instant price strip on the home page: type, arc length, quantity -> price and dispatch date; Get PI puts it in the list and opens the PI.
+  const calc = document.querySelector('[data-in-calc]');
+  if (calc) {
+    const NAMES = {'mercury-uv-lamp': 'Mercury (Hg) UV lamp', 'metal-halide-uv-lamp': 'Metal halide (Fe) UV lamp', 'gallium-uv-lamp': 'Gallium (Ga) UV lamp'};
+    const out = calc.querySelector('output'), val = () => ({key: calc.key.value, arc: Math.min(3000, parseInt(calc.arc.value, 10) || 0), qty: Math.max(1, parseInt(calc.qty.value, 10) || 1)});
+    const show = () => {
+      if (!PR) return;
+      const v = val(), u = unit(v);
+      out.innerHTML = u ? '<b>' + rs(u * v.qty) + '</b> <small>' + rs(u) + ' × ' + v.qty + ' + GST</small><span>Dispatch from Korea on <b>' + day(new Date(Date.now() + DISPATCH_DAYS * 864e5)) + '</b></span>'
+        : '<small>Enter the arc (lighted) length in mm.</small>';
+    };
+    calc.addEventListener('input', show); prices.then(show);
+    calc.addEventListener('submit', e => {
+      e.preventDefault(); const v = val();
+      if (!unit(v)) { calc.arc.focus(); return; }
+      addItem({key: v.key, name: NAMES[v.key], need: 'lamp', model: '', qty: v.qty, arc: v.arc});
+      openPI();
+    });
+  }
   const loadPdf = () => window.jspdf ? Promise.resolve(window.jspdf) : new Promise((ok, no) => {
     const sc = document.createElement('script'); sc.src = '/assets/vendor/jspdf-2.5.1.umd.min.js';
     sc.onload = () => ok(window.jspdf); sc.onerror = no; document.head.appendChild(sc);

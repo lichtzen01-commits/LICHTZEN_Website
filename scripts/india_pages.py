@@ -20,7 +20,7 @@ from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
 CSS = '<link href="/assets/india.css?v=20261216q" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216g"></script>'
+JS = '<script defer="" src="/assets/india.js?v=20261216h"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -72,7 +72,8 @@ PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
                f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
 PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
               "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
-              "Import duty and IGST (GST) are paid on arrival. The exact price depends on power and quantity.")
+              "Import duty and IGST (GST) are paid on arrival. "
+              f"Online prices cover up to {_P.get('online_max_qty', 2)} lamps of one kind; for more, we send a volume quote by email.")
 DOOR = "India promotional price · door to door to your factory"
 BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
 PRICES = {
@@ -106,11 +107,14 @@ SPECS = [  # verified ranges only (company_facts.md section 6 and English produc
     ("MIR / NIR lamps", "/en/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
 ]
 
-INDUSTRIES = [  # (name, use, link)
+INDUSTRIES = [  # (name, use, link); the first three are the priority buyers in India (2026-12-16)
+    ("Display panels", "OCA/OCR bonding on glass and UTG, film annealing", "/en/industries/display/"),
+    ("Semiconductor &amp; PCB packages", "Dicing tape, solder resist, excimer cleaning", "/en/industries/semiconductor/"),
+    ("Automotive &amp; EV battery", "IR drying of sealants, sensors and battery modules", "/en/industries/automotive/"),
     ("Label &amp; package printing", "UV inks and varnishes, IR drying", "/en/label-printing/"),
     ("Film &amp; coating", "Roll-to-roll curing of film and optical materials", "/en/solutions/film/"),
     ("PCB &amp; electronics", "Solder mask, legend ink and coatings", "/en/solutions/pcb-printing/"),
-    ("Bonding &amp; display", "UV adhesives, OCA and OCR", "/en/solutions/bonding/"),
+    ("Bonding &amp; adhesives", "UV adhesives, OCA and OCR", "/en/solutions/bonding/"),
     ("IR heating &amp; drying", "Water-based paints and coatings", "/en/solutions/ir-drying/"),
 ]
 
@@ -570,7 +574,7 @@ def home():
 <span class="in-eyebrow">UV CURING · IR DRYING · LIGHT SOURCES</span>
 <h1>Curing and drying systems, engineered for your production line.</h1>
 <p class="in-lead">We make UV lamps, IR lamps and UV LED modules in our own factory in Korea, then design the system around your material, line speed and space.</p>
-<ul class="in-badges"><li>Since 1995</li><li>ISO 9001 · 14001</li><li>Made in Korea</li><li>Exports to 39 countries</li></ul>
+<ul class="in-badges"><li>Since 1995</li><li>ISO 9001 · 14001</li><li>Made in Korea</li><li>Exports to 39 countries</li><li>Free sample test</li></ul>
 <form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
@@ -598,6 +602,107 @@ def home():
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
+
+
+P_ = "/en/products/"
+INDUSTRY_PAGES = [
+    dict(slug="display", name="Display panels", eyebrow="DISPLAY PANELS",
+         h2="Bond glass, UTG and touch panels without heat damage.",
+         photo=img("/assets/optimized/b8950e0255bb.webp", "OLED and AMOLED panel UV curing system", 750, 387),
+         rows=[("THE CHALLENGE", "Full cure of OCA and OCR on thin, heat-sensitive glass",
+                "Ultra-thin glass and touch sensors leave little room for heat, and every panel must cure the same at your tact time."),
+               ("OUR APPROACH", "Low-temperature UV LED, multi-channel optics",
+                "We design the UV LED channels, optics and cooling around your panel size and tact time, then confirm the result with a sample test."),
+               ("THE RESULT", "Curing below 60 °C in systems we have built",
+                "Our UTG + TSP OCA/OCR line cures below 60 °C with 90% uniformity; our cell-level glass + DPM system runs a 7.5-second tact.")],
+         built=[("utg-oca", "UTG + TSP OCA/OCR UV LED curing system", "12 channels · 400 × 180 mm · 500 mW/cm² or more · curing below 60 °C · 90% uniformity · CE"),
+                ("glass-dpm", "Glass + DPM cell-level UV LED curing", "10–13 inch cells · 7.5 s tact · 385 nm, 3,000 mW/cm² × 4 · robot loading"),
+                ("film-anneal", "Display film annealing, 32 m IR + hot-air dryer", "110–160 °C · ±3 °C uniformity · 480 kW")],
+         links=[("OLED &amp; AMOLED panel UV system", "oled-amoled-uv-system"), ("Display printing UV system", "display-printing-uv"),
+                ("Camera module &amp; LCD bonding UV", "camera-module-bonding"), ("Ultra-low-temperature UV system", "low-temperature-uv-system"),
+                ("Area UV LED", "area-uv-led")],
+         faq=[("Can you cure OCA or OCR below 60 °C?",
+               "Yes. Our UTG + TSP OCA/OCR UV LED curing system cures below 60 °C with 90% uniformity over 400 × 180 mm. A sample test on your panel and resin confirms the conditions for your line."),
+              ("Can you match our tact time?",
+               "We size the UV LED output and channels to your tact time. Our cell-level glass + DPM curing system for 10–13 inch cells runs a 7.5-second tact with robot loading."),
+              ("Can you test our panels before we order?",
+               "Yes. Send panels with your adhesive and we cure them in our lab free of charge, then share the result before you decide.")],
+         title="UV Curing for Display Panels: OCA/OCR, UTG Bonding | LICHTZEN",
+         desc="Low-temperature UV LED curing for display panels in India: OCA/OCR bonding on UTG and touch panels below 60 °C, cell-level curing at 7.5 s tact, IR film annealing. Free sample test. LICHTZEN, Korea, since 1995.",
+         image="/assets/optimized/b8950e0255bb.webp"),
+    dict(slug="semiconductor", name="Semiconductor &amp; PCB packages", eyebrow="SEMICONDUCTOR &amp; PCB PACKAGES",
+         h2="UV for wafers and packages, with the atmosphere under control.",
+         photo=img("/assets/optimized/772994bd3cb4.webp", "Wafer tape remover UV system", 750, 386),
+         rows=[("THE CHALLENGE", "Repeatable dose on wafers and package substrates",
+                "Dicing tape release, solder resist and surface cleaning all need a controlled UV dose, often under nitrogen, with no contamination."),
+               ("OUR APPROACH", "Lamp, chamber and conveyor designed together",
+                "We build the UV source, the nitrogen chamber and the transport for your wafer size or panel, and measure UV output before shipping."),
+               ("THE RESULT", "Dose held to ±200 mJ/cm² in systems we have built",
+                "Our double-sided PSR curing system delivers 2,000 mJ/cm² ±200 at 3.5 m/min; our dicing tape system handles 6, 8 and 10 inch wafers under nitrogen purge.")],
+         built=[("dicing-tape", "Dicing tape UV curing with nitrogen purge", "4.2 kW high-pressure mercury lamp · 6 / 8 / 10 inch wafers · 70 mW/cm²"),
+                ("psr", "Non-contact double-sided PSR UV curing", "Metal halide lamps, 3 top and 3 bottom · 2,000 mJ/cm² ±200 · 3.5 m/min"),
+                ("excimer", "Excimer conveyor for DFR residue removal", "172 nm, 640 W · nitrogen chamber · ozone and oxygen sensors")],
+         links=[("Wafer tape remover UV system", "wafer-tape-remover"), ("Double-sided PCB UV system", "double-sided-pcb-uv"),
+                ("Spot UV LED", "spot-uv-led"), ("Area UV LED", "area-uv-led"), ("Metal halide UV lamps", "metal-halide-uv-lamp")],
+         faq=[("Do you supply UV curing for dicing tape?",
+               "Yes. We have built a dicing tape UV curing system with nitrogen purge: a 4.2 kW high-pressure mercury lamp, 70 mW/cm², for 6, 8 and 10 inch wafers."),
+              ("Can you cure both sides of a package substrate at once?",
+               "Yes. Our non-contact double-sided PSR curing system uses three metal halide lamps above and three below, giving 2,000 mJ/cm² ±200 at 3.5 m/min."),
+              ("Do you build excimer (172 nm) systems?",
+               "Yes. We have built an excimer conveyor for DFR residue removal: 172 nm, 640 W, in a nitrogen chamber with ozone and oxygen sensors.")],
+         title="UV Curing for Semiconductor &amp; PCB Packages: Dicing Tape, PSR, Excimer | LICHTZEN",
+         desc="UV systems for semiconductor and PCB package lines in India: dicing tape UV curing under nitrogen, double-sided PSR curing at 2,000 mJ/cm² ±200, 172 nm excimer cleaning. Free sample test. LICHTZEN, Korea.",
+         image="/assets/optimized/772994bd3cb4.webp"),
+    dict(slug="automotive", name="Automotive &amp; EV battery", eyebrow="AUTOMOTIVE &amp; EV BATTERY",
+         h2="Dry sealants, sensors and battery modules inline, zone by zone.",
+         photo=img("/assets/media/eng/ir-oven.webp", "IR drying oven built by LICHTZEN", 720, 480),
+         rows=[("THE CHALLENGE", "Fast, even drying on large or shaped parts",
+                "Sealants, coatings and battery modules need the right temperature everywhere on the part, inside the takt of your line."),
+               ("OUR APPROACH", "IR lamps plus hot air, with zone control",
+                "We combine our own MIR or NIR lamps with hot air and design the zones, conveyor or pallets around your parts."),
+               ("THE RESULT", "80 °C in 5 minutes for EV battery modules",
+                "Our CTP module NIR + hot-air inline oven reaches 80 °C in 5 minutes at 30 kW; our sealing dryer works at 130–160 °C.")],
+         built=[("sealing", "IR + hot-air hybrid dryer for waterproof sealing", "130–160 °C · 144 kW"),
+                ("bumper-sensor", "Pallet-type IR dryer for bumper sensor process", "24 kW × 4 lines · zone control"),
+                ("ctp-oven", "EV battery CTP module NIR + hot-air inline oven", "80 °C in 5 minutes · 30 kW"),
+                ("solid-battery", "Solid-state battery film roll-to-roll UV LED curing", "365 nm, 2,000 mW/cm² · 600 mm/s · nitrogen chamber")],
+         links=[("MIR drying system", "mir-drying-systems"), ("NIR lamps", "nir-lamps"), ("MIR lamps", "mir-lamps"),
+                ("Curved-surface (3D) UV system", "three-dimensional-uv"), ("UNI-CON conveyor", "conveyor")],
+         faq=[("Can you dry sealants on automotive parts?",
+               "Yes. We have built an IR + hot-air hybrid dryer for waterproof sealing that works at 130–160 °C (144 kW), and a pallet-type IR dryer for a bumper sensor process with four 24 kW lines and zone control."),
+              ("Do you build ovens for EV battery modules?",
+               "Yes. Our CTP module NIR + hot-air inline oven reaches 80 °C in 5 minutes at 30 kW."),
+              ("Can you test our parts before we order?",
+               "Yes. Send sample parts with your coating or sealant and we dry or cure them in our lab free of charge, then share the result before you decide.")],
+         title="IR Drying &amp; UV Curing for Automotive and EV Battery Lines | LICHTZEN",
+         desc="IR + hot-air drying for automotive sealing and sensor lines, NIR ovens for EV battery modules (80 °C in 5 min) and UV LED curing for battery film, for factories in India. Free sample test. LICHTZEN, Korea.",
+         image="/assets/media/eng/ir-oven.webp"),
+]
+
+
+def industry(d):
+    path = f"/en/industries/{d['slug']}/"
+    tabs = "".join(f'<a class="in-tab{" is-on" if l == path else ""}" href="{l}"{" aria-current=\"page\"" if l == path else ""}>{n}</a>' for n, _, l in INDUSTRIES)
+    story = "".join(f'<div class="in-story-row"><span>{k}</span><div><h3>{h}</h3><p>{p}</p></div></div>' for k, h, p in d["rows"])
+    built = "".join(f'<tr><th scope="row"><a href="/en/projects/#{i}">{n}</a></th><td data-l="Key specs">{x}</td></tr>' for i, n, x in d["built"])
+    links = "".join(f'<a class="in-ind" href="{P_}{k}/"><strong>{n}</strong>{ARROW}</a>' for n, k in d["links"])
+    main = f'''<section class="in-story-top"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>{d["name"]}</span></nav>
+<span class="in-eyebrow">CHOOSE YOUR PROCESS</span><h1>Every line is different. Start with yours.</h1>
+<nav aria-label="Industries" class="in-tabs">{tabs}</nav></div></section>
+<section class="in-sec"><div class="container in-story"><div class="in-story-img">{d["photo"]}</div><div>
+<span class="in-eyebrow">{d["eyebrow"]}</span><h2>{d["h2"]}</h2>{story}
+<div class="in-actions">{a("/en/?need=sample#quote", "Send a sample for testing")}{a("#built", "Systems we have built", "in-btn in-btn-line")}</div></div></div></section>
+<section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head"><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Designed and assembled in our factory in Korea</h2></div>
+<div class="in-table-wrap"><table class="in-table in-specs"><thead><tr><th scope="col">System</th><th scope="col">Key specs</th></tr></thead><tbody>{built}</tbody></table></div>
+<p class="in-note">Customer names are kept confidential. Every system is built to the customer's process; your figures are confirmed by a sample test.</p></div></section>
+<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR THIS PROCESS</span><h2>Systems and light sources</h2></div><div class="in-inds">{links}</div></div></section>
+{proof_strip()}
+<section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from engineers</h2></div>{faq_html(d["faq"])}</div></section>
+<section class="in-sec"><div class="container"><div class="in-band"><div><h2>Send us your parts. We test them free of charge.</h2><p>We cure or dry your samples in our lab in Korea and reply with the result and a proposal for your line.</p></div>
+<div class="in-actions">{a("/en/?need=sample#quote", "Request a free sample test")}{a(PROFILE, "Company profile (PDF)", "in-btn in-btn-line in-btn-dark")}</div></div></div></section>'''
+    return dict(path=path, title=d["title"], desc=d["desc"], image=d["image"], main=main, faq=d["faq"],
+                crumbs=[("Home", "/en/"), (html.unescape(d["name"]), path)])
 
 
 def label():
@@ -755,7 +860,7 @@ def listings(site):
     """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
     s = open(sm, encoding="utf-8").read()
-    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/", "/en/lamp-finder/") if f"<loc>{DOMAIN}{u}</loc>" not in s)
+    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/", "/en/lamp-finder/") + tuple(f"/en/industries/{d['slug']}/" for d in INDUSTRY_PAGES) if f"<loc>{DOMAIN}{u}</loc>" not in s)
     if rows:
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
@@ -763,7 +868,8 @@ def listings(site):
     t += ("\n## India pages\n\nThe English home page is written for buyers in India: systems, spec ranges, FAQ and a quote form.\n\n"
           f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.\n"
           f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n"
-          f"- [UV Lamp Finder]({DOMAIN}/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.\n")
+          f"- [UV Lamp Finder]({DOMAIN}/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.\n"
+          + "".join(f"- [{html.unescape(d['name'])}]({DOMAIN}/en/industries/{d['slug']}/): {html.unescape(d['desc'])}\n" for d in INDUSTRY_PAGES))
     open(lf, "w", encoding="utf-8").write(t)
 
 
@@ -776,10 +882,12 @@ def main(site):
     build(site, shell, home(), home_links)
     build(site, shell, label())
     build(site, shell, finder())
+    for d in INDUSTRY_PAGES:
+        build(site, shell, industry(d))
     listings(site)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
-        json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30)}, f, ensure_ascii=False)
+        json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)
     print(f"India pages written: /en/, /en/label-printing/, /en/lamp-finder/; quote links on {n} product pages")
 
 

@@ -223,6 +223,7 @@ collections:
           - { name: note, label: 메모, widget: hidden }
           - { name: delivery, label: 인도 도착 기간 (영어), widget: string, hint: "예: 1–2 weeks. 홈페이지 배지에 그대로 나옵니다." }
           - { name: valid_days, label: PI 유효 기간(일), widget: number, value_type: int, min: 1 }
+          - { name: online_max_qty, label: 바로 가격·PI 최대 수량(램프 종류별, 넘으면 대량 견적 안내), widget: number, value_type: int, min: 1 }
           - name: mercury
             label: 수은(Hg) 램프 — 발광장 구간별 가격
             widget: list

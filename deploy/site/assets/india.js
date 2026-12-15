@@ -1,7 +1,9 @@
 // India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form (system or replacement lamp, 2026-12-09). Sends through window.LTZSendInquiry (inquiry.js).
 // ₹ per lamp for an arc length from [[arc from mm, ₹], ...] bands; 0 = no price (tested in scripts/test_india_prices.js).
 const bandPrice = (b, arc) => { const a = parseInt(arc, 10); if (!b || !b.length || !(a > 0)) return 0; let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p; };
-if (typeof module !== 'undefined') module.exports = {bandPrice};
+// The public price covers small orders only (max lamps of one kind per line); larger orders get a volume quote by email.
+const linePrice = (b, arc, qty, max) => (max && qty > max ? 0 : bandPrice(b, arc));
+if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
 (() => {
   if (typeof document === 'undefined') return;
   const $ = (s, r = document) => r.querySelector(s);
@@ -21,16 +23,18 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
   const famOf = i => i.fam || FAM[i.key] || '';
   let PR = null;
   const prices = fetch('/assets/india-prices.json').then(r => r.json()).then(j => { PR = j; renderBar(); renderList(); }).catch(() => {});
-  const unit = i => bandPrice(PR && PR[famOf(i)], i.arc);   // 0 = price on request
+  const unit = i => linePrice(PR && PR[famOf(i)], i.arc, parseInt(i.qty, 10) || 1, PR && PR.max_qty);   // 0 = price on request
+  const bulk = i => !!(PR && PR.max_qty && famOf(i) && (parseInt(i.qty, 10) || 1) > PR.max_qty);   // shortcut: limit is per line, so two lines of the same lamp each get the small-order price
+  const BULK = () => 'More than ' + PR.max_qty + ' lamps of one kind: we send a volume quote by email.';
   const rs = n => '₹' + n.toLocaleString('en-IN');
-  const lp = i => unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
+  const lp = i => bulk(i) ? '<small>Volume quote by email</small>' : unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
   const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="1" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'
     + '<b class="in-lp">' + lp(i) + '</b>' : '';
   const totalBox = (l, inPI) => {
     const priced = l.filter(unit), sum = priced.reduce((t, i) => t + unit(i) * i.qty, 0);
     if (!l.some(famOf) || !PR) return '';
     return '<div class="in-qtotal">' + (sum ? '<span>Lamps total <b>' + rs(sum) + ' + GST</b></span>' : '<span>Enter each lamp\'s arc length to see the price.</span>')
-      + (inPI ? '' : '<button class="in-btn in-btn-sm" data-pi="" type="button">Get PI</button>')
+      + (l.some(bulk) ? '<span>' + BULK() + '</span>' : '') + (inPI ? '' : '<button class="in-btn in-btn-sm" data-pi="" type="button">Get PI</button>')
       + '<small>India promotional price, door to door (DAP)' + (inPI ? '' : ', lamps to India in ' + esc(PR.delivery)) + '.</small></div>';
   };
   // Header cart (2026-12-09): a quote-list icon at the top, like a shop's cart, with a mini list that opens under it.
@@ -118,7 +122,8 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
     let m = host.querySelector('.in-added');
     if (!m) { m = document.createElement('p'); m.className = 'in-added'; m.setAttribute('aria-live', 'polite'); const at = el.parentElement; if (at.tagName === 'TD') at.appendChild(m); else at.after(m); }
     const u = unit(it), from = PR[famOf(it)][0][1];
-    m.innerHTML = u ? '<b class="in-price-tag">' + rs(u) + ' + GST</b> per lamp × ' + esc(it.qty) + ' = <b>' + rs(u * it.qty) + '</b> · India promotional price, door to door. Press <b>Get PI</b> for your proforma invoice.'
+    m.innerHTML = bulk(it) ? '<b class="in-price-tag">Volume quote</b> ' + BULK() + ' Press <b>Get PI</b> for up to ' + PR.max_qty + ' lamps, or send the quote list.'
+      : u ? '<b class="in-price-tag">' + rs(u) + ' + GST</b> per lamp × ' + esc(it.qty) + ' = <b>' + rs(u * it.qty) + '</b> · India promotional price, door to door. Press <b>Get PI</b> for your proforma invoice.'
       : '<b class="in-price-tag">From ' + rs(from) + ' + GST</b> per lamp, by arc length. Press <b>Get PI</b>, enter the arc length and get your proforma invoice.';
     el.removeAttribute('data-add-quote'); el.removeAttribute('data-lf-add'); el.setAttribute('data-pi', ''); el.type = 'button';
   }
@@ -234,12 +239,14 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
     const show = () => {
       if (!PR) return;
       const v = val(), u = unit(v);
-      out.innerHTML = u ? '<b>' + rs(u * v.qty) + '</b> <small>' + rs(u) + ' × ' + v.qty + ' + GST</small><span>Dispatch from Korea on <b>' + day(new Date(Date.now() + DISPATCH_DAYS * 864e5)) + '</b></span>'
+      calc.querySelector('button[type=submit]').textContent = bulk(v) ? 'Get volume quote' : 'Get PI';
+      out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b> <small>' + rs(u) + ' × ' + v.qty + ' + GST</small><span>Dispatch from Korea on <b>' + day(new Date(Date.now() + DISPATCH_DAYS * 864e5)) + '</b></span>'
         : '<small>Enter the arc (lighted) length in mm.</small>';
     };
     calc.addEventListener('input', show); prices.then(show);
     calc.addEventListener('submit', e => {
       e.preventDefault(); const v = val();
+      if (bulk(v)) { location.href = '/en/?need=lamp&qty=' + v.qty + '#quote'; return; }
       if (!unit(v)) { calc.arc.focus(); return; }
       addItem({key: v.key, name: NAMES[v.key], need: 'lamp', model: '', qty: v.qty, arc: v.arc});
       openPI();
@@ -261,6 +268,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice};
     if (b.pin && !/^\d{6}$/.test(b.pin)) bad.push(f.elements.pin);
     if (b.gstin && !/^\d{2}[A-Z0-9]{13}$/i.test(b.gstin)) bad.push(f.elements.gstin);
     dlg.querySelectorAll('[data-qa]').forEach(x => { if (!(parseInt(x.value, 10) > 0)) bad.unshift(x); });
+    if (lamps.some(bulk)) { st.textContent = BULK() + ' Reduce the quantity to ' + PR.max_qty + ' per lamp for an instant PI, or send the quote request.'; return; }
     if (bad.length) { bad.forEach(x => x.classList.add('is-invalid')); st.textContent = 'Please check the fields marked in red (PIN code: 6 digits; arc length in mm).'; bad[0].focus(); return; }
     try { localStorage.setItem(BUYER, JSON.stringify(b)); } catch (_) {}
     btn.disabled = true; st.textContent = 'Preparing your PI…';

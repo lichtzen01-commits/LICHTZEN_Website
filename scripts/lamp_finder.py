@@ -289,7 +289,7 @@ def brand_list(lamps, equipment):
 def prices():
     sys.path.insert(0, os.path.join(ROOT, "scripts"))
     import india_pages as ip
-    return {"from_usd": ip.PRICE_FROM, "note": ip.PRICE_NOTE, "long": ip.PRICE_LONG}
+    return {"hg_from": ip.HG_FROM, "note": ip.PRICE_NOTE, "bands": ip.PRICE_BANDS}
 
 
 def build(site):

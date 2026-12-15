@@ -53,7 +53,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From about USD 80", "365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹9,900", "365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -302,31 +302,45 @@ def add_aka(s, key):
     return re.sub(r'(<script type="application/ld\+json">)(.*?)(</script>)', ld, s, flags=re.S)
 
 
-# Indicative lamp prices (2026-12-10, draft from recent export invoices, EXW Korea, USD per piece).
-# One place to change them. Sales confirms before the site goes live.
-PRICE_FROM = {"Hg": 80, "MH": 130}   # USD per piece, EXW Korea; the lamp finder reads this too
-PRICE_NOTE = "EXW Korea, per piece, excluding freight, import duty and GST. The exact price depends on length, power and quantity."
+# Indicative lamp prices (2026-12-15, set by sales): mercury lamps in ₹ by overall length, DAP India, per piece.
+# One place to change them; the lamp finder reads these too. Metal halide and gallium: quoted on request for now.
+HG_BANDS = [(100, 9900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (overall length from, mm), ₹
+
+
+def inr(n):
+    return f"₹{n:,}"   # all bands are under ₹1 lakh, so Western grouping equals Indian grouping
+
+
+HG_FROM = inr(HG_BANDS[0][1])
+PRICE_BANDS = "Mercury lamps by overall length: " + " · ".join(f"{mm:,} mm+ {inr(r)}" for mm, r in HG_BANDS) + "."
+PRICE_NOTE = ("Per lamp, delivered to your factory in India (DAP). Import duty and IGST are paid on arrival. "
+              "The exact price depends on power and quantity.")
 PRICES = {
-    "mercury-uv-lamp": "Mercury (Hg) replacement lamps from about USD 80",
-    "metal-halide-uv-lamp": "Metal halide (Fe) replacement lamps from about USD 130",
-    "gallium-uv-lamp": "Gallium (Ga) replacement lamps from about USD 130",
+    "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
+    "metal-halide-uv-lamp": "Metal halide (Fe) lamps: quoted in ₹ on request",
+    "gallium-uv-lamp": "Gallium (Ga) lamps: quoted in ₹ on request",
 }
-PRICE_LONG = "Long, high-power lamps (over 1 m) are typically USD 300–400."
 
 
 def price_top(key):
     """Price right under the product title, where a buyer looks first."""
     if key not in PRICES:
         return ""
-    usd = PRICE_FROM["Hg" if key == "mercury-uv-lamp" else "MH"]
-    return (f'<p class="in-price-top"><span class="in-price-tag">From about USD {usd}</span>'
-            f'<span>per lamp, EXW Korea · lamps over 1 m: USD 300–400 · '
+    if key != "mercury-uv-lamp":
+        return ('<p class="in-price-top"><span class="in-price-tag">Price in ₹ on request</span>'
+                '<span>delivered to India (DAP) · <a href="#details">Quote this model</a></span></p>')
+    rest = " · ".join(f"{mm:,} mm+ {inr(r)}" for mm, r in HG_BANDS[1:3])
+    return (f'<p class="in-price-top"><span class="in-price-tag">From {HG_FROM}</span>'
+            f'<span>per lamp, delivered to India (DAP) · {rest} · '
             f'<a href="#details">Quote this model</a></span></p>')
 
 
 def price_line(key):
-    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}. {PRICE_LONG} '
-            f'<small>{PRICE_NOTE} Exact quote within 1 business day.</small></p>') if key in PRICES else ""
+    if key not in PRICES:
+        return ""
+    bands = f" {PRICE_BANDS}" if key == "mercury-uv-lamp" else ""
+    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}.{bands} '
+            f'<small>{PRICE_NOTE} Exact quote within 1 business day.</small></p>')
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
 
@@ -536,7 +550,7 @@ FAQ_FINDER = [
     ("Does a match mean the lamp fits my machine?", "No. A match shows the record and where each value comes from. An engineer confirms the lamp for your machine before we quote."),
     ("My code is not listed. What now?", "Send photos of the label, the whole lamp, both ends and the machine nameplate. We identify the lamp from them and reply within 1 business day."),
     ("Which lamps are covered?", "Electrode-type UV curing lamps: mercury (Hg), metal halide (iron-doped) and gallium-doped lamps. UV LED, electrodeless, excimer and germicidal lamps are not matched here."),
-    ("How much does a replacement lamp cost?", "Indicative prices: mercury lamps from about USD 80 and metal halide or gallium lamps from about USD 130 per piece; long, high-power lamps are typically USD 300–400. " + PRICE_NOTE),
+    ("How much does a replacement lamp cost?", PRICE_BANDS + " Metal halide and gallium lamps are quoted on request. " + PRICE_NOTE),
 ]
 
 
@@ -580,7 +594,7 @@ def finder():
 <nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>UV Lamp Finder</span></nav>
 <span class="in-eyebrow">REPLACEMENT UV LAMPS</span><h1>UV Lamp Finder</h1>
 <p class="lf-lead">Type the code on your lamp, your machine model, or another supplier's part number. Or pick the manufacturer below.</p>
-<p class="lf-prices"><span class="in-price-tag">Mercury lamps from about USD 80</span><span class="in-price-tag">Metal halide and gallium from about USD 130</span><span class="lf-prices-note">per lamp, EXW Korea</span></p></div></section>
+<p class="lf-prices"><span class="in-price-tag">Mercury lamps from {HG_FROM}</span><span class="in-price-tag">Metal halide and gallium: price on request</span><span class="lf-prices-note">per lamp, delivered to India (DAP)</span></p></div></section>
 <section class="in-sec"><div class="container lf" data-lamp-finder="">
 <form class="lf-search" role="search"><label class="lf-label" for="lf-q">Lamp code, machine model or part number</label>
 <div class="lf-row"><input autocomplete="off" data-lf-q="" id="lf-q" placeholder="e.g. LH-250, H04-L41, ECS-4011GX" type="search"/><button class="button dark" type="submit">Search</button></div>
@@ -599,10 +613,10 @@ def finder():
 <div aria-live="polite" class="lf-results" data-lf-results=""></div>
 <aside class="lf-side"><h2>Can't find it?</h2><p>Send photos. An engineer identifies the lamp and replies within 1 business day.</p>{photo_guide()}
 <p><a class="button dark" href="/en/?need=lamp#quote">Send photos</a></p>
-<p class="in-price"><strong>Indicative prices:</strong> mercury lamps from about USD 80, metal halide and gallium lamps from about USD 130 per piece. {PRICE_LONG} <small>{PRICE_NOTE}</small></p></aside>
+<p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} Metal halide and gallium lamps are quoted on request. <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261210f"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261215a"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

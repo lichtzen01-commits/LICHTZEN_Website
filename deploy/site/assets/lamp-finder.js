@@ -106,12 +106,11 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 <button class="button dark" data-lf-add="" type="button">Get a quote</button></div></li>`;
   }
 
-  // Indicative price (EXW Korea, per lamp) from the build; another maker's lamp shows what we would quote instead.
+  // Indicative price (DAP India, per lamp) from the build; another maker's lamp shows what we would quote instead.
   function priceTag(l) {
-    const p = (db.prices || {}).from_usd || {};
-    const usd = l.ltz ? (l.family === 'Hg' ? p.Hg : l.family === 'MH' ? p.MH : null) : null;
-    if (usd) return `<p class="lf-price"><span class="in-price-tag">From about USD ${usd}</span><small>per lamp, EXW Korea · exact price by length, power and quantity</small></p>`;
-    return '<p class="lf-price"><small>LICHTZEN equivalent: price on request (mercury from about USD ' + (p.Hg || 80) + ', metal halide from about USD ' + (p.MH || 130) + ')</small></p>';
+    const p = db.prices || {}, hg = p.hg_from || '₹9,900';
+    if (l.ltz && l.family === 'Hg') return `<p class="lf-price"><span class="in-price-tag">From ${esc(hg)}</span><small>per lamp, delivered to India (DAP) · exact price by length, power and quantity</small></p>`;
+    return '<p class="lf-price"><small>LICHTZEN equivalent: price in ₹ on request (mercury lamps from ' + esc(hg) + ')</small></p>';
   }
 
   const BR = () => db.brands || [];
@@ -146,11 +145,11 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 
   // A manufacturer's lamps as a part-number table, like a replacement-lamp catalogue.
   function lampRow(l) {
-    const p = (db.prices || {}).from_usd || {}, usd = l.ltz ? (l.family === 'Hg' ? p.Hg : l.family === 'MH' ? p.MH : null) : null;
+    const hg = l.ltz && l.family === 'Hg' ? ((db.prices || {}).hg_from || '₹9,900') : null;
     const s = (l.specs || []).map(x => `${x.v} ${x.u}`).join(', ') || '—';
     return `<tr data-id="${esc(l.id)}"><th scope="row" data-l="Part number"><button class="lf-code-btn" data-lf-open="${esc(l.id)}" type="button">${esc(l.code)}</button></th>
 <td data-l="Lamp type">${esc(famLabel(l))}</td><td data-l="Specification">${esc(s)}</td>
-<td data-l="Price">${usd ? `<span class="lf-tprice">from USD ${usd}</span>` : 'On request'}</td>
+<td data-l="Price">${hg ? `<span class="lf-tprice">from ${esc(hg)}</span>` : 'On request'}</td>
 <td data-l="Qty"><input aria-label="Quantity for ${esc(l.code)}" inputmode="numeric" min="1" name="qty" type="number" value="1"/></td>
 <td><button class="button dark lf-tbtn" data-lf-add="" type="button">Get a quote</button></td></tr>`;
   }
@@ -168,9 +167,9 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 <div class="lf-brand-head"><h2>${flagImg(b)}${esc(b.name)} ${b.id === 'lichtzen' ? 'UV lamps' : 'replacement lamps'}</h2><p>${esc(b.kind)}${where.length ? ' · ' + esc(where[0]) : ''}${b.src.filter(srcOf).length ? ' · Seen in: ' + b.src.filter(srcOf).map(srcLink).join(', ') : ''}</p></div>`;
     if (lamps.length) {
       h += `<div class="lf-tfilter"><label for="lf-tf">Filter ${lamps.length} part numbers</label><input data-lf-tf="" id="lf-tf" placeholder="e.g. 250, H08" type="search"/></div>
-<div class="lf-twrap"><table class="lf-table"><thead><tr><th scope="col">Part number</th><th scope="col">Lamp type</th><th scope="col">Specification</th><th scope="col">Price (EXW, per lamp)</th><th scope="col">Qty</th><th scope="col"><span class="sr-only">Quote</span></th></tr></thead>
+<div class="lf-twrap"><table class="lf-table"><thead><tr><th scope="col">Part number</th><th scope="col">Lamp type</th><th scope="col">Specification</th><th scope="col">Price (DAP India, per lamp)</th><th scope="col">Qty</th><th scope="col"><span class="sr-only">Quote</span></th></tr></thead>
 <tbody>${lamps.map(lampRow).join('')}</tbody></table></div>
-<p class="lf-note">Prices are indicative, EXW Korea, excluding freight and duties; the exact price depends on length, power and quantity. Click a part number for its specifications and sources.</p>`;
+<p class="lf-note">Prices are indicative, per lamp delivered to India (DAP); import duty and IGST are paid on arrival. Mercury lamps are priced by overall length; the exact price depends on power and quantity. Click a part number for its specifications and sources.</p>`;
     }
     if (eqs.length) h += `<h3 class="lf-sub">${esc(b.name)} machines</h3><ul class="lf-list">` + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + '</ul>';
     if (!lamps.length && !eqs.length) {

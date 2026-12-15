@@ -108,9 +108,13 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 
   // Indicative price (DAP India, per lamp) from the build; another maker's lamp shows what we would quote instead.
   function priceTag(l) {
-    const p = db.prices || {}, hg = p.hg_from || '₹9,900';
-    if (l.ltz && l.family === 'Hg') return `<p class="lf-price"><span class="in-price-tag">From ${esc(hg)}</span><small>per lamp, delivered to India (DAP) · exact price by length, power and quantity</small></p>`;
-    return '<p class="lf-price"><small>LICHTZEN equivalent: price in ₹ on request (mercury lamps from ' + esc(hg) + ')</small></p>';
+    const p = db.prices || {}, hg = p.hg_from || '₹9,900', mh = p.mh_from || '₹12,900', from = fromPrice(l);
+    if (from) return `<p class="lf-price"><span class="in-price-tag">From ${esc(from)}</span><small>per lamp, delivered to India (DAP) · exact price by length, power and quantity</small></p>`;
+    return '<p class="lf-price"><small>LICHTZEN equivalent: quoted in ₹ (mercury lamps from ' + esc(hg) + ', metal halide and gallium from ' + esc(mh) + ')</small></p>';
+  }
+  function fromPrice(l) {
+    const p = db.prices || {};
+    return l.ltz ? (l.family === 'Hg' ? p.hg_from || '₹9,900' : l.family === 'MH' ? p.mh_from || '₹12,900' : null) : null;
   }
 
   const BR = () => db.brands || [];
@@ -145,7 +149,7 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 
   // A manufacturer's lamps as a part-number table, like a replacement-lamp catalogue.
   function lampRow(l) {
-    const hg = l.ltz && l.family === 'Hg' ? ((db.prices || {}).hg_from || '₹9,900') : null;
+    const hg = fromPrice(l);
     const s = (l.specs || []).map(x => `${x.v} ${x.u}`).join(', ') || '—';
     return `<tr data-id="${esc(l.id)}"><th scope="row" data-l="Part number"><button class="lf-code-btn" data-lf-open="${esc(l.id)}" type="button">${esc(l.code)}</button></th>
 <td data-l="Lamp type">${esc(famLabel(l))}</td><td data-l="Specification">${esc(s)}</td>
@@ -169,7 +173,7 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
       h += `<div class="lf-tfilter"><label for="lf-tf">Filter ${lamps.length} part numbers</label><input data-lf-tf="" id="lf-tf" placeholder="e.g. 250, H08" type="search"/></div>
 <div class="lf-twrap"><table class="lf-table"><thead><tr><th scope="col">Part number</th><th scope="col">Lamp type</th><th scope="col">Specification</th><th scope="col">Price (DAP India, per lamp)</th><th scope="col">Qty</th><th scope="col"><span class="sr-only">Quote</span></th></tr></thead>
 <tbody>${lamps.map(lampRow).join('')}</tbody></table></div>
-<p class="lf-note">Prices are indicative, per lamp delivered to India (DAP); import duty and IGST are paid on arrival. Mercury lamps are priced by overall length; the exact price depends on power and quantity. Click a part number for its specifications and sources.</p>`;
+<p class="lf-note">Prices are indicative, per lamp delivered to India (DAP); import duty and IGST are paid on arrival. Lamps are priced by overall length; the exact price depends on power and quantity. Click a part number for its specifications and sources.</p>`;
     }
     if (eqs.length) h += `<h3 class="lf-sub">${esc(b.name)} machines</h3><ul class="lf-list">` + eqs.map(e => equipmentCard(e, 'Machine by ' + b.name)).join('') + '</ul>';
     if (!lamps.length && !eqs.length) {

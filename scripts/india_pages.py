@@ -100,7 +100,7 @@ FAQ_HOME = [
     ("What do you need from us for a quote?",
      "Your material, the ink or coating, web or part width, line speed, the space available, your power supply and, if possible, photos or drawings of the line."),
     ("How do you work with customers outside Korea?",
-     "Our international sales engineers reply in English by email. LICHTZEN has supplied customers in 39 countries since the company was founded in 1995."),
+     "Our international sales engineers reply in English by email, and our service team in India supports you after delivery. Orders for India can be delivered within 2 weeks. LICHTZEN has supplied customers in 39 countries since the company was founded in 1995."),
 ]
 
 FAQ_LABEL = [
@@ -442,8 +442,8 @@ def home():
                           [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div><strong>{t}</strong><span>{s}</span></div>' for t, s in [
-        ("Since 1995", "UV equipment and light sources, Korea"), ("Made in-house", "UV and IR lamps, UV LED modules"),
-        ("Free sample test", "On your material, before you decide"), ("ISO 9001 · 14001", "Quality and environmental management")])
+        ("Service team in India", "Local engineers support you after delivery"), ("Delivery in 2 weeks", "To India, from our factory in Korea"),
+        ("Supplied in India", "Systems and lamps for Indian customers"), ("ISO 9001 · 14001", "Quality and environmental management")])
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td>{s}</td><td>{w}</td><td>{z}</td><td>{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
@@ -470,7 +470,7 @@ def home():
 {proof_strip()}
 <section class="in-sec in-sec-alt" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
-                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Free sample test and quote by email.",
+                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, delivery in 2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
 
 

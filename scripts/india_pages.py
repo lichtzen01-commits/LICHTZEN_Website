@@ -19,8 +19,8 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261215a" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261210c"></script>'
+CSS = '<link href="/assets/india.css?v=20261215b" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261215a"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -150,7 +150,10 @@ def india_strip():
         ("Lamps in 1 week.", "One replacement lamp, from our factory in Korea to India. Other orders within 2 weeks."),
         ("Supplied in India.", "Already delivered to customers in India."),
         ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms."),
-        ("Warranty.", "Mercury UV lamps: 1,000 operating hours.")])
+        ("Warranty.", "Mercury UV lamps: 1,000 operating hours."),
+        ("Orders over ₹1 lakh.", "Certificate of origin included: 0% import duty under the India–Korea CEPA (IGST 18% still applies, creditable)."),
+        ("Orders over ₹5 lakh.", "Wooden crate packing free."),
+        ("Regular orders.", "We keep your lamps in stock for faster dispatch, with after-sales service and technical advice for the machines you run.")])
     return (f'<section class="in-sec in-sec-alt" id="india"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR INDIA</span>'
             f'<h2>Working with Indian manufacturers.</h2></div><div class="in-india"><figure class="in-proof-fig">{pic}'
             f'<figcaption>ICCK Business Awards 2026: Semiconductor &amp; Advanced Manufacturing award, organised by the Indian Chamber of Commerce in Korea. '

@@ -236,6 +236,7 @@
 .in-cart-x{width:34px;height:34px;border:0;background:none;font-size:20px;color:#55606c;cursor:pointer}
 .in-cart-panel p{margin:8px 0 0;font-size:13px;color:#55606c}
 .in-cart-go{display:block;text-align:center}
+.in-cart-panel .in-cart-perk{padding:8px 10px;border-radius:8px;background:#eef6e4;color:#2f4a1a}
 .in-cart-float{position:fixed;top:12px;right:12px;z-index:60}
 @media (max-width:700px){.in-cart-panel{position:fixed;top:70px;right:12px;left:12px;width:auto}}
 .in-aka{margin:6px 0 0;font-size:15px;color:#55606c}

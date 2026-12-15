@@ -3,7 +3,7 @@
   "delivery": "1–2 weeks",
   "valid_days": 30,
   "mercury": [
-    {"arc_from_mm": 100, "inr": 10900},
+    {"arc_from_mm": 100, "inr": 9900},
     {"arc_from_mm": 500, "inr": 14900},
     {"arc_from_mm": 1000, "inr": 19900},
     {"arc_from_mm": 1500, "inr": 24900},

@@ -108,13 +108,13 @@ ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="
 
   // Indicative price (DAP India, per lamp) from the build; another maker's lamp shows what we would quote instead.
   function priceTag(l) {
-    const p = db.prices || {}, hg = p.hg_from || '₹9,900', mh = p.mh_from || '₹12,900', from = fromPrice(l);
+    const p = db.prices || {}, hg = p.hg_from || '₹10,900', mh = p.mh_from || '₹12,900', from = fromPrice(l);
     if (from) return `<p class="lf-price"><span class="in-price-tag">From ${esc(from)}</span><small>per lamp, delivered to India (DAP) · exact price by length, power and quantity</small></p>`;
     return '<p class="lf-price"><small>LICHTZEN equivalent: quoted in ₹ (mercury lamps from ' + esc(hg) + ', metal halide and gallium from ' + esc(mh) + ')</small></p>';
   }
   function fromPrice(l) {
     const p = db.prices || {};
-    return l.ltz ? (l.family === 'Hg' ? p.hg_from || '₹9,900' : l.family === 'MH' ? p.mh_from || '₹12,900' : null) : null;
+    return l.ltz ? (l.family === 'Hg' ? p.hg_from || '₹10,900' : l.family === 'MH' ? p.mh_from || '₹12,900' : null) : null;
   }
 
   const BR = () => db.brands || [];

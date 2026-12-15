@@ -19,7 +19,7 @@ import sys
 from urllib.parse import urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261215c" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216a" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261215c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -53,7 +53,7 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹9,900", "365 nm centre", "50–200 W/cm", "Custom length"],
+    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["From ₹10,900", "365 nm centre", "50–200 W/cm", "Custom length"],
      "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
@@ -304,7 +304,7 @@ def add_aka(s, key):
 
 # Indicative lamp prices (2026-12-15, set by sales): ₹ by arc (lighted) length, DAP India, per piece.
 # One place to change them; the lamp finder reads these too. Metal halide and gallium: mercury +30%, rounded to ...900.
-HG_BANDS = [(100, 9900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (arc length from, mm), ₹
+HG_BANDS = [(100, 10900), (500, 14900), (1000, 19900), (1500, 24900), (2000, 29900)]  # (arc length from, mm), ₹
 MH_BANDS = [(100, 12900), (500, 18900), (1000, 25900), (1500, 31900), (2000, 38900)]  # metal halide and gallium
 
 
@@ -484,7 +484,7 @@ def home():
     proof = "".join(f'<div><strong>{t}</strong><span>{s}</span></div>' for t, s in [
         ("Service team in India", "Local engineers support you after delivery"), ("Lamps in 1 week", "One replacement lamp, from Korea to India"),
         ("Supplied in India", "Delivered to customers in India"), ("ISO 9001 · 14001", "Quality and environmental management")])
-    specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td>{s}</td><td>{w}</td><td>{z}</td><td>{o}</td></tr>' for n, l, s, w, z, o in SPECS)
+    specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span>UV curing · IR drying systems and lamps, made in Korea since 1995</span>
@@ -502,7 +502,7 @@ def home():
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
 <div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div></section>
 <section class="in-sec" id="specs"><div class="in-head"><span class="in-eyebrow">QUICK SPECS</span><h2>Ranges we build to</h2></div>
-<div class="in-table-wrap"><table class="in-table"><thead><tr><th scope="col">Product</th><th scope="col">Source</th><th scope="col">Wavelength</th><th scope="col">Size</th><th scope="col">Output</th></tr></thead><tbody>{specs}</tbody></table></div>
+<div class="in-table-wrap"><table class="in-table in-specs"><thead><tr><th scope="col">Product</th><th scope="col">Source</th><th scope="col">Wavelength</th><th scope="col">Size</th><th scope="col">Output</th></tr></thead><tbody>{specs}</tbody></table></div>
 <p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting.</p></section>
 </div>{quote_form()}</div>
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
@@ -619,7 +619,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261215c"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261215d"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

@@ -98,7 +98,7 @@
 .in-india{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
 .in-india-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
 .in-india-list li{padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--in-r);font-size:15.5px;color:var(--muted)}
-.in-tier-h{margin:36px 0 12px;font-size:20px}
+.in-page .in-tier-h{margin:36px 0 12px;font-size:20px}
 .in-tiers{background:#fff;min-width:0}
 .in-tiers td:last-child{white-space:nowrap;font-weight:700;color:var(--ink)}
 .in-india-list strong{color:var(--ink,#13202a)}
@@ -379,3 +379,6 @@
 .lf-table tr[hidden]{display:none!important}
 @media (min-width:561px){.lf-az{flex-wrap:nowrap;justify-content:space-between}.lf-az a,.lf-az span{min-width:0;flex:1 1 0;max-width:34px;font-size:13px}}
 .lf-brand-head{flex-direction:column;align-items:flex-start}.lf-brand-head p{flex:none}
+
+/* Phones: the 5-column spec table becomes one card per product instead of a sideways scroll that cuts text off. */
+@media(max-width:600px){.in-specs{min-width:0}.in-specs thead{display:none}.in-specs tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}.in-specs tbody tr:last-child{border-bottom:0}.in-specs th,.in-specs td{display:block;padding:2px 0;border:0}.in-specs th{margin-bottom:4px}.in-specs td::before{content:attr(data-l) ": ";color:var(--muted)}}

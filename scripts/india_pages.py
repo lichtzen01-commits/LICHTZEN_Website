@@ -198,7 +198,7 @@ def quote_form():
 <label class="in-consent"><input id="in-consent" name="consent" required="" type="checkbox" value="1"/><span>I agree to the collection and use of personal information to answer my inquiry. <a href="/en/privacy/">View details</a></span></label>
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
-<div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in USD with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
+<div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in Indian rupees (₹) or USD, as you prefer, with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
 <div class="in-done" hidden=""><strong>Thank you.</strong><p>Your receipt number is <b data-ref=""></b>. An engineer will reply to your email within 1 business day (Korea time).</p></div>
 </form><div class="in-quote-alt"><a href="{WA}">WhatsApp {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
 

@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216q" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216h"></script>'
+CSS = '<link href="/assets/india.css?v=20261216r" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216i"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -365,15 +365,14 @@ def price_top(key):
         return ""
     bands = BANDS[key]
     return (f'<p class="in-price-top"><span class="in-price-tag">From {inr(bands[0][1])} + GST</span>'
-            f'<span>{DOOR} (DAP) · lamps to India in {DELIVERY} · {bands_text(bands[1:3])} · '
-            f'<a href="#details">Quote this model</a></span></p>')
+            f'<span>Door to door · {DELIVERY} · <a href="#details">Quote this model</a></span></p>')
 
 
 def price_line(key):
     if key not in PRICES:
         return ""
-    return (f'<p class="in-price"><strong>Indicative price:</strong> {PRICES[key]}. By arc length: {bands_text(BANDS[key])}. '
-            f'<small>{PRICE_NOTE} Exact quote within 1 business day.</small></p>')
+    return (f'<p class="in-price"><span class="in-price-tag">From {inr(BANDS[key][0][1])} + GST</span> '
+            f'<small>By arc length: {bands_text(BANDS[key])}. Door to door, India only.</small></p>')
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
 
@@ -484,11 +483,11 @@ def quote_links(site):
         hint = ('Not listed? Search any lamp code in the <a href="/en/lamp-finder/">Lamp Finder</a>, or send a photo of the old lamp and its nameplate.' if need == "lamp"
                 else "Need another length or output? Tell us your width and line speed.")
         block = (f'<div class="in-modelq" data-qkey="{key}" data-qname="{e(name)}" data-qneed="{need}">'
-                 f'<form action="/en/#quote" class="in-modelq-form" method="get">'
+                 f'<form action="/en/#quote" class="in-modelq-form" method="get" novalidate="">'
                  f'<strong class="in-modelq-title">{"Quote this model" if models else "Quote this product"}</strong>'
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
-                 + (f'<label>Arc length <input inputmode="numeric" min="1" max="3000" name="arc" placeholder="mm" type="number"/> mm</label>' if key in BANDS and not models else "")
+                 + (f'<label>Arc length <input inputmode="numeric" min="50" max="3000" name="arc" placeholder="mm" step="50" type="number"/> mm</label>' if key in BANDS and not models else "")
                  + f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
                  f'<button class="button dark" data-add-quote="" type="submit">Get Best Price</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
@@ -568,8 +567,8 @@ def home():
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
-    main = f'''<div class="in-util"><div class="container"><span>UV curing · IR drying systems and lamps, made in Korea since 1995</span>
-<span class="in-util-links"><a href="mailto:{MAIL}">{MAIL}</a><a href="{PROFILE}">Company profile (PDF)</a><a href="/en/lamp-finder/">Lamp Finder</a><a href="#quote">Get Best Price</a></span></div></div>
+    main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
+<span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a><a class="in-util-cta" href="#quote">Get a quote<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div></div>
 <section class="in-hero"><div class="container in-hero-grid"><div>
 <span class="in-eyebrow">UV CURING · IR DRYING · LIGHT SOURCES</span>
 <h1>Curing and drying systems, engineered for your production line.</h1>
@@ -582,11 +581,11 @@ def home():
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <section class="in-calc" aria-labelledby="in-calc-h"><div class="container"><div class="in-calc-head"><h2 id="in-calc-h">Instant lamp price</h2>
 <span>India promotional price · door to door to your factory · + GST</span></div>
-<form class="in-calc-form" data-in-calc=""><label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
+<form class="in-calc-form" data-in-calc="" novalidate=""><label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
 <option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
-<label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="1" name="arc" type="number" value="500"/></label>
+<label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="50" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Quantity</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
-<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Get PI</button></form></div></section>
+<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form></div></section>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
 <div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div></section>

@@ -212,7 +212,7 @@ collections:
   # ------------------------------------------------------------------ 전시회 목록
   - name: prices
     label: 인도 램프 가격표
-    description: 인도용 영어 사이트(/en/)의 램프 가격과 PI(견적 송장)에 쓰이는 금액입니다. 루피(₹), 1개, 인도 공장까지 door to door, GST 별도.
+    description: 인도용 영어 사이트(/en/)의 램프 가격(바로 보이는 가격)에 쓰이는 금액입니다. 루피(₹), 1개, 인도 공장까지 door to door, GST 별도.
     editor:
       preview: false
     files:
@@ -222,8 +222,7 @@ collections:
         fields:
           - { name: note, label: 메모, widget: hidden }
           - { name: delivery, label: 인도 도착 기간 (영어), widget: string, hint: "예: 1–2 weeks. 홈페이지 배지에 그대로 나옵니다." }
-          - { name: valid_days, label: PI 유효 기간(일), widget: number, value_type: int, min: 1 }
-          - { name: online_max_qty, label: 바로 가격·PI 최대 수량(램프 종류별, 넘으면 대량 견적 안내), widget: number, value_type: int, min: 1 }
+          - { name: online_max_qty, label: 홈페이지에 바로 보이는 가격의 최대 수량(램프 종류별, 넘으면 대량 견적 안내), widget: number, value_type: int, min: 1 }
           - name: mercury
             label: 수은(Hg) 램프 — 발광장 구간별 가격
             widget: list

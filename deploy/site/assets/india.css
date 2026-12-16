@@ -22,11 +22,15 @@
 .in-page .in-more{margin-top:24px}
 
 /* utility bar + hero */
-.in-util{background:var(--navy);color:#cfd8d4;font-size:13px}
-.in-util .container{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
-.in-util-links{display:flex;gap:22px;flex-wrap:wrap}
-.in-util a{color:#fff;text-decoration:none}
-.in-util a:hover{text-decoration:underline}
+.in-util{background:var(--navy);color:#cfd8d4;font-size:14px}
+.in-util .container{display:flex;justify-content:space-between;align-items:center;gap:12px 16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.in-util-tag b{color:#9fd36a;font-weight:700;margin-right:6px}
+.in-util-links{display:flex;gap:8px;flex-wrap:wrap}
+.in-util a{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;color:#fff;font-weight:600;text-decoration:none;transition:background .15s,border-color .15s}
+.in-util a:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+.in-util a:focus-visible{outline:2px solid #9fd36a;outline-offset:2px}
+.in-util a.in-util-cta{background:var(--green);border-color:var(--green);color:#10200a}
+.in-util a.in-util-cta:hover{filter:brightness(1.08)}
 .in-hero{background:var(--paper);padding:clamp(40px,6vw,80px) 0}
 .in-hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(28px,4vw,56px);align-items:center}
 .in-page .in-lead{font-size:clamp(17px,1.4vw,19px);color:var(--muted);margin:20px 0 28px;max-width:600px}
@@ -395,22 +399,6 @@
 .in-qtotal small{flex-basis:100%;color:var(--muted);font-size:12px}
 .in-qtotal button[disabled]{opacity:.45;cursor:not-allowed}
 /* proforma invoice dialog (2026-12-16) */
-.in-pi{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);border:0;border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(0,0,0,.25);color:var(--ink)}
-.in-pi::backdrop{background:rgba(16,29,36,.55)}
-.in-pi h2{font-size:22px;margin:0 32px 8px 0}
-.in-pi-x{position:absolute;top:12px;right:14px;border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:var(--muted)}
-.in-pi-lead{margin:0 0 12px;font-size:15px}
-.in-pi-lines{list-style:none;margin:0;padding:0}
-.in-pi-lines li{padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
-.in-pi-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px;margin-top:14px}
-.in-pi-grid label{display:flex;flex-direction:column;gap:4px;font-size:13px;color:var(--muted)}
-.in-pi-grid input{padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:15px;color:var(--ink)}
-.in-pi .is-invalid{border-color:#b42318;outline:1px solid #b42318}
-.in-pi-wide{grid-column:1/-1}
-.in-pi-note{font-size:12px;color:var(--muted);margin:10px 0 0}
-.in-pi-status{min-height:1.2em;font-size:14px;margin:10px 0}
-.in-pi-act{display:flex;gap:10px;flex-wrap:wrap}
-@media(max-width:600px){.in-pi{padding:18px}.in-pi-grid{grid-template-columns:1fr}}
 /* proof bar pictures (2026-12-16): centred cells, larger drawings with motion */
 .in-proofbar .container>div,.in-proofbar .container>div:first-child{padding:26px 16px 24px;text-align:center}
 .in-proofbar .in-pb-ic{display:block;width:100%;max-width:200px;height:auto;aspect-ratio:144/88;margin:0 auto 12px;color:#9fd067;overflow:visible}
@@ -470,3 +458,6 @@
 @media(max-width:900px){.in-calc-form{grid-template-columns:1fr 1fr 1fr}.in-calc-out{grid-column:1/-1}.in-calc-form .in-btn{grid-column:1/-1}}
 @media(max-width:600px){.in-calc-form{grid-template-columns:1fr 1fr}.in-calc-form label:first-child{grid-column:1/-1}}
 .in-calc-form>*{min-width:0}.in-calc-form select,.in-calc-form input{width:100%}
+/* First screen (2026-12-16): the hero fills the viewport under the header and utility bar, so the dark proof bar starts below the fold. */
+@media(min-width:901px){.in-hero{min-height:calc(100svh - 146px);display:flex;align-items:center}.in-hero>.container{width:100%}}
+@media(max-width:640px){.in-util a:not(.in-util-cta):not([href*="lamp-finder"]){display:none}.in-util .container{justify-content:center}}

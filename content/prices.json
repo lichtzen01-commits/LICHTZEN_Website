@@ -2,7 +2,7 @@
   "note": "인도용 램프 판매가(루피, 1개, 인도 공장까지 door to door, GST 별도). 발광장(arc length) 구간별. 관리 화면에서 고치면 홈페이지 가격과 견적서 PDF가 함께 바뀝니다.",
   "delivery": "1–2 weeks",
   "valid_days": 30,
-  "online_max_qty": 2,
+  "online_max_qty": 4,
   "mercury": [
     {"arc_from_mm": 100, "inr": 9900},
     {"arc_from_mm": 500, "inr": 14900},

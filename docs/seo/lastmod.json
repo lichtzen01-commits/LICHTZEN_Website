@@ -40,7 +40,7 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/en/": {
-"hash": "20e2fc7b8f309eae",
+"hash": "2648e4e6d2e5c897",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/company/": {
@@ -80,31 +80,47 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/en/engineering/": {
-"hash": "65b962b730cae8a5",
-"date": "2026-12-15"
+"hash": "c3cd581a4d767099",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/exhibitions/": {
-"hash": "56ae441bf036915e",
-"date": "2026-12-15"
+"hash": "10a6e80bf14fe989",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/industries/automotive/": {
-"hash": "e91b0fd63d0b2ce9",
+"hash": "ac6ebdcf8724aca7",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/industries/display/": {
-"hash": "e9d91e35c95903ae",
+"hash": "19489d52adca9174",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/industries/semiconductor/": {
-"hash": "6c38be7390d2f084",
+"hash": "4c7b0a864c4b9593",
+"date": "2026-12-16"
+},
+"https://www.lichtzen.com/en/knowledge/": {
+"hash": "8bdbe457080ceba2",
+"date": "2026-12-16"
+},
+"https://www.lichtzen.com/en/knowledge/choose-replacement-uv-lamp/": {
+"hash": "edcef39c91b821e7",
+"date": "2026-12-16"
+},
+"https://www.lichtzen.com/en/knowledge/mercury-vs-led-uv-label-printing/": {
+"hash": "186b0e3a2c76b5a2",
+"date": "2026-12-16"
+},
+"https://www.lichtzen.com/en/knowledge/uv-lamp-life-replacement/": {
+"hash": "905eb2fe621073e1",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/label-printing/": {
-"hash": "f18aa93a9a263cc8",
+"hash": "df20498563b56dde",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/lamp-finder/": {
-"hash": "80fe36e9bb200883",
+"hash": "5cc8ea3c5c9efbd5",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/lamp/": {
@@ -116,8 +132,8 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/en/news/icck-business-awards-2026/": {
-"hash": "e669e9b36039720c",
-"date": "2026-12-15"
+"hash": "9b1080a96537936e",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/news/medical-infection-control-exhibition-2026/": {
 "hash": "3867390c07749848",
@@ -300,12 +316,12 @@
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/products/wonder-ray-254nm/": {
-"hash": "b7d8710d8c639633",
+"hash": "480516572371b1cf",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/projects/": {
-"hash": "281b4b5c1270c1b1",
-"date": "2026-12-15"
+"hash": "a74c3a461ef26d40",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/resources/": {
 "hash": "4ef8f0ab74d73445",
@@ -348,28 +364,28 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/en/uvc-disinfection/": {
-"hash": "d4d8f1d28dc0f653",
-"date": "2026-12-15"
+"hash": "942f0c2a3daac8b7",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/uvc-disinfection/applications/": {
-"hash": "675ac7bcbbeaa3e5",
-"date": "2026-12-15"
+"hash": "fcc3d8786f1b45a5",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/uvc-disinfection/evidence/": {
-"hash": "38264221bcb205c4",
-"date": "2026-12-15"
+"hash": "e8f3cb1a08585542",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/engineering/": {
 "hash": "1f53d442afd85b8a",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/": {
-"hash": "5ee8a2ac45af7646",
-"date": "2026-12-15"
+"hash": "2fe2cfd207e95dd0",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/company/": {
-"hash": "53410bc2d332ad5b",
-"date": "2026-12-15"
+"hash": "983fafe348be2acf",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/company/careers/": {
 "hash": "88f836ebe642f715",
@@ -388,8 +404,8 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/company/location/": {
-"hash": "b16b4f7b41e4e30f",
-"date": "2026-12-15"
+"hash": "8e8b4424061db4f6",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/company/organization/": {
 "hash": "c6cd68d9d11138ee",
@@ -400,16 +416,16 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/conveyors/": {
-"hash": "2108d58e49c1113f",
-"date": "2026-12-15"
+"hash": "78ca2dc42e5f5a53",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/engineering/": {
-"hash": "5fb1044d4aec4c02",
-"date": "2026-12-15"
+"hash": "a97afb82b4ba6c1e",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/exhibitions/": {
-"hash": "ea631c62b46b662d",
-"date": "2026-12-15"
+"hash": "8d0dcfdf4df6bdf0",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/lamp/": {
 "hash": "16ef823afe5acb03",
@@ -420,20 +436,20 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/news/icck-business-awards-2026/": {
-"hash": "7854b8862e6e6019",
-"date": "2026-12-15"
+"hash": "5ecc46a915385edd",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/news/medical-infection-control-exhibition-2026/": {
-"hash": "8d76b0a6128a93d3",
-"date": "2026-12-15"
+"hash": "7cb9474251d266b5",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/news/uvc-product-brochures/": {
 "hash": "be6425b3129f808a",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/privacy/": {
-"hash": "370a4422083df1bc",
-"date": "2026-12-15"
+"hash": "81d13cbe98cf51c7",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/": {
 "hash": "0c5d32aed28a1ce3",
@@ -444,56 +460,56 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/bonding-uv-system/": {
-"hash": "ba7e595d0ee837b0",
-"date": "2026-12-15"
+"hash": "2539b725c2dad12c",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/camera-module-bonding/": {
-"hash": "e7d06288084086cd",
-"date": "2026-12-15"
+"hash": "ea5d94b9c10e5d26",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/capillary-gl-lamps/": {
-"hash": "8902f26d9a538da3",
-"date": "2026-12-15"
+"hash": "e1936bd0939e92a0",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/compact-uv-system/": {
-"hash": "de699933921e6ec9",
-"date": "2026-12-15"
+"hash": "13fb3f854b5945e9",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/conveyor/": {
-"hash": "d00d0d5addabb30b",
-"date": "2026-12-15"
+"hash": "66968ab63082296c",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/display-printing-uv/": {
 "hash": "a9941c3016c65dbf",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/double-sided-pcb-uv/": {
-"hash": "8939e84c2190024b",
-"date": "2026-12-15"
+"hash": "fc2f07d89c8b637f",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/exposure-lamps/": {
 "hash": "8ecf9d9949618e2b",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/far-uvc-222nm/": {
-"hash": "0b50d9152fba1a24",
-"date": "2026-12-15"
+"hash": "24d07c6618fda383",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/far-uvc-lamps/": {
 "hash": "d802c38cfbb5a448",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/film-print-coating/": {
-"hash": "3382e55c5cb93e2b",
-"date": "2026-12-15"
+"hash": "69594285336f2b5b",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/gallium-uv-lamp/": {
-"hash": "5e5d442ab300d8df",
-"date": "2026-12-15"
+"hash": "fbad49a0e44b462d",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/handheld-uv-curing/": {
-"hash": "3b583ba3f530f777",
-"date": "2026-12-15"
+"hash": "e09236086b48f008",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/laboratory-uv-system/": {
 "hash": "aa504de004f9185e",
@@ -504,12 +520,12 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/linear-uv-led/": {
-"hash": "cfde4f6c39a9c7b4",
-"date": "2026-12-15"
+"hash": "3626cc9c3ffc51cc",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/low-temperature-uv-system/": {
-"hash": "e64f428141061382",
-"date": "2026-12-15"
+"hash": "50ec804fb14f2c24",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/mercury-uv-lamp/": {
 "hash": "e548d888c7ea6a24",
@@ -520,72 +536,72 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/mir-drying-systems/": {
-"hash": "e11e9ea4ffd4a2e4",
-"date": "2026-12-15"
+"hash": "1f98ec4d2339578b",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/mir-lamps/": {
 "hash": "1e79555f9dfcbd62",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/nir-lamps/": {
-"hash": "cd2520e7d94d950f",
-"date": "2026-12-15"
+"hash": "aee798465656ae33",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/oled-amoled-uv-system/": {
-"hash": "59830e030adc35d6",
-"date": "2026-12-15"
+"hash": "f39d62f60752e3de",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/pcb-print-coating/": {
-"hash": "46858af89a2011e1",
-"date": "2026-12-15"
+"hash": "bd4520c17a1f596a",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/roll-coater-uv-system/": {
-"hash": "b62842cbc2465ddf",
-"date": "2026-12-15"
+"hash": "069820edeac8d083",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/roll-surface-treatment/": {
-"hash": "5a3e4e015edb0a21",
-"date": "2026-12-15"
+"hash": "3a11a1036fb6ef1b",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/roll-to-roll-uv-system/": {
-"hash": "aa96daef40d914f4",
-"date": "2026-12-15"
+"hash": "2fc280d292bde034",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/solar-cell-uv-system/": {
-"hash": "cff0df9b0d1b1f9a",
-"date": "2026-12-15"
+"hash": "211b0cce4638f505",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/spot-led-applications/": {
 "hash": "d6c177ee9a3f1c7c",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/spot-uv-curing/": {
-"hash": "00d8b9a294f11f3c",
-"date": "2026-12-15"
+"hash": "aba54f283b8536f6",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/spot-uv-led/": {
-"hash": "7e3ea6e29e6c6931",
-"date": "2026-12-15"
+"hash": "1fe767fa374673b2",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/three-dimensional-uv/": {
-"hash": "ca5126b3a290262d",
-"date": "2026-12-15"
+"hash": "2cfdcc69ba08105b",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/uv-cleaning-lamps/": {
-"hash": "b6cfb7f552c2cb5b",
-"date": "2026-12-15"
+"hash": "af8c8fcb237b274f",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/uv-filters/": {
-"hash": "7baf73bd59c8cb87",
-"date": "2026-12-15"
+"hash": "57f253c3ff298a3b",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/uv-lamp-applications/": {
 "hash": "278bc4ef000b6d57",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/uv-module-system/": {
-"hash": "7e58810fb5ae2a68",
-"date": "2026-12-15"
+"hash": "72a1f9314c651dde",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/uv-power-supplies/": {
 "hash": "6d519d04bd5f09a2",
@@ -596,28 +612,28 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/products/wafer-tape-remover/": {
-"hash": "59866ed06df3e94a",
-"date": "2026-12-15"
+"hash": "00415f0ace1918ec",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/water-treatment-lamps/": {
-"hash": "70cc1c6fc3f72409",
-"date": "2026-12-15"
+"hash": "cce3b92937e7218d",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/products/wonder-ray-254nm/": {
-"hash": "9271203161d609b8",
-"date": "2026-12-15"
+"hash": "1c6a6edc2879fa62",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/projects/": {
-"hash": "246583599d5db63b",
-"date": "2026-12-15"
+"hash": "05a028038bf92063",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/resources/": {
 "hash": "9741cec93d3c664d",
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/selection-guide/": {
-"hash": "5af1042816ad81de",
-"date": "2026-12-15"
+"hash": "3b6bcca7ddde7702",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/solutions/": {
 "hash": "b90a5e1b19e86f7d",
@@ -652,16 +668,16 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/es/uvc-disinfection/": {
-"hash": "53a0541e18d9c71e",
-"date": "2026-12-15"
+"hash": "07643a58d0d81273",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/uvc-disinfection/applications/": {
-"hash": "4e179e68f3bee606",
-"date": "2026-12-15"
+"hash": "da31cd0b4b76fa07",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/es/uvc-disinfection/evidence/": {
-"hash": "bc289a238ffb3f33",
-"date": "2026-12-15"
+"hash": "8ff29fd8a98f38eb",
+"date": "2026-12-16"
 },
 "https://www.lichtzen.com/exhibitions/": {
 "hash": "2b6563a40f42701e",

@@ -103,3 +103,11 @@ The English home page is written for buyers in India: systems, spec ranges, FAQ 
 - [Display panels](https://www.lichtzen.com/en/industries/display/): Low-temperature UV LED curing for display panels in India: OCA/OCR bonding on UTG and touch panels below 60 °C, cell-level curing at 7.5 s tact, IR film annealing. Free sample test. LICHTZEN, Korea, since 1995.
 - [Semiconductor & PCB packages](https://www.lichtzen.com/en/industries/semiconductor/): UV systems for semiconductor and PCB package lines in India: dicing tape UV curing under nitrogen, double-sided PSR curing at 2,000 mJ/cm² ±200, 172 nm excimer cleaning. Free sample test. LICHTZEN, Korea.
 - [Automotive & EV battery](https://www.lichtzen.com/en/industries/automotive/): IR + hot-air drying for automotive sealing and sensor lines, NIR ovens for EV battery modules (80 °C in 5 min) and UV LED curing for battery film, for factories in India. Free sample test. LICHTZEN, Korea.
+
+## Guides
+
+Practical guides from our application engineers.
+
+- [Mercury lamp or UV LED for label printing?](https://www.lichtzen.com/en/knowledge/mercury-vs-led-uv-label-printing/): Mercury UV lamp or UV LED for a label press: spectrum, heat, inks, running cost and when each makes sense, from engineers who make both.
+- [How to choose a replacement UV curing lamp](https://www.lichtzen.com/en/knowledge/choose-replacement-uv-lamp/): Arc length, overall length, W/cm, W/inch, kW, tube diameter and end caps: what to measure on your old UV lamp to order the right replacement.
+- [UV lamp life: when to replace a curing lamp](https://www.lichtzen.com/en/knowledge/uv-lamp-life-replacement/): How long UV curing lamps last, what shortens their life, the signs of an ageing lamp and how to decide when to replace it, with cost per hour.

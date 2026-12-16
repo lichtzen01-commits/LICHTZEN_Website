@@ -506,3 +506,15 @@
 .in-cb-form .in-cb-wide{grid-column:1/-1}
 .in-partner .in-eyebrow{color:#9fd36a}
 .in-hp-fit{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.in-prose{line-height:1.7}
+.in-prose h1{margin:8px 0 6px}
+.in-prose h2{margin:34px 0 10px;font-size:clamp(20px,2.4vw,26px)}
+.in-prose p,.in-prose li{font-size:17px;color:var(--ink)}
+.in-prose ul{padding-left:20px;margin:0 0 12px}
+.in-prose .in-table-wrap{margin:14px 0}
+.in-byline{margin:0 0 18px;font-size:14px;color:var(--muted)}
+.in-answer,.in-author{margin:18px 0;padding:16px 18px;border-radius:12px;background:#f3f8ee;border-left:4px solid var(--green)}
+.in-author{background:#f4f6f7;border-left-color:#9aa5ab}
+.in-answer p,.in-author p{margin:6px 0 0}
+.in-kcard span{display:block;margin-top:4px;font-size:14px;font-weight:400;color:var(--muted)}
+.in-lead{max-width:720px;font-size:18px;color:var(--muted)}

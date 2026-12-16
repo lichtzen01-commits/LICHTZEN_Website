@@ -12,6 +12,7 @@ Facts come only from docs/reference/company_facts.md and the English product pag
 Not published until confirmed: 50 Hz / 415 V compatibility per model, India customers. WhatsApp +82 10-4271-9995 (2026-12-09).
 """
 import html
+import knowledge_pages
 import json
 import os
 import re
@@ -19,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216w" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216x" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -185,8 +186,8 @@ PLANE = ('<svg aria-hidden="true" fill="currentColor" height="16" viewBox="0 0 2
 
 # Card photo story (2026-12-16): product -> our assembly -> output check. Plays on hover, and on its own on touch screens.
 CARD_SLIDES = ('<span aria-hidden="true" class="in-card-slides">'
-               '<figure><img alt="" decoding="async" loading="lazy" src="/assets/media/eng/assembly.webp"/><figcaption>Built in our own factory</figcaption></figure>'
-               '<figure><img alt="" decoding="async" loading="lazy" src="/assets/media/eng/verify-640.webp"/><figcaption>UV output measured before shipping</figcaption></figure></span>')
+               '<figure><img alt="UV system being assembled in the LICHTZEN factory" decoding="async" loading="lazy" src="/assets/media/eng/assembly.webp"/><figcaption>Built in our own factory</figcaption></figure>'
+               '<figure><img alt="Measuring UV output with a radiometer before shipping" decoding="async" loading="lazy" src="/assets/media/eng/verify-640.webp"/><figcaption>UV output measured before shipping</figcaption></figure></span>')
 
 
 def card_deal(key):
@@ -666,6 +667,9 @@ def home():
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}
+<section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
+<div class="in-inds">{knowledge_pages.cards(sys.modules[__name__], knowledge_pages.articles(sys.modules[__name__]))}</div>
+<p class="in-note"><a href="/en/knowledge/">All guides →</a></p></div></section>
 {partner()}
 <section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
@@ -719,7 +723,7 @@ INDUSTRY_PAGES = [
                "Yes. Our non-contact double-sided PSR curing system uses three metal halide lamps above and three below, giving 2,000 mJ/cm² ±200 at 3.5 m/min."),
               ("Do you build excimer (172 nm) systems?",
                "Yes. We have built an excimer conveyor for DFR residue removal: 172 nm, 640 W, in a nitrogen chamber with ozone and oxygen sensors.")],
-         title="UV Curing for Semiconductor &amp; PCB Packages: Dicing Tape, PSR, Excimer | LICHTZEN",
+         title="UV Curing for Semiconductor &amp; PCB Packages | LICHTZEN",
          desc="UV systems for semiconductor and PCB package lines in India: dicing tape UV curing under nitrogen, double-sided PSR curing at 2,000 mJ/cm² ±200, 172 nm excimer cleaning. Free sample test. LICHTZEN, Korea.",
          image="/assets/optimized/772994bd3cb4.webp"),
     dict(slug="automotive", name="Automotive &amp; EV battery", eyebrow="AUTOMOTIVE &amp; EV BATTERY",
@@ -898,8 +902,7 @@ def seo_block(p, org, links=None):
          "about": {"@id": DOMAIN + "/#organization"}, "publisher": {"@id": DOMAIN + "/#organization"}},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": n, "item": DOMAIN + u}
                                                          for i, (n, u) in enumerate(p["crumbs"], 1)]},
-        faq_ld(p["faq"]),
-    ] + ([org] if org else [])
+    ] + ([faq_ld(p["faq"])] if p["faq"] else []) + p.get("ld", []) + ([org] if org else [])
     meta = [f'<meta content="website" property="og:type"/>', '<meta content="LICHTZEN" property="og:site_name"/>',
             '<meta content="en_US" property="og:locale"/>', f'<meta content="{e(title)}" property="og:title"/>',
             f'<meta content="{e(p["desc"])}" property="og:description"/>', f'<meta content="{url}" property="og:url"/>',
@@ -925,11 +928,11 @@ def build(site, shell, p, links=None):
     open(out, "w", encoding="utf-8").write(h)
 
 
-def listings(site):
+def listings(site, extra=()):
     """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
     s = open(sm, encoding="utf-8").read()
-    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/", "/en/lamp-finder/") + tuple(f"/en/industries/{d['slug']}/" for d in INDUSTRY_PAGES) if f"<loc>{DOMAIN}{u}</loc>" not in s)
+    rows = "".join(f"<url><loc>{DOMAIN}{u}</loc></url>\n" for u in ("/en/label-printing/", "/en/lamp-finder/") + tuple(f"/en/industries/{d['slug']}/" for d in INDUSTRY_PAGES) + tuple(extra) if f"<loc>{DOMAIN}{u}</loc>" not in s)
     if rows:
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
@@ -939,7 +942,9 @@ def listings(site):
           f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV curing and IR drying systems and replacement UV lamps (mercury, metal halide, gallium) made in South Korea; lamp prices in rupees door to door, quote by email, reply within 1 business day.\n"
           f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n"
           f"- [UV Lamp Finder]({DOMAIN}/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.\n"
-          + "".join(f"- [{html.unescape(d['name'])}]({DOMAIN}/en/industries/{d['slug']}/): {html.unescape(d['desc'])}\n" for d in INDUSTRY_PAGES))
+          + "".join(f"- [{html.unescape(d['name'])}]({DOMAIN}/en/industries/{d['slug']}/): {html.unescape(d['desc'])}\n" for d in INDUSTRY_PAGES)
+          + "\n## Guides\n\nPractical guides from our application engineers.\n\n"
+          + "".join(f"- [{d['name']}]({DOMAIN}/en/knowledge/{d['slug']}/): {d['desc']}\n" for d in knowledge_pages.articles(sys.modules[__name__])))
     open(lf, "w", encoding="utf-8").write(t)
 
 
@@ -954,7 +959,9 @@ def main(site):
     build(site, shell, finder())
     for d in INDUSTRY_PAGES:
         build(site, shell, industry(d))
-    listings(site)
+    import knowledge_pages
+    kpaths, _ = knowledge_pages.main(site, shell, sys.modules[__name__])
+    listings(site, kpaths)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
         json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "life": LIFE, "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)

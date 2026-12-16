@@ -225,19 +225,19 @@ collections:
           - { name: rated_life_h, label: 램프 정격 수명(시간), widget: object, fields: [{ name: mercury, label: 수은, widget: number, value_type: int, min: 1 }, { name: metal_halide_gallium, label: 메탈할라이드·갈륨, widget: number, value_type: int, min: 1 }] }
           - { name: online_max_qty, label: 홈페이지에 바로 보이는 가격의 최대 수량(램프 종류별, 넘으면 대량 견적 안내), widget: number, value_type: int, min: 1 }
           - name: mercury
-            label: 수은(Hg) 램프 — 발광장 구간별 가격
+            label: 수은(Hg) 램프 — 발광장별 기준 가격
             widget: list
-            summary: "{{fields.arc_from_mm}} mm 이상: ₹{{fields.inr}}"
-            hint: "짧은 길이부터 순서대로 적습니다. 첫 줄 금액이 'From ₹…' 가격이 됩니다."
+            summary: "{{fields.arc_from_mm}} mm: ₹{{fields.inr}}"
+            hint: "기준 길이와 가격을 짧은 길이부터 적습니다. 그 사이 길이는 100mm 단위로 고르게 나눠 계산합니다(예: 500mm ₹13,900, 1,000mm ₹19,900이면 600mm ₹15,100). 첫 줄 금액이 'From ₹…' 가격이 됩니다."
             fields:
-              - { name: arc_from_mm, label: 발광장 (mm 이상), widget: number, value_type: int, min: 1 }
+              - { name: arc_from_mm, label: 발광장 (mm), widget: number, value_type: int, min: 1 }
               - { name: inr, label: 가격 (₹), widget: number, value_type: int, min: 1 }
           - name: metal_halide_gallium
-            label: 메탈할라이드·갈륨 램프 — 발광장 구간별 가격
+            label: 메탈할라이드·갈륨 램프 — 발광장별 기준 가격
             widget: list
-            summary: "{{fields.arc_from_mm}} mm 이상: ₹{{fields.inr}}"
+            summary: "{{fields.arc_from_mm}} mm: ₹{{fields.inr}}"
             fields:
-              - { name: arc_from_mm, label: 발광장 (mm 이상), widget: number, value_type: int, min: 1 }
+              - { name: arc_from_mm, label: 발광장 (mm), widget: number, value_type: int, min: 1 }
               - { name: inr, label: 가격 (₹), widget: number, value_type: int, min: 1 }
 
   - name: exhibitions

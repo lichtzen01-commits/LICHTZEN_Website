@@ -6,7 +6,7 @@
   "rated_life_h": {"mercury": 1000, "metal_halide_gallium": 800},
   "mercury": [
     {"arc_from_mm": 100, "inr": 9900},
-    {"arc_from_mm": 500, "inr": 14900},
+    {"arc_from_mm": 500, "inr": 13900},
     {"arc_from_mm": 1000, "inr": 19900},
     {"arc_from_mm": 1500, "inr": 24900},
     {"arc_from_mm": 2000, "inr": 29900}

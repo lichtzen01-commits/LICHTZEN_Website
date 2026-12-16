@@ -20,7 +20,7 @@ from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
 CSS = '<link href="/assets/india.css?v=20261216v" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216k"></script>'
+JS = '<script defer="" src="/assets/india.js?v=20261216m"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -67,12 +67,12 @@ def inr(n):
 
 
 def bands_text(bands):
-    return " · ".join(f"{mm:,} mm+ {inr(r)}" for mm, r in bands)
+    return " · ".join(f"{mm:,} mm {inr(r)}" for mm, r in bands)
 
 
 HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
 PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
-               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
+               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}. Lengths in between are priced in 100 mm steps.")
 PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
               "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
               "Import duty and IGST (GST) are paid on arrival. Payment in USD by bank transfer (T/T), bank charges for the buyer's account (OUR). "
@@ -521,7 +521,7 @@ def quote_links(site):
                  f'<strong class="in-modelq-title">{"Quote this model" if models else "Quote this product"}</strong>'
                  f'<input name="need" type="hidden" value="{need}"/><input name="product" type="hidden" value="{key}"/>'
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
-                 + (f'<label>Arc length <input inputmode="numeric" min="50" max="3000" name="arc" placeholder="mm" step="50" type="number"/> mm</label>' if key in BANDS and not models else "")
+                 + (f'<label>Arc length <input inputmode="numeric" min="100" max="3000" name="arc" placeholder="mm" step="50" type="number"/> mm</label>' if key in BANDS and not models else "")
                  + f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
                  f'<button class="button dark" data-add-quote="" type="submit">Get Best Price</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
@@ -629,7 +629,7 @@ def home():
 <div class="in-hp-head"><h2 id="in-calc-h">Replacement UV lamps to India</h2><p><b>from {HG_FROM}</b> + GST · door to door · {DELIVERY}</p></div>
 <label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
 <option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
-<label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="50" name="arc" step="50" type="number" value="500"/></label>
+<label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="100" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Qty</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
 <output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form></div></div></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>

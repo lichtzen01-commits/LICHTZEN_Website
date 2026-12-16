@@ -1,6 +1,12 @@
 // India-targeted English pages (/en/, /en/label-printing/): process finder and the quote form (system or replacement lamp, 2026-12-09). Sends through window.LTZSendInquiry (inquiry.js).
-// ₹ per lamp for an arc length from [[arc from mm, ₹], ...] bands; 0 = no price (tested in scripts/test_india_prices.js).
-const bandPrice = (b, arc) => { const a = parseInt(arc, 10); if (!b || !b.length || !(a > 0)) return 0; let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p; };
+// ₹ per lamp for an arc length from [[mm, ₹], ...] price points set by sales (2026-12-16): the arc is rounded up to the next
+// 100 mm and priced on the straight line between the two points around it, to the nearest ₹100. Shorter than the first point:
+// first price; longer than the last: last price. 0 = no price (tested in scripts/test_india_prices.js).
+const bandPrice = (b, arc) => {
+  const a = Math.ceil(parseInt(arc, 10) / 100) * 100; if (!b || !b.length || !(a > 0)) return 0;
+  const k = b.findIndex(([mm]) => mm >= a); if (k === 0) return b[0][1]; if (k < 0) return b[b.length - 1][1];
+  const [m0, p0] = b[k - 1], [m1, p1] = b[k]; return Math.round((p0 + (p1 - p0) * (a - m0) / (m1 - m0)) / 100) * 100;
+};
 // The public price covers small orders only (max lamps of one kind per line); larger orders get a volume quote by email.
 const linePrice = (b, arc, qty, max) => (max && qty > max ? 0 : bandPrice(b, arc));
 // ₹ per operating hour of one lamp, one decimal (price / rated life).
@@ -30,7 +36,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
   const BULK = () => 'More than ' + PR.max_qty + ' lamps of one kind: we send a volume quote by email.';
   const rs = n => '₹' + n.toLocaleString('en-IN');
   const lp = i => bulk(i) ? '<small>Volume quote by email</small>' : unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
-  const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="50" step="50" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'
+  const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="100" step="50" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'
     + '<b class="in-lp">' + lp(i) + '</b>' : '';
   const totalBox = l => {
     const sum = l.filter(unit).reduce((t, i) => t + unit(i) * i.qty, 0);

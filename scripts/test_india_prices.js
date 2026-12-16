@@ -6,12 +6,15 @@ const hg = P.mercury.map(b => [b.arc_from_mm, b.inr]);
 assert.strictEqual(bandPrice(hg, 0), 0);
 assert.strictEqual(bandPrice(hg, ''), 0);
 assert.strictEqual(bandPrice(null, 500), 0);
-assert.strictEqual(bandPrice(hg, 50), hg[0][1]);                 // shorter than the first band: first band price
-hg.forEach(([mm, v], k) => {
-  assert.strictEqual(bandPrice(hg, mm), v, mm + ' mm starts its band');
-  if (k) assert.strictEqual(bandPrice(hg, mm - 1), hg[k - 1][1], (mm - 1) + ' mm stays in the band below');
-});
-assert.strictEqual(bandPrice(hg, 3000), hg[hg.length - 1][1]);
+assert.strictEqual(bandPrice(hg, 50), hg[0][1]);                 // shorter than the first point: first price
+hg.forEach(([mm, v]) => assert.strictEqual(bandPrice(hg, mm), v, mm + ' mm is a set price point'));
+assert.strictEqual(bandPrice(hg, 3000), hg[hg.length - 1][1]);   // longer than the last point: last price
+const pts = [[100, 9900], [500, 13900], [1000, 19900]];
+assert.strictEqual(bandPrice(pts, 200), 10900);                  // +₹1,000 per 100 mm between 100 and 500
+assert.strictEqual(bandPrice(pts, 600), 15100);                  // +₹1,200 per 100 mm between 500 and 1000
+assert.strictEqual(bandPrice(pts, 501), 15100);                  // 501 mm rounds up to 600 mm
+assert.strictEqual(bandPrice(pts, 770), 17500);                  // 800 mm
+assert.strictEqual(bandPrice([[100, 1000], [400, 2000]], 200), 1300);  // 1333.3 rounds to the nearest ₹100
 const max = P.online_max_qty;
 assert.ok(max >= 1, 'online_max_qty set');
 assert.strictEqual(linePrice(hg, 500, max, max), bandPrice(hg, 500), 'up to the limit: band price');

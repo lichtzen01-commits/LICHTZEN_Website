@@ -919,7 +919,7 @@ def lamp_tool():
 <div class="in-lamp-head"><div><span class="in-eyebrow">ENGINEERING TOOL</span><h1>UV lamp spec designer (3D)</h1>
 <p class="in-lead">Choose the lamp size, base type, overall and arc length, then download a reference drawing (SVG or DXF) to attach to your quote request.</p></div>
 <div class="in-actions"><a class="in-btn" href="/en/#quote">Get a quote</a><a class="in-btn in-btn-line" href="/tools/lamp-configurator.html?lang=en" rel="noopener" target="_blank">Open full screen ↗</a></div></div>
-<iframe allow="fullscreen" class="in-lamp-frame" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-downloads allow-modals allow-top-navigation-to-custom-protocols" src="/tools/lamp-configurator.html?lang=en" title="UV lamp 3D spec designer"></iframe>
+<iframe allow="fullscreen" class="in-lamp-frame" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-downloads allow-modals allow-top-navigation-to-custom-protocols" src="/tools/lamp-configurator.html?lang=en&amp;embed=1" title="UV lamp 3D spec designer"></iframe>
 <p class="in-note">The drawing is a reference for discussion. We confirm the final dimensions, power and tube diameter with you before we make the lamp.</p></div></section>'''
     return dict(path="/en/lamp/", title="UV Lamp 3D Spec Designer | LICHTZEN",
                 desc="3D UV lamp design tool: choose lamp size, base type, overall and arc length, then download a reference drawing (SVG/DXF) for a quote or sample request.",

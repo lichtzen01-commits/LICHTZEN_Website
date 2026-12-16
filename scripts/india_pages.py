@@ -141,6 +141,12 @@ FAQ_HOME = [
      f"Lamps carry a 1-year warranty. If a lamp is defective, we send the replacement with your next order. Rated life is {LIFE['hg']:,} hours for mercury lamps and {LIFE['mh']:,} hours for metal halide and gallium lamps. Warranty for systems is set in each contract."),
     ("Who handles customs in India?",
      "Small lamp orders travel by EMS (Korea Post to India Post): customs clears them at the post office of exchange and import duty and IGST are collected on delivery. Systems and larger orders travel with our freight forwarder, and your customs broker clears them. Keep your company's IEC and GSTIN ready. IGST paid on import can be claimed as input tax credit."),
+    ("Do you offer installation, training and AMC for systems?",
+     "Yes. Installation, operator training and an annual maintenance contract (AMC) are agreed with you in each system contract, to suit your line and site."),
+    ("Will spare parts and lamps stay available?",
+     "We make our lamps in our own factory in Korea and have supplied lamps and parts since 1995. For an older or special model, send the model name or a photo and we confirm availability."),
+    ("Do you have datasheets for each product?",
+     "Our systems and lamps are built to your process, so there is no standard datasheet. Your quotation lists the specification of the system or lamp made for you."),
     ("What do you need from us for a quote?",
      "Your material, the ink or coating, web or part width, line speed, the space available, your power supply and, if possible, photos or drawings of the line."),
     ("How do you work with customers outside Korea?",
@@ -584,6 +590,17 @@ PROOF_ICON = [
 ]
 
 
+VIDEOS = [("5-M4M0e4zOo", "Lamp: how we make UV lamps"), ("QYc2a20WjYQ", "System: high-power UV/IR LED system"),
+          ("_c77coPgg1g", "Process: combined UV and IR LED curing and drying line")]
+
+
+def videos():  # same click-to-play card as scripts/place_videos.py; yt-lite.js is already on the /en/ shell
+    play = '<span aria-hidden="true" class="yt-btn"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>'
+    return "".join(f'<figure class="yt-card"><button aria-label="Play video: {e(c)}" class="yt-thumb" data-yt="{v}" type="button">'
+                   f'<img alt="{e(c)}" decoding="async" height="540" loading="lazy" src="/assets/media/yt/{v}.webp" width="960"/>{play}</button>'
+                   f'<figcaption>{e(c)}</figcaption></figure>' for v, c in VIDEOS)
+
+
 def home():
     finder_opts = "".join(f'<option value="{k}">{n}</option>' for k, n in
                           [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
@@ -625,6 +642,8 @@ def home():
 </div>{quote_form()}</div>
 {india_strip()}
 {callback()}
+<section class="in-sec" id="videos"><div class="container"><div class="in-head"><span class="in-eyebrow">SEE IT RUNNING</span><h2>From the lamp to the line, on video.</h2></div>
+<div class="yt-grid">{videos()}</div><p class="in-note"><a href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">More on our YouTube channel ↗</a></p></div></section>
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}

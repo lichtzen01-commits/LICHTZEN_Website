@@ -141,7 +141,9 @@ FAQ_HOME = [
     ("What warranty do you give on lamps?",
      f"Lamps carry a 1-year warranty. If a lamp is defective, we send the replacement with your next order. Rated life is {LIFE['hg']:,} hours for mercury lamps and {LIFE['mh']:,} hours for metal halide and gallium lamps. Warranty for systems is set in each contract."),
     ("Who handles customs in India?",
-     "Small lamp orders travel by EMS (Korea Post to India Post): customs clears them at the post office of exchange and import duty and IGST are collected on delivery. Systems and larger orders travel with our freight forwarder, and your customs broker clears them. Keep your company's IEC and GSTIN ready. IGST paid on import can be claimed as input tax credit."),
+     "Small lamp orders travel by EMS (Korea Post to India Post): customs clears them at the post office of exchange and import duty and IGST are collected on delivery. Systems and larger orders travel with our freight forwarder, and your customs broker clears them. Keep your company's IEC and GSTIN ready. IGST paid on import can be claimed as input tax credit. We issue a Certificate of Origin (Korea) with your shipment on request; ask your customs broker whether preferential duty under the India–Korea CEPA applies to your goods."),
+    ("Can you issue a Certificate of Origin?",
+     "Yes. Our lamps and systems are made in our own factory in South Korea, and we issue a Certificate of Origin with your shipment on request. Your customs broker can check whether it lowers your import duty under the India–Korea CEPA."),
     ("Do you offer installation, training and AMC for systems?",
      "Yes. Installation, operator training and an annual maintenance contract (AMC) are agreed with you in each system contract, to suit your line and site."),
     ("Will spare parts and lamps stay available?",
@@ -628,7 +630,7 @@ def home():
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
     inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
-    main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
+    main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
 <span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a><a class="in-util-cta" href="#quote">Get a quote<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div></div>
 <section class="in-hero"><div class="container in-hero-grid"><div>
 <span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
@@ -636,7 +638,7 @@ def home():
 <ol class="in-chain"><li><b>Lamp</b><span>UV and IR lamps made in our own factory</span></li>
 <li><b>System</b><span>Optics, cooling and power built around that lamp</span></li>
 <li><b>Process</b><span>Conveyor and full line engineered for your material</span></li></ol>
-<ul class="in-badges"><li>Since 1995</li><li>5,000+ systems delivered</li><li>Exports to 39 countries</li><li>ISO 9001 · 14001</li><li>Free sample test</li><li>Reply within 1 business day</li></ul>
+<ul class="in-badges"><li>Made in South Korea</li><li>Certificate of Origin available</li><li>Since 1995</li><li>5,000+ systems delivered</li><li>Exports to 39 countries</li><li>ISO 9001 · 14001</li><li>Free sample test</li><li>Reply within 1 business day</li></ul>
 <form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
@@ -667,7 +669,7 @@ def home():
 {partner()}
 <section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
-                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
+                desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in South Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
 
 

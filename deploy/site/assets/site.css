@@ -2142,3 +2142,9 @@ html body.home-page .final-screen .final-clients{padding-top:clamp(16px,calc(var
 
 /* Language menu: text only, centred (2026-12-09) */
 .language-options a{justify-content:center;text-align:center}
+
+/* India menu (/en/, scripts/india_nav.py, 2026-12-16) */
+.mobile-nav .mobile-quote{display:block;margin:4px 0 12px;padding:14px 18px;border-radius:12px;background:#6aab3a;color:#0f1d12;font-weight:700;text-decoration:none;text-align:center}
+.fc-wa .fc-ico{background:#25d366;color:#fff}
+.fc-wa:hover{border-color:#25d366}
+.fc-wa strong{white-space:nowrap}

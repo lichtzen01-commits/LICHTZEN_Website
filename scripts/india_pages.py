@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216y" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216z" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -664,7 +664,7 @@ def home():
 {callback()}
 <section class="in-sec" id="videos"><div class="container"><div class="in-head"><span class="in-eyebrow">SEE IT RUNNING</span><h2>From the lamp to the line, on video.</h2></div>
 <div class="yt-grid">{videos()}</div><p class="in-note"><a href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">More on our YouTube channel ↗</a></p></div></section>
-<section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
+<section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div><p class="in-note"><a href="/en/industries/">All industries →</a></p></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}
 <section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
@@ -760,7 +760,7 @@ def industry(d):
     built = "".join(f'<tr><th scope="row"><a href="/en/projects/#{i}">{n}</a></th><td data-l="Key specs">{x}</td></tr>' for i, n, x in d["built"])
     links = "".join(f'<a class="in-ind" href="{P_}{k}/"><strong>{n}</strong>{ARROW}</a>' for n, k in d["links"])
     main = f'''<section class="in-story-top"><div class="container">
-<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>{d["name"]}</span></nav>
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><a href="/en/industries/">Industries</a><span>{d["name"]}</span></nav>
 <span class="in-eyebrow">CHOOSE YOUR PROCESS</span><h1>Every line is different. Start with yours.</h1>
 <nav aria-label="Industries" class="in-tabs">{tabs}</nav></div></section>
 <section class="in-sec"><div class="container in-story"><div class="in-story-img">{d["photo"]}</div><div>
@@ -775,7 +775,7 @@ def industry(d):
 <section class="in-sec"><div class="container"><div class="in-band"><div><h2>Send us your parts. We test them free of charge.</h2><p>We cure or dry your samples in our lab in Korea and reply with the result and a proposal for your line.</p></div>
 <div class="in-actions">{a("/en/?need=sample#quote", "Request a free sample test")}{a(PROFILE, "Company profile (PDF)", "in-btn in-btn-line in-btn-dark")}</div></div></div></section>'''
     return dict(path=path, title=d["title"], desc=d["desc"], image=d["image"], main=main, faq=d["faq"],
-                crumbs=[("Home", "/en/"), (html.unescape(d["name"]), path)])
+                crumbs=[("Home", "/en/"), ("Industries", "/en/industries/"), (html.unescape(d["name"]), path)])
 
 
 def label():
@@ -792,7 +792,7 @@ def label():
     story = "".join(f'<div class="in-story-row"><span>{k}</span><div><h3>{h}</h3><p>{p}</p></div></div>' for k, h, p in rows)
     picks = [p for p in PRODUCTS if p[0] in ("linear-uv-led", "mercury-uv-lamp", "mir-drying-systems")]
     main = f'''<section class="in-story-top"><div class="container">
-<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>Label &amp; package printing</span></nav>
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><a href="/en/industries/">Industries</a><span>Label &amp; package printing</span></nav>
 <span class="in-eyebrow">CHOOSE YOUR PROCESS</span><h1>Every line is different. Start with yours.</h1>
 <nav aria-label="Industries" class="in-tabs">{tabs}</nav></div></section>
 <section class="in-sec"><div class="container in-story"><div class="in-story-img">{PHOTO["lamps"]}</div><div>
@@ -807,7 +807,7 @@ def label():
     return dict(path="/en/label-printing/", title="UV Curing for Label &amp; Package Printing in India | LICHTZEN",
                 desc="UV LED modules, mercury UV lamps and IR drying for label and package printing presses. Sample test on your ink and substrate, lamps made to your length. LICHTZEN, Korea, since 1995.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_LABEL,
-                crumbs=[("Home", "/en/"), ("Label & package printing", "/en/label-printing/")])
+                crumbs=[("Home", "/en/"), ("Industries", "/en/industries/"), ("Label & package printing", "/en/label-printing/")])
 
 
 
@@ -928,6 +928,24 @@ def build(site, shell, p, links=None):
     open(out, "w", encoding="utf-8").write(h)
 
 
+def industries_hub(site):
+    """One door for every industry (2026-12-16): label printing, /en/solutions/* and /en/industries/* were three separate lists."""
+    def pic(link):
+        f = os.path.join(site, link.strip("/"), "index.html")
+        m = os.path.exists(f) and re.search(r'content="https?://[^/"]+(/[^"]+)" property="og:image"', open(f, encoding="utf-8").read())
+        return m.group(1) if m else "/assets/optimized/a23e62ee0e74.webp"
+    cards = "".join(f'<a class="in-ind in-ind-pic" href="{l}"><img alt="" decoding="async" height="225" loading="lazy" src="{pic(l)}" width="400"/><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
+    main = f'''<section class="in-sec"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>Industries</span></nav>
+<span class="in-eyebrow">INDUSTRIES</span><h1>UV curing and IR drying by industry</h1>
+<p class="in-lead">Pick your industry to see the processes we cure or dry, the systems we have built and the questions engineers ask us. Not listed? Send us your process and we test your samples free of charge.</p>
+<div class="in-inds in-inds-pic">{cards}</div>
+<p class="in-note"><a href="/en/?need=sample#quote">Send us your process →</a></p></div></section>'''
+    return dict(path="/en/industries/", title="UV Curing &amp; IR Drying by Industry | LICHTZEN",
+                desc="UV curing and IR drying for display panels, semiconductor and PCB packages, automotive and EV battery, label printing, film, bonding and coatings, from LICHTZEN in Korea.",
+                image="/assets/optimized/a23e62ee0e74.webp", main=main, faq=[], crumbs=[("Home", "/en/"), ("Industries", "/en/industries/")])
+
+
 def listings(site, extra=()):
     """Add the label printing page to the sitemap and the India pages to llms.txt (build_langs rewrites both each build)."""
     sm = os.path.join(site, "sitemap.xml")
@@ -960,8 +978,9 @@ def main(site):
     for d in INDUSTRY_PAGES:
         build(site, shell, industry(d))
     import knowledge_pages
+    build(site, shell, industries_hub(site))
     kpaths, _ = knowledge_pages.main(site, shell, sys.modules[__name__])
-    listings(site, kpaths)
+    listings(site, ["/en/industries/"] + kpaths)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
         json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "life": LIFE, "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)

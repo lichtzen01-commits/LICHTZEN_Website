@@ -40,7 +40,7 @@
 "date": "2026-12-15"
 },
 "https://www.lichtzen.com/en/": {
-"hash": "2648e4e6d2e5c897",
+"hash": "aee1f2e73b2a5a71",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/company/": {
@@ -87,16 +87,20 @@
 "hash": "10a6e80bf14fe989",
 "date": "2026-12-16"
 },
+"https://www.lichtzen.com/en/industries/": {
+"hash": "42580d8a3b5b516a",
+"date": "2026-12-16"
+},
 "https://www.lichtzen.com/en/industries/automotive/": {
-"hash": "ac6ebdcf8724aca7",
+"hash": "2f705cc5369b82b9",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/industries/display/": {
-"hash": "19489d52adca9174",
+"hash": "2ae419fe7478b50d",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/industries/semiconductor/": {
-"hash": "4c7b0a864c4b9593",
+"hash": "54a031bdd7b3f324",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/knowledge/": {
@@ -116,7 +120,7 @@
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/label-printing/": {
-"hash": "df20498563b56dde",
+"hash": "852eb3152834613d",
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/lamp-finder/": {

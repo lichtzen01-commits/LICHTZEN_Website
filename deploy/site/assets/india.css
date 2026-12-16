@@ -524,3 +524,13 @@
 .in-qlist button[data-qx]{font-size:13px;color:var(--muted)}
 .in-qlist button[data-qx]:hover{color:#b42318;border-color:#b42318}
 [data-ref]{white-space:nowrap}
+/* Industries hub cards with a photo; India menu extras (2026-12-16) */
+.in-inds-pic{grid-template-columns:repeat(4,1fr)}
+.in-ind-pic{padding:0 0 16px;overflow:hidden}
+.in-ind-pic img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:6px}
+.in-ind-pic strong,.in-ind-pic span,.in-ind-pic svg{margin:0 18px}
+@media (max-width:900px){.in-inds-pic{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:520px){.in-inds-pic{grid-template-columns:1fr}}
+.in-crumb a+a::before{content:"›";margin-right:10px;color:#aab6b2}
+.in-sec .in-crumb{color:var(--muted)}
+.in-sec .in-crumb a{color:var(--green-dark)}

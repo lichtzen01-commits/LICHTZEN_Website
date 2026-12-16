@@ -2153,3 +2153,8 @@ html body.home-page .final-screen .final-clients{padding-top:clamp(16px,calc(var
 main :is(.card-tags span,.selection-panel .mini-label,.family-item small,.company-kicker,.product-card .card-body small,.field small,.hero .eyebrow,.section-head .eyebrow,.page-top .eyebrow,.product-summary .eyebrow,.catalog-search-head .eyebrow,.unified-contact .eyebrow,.technology-row .eyebrow,.global-heading .eyebrow,.filter-help,.corporate-building>span,.record-links span,.application-card .application-photo figcaption,.conveyor-partner>span,.conveyor-card-meta span,.technology-bridge-links a>span,.related-system-grid>a>div>span,.purpose-categories>a>span,.why-reasons article>span,.business-metrics article>span,.metrics-source,.map-source,.map-origin-label,.global-regions){font-size:12px!important}
 .news-card-body strong,.product-card .card-body p,.sel-card p{-webkit-line-clamp:unset!important;line-clamp:unset!important;display:block!important;overflow:visible!important}
 @media (min-width:1500px){main p{max-width:80ch}}
+.app-strip-chips{flex-wrap:wrap}
+.business-metrics article strong span{font-size:max(12px,.36em)!important}
+@media (max-width:420px){.support-hub-grid{grid-template-columns:1fr!important}}
+@media (min-width:1200px){.why-lead,.uvc-lead,.uvc-src{max-width:80ch!important}}
+@media (min-width:1500px){.flow-more,.wz-lead{margin-inline:auto}}

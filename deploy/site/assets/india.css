@@ -534,3 +534,15 @@
 .in-crumb a+a::before{content:"›";margin-right:10px;color:#aab6b2}
 .in-sec .in-crumb{color:var(--muted)}
 .in-sec .in-crumb a{color:var(--green-dark)}
+/* 3D lamp designer inside the site layout (2026-12-16) */
+.in-lamp-head{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:flex-end;justify-content:space-between;margin-bottom:18px}
+.in-lamp-head .in-lead{max-width:640px;margin-bottom:0}
+.in-lamp-frame{display:block;width:100%;height:min(82vh,860px);min-height:520px;border:0;border-radius:16px;background:#0f1a17;box-shadow:0 10px 30px rgba(16,29,36,.12)}
+@media (max-width:700px){.in-lamp-frame{height:calc(100svh - 90px);min-height:480px;border-radius:12px}}
+/* Home FAQ in two columns on wide screens (shorter home, 2026-12-16) */
+@media (min-width:1000px){.in-faq-cols{columns:2;column-gap:48px}.in-faq-cols .in-faq-item{break-inside:avoid}}
+/* Phones: system cards and guides swipe sideways instead of stacking (shorter home, 2026-12-16) */
+@media (max-width:700px){
+#systems .in-cards,#guides .in-inds{display:flex;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;margin-right:-16px;padding-right:16px}
+#systems .in-cards>*,#guides .in-inds>*{flex:0 0 84%;scroll-snap-align:start}
+}

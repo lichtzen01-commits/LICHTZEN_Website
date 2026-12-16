@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216z" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261216w" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -101,15 +101,6 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("mir-drying-systems", "MIR drying system", ["MIR lamps 2–6 µm", "Conveyor type"],
      "Infrared drying for water-based paints, inks and coatings.",
      img("/assets/media/mir-700.webp", "MIR conveyor drying system", 1440, 640), "/en/products/mir-drying-systems/", "drying label film"),
-]
-
-SPECS = [  # verified ranges only (company_facts.md section 6 and English product pages)
-    ("Linear UV LED", "/en/products/linear-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Length 100–2,100 mm", "3–10 W/cm²"),
-    ("Area UV LED", "/en/products/area-uv-led/", "UV LED", "365 / 385 / 395 / 405 nm", "Working distance 10–50 mm", "3–20 W/cm²"),
-    ("Mercury UV lamp", "/en/products/mercury-uv-lamp/", "Lamp", "365 nm centre", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Metal-halide UV lamp", "/en/products/metal-halide-uv-lamp/", "Lamp", "265–420 nm (365 nm peak)", "Custom, up to 2,500 mm", "50–200 W/cm"),
-    ("Roll-to-roll UV system", "/en/products/roll-to-roll-uv-system/", "Hg / metal halide", "—", "Curing width 300–1,500 mm", "3–16 kW"),
-    ("MIR / NIR lamps", "/en/products/mir-lamps/", "IR lamp", "MIR 2–6 µm", "300–2,000 mm", "—"),
 ]
 
 INDUSTRIES = [  # (name, use, link); the first three are the priority buyers in India (2026-12-16)
@@ -237,8 +228,6 @@ def india_strip():
         ("Service team in India.", f'Local engineers support you after delivery. Reach them on <a href="{WA}">WhatsApp</a>.'),
         (f"Lamps in {DELIVERY}.", "Replacement lamps, from our factory in Korea to India: start with one to test it."),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
-        ("Supplied in India.", "Already delivered to customers in India."),
-        ("Labelexpo India 2024.", "We visited the show in India to meet label and package printers."),
         ("Quotation in ₹.", "With delivery terms and lead time. Payment in USD by bank transfer (T/T)."),
         ("1-year warranty on lamps.", f"A defective lamp is replaced with your next order. Rated life: mercury {LIFE['hg']:,} h, metal halide and gallium {LIFE['mh']:,} h."),
         ("Regular orders.", "We keep your lamps in stock for faster dispatch, with after-sales service and technical advice for the machines you run. Annual rate contracts: one price for 12 months.")])
@@ -628,8 +617,6 @@ def home():
         ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Small orders by EMS; larger orders by our forwarder"),
         ("Door to door", "Delivered to your factory in India (DAP)"),
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
-    specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
-    inds = "".join(f'<a class="in-ind" href="{l}"><strong>{n}</strong><span>{u}</span>{ARROW}</a>' for n, u, l in INDUSTRIES)
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
 <span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a><a class="in-util-cta" href="#quote">Get a quote<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div></div>
@@ -655,23 +642,20 @@ def home():
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
-<div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div></section>
-<section class="in-sec" id="specs"><div class="in-head"><span class="in-eyebrow">QUICK SPECS</span><h2>Ranges we build to</h2></div>
-<div class="in-table-wrap"><table class="in-table in-specs"><thead><tr><th scope="col">Product</th><th scope="col">Source</th><th scope="col">Wavelength</th><th scope="col">Size</th><th scope="col">Output</th></tr></thead><tbody>{specs}</tbody></table></div>
-<p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting.</p></section>
+<div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div>
+<p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting. <a href="/en/products/">All products</a> · <a href="/en/industries/">Browse by industry</a></p></section>
 </div>{quote_form()}</div>
 {india_strip()}
 {callback()}
 <section class="in-sec" id="videos"><div class="container"><div class="in-head"><span class="in-eyebrow">SEE IT RUNNING</span><h2>From the lamp to the line, on video.</h2></div>
 <div class="yt-grid">{videos()}</div><p class="in-note"><a href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">More on our YouTube channel ↗</a></p></div></section>
-<section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div><p class="in-note"><a href="/en/industries/">All industries →</a></p></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}
 <section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
 <div class="in-inds">{knowledge_pages.cards(sys.modules[__name__], knowledge_pages.articles(sys.modules[__name__]))}</div>
 <p class="in-note"><a href="/en/knowledge/">All guides →</a></p></div></section>
 {partner()}
-<section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
+<section class="in-sec" id="faq"><div class="container"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div><div class="in-faq-cols">{faq_html(FAQ_HOME)}</div></div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in South Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
                 image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
@@ -797,7 +781,7 @@ def label():
 <nav aria-label="Industries" class="in-tabs">{tabs}</nav></div></section>
 <section class="in-sec"><div class="container in-story"><div class="in-story-img">{PHOTO["lamps"]}</div><div>
 <span class="in-eyebrow">LABEL &amp; PACKAGE PRINTING</span><h2>UV inks and varnishes that cure fully at your press speed.</h2>{story}
-<div class="in-actions">{a("/en/?need=sample#quote", "Send a sample for testing")}{a("/en/#specs", "See spec ranges", "in-btn in-btn-line")}</div></div></div></section>
+<div class="in-actions">{a("/en/?need=sample#quote", "Send a sample for testing")}{a("/en/products/", "See all products", "in-btn in-btn-line")}</div></div></div></section>
 <section class="in-sec in-sec-alt"><div class="container"><div class="in-head"><span class="in-eyebrow">WHERE WE FIT IN YOUR LINE</span><h2>Printing line, step by step</h2></div><ol class="in-line">{line}</ol></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR THIS PROCESS</span><h2>Systems and lamps for label presses</h2></div><div class="in-cards in-cards-3">{product_cards(picks, "/en/")}</div></div></section>
 {proof_strip()}
@@ -928,6 +912,20 @@ def build(site, shell, p, links=None):
     open(out, "w", encoding="utf-8").write(h)
 
 
+def lamp_tool():
+    """3D lamp designer inside the normal site layout (menu and footer), not a full-screen page (2026-12-16)."""
+    main = '''<section class="in-sec in-lamp-sec"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><a href="/en/engineering/">Engineering</a><span>Lamp spec designer</span></nav>
+<div class="in-lamp-head"><div><span class="in-eyebrow">ENGINEERING TOOL</span><h1>UV lamp spec designer (3D)</h1>
+<p class="in-lead">Choose the lamp size, base type, overall and arc length, then download a reference drawing (SVG or DXF) to attach to your quote request.</p></div>
+<div class="in-actions"><a class="in-btn" href="/en/#quote">Get a quote</a><a class="in-btn in-btn-line" href="/tools/lamp-configurator.html?lang=en" rel="noopener" target="_blank">Open full screen ↗</a></div></div>
+<iframe allow="fullscreen" class="in-lamp-frame" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-downloads allow-modals allow-top-navigation-to-custom-protocols" src="/tools/lamp-configurator.html?lang=en" title="UV lamp 3D spec designer"></iframe>
+<p class="in-note">The drawing is a reference for discussion. We confirm the final dimensions, power and tube diameter with you before we make the lamp.</p></div></section>'''
+    return dict(path="/en/lamp/", title="UV Lamp 3D Spec Designer | LICHTZEN",
+                desc="3D UV lamp design tool: choose lamp size, base type, overall and arc length, then download a reference drawing (SVG/DXF) for a quote or sample request.",
+                image="/assets/optimized/80ace7326584-main.webp", main=main, faq=[], crumbs=[("Home", "/en/"), ("Engineering", "/en/engineering/"), ("Lamp spec designer", "/en/lamp/")])
+
+
 def industries_hub(site):
     """One door for every industry (2026-12-16): label printing, /en/solutions/* and /en/industries/* were three separate lists."""
     def pic(link):
@@ -979,6 +977,11 @@ def main(site):
         build(site, shell, industry(d))
     import knowledge_pages
     build(site, shell, industries_hub(site))
+    lp = os.path.join(site, "en", "lamp", "index.html")
+    old = re.search(r"<!--seo:start-->.*?<!--seo:end-->", open(lp, encoding="utf-8").read(), flags=re.S)
+    build(site, shell, lamp_tool(), re.findall(LINK_RE, old.group(0)) if old else None)
+    t = open(lp, encoding="utf-8").read()   # language picker: each language's own designer, not its home page
+    open(lp, "w", encoding="utf-8").write(re.sub(r'(<a data-language-code="(\w+)" href=")[^"]*(")', lambda m: m.group(1) + ("/lamp/" if m.group(2) == "ko" else f"/{m.group(2)}/lamp/") + m.group(3), t))
     kpaths, _ = knowledge_pages.main(site, shell, sys.modules[__name__])
     listings(site, ["/en/industries/"] + kpaths)
     n = quote_links(site)

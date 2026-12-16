@@ -2149,3 +2149,7 @@ html body.home-page .final-screen .final-clients{padding-top:clamp(16px,calc(var
 .fc-wa:hover{border-color:#25d366}
 .fc-wa strong{white-space:nowrap}
 .breadcrumb+.industrial-back{display:none}
+/* full-site check 2026-12-16: content text at least 12px, no sentences cut off, readable line length on large screens */
+main :is(.card-tags span,.selection-panel .mini-label,.family-item small,.company-kicker,.product-card .card-body small,.field small,.hero .eyebrow,.section-head .eyebrow,.page-top .eyebrow,.product-summary .eyebrow,.catalog-search-head .eyebrow,.unified-contact .eyebrow,.technology-row .eyebrow,.global-heading .eyebrow,.filter-help,.corporate-building>span,.record-links span,.application-card .application-photo figcaption,.conveyor-partner>span,.conveyor-card-meta span,.technology-bridge-links a>span,.related-system-grid>a>div>span,.purpose-categories>a>span,.why-reasons article>span,.business-metrics article>span,.metrics-source,.map-source,.map-origin-label,.global-regions){font-size:12px!important}
+.news-card-body strong,.product-card .card-body p,.sel-card p{-webkit-line-clamp:unset!important;line-clamp:unset!important;display:block!important;overflow:visible!important}
+@media (min-width:1500px){main p{max-width:80ch}}

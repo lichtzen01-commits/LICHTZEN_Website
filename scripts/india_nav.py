@@ -9,14 +9,15 @@ import glob, html, os, re, sys
 
 Q = "/en/#quote"
 MENU = [  # (group, landing page, [(title, blurb, link)])
-    ("Replacement lamps", "/en/lamp-finder/", [
-        ("UV lamp prices (₹)", "Door-to-door prices by arc length", "/en/#in-calc-h"),
-        ("Find your lamp", "Search by part number, machine or size", "/en/lamp-finder/"),
-        ("Mercury UV lamps", "Made to your length in our factory", "/en/products/mercury-uv-lamp/"),
-        ("Metal halide UV lamps", "Iron- and gallium-doped lamps", "/en/products/metal-halide-uv-lamp/"),
-        ("Gallium UV lamps", "For thick and pigmented layers", "/en/products/gallium-uv-lamp/"),
-        ("Power supplies & parts", "Power supplies, reflectors and spares", "/en/products/?category=components"),
-        ("How to choose a lamp", "What to measure on your old lamp", "/en/knowledge/choose-replacement-uv-lamp/"),
+    ("Engineering", "/en/engineering/", [  # engineering leads: it is what LICHTZEN sells first (user, 2026-12-16)
+        ("Engineering overview", "Design, analysis, manufacturing and verification under one roof", "/en/engineering/"),
+        ("Design", "Light source and equipment design from your material and process", "/en/engineering/#design"),
+        ("Analysis", "Optical, thermal and airflow analysis to cut trial and error", "/en/engineering/#analysis"),
+        ("Manufacturing", "Lamps to full lines, made in our own factory in Korea", "/en/engineering/#manufacturing"),
+        ("Verification", "Light measurement and sample tests before you decide", "/en/engineering/#verification"),
+        ("Projects", "Systems we have built, with key specs", "/en/projects/"),
+        ("Light-source technology", "UV lamp, UV LED and IR review criteria", "/en/technology/"),
+        ("Lamp spec designer (3D)", "Design a lamp specification in 3D", "/en/lamp/"),
     ]),
     ("Industries", "/en/industries/", None),  # filled from india_pages.INDUSTRIES
     ("UV systems", "/en/products/", [
@@ -26,9 +27,16 @@ MENU = [  # (group, landing page, [(title, blurb, link)])
         ("IR·MIR drying", "Infrared heating and drying", "/en/products/?category=ir"),
         ("Conveyors", "Conveyors for curing and drying lines", "/en/conveyors/"),
         ("UV-C disinfectors", "254 nm and Far-UVC 222 nm", "/en/uvc-disinfection/"),
-        ("Engineering", "Design, analysis, manufacturing, verification", "/en/engineering/"),
-        ("Projects", "Systems we have built, with key specs", "/en/projects/"),
-        ("Lamp spec designer (3D)", "Design a lamp specification in 3D", "/en/lamp/"),
+        ("Product selection guide", "Choose a light source for your process", "/en/selection-guide/"),
+    ]),
+    ("Replacement lamps", "/en/lamp-finder/", [
+        ("UV lamp prices (₹)", "Door-to-door prices by arc length", "/en/#in-calc-h"),
+        ("Find your lamp", "Search by part number, machine or size", "/en/lamp-finder/"),
+        ("Mercury UV lamps", "Made to your length in our factory", "/en/products/mercury-uv-lamp/"),
+        ("Metal halide UV lamps", "Iron- and gallium-doped lamps", "/en/products/metal-halide-uv-lamp/"),
+        ("Gallium UV lamps", "For thick and pigmented layers", "/en/products/gallium-uv-lamp/"),
+        ("Power supplies & parts", "Power supplies, reflectors and spares", "/en/products/?category=components"),
+        ("How to choose a lamp", "What to measure on your old lamp", "/en/knowledge/choose-replacement-uv-lamp/"),
     ]),
     ("Guides", "/en/knowledge/", None),  # filled from knowledge_pages
     ("About", "/en/company/", [
@@ -42,7 +50,7 @@ MENU = [  # (group, landing page, [(title, blurb, link)])
         ("Contact us", "Email, phone and WhatsApp", "/en/contact/"),
     ]),
 ]
-FOOT_LINKS = [("UV lamp prices", "/en/#in-calc-h"), ("Find your lamp", "/en/lamp-finder/"), ("Industries", "/en/industries/"),
+FOOT_LINKS = [("Engineering", "/en/engineering/"), ("Projects", "/en/projects/"), ("UV lamp prices", "/en/#in-calc-h"), ("Find your lamp", "/en/lamp-finder/"), ("Industries", "/en/industries/"),
               ("Guides", "/en/knowledge/"), ("Become a partner", "/en/#partner"), ("Specs & catalogs", "/en/resources/"),
               ("Careers", "/en/company/careers/")]
 WA = "https://wa.me/821042719995"
@@ -58,9 +66,10 @@ def esc(s):
 def fill(site):
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import india_pages as ip, knowledge_pages as kp
-    MENU[1] = (MENU[1][0], MENU[1][1], [("All industries", "Every process we cure or dry", "/en/industries/")]
+    at = {g: i for i, (g, _, _) in enumerate(MENU)}
+    MENU[at["Industries"]] = ("Industries", "/en/industries/", [("All industries", "Every process we cure or dry", "/en/industries/")]
                + [(html.unescape(n), html.unescape(u), l) for n, u, l in ip.INDUSTRIES])
-    MENU[3] = (MENU[3][0], MENU[3][1], [("All guides", "Written by our application engineers", "/en/knowledge/")]
+    MENU[at["Guides"]] = ("Guides", "/en/knowledge/", [("All guides", "Written by our application engineers", "/en/knowledge/")]
                + [(html.unescape(d["name"]), d["desc"][:60].rsplit(" ", 1)[0] + "…", f"/en/knowledge/{d['slug']}/") for d in kp.articles(ip)]
                + [("Specs & catalogs", "Catalogue PDFs and specifications", "/en/resources/"), ("FAQ", "Common questions", "/en/support/#faq")])
 

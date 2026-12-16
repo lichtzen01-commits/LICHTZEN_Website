@@ -72,7 +72,7 @@ PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
                f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}.")
 PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
               "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
-              "Import duty and IGST (GST) are paid on arrival. "
+              "Import duty and IGST (GST) are paid on arrival. Payment in USD by bank transfer (T/T), bank charges for the buyer's account (OUR). "
               f"Online prices cover up to {_P.get('online_max_qty', 2)} lamps of one kind; for more, we send a volume quote by email.")
 DOOR = "India promotional price · door to door to your factory"
 BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}

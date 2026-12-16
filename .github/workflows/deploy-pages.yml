@@ -51,6 +51,7 @@ jobs:
           # The report ("번역 필요", texts no longer found) is shown on the run's summary page.
           scripts/build_deploy.sh _site
           python3 scripts/seo_check.py _site
+          if [ "${{ vars.SITE_PUBLIC }}" = "true" ]; then python3 scripts/go_public.py _site; fi
           # Faster first screen: each page gets the CSS rules it uses inline; site.css loads at the end of <body>.
           npm install --no-save --no-package-lock beasties@0.3.5
           for i in 0 1 2 3; do node scripts/critical_css.mjs _site $i 4 & done; wait

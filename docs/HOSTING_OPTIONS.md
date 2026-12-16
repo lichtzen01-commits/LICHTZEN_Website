@@ -39,5 +39,5 @@
 - 공식 대표 이메일 결정 (홈페이지 ltz@, 코머신 contact@)
 - 회사소개 탭 이름 통일 (품질·인증 / 특허·인증 등). 개인정보처리방침 빈칸은 채움(문의 보유 5년, Cloudflare, 보호책임자 성정화 사원, 시행일 = 개시일)
 - 방문 통계 도구 여부, Search Console·네이버 서치어드바이저 등록 계정
-- 공개 날: robots `Disallow`·noindex 해제, sitemap 제출
+- 공개 날: GitHub 저장소 Settings → Secrets and variables → Actions → Variables에 `SITE_PUBLIC` = `true`를 추가하면 다음 배포부터 noindex가 빠지고 robots.txt가 열립니다(`scripts/go_public.py`). 도메인(HTTPS) 연결 후에 켜고, sitemap을 Search Console에 제출
 - 그 전에 할 것: GitHub·회사 Google 계정 2단계 인증, 새 Code.gs 배포, `TURNSTILE_SECRET` 확인

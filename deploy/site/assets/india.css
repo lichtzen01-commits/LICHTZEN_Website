@@ -489,3 +489,5 @@
 .in-hero-price .in-calc-out{grid-column:1/2}
 .in-hero-price .in-btn{grid-column:2/4}
 @media(max-width:600px){.in-hero-price .in-calc-out,.in-hero-price .in-btn{grid-column:1/-1}}
+.in-card-type{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:13px;font-weight:600;color:var(--muted)}
+.in-card-type select{flex:1;min-width:0;height:42px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:#fff;font:inherit;font-size:15px;font-weight:600;color:var(--ink)}

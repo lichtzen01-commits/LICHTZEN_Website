@@ -148,6 +148,18 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
     return label;
   }
   window.LTZQuote = {add: addItem};   // used by the lamp finder
+  // Lamp card type picker (2026-12-16): mercury, metal halide or gallium on one card.
+  document.addEventListener('change', e => {
+    const sel = e.target.closest && e.target.closest('[data-lamp-type]');
+    if (!sel) return;
+    const card = sel.closest('[data-qkey]'), o = sel.selectedOptions[0];
+    card.dataset.qkey = o.value; card.dataset.qname = o.dataset.name;
+    const from = card.querySelector('[data-card-from]'); if (from) from.textContent = o.dataset.from;
+    card.querySelectorAll('a[href*="/en/products/"]').forEach(l => { l.href = o.dataset.link; });
+    const b = card.querySelector('[data-send]');   // the price shown was for the old type: back to Get Best Price
+    if (b) { b.removeAttribute('data-send'); b.setAttribute('data-add-quote', ''); b.textContent = 'Get Best Price'; }
+    const m = card.querySelector('.in-added'); if (m) m.remove();
+  });
   function addFrom(add) {
     const meta = add.closest('[data-qkey]'), host = add.closest('[data-qmodel]') || meta;
     if (!meta) return;

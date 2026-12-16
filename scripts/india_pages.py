@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216t" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216i"></script>'
+CSS = '<link href="/assets/india.css?v=20261216u" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216j"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -87,8 +87,8 @@ PRODUCTS = [  # (key, name, chips, text, photo, details link, industries for the
     ("linear-uv-led", "Linear UV LED module", ["365 / 385 / 395 / 405 nm", "100–2,100 mm", "Air or water cooled"],
      "Line-irradiation curing on printing, coating and film lines.",
      img("/assets/legacy/c47e8b6a7d0e.webp", "Linear type UV LED module", 750, 387), "/en/products/linear-uv-led/", "label film pcb bonding"),
-    ("mercury-uv-lamp", "Mercury vapour UV curing lamps", ["365 nm centre", "50–200 W/cm", "Custom length"],
-     "Curing lamps for inks, varnishes and coatings, and replacement lamps made to your length.",
+    ("mercury-uv-lamp", "UV curing lamps", ["Mercury · metal halide · gallium", "50–200 W/cm", "Custom length up to 2,500 mm"],
+     "Choose the lamp type above. Mercury for inks and thin coatings; metal halide and gallium for thicker coatings. Made to your length.",
      img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "/en/products/mercury-uv-lamp/", "label film pcb"),
     ("roll-to-roll-uv-system", "Roll-to-roll UV system", ["Hg or metal halide 3–16 kW", "300–1,500 mm width"],
      "UV curing for film and coating lines, combined with your coater.",
@@ -173,8 +173,17 @@ def card_deal(key):
     """Lamp cards: the two selling points, price and delivery, as the biggest thing under the title."""
     if key not in BANDS:
         return ""
-    return (f'<div class="in-card-deal"><p class="in-card-price"><small>From</small> {inr(BANDS[key][0][1])} <small>+ GST / lamp, door to door</small></p>'
+    return (f'<div class="in-card-deal"><p class="in-card-price"><small>From</small> <span data-card-from="">{inr(BANDS[key][0][1])}</span> <small>+ GST / lamp, door to door</small></p>'
             f'<span class="in-card-ship">{PLANE}Lamps to India in {DELIVERY}</span></div>')
+
+
+def lamp_type_select():
+    """One lamp card for all three electrode lamp types; india.js swaps the card's key, price and link on change."""
+    opts = "".join(f'<option data-from="{inr(BANDS[k][0][1])}" data-link="/en/products/{k}/" data-name="{n}" value="{k}">{t}</option>'
+                   for k, t, n in (("mercury-uv-lamp", "Mercury (Hg)", "Mercury vapour UV curing lamp"),
+                                   ("metal-halide-uv-lamp", "Metal halide (Fe)", "Metal halide UV lamp"),
+                                   ("gallium-uv-lamp", "Gallium (Ga)", "Gallium UV lamp")))
+    return f'<label class="in-card-type"><span>Lamp type</span><select data-lamp-type="">{opts}</select></label>'
 
 
 def product_cards(items, link_base):
@@ -183,7 +192,7 @@ def product_cards(items, link_base):
         out.append(
             f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
             f'<div class="in-card-img">{photo}{CARD_SLIDES}<span class="in-card-ribbon">Made in our Korea factory</span></div><div class="in-card-body">'
-            f'<h3>{name}</h3>{card_deal(key)}<ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
+            f'<h3>{name}</h3>{lamp_type_select() if key == "mercury-uv-lamp" else ""}{card_deal(key)}<ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
             f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get Best Price</a>'
             f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">{WA_ICON}WhatsApp</a>'
             f'{a(link, "Details", "in-btn in-btn-sm in-btn-line")}</div></div></article>')

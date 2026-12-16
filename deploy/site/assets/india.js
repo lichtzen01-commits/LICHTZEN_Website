@@ -252,24 +252,32 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
       toQuote();
     });
   }
-  // Call back request (2026-12-16): name, WhatsApp number, email -> the same inbox as the quote form.
-  const cb = document.querySelector('[data-in-callback]');
-  if (cb) {
-    const cbCaptcha = window.LTZCaptcha ? window.LTZCaptcha(cb.querySelector('[data-captcha]')) : null, st = cb.querySelector('.in-cb-status');
+  // Call back and partner requests (2026-12-16): short forms on /en/ -> the same inbox as the quote form (LTZSendInquiry emails it).
+  const CB = {
+    callback: {need: ['person', 'phone', 'email'], bad: 'Please check your name, WhatsApp number (with country code) and email.',
+      send: f => ({source: 'Call back (/en/)', category: 'callback', topic: 'Call back request', person: f.person.value.trim(), phone: f.phone.value.trim(),
+        message: 'Please call or WhatsApp me back.\nWhatsApp: ' + f.phone.value.trim()}),
+      ok: 'Thank you. We will call or WhatsApp you within 1 business day.'},
+    partner: {need: ['company', 'city', 'email', 'about'], bad: 'Please fill in your company, city, email and what you do.',
+      send: f => ({source: 'Partner (/en/)', category: 'partner', topic: 'Dealer / partner enquiry (India): ' + f.company.value.trim().slice(0, 60),
+        company: f.company.value.trim(), message: 'Dealer / partner enquiry\nCompany: ' + f.company.value.trim() + '\nCity, State: ' + f.city.value.trim() + '\nWhat we do: ' + f.about.value.trim()}),
+      ok: 'Thank you. We reply by email within 1 business day.'}
+  };
+  document.querySelectorAll('[data-in-callback]').forEach(cb => {
+    const c = CB[cb.dataset.inCallback] || CB.callback;
+    const cap = window.LTZCaptcha ? window.LTZCaptcha(cb.querySelector('[data-captcha]')) : null, st = cb.querySelector('.in-cb-status');
     cb.addEventListener('submit', async e => {
       e.preventDefault();
-      const f = cb.elements, bad = ['person', 'phone', 'email'].map(k => f[k]).filter(x => !x.value.trim() || !x.checkValidity() || (x.name === 'phone' && x.value.replace(/\D/g, '').length < 10));
+      const f = cb.elements, bad = c.need.map(k => f[k]).filter(x => !x.value.trim() || !x.checkValidity() || (x.name === 'phone' && x.value.replace(/\D/g, '').length < 10));
       cb.querySelectorAll('.is-invalid').forEach(x => x.classList.remove('is-invalid'));
-      if (bad.length) { bad.forEach(x => x.classList.add('is-invalid')); st.textContent = 'Please check your name, WhatsApp number (with country code) and email.'; bad[0].focus(); return; }
+      if (bad.length) { bad.forEach(x => x.classList.add('is-invalid')); st.textContent = c.bad; bad[0].focus(); return; }
       const btn = cb.querySelector('button'); btn.disabled = true; st.textContent = 'Sending…';
-      const r = await (window.LTZSendInquiry || (async () => ({ok: false})))({source: 'Call back (/en/)', category: 'callback', topic: 'Call back request', lang: 'en',
-        person: f.person.value.trim(), phone: f.phone.value.trim(), email: f.email.value.trim(), bot: f.botcheck.checked, captcha: cbCaptcha,
-        message: 'Please call or WhatsApp me back.\nWhatsApp: ' + f.phone.value.trim()});
+      const r = await (window.LTZSendInquiry || (async () => ({ok: false})))(Object.assign({lang: 'en', email: f.email.value.trim(), bot: f.botcheck.checked, captcha: cap}, c.send(f)));
       btn.disabled = false;
-      st.innerHTML = r.ok ? 'Thank you. We will call or WhatsApp you within 1 business day.' : 'Could not send. Please message us on <a href="https://wa.me/821042719995">WhatsApp</a>.';
+      st.innerHTML = r.ok ? c.ok : 'Could not send. Please message us on <a href="https://wa.me/821042719995">WhatsApp</a>.';
       if (r.ok) cb.reset();
     });
-  }
+  });
   // Two ways in (2026-12-09): "Discuss a UV / IR system" or "Find a replacement lamp". Each shows its own fields.
   const LAMPS = ['mercury-uv-lamp', 'metal-halide-uv-lamp', 'gallium-uv-lamp', 'mir-lamps', 'nir-lamps'];
   const setNeed = need => {

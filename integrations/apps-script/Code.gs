@@ -34,7 +34,7 @@ const STATUS = ['접수', '진행 중', '견적 발송', '완료', '보류'];
 const REGIONS = ['국내', '해외'];
 // 사이트가 보내는 분류 코드 -> 통계에 쓰는 분류 이름 (언어와 상관없이 같은 분류로 집계)
 const CATEGORY = {lamp: '램프 교체·소량 제작', led: 'LED UV 시스템', system: '장비·라인 도입', custom: '맞춤 설비 제작', spec: '기술 사양·견적',
-  improve: '경화·건조 품질 문제', sample: '샘플 테스트', oem: 'OEM 공급', as: '램프 A/S', other: '기타'};
+  improve: '경화·건조 품질 문제', sample: '샘플 테스트', oem: 'OEM 공급', as: '램프 A/S', partner: '대리점·파트너', other: '기타'};
 const CATEGORY_ORDER = Object.keys(CATEGORY).map(k => CATEGORY[k]);
 const LANG_NAME = {ko: '한국어', en: '영어', zh: '중국어', ja: '일본어', es: '스페인어', hi: '힌디어'};
 

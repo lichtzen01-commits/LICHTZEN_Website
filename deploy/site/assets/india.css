@@ -503,3 +503,6 @@
 .in-cb-status a{color:#9fd36a}
 @media(max-width:900px){.in-callback{grid-template-columns:1fr}}
 @media(max-width:600px){.in-cb-form{grid-template-columns:1fr}}
+.in-cb-form .in-cb-wide{grid-column:1/-1}
+.in-partner .in-eyebrow{color:#9fd36a}
+.in-hp-fit{grid-column:1/-1;font-size:13px;font-weight:600;color:var(--green);text-decoration:underline;text-underline-offset:3px}

@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216v" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216n"></script>'
+CSS = '<link href="/assets/india.css?v=20261216w" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -148,6 +148,10 @@ FAQ_HOME = [
      "We make our lamps in our own factory in Korea and have supplied lamps and parts since 1995. For an older or special model, send the model name or a photo and we confirm availability."),
     ("Do you have datasheets for each product?",
      "Our systems and lamps are built to your process, so there is no standard datasheet. Your quotation lists the specification of the system or lamp made for you."),
+    ("Will your lamp fit my machine?",
+     "Search the code printed on your old lamp, or its arc length and power, in our Lamp Finder at lichtzen.com/en/lamp-finder/. If you cannot find it, send a photo of the lamp and its nameplate with your quote request and an engineer confirms the match within 1 business day."),
+    ("Do you work with dealers or partners in India?",
+     "Yes. We are looking for dealers and service partners in India. Use the partner form on our India page and we reply by email within 1 business day."),
     ("What do you need from us for a quote?",
      "Your material, the ink or coating, web or part width, line speed, the space available, your power supply and, if possible, photos or drawings of the line."),
     ("How do you work with customers outside Korea?",
@@ -248,10 +252,21 @@ def india_strip():
             f'<th scope="col">You get</th><th scope="col">Paid in advance</th></tr></thead><tbody>{tiers}</tbody></table></div></div></section>')
 
 
+def partner():
+    return (f'<section class="in-sec" id="partner"><div class="container"><div class="in-band in-callback in-partner"><div><span class="in-eyebrow">DEALERS AND PARTNERS</span><h2>Become our partner in India</h2>'
+            f'<p>We are looking for dealers and service partners for UV lamps and UV / IR systems. Tell us about your company; we reply by email within 1 business day.</p></div>'
+            f'<form class="in-cb-form" data-in-callback="partner" novalidate=""><label><span>Company</span><input autocomplete="organization" name="company" required="" type="text"/></label>'
+            f'<label><span>City, State</span><input name="city" required="" type="text"/></label>'
+            f'<label><span>Email</span><input autocomplete="email" name="email" required="" type="email"/></label>'
+            f'<label class="in-cb-wide"><span>What you do today (products, customers, area)</span><input name="about" required="" type="text"/></label>'
+            f'<input aria-hidden="true" class="ltz-hp" name="botcheck" tabindex="-1" type="checkbox"/><div class="ltz-captcha" data-captcha=""></div>'
+            f'<button class="in-btn" type="submit">Send partner enquiry</button><p aria-live="polite" class="in-cb-status"></p></form></div></div></section>')
+
+
 def callback():
     return (f'<section class="in-sec" id="callback"><div class="container"><div class="in-band in-callback"><div><h2>Prefer to talk?</h2>'
             f'<p>Leave your WhatsApp number. An engineer calls or messages you back within 1 business day (India time).</p></div>'
-            f'<form class="in-cb-form" data-in-callback="" novalidate=""><label><span>Name</span><input autocomplete="name" name="person" required="" type="text"/></label>'
+            f'<form class="in-cb-form" data-in-callback="callback" novalidate=""><label><span>Name</span><input autocomplete="name" name="person" required="" type="text"/></label>'
             f'<label><span>WhatsApp number</span><input autocomplete="tel" inputmode="tel" name="phone" placeholder="+91 98xxx xxxxx" required="" type="tel"/></label>'
             f'<label><span>Email</span><input autocomplete="email" name="email" required="" type="email"/></label>'
             f'<input aria-hidden="true" class="ltz-hp" name="botcheck" tabindex="-1" type="checkbox"/><div class="ltz-captcha" data-captcha=""></div>'
@@ -621,7 +636,7 @@ def home():
 <ol class="in-chain"><li><b>Lamp</b><span>UV and IR lamps made in our own factory</span></li>
 <li><b>System</b><span>Optics, cooling and power built around that lamp</span></li>
 <li><b>Process</b><span>Conveyor and full line engineered for your material</span></li></ol>
-<ul class="in-badges"><li>Since 1995</li><li>ISO 9001 · 14001</li><li>Made in Korea</li><li>Exports to 39 countries</li><li>Free sample test</li></ul>
+<ul class="in-badges"><li>Since 1995</li><li>5,000+ systems delivered</li><li>Exports to 39 countries</li><li>ISO 9001 · 14001</li><li>Free sample test</li><li>Reply within 1 business day</li></ul>
 <form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
@@ -632,7 +647,8 @@ def home():
 <option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
 <label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="100" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Qty</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
-<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form></div></div></section>
+<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button>
+<a class="in-hp-fit" href="/en/lamp-finder/">Not sure it fits your machine? Find your lamp →</a></form></div></div></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
@@ -648,6 +664,7 @@ def home():
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
 {proof_strip()}
+{partner()}
 <section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",

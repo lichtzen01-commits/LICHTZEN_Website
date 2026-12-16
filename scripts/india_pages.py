@@ -19,8 +19,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216u" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216j"></script>'
+CSS = '<link href="/assets/india.css?v=20261216v" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261216k"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -57,6 +57,9 @@ HG_BANDS = [(b["arc_from_mm"], b["inr"]) for b in _P["mercury"]]
 MH_BANDS = [(b["arc_from_mm"], b["inr"]) for b in _P["metal_halide_gallium"]]
 assert HG_BANDS and MH_BANDS and all(a < b for (a, _), (b, _) in zip(HG_BANDS, HG_BANDS[1:])), "price bands must go up by length"
 DELIVERY = _P.get("delivery") or "1–2 weeks"
+LIFE = {"hg": _P["rated_life_h"]["mercury"], "mh": _P["rated_life_h"]["metal_halide_gallium"]}   # rated hours per lamp
+LIFE_KEY = {"mercury-uv-lamp": "hg", "metal-halide-uv-lamp": "mh", "gallium-uv-lamp": "mh"}
+WARRANTY = "1-year warranty"
 
 
 def inr(n):
@@ -134,6 +137,10 @@ FAQ_HOME = [
      "Tell us your site supply, for example 415 V three-phase 50 Hz, in the quote form. We confirm the electrical specification for the model you need before we quote."),
     ("UV LED or mercury lamp: which should we choose?",
      "UV LED (365–405 nm) gives low heat and suits heat-sensitive film and labels. Mercury lamps (365 nm centre) cover a broad spectrum for thin inks and coatings, and metal-halide lamps suit thicker coatings. A sample test on your material settles the choice."),
+    ("What warranty do you give on lamps?",
+     f"Lamps carry a 1-year warranty. If a lamp is defective, we send the replacement with your next order. Rated life is {LIFE['hg']:,} hours for mercury lamps and {LIFE['mh']:,} hours for metal halide and gallium lamps. Warranty for systems is set in each contract."),
+    ("Who handles customs in India?",
+     "Small lamp orders travel by EMS (Korea Post to India Post): customs clears them at the post office of exchange and import duty and IGST are collected on delivery. Systems and larger orders travel with our freight forwarder, and your customs broker clears them. Keep your company's IEC and GSTIN ready. IGST paid on import can be claimed as input tax credit."),
     ("What do you need from us for a quote?",
      "Your material, the ink or coating, web or part width, line speed, the space available, your power supply and, if possible, photos or drawings of the line."),
     ("How do you work with customers outside Korea?",
@@ -174,12 +181,13 @@ def card_deal(key):
     if key not in BANDS:
         return ""
     return (f'<div class="in-card-deal"><p class="in-card-price"><small>From</small> <span data-card-from="">{inr(BANDS[key][0][1])}</span> <small>+ GST / lamp, door to door</small></p>'
-            f'<span class="in-card-ship">{PLANE}Lamps to India in {DELIVERY}</span></div>')
+            f'<span class="in-card-ship">{PLANE}Lamps to India in {DELIVERY}</span>'
+            f'<span class="in-card-life" data-card-life="">Rated life {LIFE[LIFE_KEY[key]]:,} h · {WARRANTY}</span></div>')
 
 
 def lamp_type_select():
     """One lamp card for all three electrode lamp types; india.js swaps the card's key, price and link on change."""
-    opts = "".join(f'<option data-from="{inr(BANDS[k][0][1])}" data-link="/en/products/{k}/" data-name="{n}" value="{k}">{t}</option>'
+    opts = "".join(f'<option data-from="{inr(BANDS[k][0][1])}" data-life="Rated life {LIFE[LIFE_KEY[k]]:,} h · {WARRANTY}" data-link="/en/products/{k}/" data-name="{n}" value="{k}">{t}</option>'
                    for k, t, n in (("mercury-uv-lamp", "Mercury (Hg)", "Mercury vapour UV curing lamp"),
                                    ("metal-halide-uv-lamp", "Metal halide (Fe)", "Metal halide UV lamp"),
                                    ("gallium-uv-lamp", "Gallium (Ga)", "Gallium UV lamp")))
@@ -216,8 +224,9 @@ def india_strip():
         (f"Lamps in {DELIVERY}.", "Replacement lamps, from our factory in Korea to India: start with one to test it."),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
         ("Supplied in India.", "Already delivered to customers in India."),
-        ("Quotation in ₹ or USD.", "With delivery terms, lead time and payment terms."),
-        ("Warranty.", "Mercury UV lamps: 1,000 operating hours."),
+        ("Labelexpo India 2024.", "We visited the show in India to meet label and package printers."),
+        ("Quotation in ₹.", "With delivery terms and lead time. Payment in USD by bank transfer (T/T)."),
+        ("1-year warranty on lamps.", f"A defective lamp is replaced with your next order. Rated life: mercury {LIFE['hg']:,} h, metal halide and gallium {LIFE['mh']:,} h."),
         ("Regular orders.", "We keep your lamps in stock for faster dispatch, with after-sales service and technical advice for the machines you run. Annual rate contracts: one price for 12 months.")])
     tiers = "".join(f'<tr><th scope="row">{t}</th><td>{b}</td><td>{d}</td></tr>' for t, b, d in [
         ("Over ₹1 lakh", "Certificate of origin included: 0% import duty under the India–Korea CEPA (IGST 18% still applies, creditable)", "1% off"),
@@ -230,6 +239,16 @@ def india_strip():
             f'<ul class="in-india-list">{items}</ul></div>'
             f'<h3 class="in-tier-h">Order benefits</h3><div class="in-table-wrap"><table class="in-table in-tiers"><thead><tr><th scope="col">Order value</th>'
             f'<th scope="col">You get</th><th scope="col">Paid in advance</th></tr></thead><tbody>{tiers}</tbody></table></div></div></section>')
+
+
+def callback():
+    return (f'<section class="in-sec" id="callback"><div class="container"><div class="in-band in-callback"><div><h2>Prefer to talk?</h2>'
+            f'<p>Leave your WhatsApp number. An engineer calls or messages you back within 1 business day (India time).</p></div>'
+            f'<form class="in-cb-form" data-in-callback="" novalidate=""><label><span>Name</span><input autocomplete="name" name="person" required="" type="text"/></label>'
+            f'<label><span>WhatsApp number</span><input autocomplete="tel" inputmode="tel" name="phone" placeholder="+91 98xxx xxxxx" required="" type="tel"/></label>'
+            f'<label><span>Email</span><input autocomplete="email" name="email" required="" type="email"/></label>'
+            f'<input aria-hidden="true" class="ltz-hp" name="botcheck" tabindex="-1" type="checkbox"/><div class="ltz-captcha" data-captcha=""></div>'
+            f'<button class="in-btn" type="submit">Request a call back</button><p aria-live="polite" class="in-cb-status"></p></form></div></div></section>')
 
 # Lamp and part pages: their quote buttons open the "replacement lamp" side of the form (2026-12-09).
 LAMP_TYPES = [("mercury-uv-lamp", "Mercury vapour UV curing lamp"), ("metal-halide-uv-lamp", "Metal halide UV lamp"), ("gallium-uv-lamp", "Gallium UV lamp"),
@@ -570,7 +589,7 @@ def home():
                           [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div>{PROOF_ICON[i]}<strong>{t}</strong><span>{s}</span></div>' for i, (t, s) in enumerate([
-        ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Replacement lamps by air; larger orders by sea"),
+        ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Small orders by EMS; larger orders by our forwarder"),
         ("Door to door", "Delivered to your factory in India (DAP)"),
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     specs = "".join(f'<tr><th scope="row"><a href="{l}">{n}</a></th><td data-l="Source">{s}</td><td data-l="Wavelength">{w}</td><td data-l="Size">{z}</td><td data-l="Output">{o}</td></tr>' for n, l, s, w, z, o in SPECS)
@@ -604,9 +623,10 @@ def home():
 <div class="in-table-wrap"><table class="in-table in-specs"><thead><tr><th scope="col">Product</th><th scope="col">Source</th><th scope="col">Wavelength</th><th scope="col">Size</th><th scope="col">Output</th></tr></thead><tbody>{specs}</tbody></table></div>
 <p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting.</p></section>
 </div>{quote_form()}</div>
+{india_strip()}
+{callback()}
 <section class="in-sec in-sec-alt" id="industries"><div class="container"><div class="in-head"><span class="in-eyebrow">INDUSTRIES</span><h2>Or start from your industry.</h2></div><div class="in-inds">{inds}</div></div></section>
 <section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
-{india_strip()}
 {proof_strip()}
 <section class="in-sec" id="faq"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div>{faq_html(FAQ_HOME)}</div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
@@ -897,7 +917,7 @@ def main(site):
     listings(site)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
-        json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)
+        json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "life": LIFE, "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)
     print(f"India pages written: /en/, /en/label-printing/, /en/lamp-finder/; quote links on {n} product pages")
 
 

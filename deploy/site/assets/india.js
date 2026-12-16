@@ -3,7 +3,9 @@
 const bandPrice = (b, arc) => { const a = parseInt(arc, 10); if (!b || !b.length || !(a > 0)) return 0; let p = b[0][1]; b.forEach(([mm, v]) => { if (a >= mm) p = v; }); return p; };
 // The public price covers small orders only (max lamps of one kind per line); larger orders get a volume quote by email.
 const linePrice = (b, arc, qty, max) => (max && qty > max ? 0 : bandPrice(b, arc));
-if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
+// ₹ per operating hour of one lamp, one decimal (price / rated life).
+const perHour = (price, hours) => (price > 0 && hours > 0 ? Math.round(price / hours * 10) / 10 : 0);
+if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHour};
 (() => {
   if (typeof document === 'undefined') return;
   const $ = (s, r = document) => r.querySelector(s);
@@ -155,6 +157,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
     const card = sel.closest('[data-qkey]'), o = sel.selectedOptions[0];
     card.dataset.qkey = o.value; card.dataset.qname = o.dataset.name;
     const from = card.querySelector('[data-card-from]'); if (from) from.textContent = o.dataset.from;
+    const life = card.querySelector('[data-card-life]'); if (life) life.textContent = o.dataset.life;
     card.querySelectorAll('a[href*="/en/products/"]').forEach(l => { l.href = o.dataset.link; });
     const b = card.querySelector('[data-send]');   // the price shown was for the old type: back to Get Best Price
     if (b) { b.removeAttribute('data-send'); b.setAttribute('data-add-quote', ''); b.textContent = 'Get Best Price'; }
@@ -218,7 +221,9 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
     const show = () => {
       if (!PR) return;
       const v = val(), u = unit(v);
-      out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b><small>+ GST · door to door · ' + esc(PR.delivery) + '</small>' : '<small>Enter the arc length.</small>';
+      const life = PR.life && PR.life[famOf(v)];
+      out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b><small>+ GST · door to door · ' + esc(PR.delivery) + '</small>'
+        + (life ? '<span>≈ ₹' + perHour(u, life) + ' per hour · rated life ' + life.toLocaleString('en-IN') + ' h · 1-year warranty</span>' : '') : '<small>Enter the arc length.</small>';
     };
     calc.addEventListener('input', show); prices.then(show);
     calc.addEventListener('submit', e => {
@@ -226,6 +231,24 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice};
       if (!v.arc) { calc.arc.focus(); return; }
       addItem({key: v.key, name: NAMES[v.key], need: 'lamp', model: '', qty: v.qty, arc: v.arc});
       toQuote();
+    });
+  }
+  // Call back request (2026-12-16): name, WhatsApp number, email -> the same inbox as the quote form.
+  const cb = document.querySelector('[data-in-callback]');
+  if (cb) {
+    const cbCaptcha = window.LTZCaptcha ? window.LTZCaptcha(cb.querySelector('[data-captcha]')) : null, st = cb.querySelector('.in-cb-status');
+    cb.addEventListener('submit', async e => {
+      e.preventDefault();
+      const f = cb.elements, bad = ['person', 'phone', 'email'].map(k => f[k]).filter(x => !x.value.trim() || !x.checkValidity() || (x.name === 'phone' && x.value.replace(/\D/g, '').length < 10));
+      cb.querySelectorAll('.is-invalid').forEach(x => x.classList.remove('is-invalid'));
+      if (bad.length) { bad.forEach(x => x.classList.add('is-invalid')); st.textContent = 'Please check your name, WhatsApp number (with country code) and email.'; bad[0].focus(); return; }
+      const btn = cb.querySelector('button'); btn.disabled = true; st.textContent = 'Sending…';
+      const r = await (window.LTZSendInquiry || (async () => ({ok: false})))({source: 'Call back (/en/)', category: 'callback', topic: 'Call back request', lang: 'en',
+        person: f.person.value.trim(), phone: f.phone.value.trim(), email: f.email.value.trim(), bot: f.botcheck.checked, captcha: cbCaptcha,
+        message: 'Please call or WhatsApp me back.\nWhatsApp: ' + f.phone.value.trim()});
+      btn.disabled = false;
+      st.innerHTML = r.ok ? 'Thank you. We will call or WhatsApp you within 1 business day.' : 'Could not send. Please message us on <a href="https://wa.me/821042719995">WhatsApp</a>.';
+      if (r.ok) cb.reset();
     });
   }
   // Two ways in (2026-12-09): "Discuss a UV / IR system" or "Find a replacement lamp". Each shows its own fields.

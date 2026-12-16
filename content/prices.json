@@ -3,6 +3,7 @@
   "delivery": "1–2 weeks",
   "valid_days": 30,
   "online_max_qty": 4,
+  "rated_life_h": {"mercury": 1000, "metal_halide_gallium": 800},
   "mercury": [
     {"arc_from_mm": 100, "inr": 9900},
     {"arc_from_mm": 500, "inr": 14900},

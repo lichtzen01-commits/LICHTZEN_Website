@@ -17,4 +17,9 @@ assert.ok(max >= 1, 'online_max_qty set');
 assert.strictEqual(linePrice(hg, 500, max, max), bandPrice(hg, 500), 'up to the limit: band price');
 assert.strictEqual(linePrice(hg, 500, max + 1, max), 0, 'over the limit: volume quote, no price');
 assert.strictEqual(linePrice(hg, 500, 99, undefined), bandPrice(hg, 500), 'no limit set: band price');
+const {perHour} = require('../deploy/site/assets/india.js');
+assert.strictEqual(perHour(9900, P.rated_life_h.mercury), 9.9);
+assert.strictEqual(perHour(12900, 800), 16.1);                 // 16.125 rounds to one decimal
+assert.strictEqual(perHour(0, 1000), 0);
+assert.strictEqual(perHour(9900, 0), 0);
 console.log('india prices: ok');

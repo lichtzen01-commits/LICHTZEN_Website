@@ -222,6 +222,7 @@ collections:
         fields:
           - { name: note, label: 메모, widget: hidden }
           - { name: delivery, label: 인도 도착 기간 (영어), widget: string, hint: "예: 1–2 weeks. 홈페이지 배지에 그대로 나옵니다." }
+          - { name: rated_life_h, label: 램프 정격 수명(시간), widget: object, fields: [{ name: mercury, label: 수은, widget: number, value_type: int, min: 1 }, { name: metal_halide_gallium, label: 메탈할라이드·갈륨, widget: number, value_type: int, min: 1 }] }
           - { name: online_max_qty, label: 홈페이지에 바로 보이는 가격의 최대 수량(램프 종류별, 넘으면 대량 견적 안내), widget: number, value_type: int, min: 1 }
           - name: mercury
             label: 수은(Hg) 램프 — 발광장 구간별 가격

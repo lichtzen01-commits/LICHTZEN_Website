@@ -20,7 +20,7 @@ from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
 CSS = '<link href="/assets/india.css?v=20261216v" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216m"></script>'
+JS = '<script defer="" src="/assets/india.js?v=20261216n"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -67,12 +67,13 @@ def inr(n):
 
 
 def bands_text(bands):
-    return " · ".join(f"{mm:,} mm {inr(r)}" for mm, r in bands)
+    return " · ".join(f"{mm:,} mm ({mm / 25.4:.0f} in) {inr(r)}" for mm, r in bands)
 
 
 HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
 PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
-               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}. Lengths in between are priced in 100 mm steps.")
+               f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}. Lengths in between are priced in 100 mm steps. "
+               "The price does not change with lamp power (kW); we confirm power and tube diameter with you before we make the lamp.")
 PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
               "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
               "Import duty and IGST (GST) are paid on arrival. Payment in USD by bank transfer (T/T), bank charges for the buyer's account (OUR). "

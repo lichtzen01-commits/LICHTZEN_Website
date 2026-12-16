@@ -36,8 +36,11 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
   const BULK = () => 'More than ' + PR.max_qty + ' lamps of one kind: we send a volume quote by email.';
   const rs = n => '₹' + n.toLocaleString('en-IN');
   const lp = i => bulk(i) ? '<small>Volume quote by email</small>' : unit(i) ? rs(unit(i)) + ' × ' + esc(i.qty) + ' = ' + rs(unit(i) * i.qty) : '';
-  const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="100" step="50" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm</label>'
-    + '<b class="in-lp">' + lp(i) + '</b>' : '';
+  // Indian buyers read lamp lengths in inches; shown for checking only, prices stay by mm. Tube diameter is for matching the lamp, not price.
+  const inch = mm => mm > 0 ? '≈ ' + (mm / 25.4).toFixed(1) + ' in' : '';
+  const arcField = (i, k) => famOf(i) && PR ? '<label class="in-arc">Arc length <input data-qa="' + k + '" inputmode="numeric" max="3000" min="100" step="50" placeholder="mm" type="number" value="' + esc(i.arc || '') + '"/> mm <small class="in-inch">' + inch(i.arc) + '</small></label>'
+    + '<b class="in-lp">' + lp(i) + '</b>'
+    + '<label class="in-arc">Tube Ø <input data-qdia="' + k + '" inputmode="decimal" max="60" min="5" placeholder="mm" step="0.5" type="number" value="' + esc(i.dia || '') + '"/> mm <small class="in-inch">optional</small></label>' : '';
   const totalBox = l => {
     const sum = l.filter(unit).reduce((t, i) => t + unit(i) * i.qty, 0);
     if (!l.some(famOf) || !PR) return '';
@@ -199,9 +202,19 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {}
     document.querySelectorAll('[data-qa="' + k + '"]').forEach(x => {
       if (x !== ar) x.value = it.arc;
+      x.closest('label').querySelector('.in-inch').textContent = inch(it.arc);
       const b = x.closest('label').nextElementSibling; if (b && b.classList.contains('in-lp')) b.innerHTML = lp(it);
     });
     document.querySelectorAll('.in-qtotal').forEach(t => { t.outerHTML = totalBox(l); });
+  });
+  document.addEventListener('input', e => {
+    const d = e.target.closest && e.target.closest('[data-qdia]');
+    if (!d) return;
+    const l = readList(), it = l[+d.dataset.qdia];
+    if (!it) return;
+    it.dia = d.value.slice(0, 5);
+    try { localStorage.setItem(QKEY, JSON.stringify(l)); } catch (_) {}
+    document.querySelectorAll('[data-qdia="' + d.dataset.qdia + '"]').forEach(x => { if (x !== d) x.value = it.dia; });
   });
   document.addEventListener('change', e => {
     const q = e.target.closest && e.target.closest('[data-qi]');
@@ -228,7 +241,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
       if (!PR) return;
       const v = val(), u = unit(v);
       const life = PR.life && PR.life[famOf(v)];
-      out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b><small>+ GST · door to door · ' + esc(PR.delivery) + '</small>'
+      out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b><small>+ GST · door to door · ' + esc(PR.delivery) + ' · ' + v.arc + ' mm ' + inch(v.arc) + '</small>'
         + (life ? '<span>≈ ₹' + perHour(u, life) + ' per hour · rated life ' + life.toLocaleString('en-IN') + ' h · 1-year warranty</span>' : '') : '<small>Enter the arc length.</small>';
     };
     calc.addEventListener('input', show); prices.then(show);
@@ -345,7 +358,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
       : ['Enquiry: UV / IR system', 'Model: ' + (v('in-model') || '-'), 'Industry: ' + (v('in-industry') || '-'), 'Width / line speed: ' + (v('in-size') || '-'),
         'Site power supply: ' + v('in-power'), 'Press or machine: ' + (v('in-machine') || '-'), 'Project stage: ' + pick('in-stage'),
         'Target installation: ' + (v('in-when') || '-'), 'City, State: ' + (v('in-city') || '-'), 'Found us via: ' + pick('in-source'), '', v('in-message')];
-    if (items.length) lines.unshift('Quote list:', ...items.map((i, n) => (n + 1) + '. ' + itemName(i) + ' × ' + i.qty + (i.q ? ' (searched: ' + i.q + ')' : '')), '');
+    if (items.length) lines.unshift('Quote list:', ...items.map((i, n) => (n + 1) + '. ' + itemName(i) + (i.arc ? ', arc ' + i.arc + ' mm (' + inch(i.arc) + ')' : '') + (i.dia ? ', tube Ø ' + i.dia + ' mm' : '') + ' × ' + i.qty + (i.q ? ' (searched: ' + i.q + ')' : '')), '');
     const topic = items.length ? 'Quote list: ' + items.length + ' item' + (items.length > 1 ? 's' : '') + ' (' + items.map(itemName).join(', ').slice(0, 80) + ')' : lamp ? 'Replacement lamp' + (v('in-model') ? ': ' + v('in-model') : (lampSel.value ? ': ' + text(lampSel) : ''))
       : (prodSel.value ? text(prodSel) : 'India enquiry') + (v('in-model') ? ' (' + v('in-model') + ')' : '');
     // Receipt number: the same content sent again (a retry) keeps the same number, so staff can spot a duplicate.

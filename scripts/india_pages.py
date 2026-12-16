@@ -891,7 +891,7 @@ LINK_RE = r'<link href="[^"]*" (?:hreflang="[^"]*" )?rel="(?:canonical|alternate
 
 def seo_block(p, org, links=None):
     url = DOMAIN + p["path"]
-    links = links or [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en" rel="alternate"/>']
+    links = links or [f'<link href="{url}" rel="canonical"/>', f'<link href="{url}" hreflang="en" rel="alternate"/>', f'<link href="{url}" hreflang="x-default" rel="alternate"/>']
     title = html.unescape(p["title"])
     graph = [
         {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": p["desc"], "inLanguage": "en",
@@ -934,8 +934,9 @@ def listings(site):
         open(sm, "w", encoding="utf-8").write(s.replace("</urlset>", rows + "</urlset>"))
     lf = os.path.join(site, "llms.txt")
     t = open(lf, encoding="utf-8").read().split("\n## India pages")[0].rstrip() + "\n"
+    t = "".join(l for l in t.splitlines(True) if f"]({DOMAIN}/en/):" not in l)   # build_langs listed the old /en/ home; the India entry below replaces it
     t += ("\n## India pages\n\nThe English home page is written for buyers in India: systems, spec ranges, FAQ and a quote form.\n\n"
-          f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV LED modules, UV lamps, roll-to-roll UV and MIR drying; spec ranges and quote by email.\n"
+          f"- [UV curing and IR drying systems for India]({DOMAIN}/en/): UV curing and IR drying systems and replacement UV lamps (mercury, metal halide, gallium) made in South Korea; lamp prices in rupees door to door, quote by email, reply within 1 business day.\n"
           f"- [UV curing for label and package printing]({DOMAIN}/en/label-printing/): UV LED or mercury lamp chosen after a sample test; lamps made to your length; IR drying for water-based inks.\n"
           f"- [UV Lamp Finder]({DOMAIN}/en/lamp-finder/): search a UV curing lamp by its code, equipment model or another supplier's part number; each value shows its source.\n"
           + "".join(f"- [{html.unescape(d['name'])}]({DOMAIN}/en/industries/{d['slug']}/): {html.unescape(d['desc'])}\n" for d in INDUSTRY_PAGES))

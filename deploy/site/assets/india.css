@@ -518,3 +518,9 @@
 .in-answer p,.in-author p{margin:6px 0 0}
 .in-kcard span{display:block;margin-top:4px;font-size:14px;font-weight:400;color:var(--muted)}
 .in-lead{max-width:720px;font-size:18px;color:var(--muted)}
+/* Quote list: qty and Remove match the arc/tube fields; receipt number never splits (2026-12-16 UX test) */
+.in-qlist label{font-size:13px;color:var(--muted);font-weight:400}
+.in-qlist input[data-qi]{width:64px;min-height:40px;padding:4px 6px;border:1px solid var(--line);border-radius:6px;font:inherit;font-size:15px;color:var(--ink)}
+.in-qlist button[data-qx]{font-size:13px;color:var(--muted)}
+.in-qlist button[data-qx]:hover{color:#b42318;border-color:#b42318}
+[data-ref]{white-space:nowrap}

@@ -655,6 +655,19 @@
     },
     {
       "type": "text",
+      "where": "문구 · 전체 사양 입력",
+      "base": "if(!((new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ko').slice(0,2)==='ko'))document.getElementById('toggle').textContent='＋ More dimensions'",
+      "ko": "if(!((new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ko').slice(0,2)==='ko'))document.getElementById('toggle').textContent='＋ More dimensions'",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "입력란 이름 · 전체 사양 입력",
       "base": "SH-SH / 양쪽 베이스 사이 길이",
       "ko": "SH-SH / 양쪽 베이스 사이 길이",

@@ -350,6 +350,13 @@
       "hi": "",
       "es": ""
     },
+    "if(!((new URLSearchParams(location.search).get('lang')||document.documentElement.lang||'ko').slice(0,2)==='ko'))document.getElementById('toggle').textContent='＋ More dimensions'": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
     "SH-SH / 양쪽 베이스 사이 길이": {
       "en": "",
       "zh": "",

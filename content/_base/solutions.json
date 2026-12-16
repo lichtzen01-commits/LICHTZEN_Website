@@ -14,7 +14,7 @@
       "hi": "फ़िल्म, प्रिंटिंग व कोटिंग, PCB, सटीक बॉन्डिंग और IR ड्रायिंग की प्रक्रिया शर्तें, LICHTZEN UV क्योरिंग और MIR सिस्टम के साथ।",
       "es": "Condiciones de proceso para película, impresión y recubrimiento, PCB, unión de precisión y secado IR, con los sistemas de curado UV y MIR de LICHTZEN."
     },
-    "APPLICATIONS": {
+    "HOME": {
       "en": "",
       "zh": "",
       "ja": "",
@@ -27,6 +27,13 @@
       "ja": "工程に合わせた光源ソリューション",
       "hi": "आपकी प्रक्रिया के अनुरूप प्रकाश स्रोत समाधान",
       "es": "Soluciones de fuentes de luz adaptadas a su proceso"
+    },
+    "APPLICATIONS": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
     },
     "필름·인쇄·본딩·가열 공정에서 관련 설비와 검토 조건을 확인하세요.": {
       "en": "See related equipment and review conditions for film, printing, bonding and heating processes.",

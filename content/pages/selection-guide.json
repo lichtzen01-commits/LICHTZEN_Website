@@ -32,6 +32,32 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "공정에 맞는 조건부터 선택하세요",
+      "ko": "공정에 맞는 조건부터 선택하세요",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "PRODUCT SELECTION",
       "ko": "PRODUCT SELECTION",

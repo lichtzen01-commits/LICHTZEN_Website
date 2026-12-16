@@ -123,6 +123,32 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "광원을 이해하고, 생산 공정을 연결합니다",
+      "ko": "광원을 이해하고, 생산 공정을 연결합니다",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "LIGHT TECHNOLOGY. BUILT FOR YOUR PROCESS.",
       "ko": "LIGHT TECHNOLOGY. BUILT FOR YOUR PROCESS.",

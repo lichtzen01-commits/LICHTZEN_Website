@@ -2148,3 +2148,4 @@ html body.home-page .final-screen .final-clients{padding-top:clamp(16px,calc(var
 .fc-wa .fc-ico{background:#25d366;color:#fff}
 .fc-wa:hover{border-color:#25d366}
 .fc-wa strong{white-space:nowrap}
+.breadcrumb+.industrial-back{display:none}

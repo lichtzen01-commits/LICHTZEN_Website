@@ -14,6 +14,27 @@
       "hi": "PCB स्क्रीन प्रिंटिंग और कोटिंग के बाद UV क्योरिंग: बोर्ड की चौड़ाई, लंबाई और परिवहन, LICHTZEN PCB और दो-तरफ़ा क्योरिंग सिस्टम के साथ।",
       "es": "Curado UV tras serigrafía y recubrimiento de PCB: ancho, longitud y transporte de placas, con los sistemas UV de LICHTZEN para PCB y curado a doble cara."
     },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "적용 분야": {
+      "en": "Applications",
+      "zh": "应用领域",
+      "ja": "用途分野",
+      "hi": "अनुप्रयोग",
+      "es": "Aplicaciones"
+    },
+    "PCB·인쇄·코팅": {
+      "en": "PCB, printing & coating",
+      "zh": "PCB、印刷与涂布",
+      "ja": "PCB・印刷・塗工",
+      "hi": "PCB, प्रिंटिंग और कोटिंग",
+      "es": "PCB, impresión y recubrimiento"
+    },
     "← 전체 적용 분야": {
       "en": "← All applications",
       "zh": "← 全部应用领域",
@@ -27,13 +48,6 @@
       "ja": "",
       "hi": "",
       "es": ""
-    },
-    "PCB·인쇄·코팅": {
-      "en": "PCB, printing & coating",
-      "zh": "PCB、印刷与涂布",
-      "ja": "PCB・印刷・塗工",
-      "hi": "PCB, प्रिंटिंग और कोटिंग",
-      "es": "PCB, impresión y recubrimiento"
     },
     "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
       "en": "From process conditions to related light sources and equipment, check what is needed for the review.",

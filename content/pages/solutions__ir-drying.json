@@ -33,6 +33,45 @@
     {
       "type": "text",
       "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "적용 분야",
+      "ko": "적용 분야",
+      "tr": {
+        "en": "Applications",
+        "zh": "应用领域",
+        "ja": "用途分野",
+        "hi": "अनुप्रयोग",
+        "es": "Aplicaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "IR 가열·건조",
+      "ko": "IR 가열·건조",
+      "tr": {
+        "en": "IR heating & drying",
+        "zh": "IR加热与干燥",
+        "ja": "IR加熱・乾燥",
+        "hi": "IR हीटिंग और सुखाना",
+        "es": "Calentamiento y secado IR"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
       "base": "← 전체 적용 분야",
       "ko": "← 전체 적용 분야",
       "tr": {
@@ -54,19 +93,6 @@
         "ja": "",
         "hi": "",
         "es": ""
-      }
-    },
-    {
-      "type": "text",
-      "where": "큰 제목",
-      "base": "IR 가열·건조",
-      "ko": "IR 가열·건조",
-      "tr": {
-        "en": "IR heating & drying",
-        "zh": "IR加热与干燥",
-        "ja": "IR加熱・乾燥",
-        "hi": "IR हीटिंग और सुखाना",
-        "es": "Calentamiento y secado IR"
       }
     },
     {

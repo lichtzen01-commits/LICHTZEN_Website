@@ -14,6 +14,27 @@
       "hi": "फ़िल्म और ऑप्टिकल सामग्री की रोल-टू-रोल UV क्योरिंग: क्योरिंग चौड़ाई, लाइन गति और कूलिंग, LICHTZEN रोल-टू-रोल और मॉड्यूलर UV सिस्टम के साथ।",
       "es": "Curado y recubrimiento UV roll-to-roll de película y materiales ópticos: ancho, velocidad y refrigeración, con sistemas UV roll-to-roll y modulares de LICHTZEN."
     },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "적용 분야": {
+      "en": "Applications",
+      "zh": "应用领域",
+      "ja": "用途分野",
+      "hi": "अनुप्रयोग",
+      "es": "Aplicaciones"
+    },
+    "필름·연속 생산 공정": {
+      "en": "Film & continuous production",
+      "zh": "薄膜·连续生产工艺",
+      "ja": "フィルム・連続生産工程",
+      "hi": "फ़िल्म व निरंतर उत्पादन",
+      "es": "Película y producción continua"
+    },
     "← 전체 적용 분야": {
       "en": "← All applications",
       "zh": "← 全部应用领域",
@@ -27,13 +48,6 @@
       "ja": "",
       "hi": "",
       "es": ""
-    },
-    "필름·연속 생산 공정": {
-      "en": "Film & continuous production",
-      "zh": "薄膜·连续生产工艺",
-      "ja": "フィルム・連続生産工程",
-      "hi": "फ़िल्म व निरंतर उत्पादन",
-      "es": "Película y producción continua"
     },
     "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
       "en": "From process conditions to related light sources and equipment, check what is needed for the review.",

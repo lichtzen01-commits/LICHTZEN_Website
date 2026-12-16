@@ -32,6 +32,32 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "광원 선택은 공정 조건에서 시작합니다",
+      "ko": "광원 선택은 공정 조건에서 시작합니다",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "TECHNOLOGY & ENGINEERING",
       "ko": "TECHNOLOGY & ENGINEERING",

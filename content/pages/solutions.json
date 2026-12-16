@@ -32,9 +32,9 @@
     },
     {
       "type": "text",
-      "where": "문구",
-      "base": "APPLICATIONS",
-      "ko": "APPLICATIONS",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
       "tr": {
         "en": "",
         "zh": "",
@@ -45,7 +45,7 @@
     },
     {
       "type": "text",
-      "where": "큰 제목",
+      "where": "문구",
       "base": "공정에 맞춘 광원 솔루션",
       "ko": "공정에 맞춘 광원 솔루션",
       "tr": {
@@ -54,6 +54,19 @@
         "ja": "工程に合わせた光源ソリューション",
         "hi": "आपकी प्रक्रिया के अनुरूप प्रकाश स्रोत समाधान",
         "es": "Soluciones de fuentes de luz adaptadas a su proceso"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "APPLICATIONS",
+      "ko": "APPLICATIONS",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
       }
     },
     {

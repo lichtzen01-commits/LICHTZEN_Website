@@ -14,6 +14,27 @@
       "hi": "जल-आधारित पेंट और कोटिंग की IR हीटिंग व ड्रायिंग: सामग्री, लक्ष्य तापमान और ठहराव, LICHTZEN MIR/NIR लैंप और MIR ड्रायिंग सिस्टम के साथ।",
       "es": "Calentamiento y secado IR de pinturas al agua y recubrimientos: material, temperatura y permanencia, con lámparas MIR/NIR y sistemas de secado MIR de LICHTZEN."
     },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "적용 분야": {
+      "en": "Applications",
+      "zh": "应用领域",
+      "ja": "用途分野",
+      "hi": "अनुप्रयोग",
+      "es": "Aplicaciones"
+    },
+    "IR 가열·건조": {
+      "en": "IR heating & drying",
+      "zh": "IR加热与干燥",
+      "ja": "IR加熱・乾燥",
+      "hi": "IR हीटिंग और सुखाना",
+      "es": "Calentamiento y secado IR"
+    },
     "← 전체 적용 분야": {
       "en": "← All applications",
       "zh": "← 全部应用领域",
@@ -27,13 +48,6 @@
       "ja": "",
       "hi": "",
       "es": ""
-    },
-    "IR 가열·건조": {
-      "en": "IR heating & drying",
-      "zh": "IR加热与干燥",
-      "ja": "IR加熱・乾燥",
-      "hi": "IR हीटिंग और सुखाना",
-      "es": "Calentamiento y secado IR"
     },
     "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
       "en": "From process conditions to related light sources and equipment, check what is needed for the review.",

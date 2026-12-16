@@ -118,12 +118,22 @@ def mobile():
 
 
 def current(h, path):
-    """Mark the menu group that holds this page (same idea as apply_nav.py's aria-current)."""
+    """Mark the menu group that holds this page (same idea as apply_nav.py's aria-current).
+    Exact link match wins; otherwise the longest menu link that is a parent folder of the page."""
+    best, size = None, 0
     for g, land, items in MENU:
-        if path == land or any(path == l.split("#")[0].split("?")[0] for _, _, l in items if l.split("#")[0] != "/en/"):
-            h = h.replace(f'<a href="{land}">{esc(g)}</a><button', f'<a aria-current="page" href="{land}">{esc(g)}</a><button', 1)
-            return h.replace(f'<summary>{esc(g)}</summary>', f'<summary aria-current="page">{esc(g)}</summary>', 1)
-    return h
+        for l in [land] + [l for _, _, l in items]:
+            l = l.split("#")[0].split("?")[0]
+            if l in ("/en/", ""):
+                continue
+            n = 10**6 if path == l else (len(l) if l.endswith("/") and path.startswith(l) else 0)
+            if n > size:
+                best, size = (g, land), n
+    if not best:
+        return h
+    g, land = best
+    h = h.replace(f'<a href="{land}">{esc(g)}</a><button', f'<a aria-current="page" href="{land}">{esc(g)}</a><button', 1)
+    return h.replace(f'<summary>{esc(g)}</summary>', f'<summary aria-current="page">{esc(g)}</summary>', 1)
 
 
 def footer(h):

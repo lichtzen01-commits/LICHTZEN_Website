@@ -14,6 +14,27 @@
       "hi": "कैमरा मॉड्यूल और डिस्प्ले की सटीक बॉन्डिंग के UV शर्तें (आकार, बॉन्ड क्षेत्र, विकिरण क्षेत्र, समय) और LICHTZEN स्पॉट, लाइन व एरिया स्रोत।",
       "es": "Condiciones UV para unir módulos de cámara y pantallas (forma, zona de unión, área y tiempo) y fuentes LICHTZEN puntuales, lineales y de área."
     },
+    "HOME": {
+      "en": "",
+      "zh": "",
+      "ja": "",
+      "hi": "",
+      "es": ""
+    },
+    "적용 분야": {
+      "en": "Applications",
+      "zh": "应用领域",
+      "ja": "用途分野",
+      "hi": "अनुप्रयोग",
+      "es": "Aplicaciones"
+    },
+    "정밀 본딩·조립": {
+      "en": "Precision bonding & assembly",
+      "zh": "精密粘接·组装",
+      "ja": "精密接着・組立",
+      "hi": "सटीक बॉन्डिंग और असेंबली",
+      "es": "Unión y montaje de precisión"
+    },
     "← 전체 적용 분야": {
       "en": "← All applications",
       "zh": "← 全部应用领域",
@@ -27,13 +48,6 @@
       "ja": "",
       "hi": "",
       "es": ""
-    },
-    "정밀 본딩·조립": {
-      "en": "Precision bonding & assembly",
-      "zh": "精密粘接·组装",
-      "ja": "精密接着・組立",
-      "hi": "सटीक बॉन्डिंग और असेंबली",
-      "es": "Unión y montaje de precisión"
     },
     "공정 조건부터 관련 광원과 설비까지, 검토에 필요한 항목을 확인하세요.": {
       "en": "From process conditions to related light sources and equipment, check what is needed for the review.",

@@ -123,6 +123,45 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "회사소개",
+      "ko": "회사소개",
+      "tr": {
+        "en": "Company",
+        "zh": "公司介绍",
+        "ja": "会社案内",
+        "hi": "कंपनी",
+        "es": "Empresa"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "기술의 변화, 공정의 확장",
+      "ko": "기술의 변화, 공정의 확장",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "OUR HISTORY",
       "ko": "OUR HISTORY",

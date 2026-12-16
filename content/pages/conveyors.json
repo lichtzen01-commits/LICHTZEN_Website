@@ -32,6 +32,32 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "공정 사이를 연결하는 이송 시스템",
+      "ko": "공정 사이를 연결하는 이송 시스템",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "CONVEYOR SOLUTIONS",
       "ko": "CONVEYOR SOLUTIONS",

@@ -21,6 +21,7 @@ python3 scripts/build_langs.py "$S"
 python3 scripts/india_pages.py "$S"
 python3 scripts/lamp_finder.py build "$S"
 python3 scripts/india_nav.py "$S"
+python3 scripts/crumbs.py "$S"
 python3 scripts/defer_menu_images.py "$S"
 python3 scripts/seo_trim.py "$S"
 python3 scripts/sitemap_lastmod.py "$S" --no-save

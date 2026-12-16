@@ -33,6 +33,45 @@
     {
       "type": "text",
       "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
+      "base": "적용 분야",
+      "ko": "적용 분야",
+      "tr": {
+        "en": "Applications",
+        "zh": "应用领域",
+        "ja": "用途分野",
+        "hi": "अनुप्रयोग",
+        "es": "Aplicaciones"
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "필름·연속 생산 공정",
+      "ko": "필름·연속 생산 공정",
+      "tr": {
+        "en": "Film & continuous production",
+        "zh": "薄膜·连续生产工艺",
+        "ja": "フィルム・連続生産工程",
+        "hi": "फ़िल्म व निरंतर उत्पादन",
+        "es": "Película y producción continua"
+      }
+    },
+    {
+      "type": "text",
+      "where": "링크",
       "base": "← 전체 적용 분야",
       "ko": "← 전체 적용 분야",
       "tr": {
@@ -54,19 +93,6 @@
         "ja": "",
         "hi": "",
         "es": ""
-      }
-    },
-    {
-      "type": "text",
-      "where": "큰 제목",
-      "base": "필름·연속 생산 공정",
-      "ko": "필름·연속 생산 공정",
-      "tr": {
-        "en": "Film & continuous production",
-        "zh": "薄膜·连续生产工艺",
-        "ja": "フィルム・連続生産工程",
-        "hi": "फ़िल्म व निरंतर उत्पादन",
-        "es": "Película y producción continua"
       }
     },
     {

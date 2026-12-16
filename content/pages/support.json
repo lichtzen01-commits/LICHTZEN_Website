@@ -32,6 +32,32 @@
     },
     {
       "type": "text",
+      "where": "링크",
+      "base": "HOME",
+      "ko": "HOME",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
+      "where": "문구",
+      "base": "도입 전 검토부터, 사용 중 지원까지",
+      "ko": "도입 전 검토부터, 사용 중 지원까지",
+      "tr": {
+        "en": "",
+        "zh": "",
+        "ja": "",
+        "hi": "",
+        "es": ""
+      }
+    },
+    {
+      "type": "text",
       "where": "문구",
       "base": "CUSTOMER SUPPORT",
       "ko": "CUSTOMER SUPPORT",

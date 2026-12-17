@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217k" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217f"></script>'
+CSS = '<link href="/assets/india.css?v=20261217l" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217h"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -674,13 +674,14 @@ def home():
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
 <p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
 <section class="in-sec in-try" id="try"><div class="container in-try-g"><div class="in-try-txt"><span class="in-eyebrow">TRY IT</span><h2>Cure it yourself.</h2>
-<p>Move your mouse or finger over the wet ink. Move too fast and it stays tacky: on a real line, speed and lamp power decide the cure.</p>
-<div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">Mercury UV lamp</button><button aria-pressed="false" data-try-src="led" type="button">UV LED</button></div>
-<p class="in-try-note" data-try-note="">Broad UV spectrum plus infrared: a wide, fast cure, but the substrate warms up.</p>
-<dl class="in-try-m"><div><dt>Cured</dt><dd data-try-cure="">0%</dd></div><div><dt>Heat on the substrate</dt><dd data-try-heat="">Low</dd></div></dl>
-<div class="in-try-act"><button class="in-btn in-btn-line" data-try-run="" type="button">Run a line pass</button><button class="in-link" data-try-reset="" type="button">Reset</button></div>
+<p>Pick a product and a light source, then move your mouse or finger over the wet coating. Move too fast and it stays tacky: on a real line, speed and light power decide the cure.</p>
+<div class="in-try-tg" role="group" aria-label="Product"><button aria-pressed="true" data-try-prod="wafer" type="button">Semiconductor</button><button aria-pressed="false" data-try-prod="display" type="button">Display</button><button aria-pressed="false" data-try-prod="car" type="button">Automotive</button></div>
+<div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">UV lamp</button><button aria-pressed="false" data-try-src="spot" type="button">LED spot</button><button aria-pressed="false" data-try-src="line" type="button">LED line</button><button aria-pressed="false" data-try-src="area" type="button">LED area</button></div>
+<p class="in-try-note" data-try-note="">UV lamp: broad UV spectrum plus infrared. A wide, fast cure, but the substrate warms up.</p>
+<dl class="in-try-m"><div><dt>Cured</dt><dd data-try-cure="">0%</dd></div><div><dt>Heat on the substrate</dt><dd data-try-heat="">Low</dd></div><div><dt>Parts done</dt><dd data-try-count="">0</dd></div></dl>
+<div class="in-try-act"><button aria-pressed="false" class="in-btn in-btn-line" data-try-run="" type="button">Run the line</button><button class="in-link" data-try-reset="" type="button">Reset</button></div>
 <a class="in-link in-try-cta" href="#quote">Check the cure on your own line with an engineer {ARROW}</a></div>
-<div class="in-try-stage"><canvas aria-label="Interactive demo: wet UV ink on a label cures under a virtual lamp" data-try="" role="img"></canvas><p class="in-try-legend"><span><i style="background:#c8dcb4"></i>Wet, glossy ink</span><span><i style="background:#5f9a2a"></i>Cured</span><span>Illustration, not a measurement.</span></p></div></div></section>
+<div class="in-try-stage"><canvas aria-label="Interactive demo: a wet UV coating on a wafer, display panel or car body cures under a virtual UV lamp or LED" data-try="" role="img"></canvas><p class="in-try-legend"><span><i style="background:#dfe6ee"></i>Wet, glossy coating</span><span><i style="background:#5f9a2a"></i>Cured</span><span>Illustration, not a measurement.</span></p></div></div></section>
 <section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
 <p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts" data-io="" data-count="">{built}</div></div></section>
 <section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>

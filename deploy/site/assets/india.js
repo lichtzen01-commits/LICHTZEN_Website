@@ -83,7 +83,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
           + '<button aria-label="More" data-qu="' + k + '" type="button">+</button></span><button aria-label="Remove ' + esc(itemName(i)) + '" class="in-cart-x" data-qx="' + k + '" type="button">×</button></li>').join('')
         + '</ul>' + totalBox(l) + '<a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
         + '<p>An engineer replies within 1 business day.</p>'
-        + '<p class="in-cart-perk"><b>Orders over ₹1 lakh:</b> certificate of origin included, 0% import duty (India–Korea CEPA). <b>Over ₹5 lakh:</b> wooden crate packing free. <b>Over ₹10 lakh:</b> free on-site inspection in India and top-priority production. <b>Paid in advance:</b> 1% / 2% / 3% off over ₹1 / 5 / 10 lakh.</p>'
+        + '<p class="in-cart-perk"><b>Orders over ₹1 lakh:</b> certificate of origin included, 0% import duty (India–Korea CEPA). <b>Larger and repeat orders:</b> ask for project pricing.</p>'
       : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Get Best Price</b> on any product to add it.</p>';
   }
   function fly(from, label) {

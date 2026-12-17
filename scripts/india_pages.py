@@ -21,7 +21,7 @@ from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
 CSS = '<link href="/assets/india.css?v=20261217b" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
+JS = '<script defer="" src="/assets/india.js?v=20261217a"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -232,17 +232,13 @@ def india_strip():
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
         ("1-year warranty on lamps.", f"A defective lamp is replaced with your next order. Rated life: mercury {LIFE['hg']:,} h, metal halide and gallium {LIFE['mh']:,} h."),
         ])
-    tiers = "".join(f'<tr><th scope="row">{t}</th><td>{b}</td><td>{d}</td></tr>' for t, b, d in [
-        ("Over ₹1 lakh", "Certificate of origin included: 0% import duty under the India–Korea CEPA (IGST 18% still applies, creditable)", "1% off"),
-        ("Over ₹5 lakh", "Also: wooden crate packing free", "2% off"),
-        ("Over ₹10 lakh", "Also: free on-site inspection by our service team in India, and top-priority production", "3% off")])
     return (f'<section class="in-sec in-sec-alt" id="india"><div class="container"><div class="in-head"><span class="in-eyebrow">FOR INDIA</span>'
             f'<h2>Working with Indian manufacturers.</h2></div><div class="in-india"><figure class="in-proof-fig">{pic}'
             f'<figcaption>ICCK Business Awards 2026: Semiconductor &amp; Advanced Manufacturing award, organised by the Indian Chamber of Commerce in Korea. '
             f'{a("/en/news/icck-business-awards-2026/", "Read the news", "in-link")}</figcaption></figure>'
             f'<ul class="in-india-list">{items}</ul></div>'
-            f'<h3 class="in-tier-h">Order benefits</h3><div class="in-table-wrap"><table class="in-table in-tiers"><thead><tr><th scope="col">Order value</th>'
-            f'<th scope="col">You get</th><th scope="col">Paid in advance</th></tr></thead><tbody>{tiers}</tbody></table></div></div></section>')
+            f'<p class="in-note"><b>Certificate of Origin</b> on orders over ₹1 lakh: 0% import duty under the India–Korea CEPA (IGST 18% still applies, creditable). '
+            f'Larger and repeat orders: <a href="/en/#quote">ask for project pricing</a>.</p></div></section>')
 
 
 def partner():

@@ -629,11 +629,6 @@
 .in-h12-qtxt{position:sticky;top:96px;align-self:start}.in-h12-qtxt h2{margin-bottom:14px}@media(max-width:900px){.in-h12-qtxt{position:static}}
 /* Motion v1 (2026-12-17): each explains something, plays once when seen, off with reduced motion. Default state = final state. */
 .in-h12{overflow:hidden}
-.in-h12-uv{position:absolute;left:0;right:0;bottom:0;width:100%;height:60px;opacity:.7;pointer-events:none}
-.in-uv-beam{transform:translateX(600px)}   /* the light stays fixed; the line moves */
-.in-uv-belt{animation:in-uv-belt 1.6s linear infinite}
-@keyframes in-uv-sweep{from{transform:translateX(80px)}to{transform:translateX(1120px)}}
-@keyframes in-uv-belt{to{stroke-dashoffset:-40}}
 .in-line-ic{display:block;width:34px;height:34px;color:var(--green-dark);margin-bottom:10px}
 .in-lines.is-in .in-line-ic path,.in-lines.is-in .in-line-ic circle,.in-lines.is-in .in-line-ic rect{stroke-dasharray:1;animation:in-draw 1.1s ease-out backwards}
 .in-line:hover .in-line-ic path,.in-line:hover .in-line-ic circle,.in-line:hover .in-line-ic rect{stroke-dasharray:1;animation:in-draw .9s ease-out}
@@ -653,8 +648,6 @@
 .in-calc-out.is-pulse b{animation:in-pulse .45s ease-out}
 @keyframes in-pulse{40%{color:var(--green-dark);transform:scale(1.06)}}
 .in-calc-out b{display:inline-block}
-@media(max-width:900px){.in-h12-uv{display:none}}  /* below the fold and squashed on phones */
-@media(prefers-reduced-motion:reduce){.in-uv-beam,.in-uv-belt,.in-lines .in-line-ic *,.in-steps::before,.in-steps li,.in-calc-out b,.in-filled{animation:none!important}}
 /* Interactive v1 (2026-12-17): hero light follows the pointer; cure-it-yourself demo; downtime cost; success check */
 .in-h12>.container{position:relative;z-index:1}
 @media(hover:hover) and (pointer:fine){.in-h12::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(155,225,93,.14),transparent 70%)}.in-h12.is-lit::after{opacity:1}}
@@ -681,7 +674,6 @@
 @media(max-width:900px){.in-loss{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.in-done-ic *{animation:none!important}}
 .in-proofbar strong{font-size:clamp(16px,1.4vw,21px)}
-.in-h12-uv{bottom:0}
 
 
 /* home quote: one screen on desktop (form two columns, contacts under the steps, no repeated "what happens next") */
@@ -691,3 +683,5 @@
 .in-h12-q .in-quote-sub,.in-h12-q .in-next,.in-h12-q .in-need-opt small{display:none}.in-h12-q .in-need{grid-template-columns:1fr 1fr;margin:0}
 .in-h12-q .in-quote-form textarea{min-height:0;height:64px}.in-h12-q .in-quote-form>.in-group[data-need-group=lamp]:not([hidden]){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.in-h12-q .in-hp{position:absolute;width:1px;height:1px;opacity:0}.in-h12-q .in-status:empty,.in-h12-q .ltz-captcha:empty{display:none}.in-h12-q .in-more-fields:not([open]){padding-top:8px;padding-bottom:8px}.in-h12-q .in-sec,.in-h12-q{padding-bottom:40px}}
 .in-h12-qtxt .in-quote-alt{margin-top:26px;max-width:520px}
+.in-h12{min-height:calc(100svh - 94px);display:flex;align-items:center}.in-h12>.container{width:100%}  /* hero fills the first screen; the proof bar starts below the fold */
+@media(prefers-reduced-motion:reduce){.in-lines .in-line-ic *,.in-steps::before,.in-steps li,.in-calc-out b,.in-filled{animation:none!important}}

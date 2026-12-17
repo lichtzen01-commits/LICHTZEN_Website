@@ -685,16 +685,18 @@
 .in-try-legend{display:flex;gap:16px;margin-top:8px;font-size:12.5px;color:#8b96a3}.in-try-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 /* Conveyor (2026-12-17): belt loop (top run moves right, return run left), driven end drums, idler rollers, frame and legs. Used under the hero and the proof bar. */
 /* one conveyor loop around the proof bar: top run moves right, return run moves left, content rides inside */
-.in-proofbar{position:relative;padding:30px 0}
-.in-proofbar .container{position:relative;padding-left:40px;padding-right:40px}
+.in-proofbar{position:relative;padding:14px 0}
+.in-proofbar .container{position:relative;padding:24px 40px}
+.in-proofbar .container>.in-loop{padding:0;border:0}  /* the belt hugs the content width, not the screen */
+.in-proofbar strong{font-size:clamp(16px,1.4vw,21px)}
 .in-loop{position:absolute;inset:0;pointer-events:none}
 .in-loop svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .in-loop rect{x:14px;y:14px;width:calc(100% - 28px);height:calc(100% - 28px);rx:30px;fill:none}
 .in-loop-e{stroke:#5b6874;stroke-width:24px}.in-loop-b{stroke:#141b23;stroke-width:20px}
-.in-loop-c{stroke:#8796a4;stroke-width:4px;stroke-dasharray:4 16;animation:in-loop-run .9s linear infinite}
+.in-loop-c{stroke:#2e3b48;stroke-width:16px;stroke-dasharray:3 37;animation:in-loop-run 3.6s linear infinite}  /* slats across the belt, low contrast so the text leads */
 .in-loop i{position:absolute;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,#c4ced8 0 3px,transparent 3.5px),repeating-conic-gradient(#7d8a97 0 14deg,#222b35 14deg 60deg);box-shadow:0 0 0 2px #5b6874;animation:in-conv-spin 1.8s linear infinite}
 .in-loop i:nth-child(2){left:26px;top:26px}.in-loop i:nth-child(3){right:26px;top:26px}.in-loop i:nth-child(4){right:26px;bottom:26px}.in-loop i:nth-child(5){left:26px;bottom:26px}
-@keyframes in-loop-run{to{stroke-dashoffset:-20}}
+@keyframes in-loop-run{to{stroke-dashoffset:-40}}
 @keyframes in-conv-spin{to{transform:rotate(360deg)}}
 .in-h12-uv{bottom:0}
 @media(prefers-reduced-motion:reduce){.in-loop *{animation:none!important}}

@@ -256,6 +256,13 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); hero.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hero.style.setProperty('--my', (e.clientY - r.top) + 'px'); hero.classList.add('is-lit'); });
     hero.addEventListener('pointerleave', () => hero.classList.remove('is-lit'));
   }
+  // Hero background video: only on wide screens, after the page has loaded, and never with reduced motion or data saver.
+  const hv = $('[data-hero-vid]');
+  if (hv && !REDUCED && matchMedia('(min-width: 901px)').matches && !(navigator.connection && navigator.connection.saveData)) {
+    const pb = $('[data-hero-pause]');
+    addEventListener('load', () => { hv.querySelectorAll('source').forEach(s => { s.src = s.dataset.src; }); hv.load(); hv.play().catch(() => {}); pb.hidden = false; });
+    pb.addEventListener('click', () => { const p = hv.paused; p ? hv.play() : hv.pause(); pb.textContent = p ? '❚❚' : '▶'; pb.setAttribute('aria-label', (p ? 'Pause' : 'Play') + ' background video'); });
+  }
   // What a stopped line costs vs a spare lamp (the visitor's own numbers only).
   const loss = $('[data-in-loss]');
   if (loss) {

@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217y" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217l"></script>'
+CSS = '<link href="/assets/india.css?v=20261217z" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217m"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -657,7 +657,7 @@ def home():
                     f'<strong>{d["rows"][2][1]}</strong><span>{d["built"][0][1]}: {d["built"][0][2]}</span><em>See the systems {ARROW}</em></span></a>' for d in INDUSTRY_PAGES[:3])
     opts = lambda xs: "".join(f'<option>{x}</option>' for x in xs)
     _qf = quote_form(); _alt = re.search(r'<div class="in-quote-alt">.*?</div>', _qf).group(0); _qf = _qf.replace(_alt, '')   # home: contacts sit under the steps so the form fits one screen
-    main = f'''<section class="in-h12"><div class="container in-h12-g"><div class="in-h12-txt"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
+    main = f'''<section class="in-h12"><video aria-hidden="true" class="in-h12-vid" data-hero-vid="" loop="" muted="" playsinline="" poster="/assets/media/en-hero.webp" preload="none"><source data-src="/assets/media/en-hero.webm" type="video/webm"/><source data-src="/assets/media/en-hero.mp4" type="video/mp4"/></video><button aria-label="Pause background video" class="in-h12-pause" data-hero-pause="" hidden="" type="button">❚❚</button><div class="container in-h12-g"><div class="in-h12-txt"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
 <h1>UV curing &amp; IR drying systems, <em>engineered for your line.</em></h1>
 <p>We design, simulate, build and verify UV curing and IR drying systems for your process, and keep them running with our own lamps.</p>
 <div class="in-h12-act"><a class="in-btn" href="#quote">Talk to an engineer {ARROW}</a><a class="in-btn in-btn-line" href="/en/products/">Explore systems</a></div>

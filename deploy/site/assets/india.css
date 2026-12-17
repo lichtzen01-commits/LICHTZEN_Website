@@ -683,3 +683,10 @@
 @media(max-width:900px){.in-try-g{grid-template-columns:minmax(0,1fr)}.in-try-stage{order:-1}.in-loss{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.in-done-ic *{animation:none!important}}
 .in-try-legend{display:flex;gap:16px;margin-top:8px;font-size:12.5px;color:#8b96a3}.in-try-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+/* Proof bar as a conveyor (2026-12-17): moving belt + fixed rollers under the four icons, same rhythm as the hero belt */
+.in-proofbar{position:relative;padding-bottom:22px}
+.in-proofbar::before,.in-proofbar::after{content:"";position:absolute;left:0;right:0;pointer-events:none}
+.in-proofbar::before{bottom:14px;height:4px;background:repeating-linear-gradient(90deg,#3a4654 0 26px,transparent 26px 40px);background-size:40px 4px;animation:in-pb-belt 1.6s linear infinite}
+.in-proofbar::after{bottom:2px;height:10px;background:radial-gradient(circle at 50% 50%,#2a3440 0 3.5px,#4a5663 3.5px 4.5px,transparent 5px) 0 0/80px 10px repeat-x}
+@keyframes in-pb-belt{to{background-position:40px 0}}
+@media(prefers-reduced-motion:reduce){.in-proofbar::before{animation:none}}

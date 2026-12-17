@@ -256,70 +256,150 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); hero.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hero.style.setProperty('--my', (e.clientY - r.top) + 'px'); hero.classList.add('is-lit'); });
     hero.addEventListener('pointerleave', () => hero.classList.remove('is-lit'));
   }
-  // Cure it yourself: the pointer is a UV lamp or a UV LED head. Dose builds up per cell while the light dwells on it,
-  // so moving fast leaves tacky ink. Illustration only (labelled on the page), not a cure model.
+  // Curing line (illustration, labelled on the page). Mode "line": a robot loads wafers, they pass under a fixed light and leave cured.
+  // Mode "self": the pointer is the light; dose builds up per cell while it dwells, so moving fast leaves tacky coating.
   const cv = $('[data-try]');
   if (cv) {
-    const SRC = {lamp: {r: .17, k: 1.1, heat: .45, glow: '200,225,255', note: 'Broad UV spectrum plus infrared: a wide, fast cure, but the substrate warms up.'},
-                 led: {r: .10, k: 1.9, heat: .02, glow: '150,110,255', note: 'Narrow band around 365–405 nm and almost no infrared: cool on heat-sensitive film. Needs LED-curable ink.'}};
-    const C = 48, R = 30, dose = new Float32Array(C * R), sec = $('#try');
-    let vis = false, src = 'lamp', ctx, W = 0, H = 0, pos = null, heat = 0, last = 0, raf = 0, run = null;
-    const size = () => { const d = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx = cv.getContext('2d'); ctx.setTransform(d, 0, 0, d, 0, 0); };
-    const lab = () => ({x: W * .1, y: H * .14, w: W * .8, h: H * .72});
-    const cured = () => { let n = 0; for (const v of dose) if (v >= 1) n++; return Math.round(n / dose.length * 100); };
-    const draw = () => {
-      const L = lab(), cw = L.w / C, ch = L.h / R, t = performance.now() / 1000;
+    const G = '#7cc242', VIO = '150,110,255';
+    // c = round beam radius, w/h = bar beam half sizes (canvas widths, self mode); bw = beam half width on the belt (line mode)
+    const SRC = {
+      lamp: {c: .17, k: 1.1, heat: .45, glow: '200,225,255', bw: .1, hot: 'High', note: 'UV lamp: broad UV spectrum plus infrared. A wide, fast cure, but the part warms up.'},
+      spot: {c: .055, k: 6, heat: .02, glow: VIO, bw: .015, hot: 'Low', note: 'UV LED spot: a small, intense point for bonding, dispensing and repairs. Cool and precise.'},
+      line: {w: .2, h: .07, k: 1.6, heat: .02, glow: VIO, bw: .006, hot: 'Low', note: 'UV LED line: a narrow bar across the part, for coating and printing lines. Almost no infrared.'},
+      area: {w: .16, h: .16, k: 1.1, heat: .02, glow: VIO, bw: .08, hot: 'Low', note: 'UV LED area: an even field for panels and batch curing. Almost no infrared.'}};
+    let ctx, W = 0, H = 0, vis = false, raf = 0, last = 0, mode = 'line', src = 'lamp', done = 0;
+    const size = () => { const d = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx = cv.getContext('2d'); ctx.setTransform(d, 0, 0, d, 0, 0); remask(); };
+    const ease = x => x < 0 ? 0 : x > 1 ? 1 : x * x * (3 - 2 * x), mix = (a, b, k) => ({x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k});
+    const count = () => { done++; $('[data-try-count]').textContent = done; };
+
+    // ---- line mode ----
+    const T = 4, V = .035;   // robot cycle (s), belt speed (canvas widths per s): one wafer every T seconds
+    let lt = 0, wafers = null, holding = true;
+    const geo = () => { const belt = H * .7, ch = {x: W * .5, y: H * .3, w: W * .24}; ch.h = belt - ch.y + 22;
+      return {belt, ch, hx: ch.x + ch.w / 2, hy: belt - H * .12, pick: {x: W * .175, y: belt - 34}, place: {x: W * .31, y: belt - 10}, S: {x: W * .08, y: H * .6}, end: W * .9}; };
+    const seed = () => { const g = geo(); wafers = []; for (let x = g.place.x + V * W * T * .64; x < g.end; x += V * W * T) wafers.push({x, cure: x > g.hx + SRC[src].bw * W ? 1 : 0}); };
+    const wafer = (px, y, st) => { const rx = W * .045; ctx.fillStyle = '#2b3e54'; ctx.fillRect(px - rx, y, rx * 2, 4);
+      ctx.fillStyle = st >= 1 ? '#3f6e9a' : `rgb(${Math.round(225 - 120 * st)},${Math.round(235 - 105 * st)},${Math.round(245 - 90 * st)})`; ctx.beginPath(); ctx.ellipse(px, y, rx, 5, 0, 0, 7); ctx.fill();
+      if (st < 1) { ctx.fillStyle = 'rgba(255,255,255,.7)'; ctx.beginPath(); ctx.ellipse(px - rx * .3, y - 1, rx * .25, 1.5, 0, 0, 7); ctx.fill(); } };
+    const robotPad = () => { const g = geo(), ph = (lt % T) / T, up = H * .2;
+      if (ph < .3) { const k = ease(ph / .3), p = mix(g.pick, g.place, k); holding = true; return {x: p.x, y: p.y - Math.sin(Math.PI * k) * up}; }
+      if (ph < .38) { holding = ph < .36; return g.place; }
+      if (ph < .7) { const k = ease((ph - .38) / .32), p = mix(g.place, g.pick, k); holding = false; return {x: p.x, y: p.y - Math.sin(Math.PI * k) * up}; }
+      holding = ph > .95; return g.pick; };
+    const stepLine = dt => {
+      const g = geo(), before = lt % T; lt += dt;
+      if (before < .36 * T && lt % T >= .36 * T) wafers.push({x: g.place.x, cure: 0});   // released on the belt
+      const bw = SRC[src].bw * W;
+      wafers.forEach(w => { w.x += V * W * dt; if (Math.abs(w.x - g.hx) < bw) w.cure = Math.min(1, w.cure + dt * V * W / (2 * bw) * 1.15); });
+      while (wafers.length && wafers[0].x > g.end) { wafers.shift(); count(); }
+    };
+    const drawLine = () => {
+      const g = geo(), {belt, ch, hx, hy} = g, S = SRC[src], off = (lt * V * W) % 20;
       ctx.clearRect(0, 0, W, H);
-      ctx.fillStyle = '#f4f6f2'; ctx.beginPath(); ctx.roundRect(L.x - 10, L.y - 10, L.w + 20, L.h + 20, 14); ctx.fill();
-      for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) {
-        const v = Math.min(1, dose[j * C + i]), x = L.x + i * cw, y = L.y + j * ch;
-        ctx.fillStyle = j < R * .45 ? '#5f9a2a' : j < R * .7 ? '#1f2a36' : '#c9772b'; ctx.fillRect(x, y, cw + .5, ch + .5);
-        if (v < 1) { const sh = Math.pow(Math.max(0, Math.sin(t * 1.6 - (i + j) * .22)), 8); ctx.fillStyle = 'rgba(255,255,255,' + ((1 - v) * (.5 + .35 * sh)).toFixed(3) + ')'; ctx.fillRect(x, y, cw + .5, ch + .5); }   // wet: pale and glossy, a highlight runs over it
-      }
-      ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.font = '800 ' + Math.round(L.h * .16) + 'px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.fillText('UV INK', L.x + L.w / 2, L.y + L.h * .32);
-      const p = pos || {x: W / 2, y: H * .18}, S = SRC[src], rr = S.r * W;
-      const g = ctx.createRadialGradient(p.x, p.y + rr * .3, 0, p.x, p.y + rr * .3, rr);
-      g.addColorStop(0, 'rgba(' + S.glow + ',' + (pos ? .55 : .25) + ')'); g.addColorStop(1, 'rgba(' + S.glow + ',0)');
-      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y + rr * .3, rr, 0, 7); ctx.fill();
+      ctx.fillStyle = '#0d131a'; ctx.fillRect(0, H * .9, W, H * .1); ctx.fillStyle = '#2a3440'; ctx.fillRect(0, H * .9, W, 2);
+      const x0 = W * .24, x1 = W * .96;   // conveyor: legs, rail, belt loop with moving cleats, drums
+      ctx.fillStyle = '#3e4a56'; for (let i = x0 + 30; i < x1; i += W * .12) ctx.fillRect(i, belt + 16, 8, H * .9 - belt - 16); ctx.fillRect(x0, belt + 34, x1 - x0, 5);
+      ctx.fillStyle = '#141b23'; ctx.strokeStyle = '#5b6874'; ctx.lineWidth = 2; ctx.beginPath(); ctx.roundRect(x0, belt, x1 - x0, 16, 8); ctx.fill(); ctx.stroke();
+      ctx.fillStyle = '#8796a4'; for (let i = x0 + 14 + off; i < x1 - 14; i += 20) ctx.fillRect(i, belt + 2, 4, 3);
+      [x0 + 8, x1 - 8].forEach(c => { ctx.fillStyle = '#7d8a97'; ctx.beginPath(); ctx.arc(c, belt + 8, 9, 0, 7); ctx.fill(); });
+      ctx.fillStyle = '#2a3440'; ctx.fillRect(W * .14, belt - 24, W * .07, H * .9 - belt + 24);   // input stack on its table
+      for (let k = 0; k < 4; k++) wafer(W * .175, belt - 30 - k * 6, 0);
+      ctx.fillStyle = '#1d2630'; ctx.strokeStyle = '#5b6874'; ctx.beginPath(); ctx.roundRect(ch.x, ch.y, ch.w, ch.h, 8); ctx.fill(); ctx.stroke();   // fixed UV chamber
+      ctx.fillStyle = '#0b0f14'; ctx.fillRect(ch.x + 10, hy, ch.w - 20, belt - hy + 16); ctx.fillStyle = '#2a3440'; ctx.fillRect(ch.x - 8, ch.y - 10, ch.w + 16, 14);
+      ctx.fillStyle = '#9fb0bf'; ctx.font = '800 ' + Math.max(10, Math.round(W * .011)) + 'px system-ui,sans-serif'; ctx.textAlign = 'left'; ctx.fillText('UV CURING', ch.x + 14, ch.y + 26);
+      ctx.fillStyle = G; ctx.beginPath(); ctx.arc(ch.x + ch.w - 18, ch.y + 21, 5, 0, 7); ctx.fill();
+      const bt = hy + 2, bot = belt - 6, beam = (a0, a1, b0, b1, col, al) => { const gr = ctx.createLinearGradient(0, bt, 0, bot); gr.addColorStop(0, `rgba(${col},${al})`); gr.addColorStop(1, `rgba(${col},.05)`);
+        ctx.fillStyle = gr; ctx.beginPath(); ctx.moveTo(a0, bt); ctx.lineTo(a1, bt); ctx.lineTo(b1, bot); ctx.lineTo(b0, bot); ctx.fill(); };
+      ctx.fillStyle = '#3e4a56';
+      if (src === 'lamp') { ctx.fillRect(hx - W * .08, hy - 14, W * .16, 14); ctx.fillStyle = 'rgba(220,235,255,.95)'; ctx.fillRect(hx - W * .065, hy - 4, W * .13, 4); beam(hx - W * .065, hx + W * .065, hx - W * .1, hx + W * .1, S.glow, .55); }
+      if (src === 'spot') { ctx.fillRect(hx - 6, hy - 24, 12, 24); beam(hx - 3, hx + 3, hx - W * .015, hx + W * .015, VIO, .8); }
+      if (src === 'line') { ctx.fillRect(hx - W * .07, hy - 10, W * .14, 10); beam(hx - 3, hx + 3, hx - 5, hx + 5, VIO, .9); }
+      if (src === 'area') { ctx.fillRect(hx - W * .085, hy - 12, W * .17, 12); ctx.fillStyle = 'rgba(170,130,255,1)'; for (let k = 0; k < 12; k++) ctx.fillRect(hx - W * .08 + k * W * .0145, hy - 3, 4, 3); beam(hx - W * .08, hx + W * .08, hx - W * .08, hx + W * .08, VIO, .45); }
+      wafers.forEach(w => { wafer(w.x, belt - 6, w.cure); if (w.cure >= 1 && w.x > ch.x + ch.w && w.x < ch.x + ch.w + W * .1) { ctx.strokeStyle = G; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(w.x - 7, belt - 28); ctx.lineTo(w.x - 2, belt - 23); ctx.lineTo(w.x + 8, belt - 34); ctx.stroke(); } });
+      const cs = {x: W * .9, y: belt - H * .2, w: W * .07, h: H * .2}; ctx.strokeStyle = '#5b6874'; ctx.lineWidth = 2; ctx.strokeRect(cs.x, cs.y, cs.w, cs.h);   // output cassette
+      for (let i = 1; i < 6; i++) { ctx.fillStyle = (done % 6) >= 6 - i ? '#3f6e9a' : '#1d2630'; ctx.fillRect(cs.x + 4, cs.y + i * cs.h / 6 - 2, cs.w - 8, 4); }
+      // 6-axis robot, side view: pedestal, turret, two links (IK, elbow up), wrist, vacuum gripper
+      const pad = robotPad(), tool = H * .14, Wr = {x: pad.x, y: pad.y - 10 - tool}, Sh = g.S, l1 = H * .36, l2 = H * .3;
+      const dx = Wr.x - Sh.x, dy = Wr.y - Sh.y, dd = Math.min(Math.hypot(dx, dy), (l1 + l2) * .999), a = Math.atan2(dy, dx), e = Math.acos((l1 * l1 + dd * dd - l2 * l2) / (2 * l1 * dd));
+      const E1 = {x: Sh.x + l1 * Math.cos(a - e), y: Sh.y + l1 * Math.sin(a - e)}, E2 = {x: Sh.x + l1 * Math.cos(a + e), y: Sh.y + l1 * Math.sin(a + e)}, E = E1.y < E2.y ? E1 : E2;
+      ctx.fillStyle = '#2a3440'; ctx.fillRect(Sh.x - W * .05, H * .9 - 12, W * .1, 12); ctx.fillRect(Sh.x - W * .03, H * .66, W * .06, H * .24);
+      ctx.fillStyle = '#4a5663'; ctx.beginPath(); ctx.roundRect(Sh.x - W * .035, Sh.y - 6, W * .07, H * .08, 10); ctx.fill();
+      const link = (p, q, w) => { ctx.lineCap = 'round'; ctx.strokeStyle = '#3f6e17'; ctx.lineWidth = w + 6; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); ctx.strokeStyle = G; ctx.lineWidth = w; ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(q.x, q.y); ctx.stroke(); };
+      link(Sh, E, W * .034); link(E, Wr, W * .026); ctx.strokeStyle = '#5b6874'; ctx.lineWidth = W * .012; ctx.beginPath(); ctx.moveTo(Wr.x, Wr.y); ctx.lineTo(pad.x, pad.y - 10); ctx.stroke();
+      [[Sh, W * .026], [E, W * .02], [Wr, W * .014]].forEach(([p, r]) => { ctx.fillStyle = '#1d252e'; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, 7); ctx.fill(); ctx.strokeStyle = '#8796a4'; ctx.lineWidth = 2; ctx.stroke(); ctx.fillStyle = '#8796a4'; ctx.beginPath(); ctx.arc(p.x, p.y, r * .35, 0, 7); ctx.fill(); });
+      ctx.fillStyle = '#8796a4'; ctx.fillRect(pad.x - W * .03, pad.y - 10, W * .06, 6);
+      if (holding) wafer(pad.x, pad.y, 0);
+    };
+
+    // ---- self mode ----
+    const PROD = {
+      wafer: L => { const cx = L.x + L.w / 2, cy = L.y + L.h / 2, r = L.h * .47, path = new Path2D(); path.arc(cx, cy, r, Math.PI * .53, Math.PI * 2.47); path.closePath();
+        return {path, base: c => { c.fillStyle = '#3d5673'; c.fill(path); c.save(); c.clip(path); c.strokeStyle = '#2b3e54'; c.lineWidth = 1.5;
+          for (let x = cx - r; x < cx + r; x += r / 6) { c.beginPath(); c.moveTo(x, cy - r); c.lineTo(x, cy + r); c.stroke(); }
+          for (let y = cy - r; y < cy + r; y += r / 7) { c.beginPath(); c.moveTo(cx - r, y); c.lineTo(cx + r, y); c.stroke(); } c.restore(); }, top: c => { c.strokeStyle = '#8fa3b8'; c.lineWidth = 2; c.stroke(path); }}; },
+      display: L => { const x = L.x + L.w * .04, y = L.y + L.h * .06, w = L.w * .92, h = L.h * .88, path = new Path2D(); path.roundRect(x, y, w, h, 10);
+        return {path, base: c => { c.fillStyle = '#14181d'; c.fill(path); const gr = c.createLinearGradient(x, y, x + w, y + h); gr.addColorStop(0, '#1d3a5c'); gr.addColorStop(1, '#2d6194');
+          c.fillStyle = gr; c.fillRect(x + w * .035, y + h * .06, w * .93, h * .88); }, top: c => { c.strokeStyle = '#5b6874'; c.lineWidth = 2; c.stroke(path); }}; },
+      car: L => { const P = (u, v) => [L.x + u * L.w, L.y + v * L.h], path = new Path2D(), glass = new Path2D();
+        [['M', .03, .76], ['L', .03, .6], ['Q', .04, .5, .15, .48], ['L', .3, .46], ['Q', .38, .24, .5, .22], ['L', .63, .22], ['Q', .72, .24, .8, .45], ['L', .92, .48], ['Q', .98, .52, .97, .66], ['L', .97, .76]]
+          .forEach(q => { const f = q[0] === 'M' ? 'moveTo' : q[0] === 'L' ? 'lineTo' : 'quadraticCurveTo'; path[f](...P(q[1], q[2]), ...(q[3] !== undefined ? P(q[3], q[4]) : [])); }); path.closePath();
+        glass.moveTo(...P(.36, .45)); glass.quadraticCurveTo(...P(.42, .3), ...P(.5, .29)); glass.lineTo(...P(.62, .29)); glass.quadraticCurveTo(...P(.68, .31), ...P(.74, .45)); glass.closePath();
+        const wheel = (u, c) => { const [x, y] = P(u, .78), r = L.h * .11; c.fillStyle = '#101418'; c.beginPath(); c.arc(x, y, r, 0, 7); c.fill(); c.fillStyle = '#8b96a3'; c.beginPath(); c.arc(x, y, r * .45, 0, 7); c.fill(); };
+        return {path, base: c => { const gr = c.createLinearGradient(0, L.y + L.h * .2, 0, L.y + L.h * .8); gr.addColorStop(0, '#7cc242'); gr.addColorStop(1, '#3f6e17'); c.fillStyle = gr; c.fill(path); c.fillStyle = '#9fb8c9'; c.fill(glass); },
+          top: c => { wheel(.22, c); wheel(.78, c); }}; }};
+    const ORDER = ['wafer', 'display', 'car'], C = 64, R = 40, dose = new Float32Array(C * R), oc = document.createElement('canvas'), mc = document.createElement('canvas').getContext('2d');
+    oc.width = C; oc.height = R; const octx = oc.getContext('2d'), img = octx.createImageData(C, R);
+    let prod = 'wafer', part = null, mask = [], pos = null, heat = 0, next = 0;
+    const lab = () => ({x: W * .1, y: H * .12, w: W * .8, h: H * .76});
+    function remask() { const L = lab(); part = PROD[prod](L); mask = []; for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) mask.push(mc.isPointInPath(part.path, L.x + (i + .5) * L.w / C, L.y + (j + .5) * L.h / R)); }
+    const cured = () => { let n = 0, m = 0; mask.forEach((f, k) => { if (f) { m++; if (dose[k] >= 1) n++; } }); return m ? Math.round(n / m * 100) : 0; };
+    const beamSize = () => { const S = SRC[src]; return S.c ? {rx: S.c * W, ry: S.c * W} : {rx: S.w * W, ry: S.h * W}; };
+    const setProd = v => { prod = v; document.querySelectorAll('[data-try-prod]').forEach(x => x.setAttribute('aria-pressed', x.dataset.tryProd === v)); remask(); dose.fill(0); };
+    const stepSelf = dt => {
+      if (next) { next -= dt; if (next <= 0) { next = 0; setProd(ORDER[(ORDER.indexOf(prod) + 1) % 3]); $('[data-try-note]').textContent = SRC[src].note; } return; }
+      if (pos) { const S = SRC[src], L = lab(), b = beamSize(), cy = pos.y + b.ry * .3;
+        for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) { const dx = (L.x + (i + .5) * L.w / C - pos.x) / b.rx, dy = (L.y + (j + .5) * L.h / R - cy) / b.ry;
+          const f = S.c ? 1 - (dx * dx + dy * dy) : (Math.abs(dx) < 1 && Math.abs(dy) < 1 ? (1 - dy * dy) * (1 - Math.pow(dx, 4)) : 0); if (f > 0) dose[j * C + i] += S.k * f * dt * 3; }
+        heat = Math.min(1, heat + S.heat * dt); } else heat = Math.max(0, heat - .25 * dt);
+      if (cured() >= 98) { count(); next = 1.4; pos = null; $('[data-try-note]').textContent = 'Fully cured. On a real line this has to happen in a fraction of a second at your line speed. That is what we engineer.'; }
+    };
+    const drawSelf = () => {
+      const L = lab(), t = performance.now() / 1000; ctx.clearRect(0, 0, W, H); part.base(ctx);
+      for (let k = 0; k < C * R; k++) { const v = Math.min(1, dose[k]), sh = Math.pow(Math.max(0, Math.sin(t * 1.6 - (k % C + (k / C | 0)) * .17)), 8); img.data.set([235, 242, 250, Math.round(255 * (1 - v) * (.55 + .35 * sh))], k * 4); }
+      octx.putImageData(img, 0, 0); ctx.save(); ctx.clip(part.path); ctx.imageSmoothingEnabled = true; ctx.drawImage(oc, L.x, L.y, L.w, L.h); ctx.restore(); part.top(ctx);
+      const p = pos || {x: W / 2, y: H * .1}, S = SRC[src], b = beamSize(), cy = p.y + b.ry * .3, al = pos ? .6 : .28, led = 'rgba(' + S.glow + ',.95)';
+      if (S.c) { const gr = ctx.createRadialGradient(p.x, cy, 0, p.x, cy, b.rx); gr.addColorStop(0, 'rgba(' + S.glow + ',' + al + ')'); gr.addColorStop(1, 'rgba(' + S.glow + ',0)'); ctx.fillStyle = gr; ctx.beginPath(); ctx.arc(p.x, cy, b.rx, 0, 7); ctx.fill(); }
+      else { const gr = ctx.createLinearGradient(0, cy - b.ry, 0, cy + b.ry); gr.addColorStop(0, 'rgba(' + S.glow + ',0)'); gr.addColorStop(.5, 'rgba(' + S.glow + ',' + al + ')'); gr.addColorStop(1, 'rgba(' + S.glow + ',0)'); ctx.fillStyle = gr; ctx.fillRect(p.x - b.rx, cy - b.ry, b.rx * 2, b.ry * 2); }
       ctx.fillStyle = '#2a3440';
-      if (src === 'lamp') { ctx.fillRect(p.x - rr * .7, p.y - 9, rr * 1.4, 14); ctx.fillStyle = 'rgba(' + S.glow + ',.95)'; ctx.fillRect(p.x - rr * .55, p.y + 3, rr * 1.1, 3); }
-      else { ctx.fillRect(p.x - rr * .6, p.y - 9, rr * 1.2, 14); ctx.fillStyle = 'rgba(' + S.glow + ',.95)'; for (let k = -2; k <= 2; k++) ctx.fillRect(p.x + k * rr * .22 - 2, p.y + 3, 4, 3); }
-      $('[data-try-cure]').textContent = cured() + '%';
+      if (src === 'lamp') { ctx.fillRect(p.x - b.rx * .7, p.y - 9, b.rx * 1.4, 14); ctx.fillStyle = led; ctx.fillRect(p.x - b.rx * .55, p.y + 3, b.rx * 1.1, 3); }
+      else if (src === 'spot') { ctx.fillRect(p.x - 6, p.y - 22, 12, 22); ctx.fillStyle = led; ctx.beginPath(); ctx.arc(p.x, p.y + 3, 2.5, 0, 7); ctx.fill(); }
+      else { ctx.fillRect(p.x - b.rx, p.y - 9, b.rx * 2, 12); ctx.fillStyle = led; const n = src === 'line' ? 14 : 8, rows = src === 'line' ? 1 : 3;
+        for (let r = 0; r < rows; r++) for (let k = 0; k < n; k++) ctx.fillRect(p.x - b.rx + (k + .5) * b.rx * 2 / n - 1.5, p.y - 7 + r * 3.5 + (rows === 1 ? 6 : 0), 3, 2); }
       $('[data-try-heat]').textContent = heat > .66 ? 'High' : heat > .33 ? 'Medium' : 'Low';
     };
+
+    // ---- shared ----
     const tick = now => {
       const dt = Math.min(.05, (now - (last || now)) / 1000); last = now;
-      if (run) {   // a pass at the right speed: lamp 3 rows, LED (narrower) 5 rows, 1.8 s per row
-        const n = src === 'led' ? 5 : 3, L = lab(); run.t += dt; const k = run.t / (1.8 * n), row = Math.floor(k * n);
-        if (row >= n) { run = null; pos = null; } else { const f = k * n - row; pos = {x: W * (row % 2 ? .95 - f * .9 : .05 + f * .9), y: L.y + L.h * (row + .5) / n - SRC[src].r * W * .3}; }
-      }
-      if (pos) {
-        const S = SRC[src], L = lab(), cw = L.w / C, ch = L.h / R, rr = S.r * W, cy = pos.y + rr * .3;
-        for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) {
-          const dx = L.x + (i + .5) * cw - pos.x, dy = L.y + (j + .5) * ch - cy, d2 = (dx * dx + dy * dy) / (rr * rr);
-          if (d2 < 1) dose[j * C + i] += S.k * (1 - d2) * dt * 3;
-        }
-        heat = Math.min(1, heat + S.heat * dt);
-      } else heat = Math.max(0, heat - .25 * dt);
-      draw();
-      const c = cured();
-      if (c >= 98) $('[data-try-note]').textContent = 'Fully cured. On a real line this has to happen in a fraction of a second at your line speed. That is what we engineer.';
-      raf = (pos || run || heat > 0 || (vis && !REDUCED)) ? requestAnimationFrame(tick) : 0;
+      if (mode === 'line') { if (!REDUCED) stepLine(dt); drawLine(); } else { stepSelf(dt); drawSelf(); }
+      raf = vis && (!REDUCED || pos || next) ? requestAnimationFrame(tick) : 0;
     };
     const go = () => { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } };
-    const at = e => { const r = cv.getBoundingClientRect(); pos = {x: e.clientX - r.left, y: e.clientY - r.top}; go(); };
+    const at = e => { if (mode !== 'self' || next) return; const r = cv.getBoundingClientRect(); pos = {x: e.clientX - r.left, y: e.clientY - r.top}; go(); };
     cv.addEventListener('pointermove', at); cv.addEventListener('pointerdown', at);
     cv.addEventListener('pointerleave', () => { pos = null; }); cv.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') pos = null; });
-    document.querySelectorAll('[data-try-src]').forEach(b => b.addEventListener('click', () => {
-      src = b.dataset.trySrc; document.querySelectorAll('[data-try-src]').forEach(x => x.setAttribute('aria-pressed', x === b));
-      $('[data-try-note]').textContent = SRC[src].note; go();
+    const pick = (attr, set) => document.querySelectorAll('[' + attr + ']').forEach(b => b.addEventListener('click', () => {
+      document.querySelectorAll('[' + attr + ']').forEach(x => x.setAttribute('aria-pressed', x === b)); set(b.getAttribute(attr)); if (ctx) { if (!raf) { last = 0; tick(performance.now()); } go(); }
     }));
-    $('[data-try-run]').addEventListener('click', () => { run = {t: 0}; go(); });
-    $('[data-try-reset]').addEventListener('click', () => { dose.fill(0); heat = 0; run = null; pos = null; $('[data-try-note]').textContent = SRC[src].note; go(); });
-    const start = () => { size(); draw(); go(); };
-    if ('IntersectionObserver' in window) new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis) { if (!ctx) start(); else go(); } }).observe(sec || cv); else { vis = true; start(); }
-    addEventListener('resize', () => { if (ctx) { size(); draw(); } });
-    document.addEventListener('visibilitychange', () => { if (document.hidden && raf) { cancelAnimationFrame(raf); raf = 0; } });
+    const heatText = () => { if (mode === 'line') $('[data-try-heat]').textContent = SRC[src].hot; };
+    pick('data-try-src', v => { src = v; $('[data-try-note]').textContent = SRC[v].note; heatText(); });
+    pick('data-try-mode', v => { mode = v; pos = null; heat = 0; next = 0; dose.fill(0); $('[data-try-prods]').hidden = v !== 'self'; cv.style.cursor = v === 'self' && matchMedia('(pointer: fine)').matches ? 'none' : '';
+      $('[data-try-note]').textContent = v === 'self' ? 'Move your mouse or finger over the wet coating. Too fast and it stays tacky. ' + SRC[src].note : SRC[src].note; heatText(); });
+    pick('data-try-prod', v => { setProd(v); });
+    const start = () => { size(); seed(); tick(performance.now()); };
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis) { if (!ctx) start(); else go(); } }).observe($('#try') || cv); else { vis = true; start(); }
+    addEventListener('resize', () => { if (ctx) { size(); seed(); tick(performance.now()); } });
+    document.addEventListener('visibilitychange', () => { if (document.hidden && raf) { cancelAnimationFrame(raf); raf = 0; } else if (!document.hidden && vis) go(); });
   }
   // What a stopped line costs vs a spare lamp (the visitor's own numbers only).
   const loss = $('[data-in-loss]');

@@ -630,7 +630,7 @@
 /* Motion v1 (2026-12-17): each explains something, plays once when seen, off with reduced motion. Default state = final state. */
 .in-h12{overflow:hidden}
 .in-h12-uv{position:absolute;left:0;right:0;bottom:0;width:100%;height:60px;opacity:.7;pointer-events:none}
-.in-uv-beam{animation:in-uv-sweep 9s ease-in-out infinite alternate}
+.in-uv-beam{transform:translateX(600px)}   /* the light stays fixed; the line moves */
 .in-uv-belt{animation:in-uv-belt 1.6s linear infinite}
 @keyframes in-uv-sweep{from{transform:translateX(80px)}to{transform:translateX(1120px)}}
 @keyframes in-uv-belt{to{stroke-dashoffset:-40}}
@@ -661,8 +661,8 @@
 .in-h12-find .in-wa-line{color:#cfe8b8;margin-top:2px}
 .in-try{background:#0b0f14;color:#e8edf2}
 .in-try h2{color:#fff;margin-bottom:12px}.in-try p{color:#aab4bf}
-.in-try-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,56px);align-items:center}
-.in-try-tg{display:inline-flex;padding:4px;border-radius:999px;background:#18202a;margin:8px 0 12px}
+
+.in-try-tg{display:flex;flex-wrap:wrap;padding:4px;border-radius:22px;background:#18202a;margin:8px 0 12px}
 .in-try-tg button{border:0;background:none;color:#aab4bf;font:inherit;font-weight:700;font-size:15px;padding:9px 16px;border-radius:999px;cursor:pointer;min-height:40px}
 .in-try-tg button[aria-pressed="true"]{background:#7cc242;color:#0b0f14}
 .in-try-note{font-size:15px;min-height:3em}
@@ -670,8 +670,8 @@
 .in-try-act{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 .in-try-act .in-btn-line{color:#fff;border-color:#4a5663}.in-try-act .in-link{background:none;border:0;color:#aab4bf;cursor:pointer;font:inherit;text-decoration:underline}
 .in-try-cta{display:inline-block;margin-top:18px;color:#9be15d}
-.in-try-stage{position:relative}.in-try-stage canvas{display:block;width:100%;aspect-ratio:16/10;border-radius:16px;background:#111821;touch-action:none}
-@media(pointer:fine){.in-try-stage canvas{cursor:none}}
+.in-try-stage{position:relative}.in-try-stage canvas{display:block;width:100%;aspect-ratio:16/9;border-radius:16px;background:#111821;touch-action:none}
+.in-try-bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px 28px;margin-top:14px}.in-try-bar .in-try-m{margin:0}
 
 .in-loss{margin-top:22px;padding:18px;border:1px solid #2a3642;border-radius:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
 .in-loss strong{grid-column:1/-1;color:#fff}.in-loss label span{display:block;font-size:13px;color:#aab4bf;margin-bottom:4px}
@@ -680,7 +680,7 @@
 .in-loss .in-link{grid-column:1/-1;color:#9be15d}
 .in-done-ic{display:block;width:56px;height:56px;margin-bottom:10px}
 .in-done:not([hidden]) .in-done-ic *{stroke-dasharray:1;animation:in-draw .6s ease-out backwards}.in-done:not([hidden]) .in-done-ic path{animation-delay:.35s}
-@media(max-width:900px){.in-try-g{grid-template-columns:minmax(0,1fr)}.in-try-stage{order:-1}.in-loss{grid-template-columns:1fr}}
+@media(max-width:900px){.in-loss{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.in-done-ic *{animation:none!important}}
 .in-try-legend{display:flex;gap:16px;margin-top:8px;font-size:12.5px;color:#8b96a3}.in-try-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 /* Conveyor (2026-12-17): belt loop (top run moves right, return run left), driven end drums, idler rollers, frame and legs. Used under the hero and the proof bar. */
@@ -701,3 +701,4 @@
 .in-proofbar .in-conv{margin-top:6px}
 @media(max-width:900px){.in-conv-rollers i:nth-child(n+9){display:none}}
 @media(prefers-reduced-motion:reduce){.in-conv *,.in-conv-belt::before,.in-conv-belt::after{animation:none!important}}
+.in-try-tg[hidden]{display:none}

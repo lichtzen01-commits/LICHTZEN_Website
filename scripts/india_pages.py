@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217u" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217j"></script>'
+CSS = '<link href="/assets/india.css?v=20261217v" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217k"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -681,10 +681,8 @@ def home():
 <p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-try" id="try"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">INSIDE A CURING LINE</span><h2>The light stays fixed. The line moves.</h2></div>
 <p>An automated UV curing line, illustrated: a robot loads each wafer, it passes under the light at a set speed and leaves cured. Choose a light source to see the difference.</p></div>
-<div class="in-try-stage"><canvas aria-label="Animation: a robot loads wafers onto a conveyor; they pass under a fixed UV lamp or UV LED, are inspected and stacked. In Cure it yourself mode the pointer is the light." data-try="" role="img"></canvas></div>
-<div class="in-try-bar"><div class="in-try-tg" role="group" aria-label="Mode"><button aria-pressed="true" data-try-mode="line" type="button">Watch the line</button><button aria-pressed="false" data-try-mode="self" type="button">Cure it yourself</button></div>
-<div class="in-try-tg" data-try-prods="" hidden="" role="group" aria-label="Part"><button aria-pressed="true" data-try-prod="wafer" type="button">Semiconductor</button><button aria-pressed="false" data-try-prod="display" type="button">Display</button><button aria-pressed="false" data-try-prod="car" type="button">Automotive</button></div>
-<div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">UV lamp</button><button aria-pressed="false" data-try-src="spot" type="button">LED spot</button><button aria-pressed="false" data-try-src="line" type="button">LED line</button><button aria-pressed="false" data-try-src="area" type="button">LED area</button></div>
+<div class="in-try-stage"><canvas aria-label="Animation: a robot loads wafers onto a conveyor; they pass under a fixed UV lamp or UV LED, are inspected and stacked." data-try="" role="img"></canvas></div>
+<div class="in-try-bar"><div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">UV lamp</button><button aria-pressed="false" data-try-src="spot" type="button">LED spot</button><button aria-pressed="false" data-try-src="line" type="button">LED line</button><button aria-pressed="false" data-try-src="area" type="button">LED area</button></div>
 <dl class="in-try-m"><div><dt>Parts cured</dt><dd data-try-count="">0</dd></div><div><dt>Heat on the part</dt><dd data-try-heat="">High</dd></div></dl></div>
 <p class="in-try-note" data-try-note="">UV lamp: broad UV spectrum plus infrared. A wide, fast cure, but the wafer warms up.</p>
 <a class="in-link in-try-cta" href="#quote">Talk to an engineer about your line {ARROW}</a></div></section>

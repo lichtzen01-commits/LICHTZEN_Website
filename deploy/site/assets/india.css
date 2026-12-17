@@ -682,7 +682,6 @@
 .in-done:not([hidden]) .in-done-ic *{stroke-dasharray:1;animation:in-draw .6s ease-out backwards}.in-done:not([hidden]) .in-done-ic path{animation-delay:.35s}
 @media(max-width:900px){.in-loss{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.in-done-ic *{animation:none!important}}
-.in-try-legend{display:flex;gap:16px;margin-top:8px;font-size:12.5px;color:#8b96a3}.in-try-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 .in-proofbar strong{font-size:clamp(16px,1.4vw,21px)}
 .in-h12-uv{bottom:0}
 

@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217b" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217c" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261217b"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -608,9 +608,6 @@ def videos():  # same click-to-play card as scripts/place_videos.py; yt-lite.js 
 
 
 def home():
-    finder_opts = "".join(f'<option value="{k}">{n}</option>' for k, n in
-                          [("label", "Label &amp; package printing"), ("film", "Film &amp; coating"), ("pcb", "PCB &amp; electronics"),
-                           ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div>{PROOF_ICON[i]}<strong>{t}</strong><span>{s}</span></div>' for i, (t, s) in enumerate([
         ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Small orders by EMS; larger orders by our forwarder"),
         ("5,000+ systems delivered", "Exported to 39 countries since 1995"),
@@ -618,24 +615,24 @@ def home():
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
 <span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a><a class="in-util-cta" href="#quote">Get a quote<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div></div>
-<section class="in-hero"><div class="container in-hero-grid"><div>
-<span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
+<section class="in-hero in-hero-paths"><div class="container">
+<div class="in-hero-top"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
 <h1>From the lamp to the whole line. <span class="in-h1-sub">One team engineers all of it.</span></h1>
-<ol class="in-chain"><li><b>Lamp</b><span>UV and IR lamps made in our own factory</span></li>
-<li><b>System</b><span>Optics, cooling and power built around that lamp</span></li>
-<li><b>Process</b><span>Conveyor and full line engineered for your material</span></li></ol>
-<form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
-<label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
-<button class="in-btn" type="submit">Show matching systems</button></form></div>
-<div class="in-hero-side"><div class="in-hero-img">{PHOTO["led"]}</div>
-<form aria-labelledby="in-calc-h" class="in-hero-price" data-in-calc="" novalidate="">
-<div class="in-hp-head"><h2 id="in-calc-h">Replacement UV lamps to India</h2><p><b>from {HG_FROM}</b> + GST · door to door · {DELIVERY}</p></div>
+<p class="in-path-jump"><a href="#path-lamp">Replacement lamp</a><a href="#path-sys">New system or line</a></p></div>
+<div class="in-paths">
+<div class="in-path in-path-lamp" id="path-lamp"><span class="in-path-tag">01 · REPLACEMENT</span><h2>Need a replacement lamp?</h2>
+<form aria-label="Replacement UV lamp price" class="in-hero-price" data-in-calc="" novalidate="">
+<div class="in-hp-head"><p><b>from {HG_FROM}</b> + GST · door to door · {DELIVERY}</p></div>
 <label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
 <option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
 <label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="100" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Qty</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
-<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button>
-<a class="in-hp-fit" href="/en/lamp-finder/">Not sure it fits your machine? Find your lamp →</a></form></div></div></section>
+<output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form>
+<a class="in-hp-fit" href="/en/lamp-finder/">Know the lamp model or machine? Find your lamp {ARROW}</a></div>
+<div class="in-path in-path-sys" id="path-sys"><div class="in-path-img">{PHOTO["led"]}</div><span class="in-path-tag">02 · NEW SYSTEM</span><h2>Planning a new system or line?</h2>
+<p>Lamp, system and conveyor line engineered around your material by one team, then proven with a free sample test.</p>
+<div class="in-path-act"><a class="in-btn" href="#quote">Tell us your process</a><a class="in-btn in-btn-line" href="/en/engineering/">How we engineer</a></div></div>
+</div></div></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <div class="container in-layout"><div class="in-col">
 <section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>

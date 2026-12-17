@@ -547,3 +547,23 @@
 #systems .in-cards>*,#guides .in-inds>*,#engineering .in-proof>*{flex:0 0 84%;scroll-snap-align:start}
 }
 .in-proof-tight{margin-top:32px}
+/* Hero option A (2026-12-17): two paths side by side: replacement lamp (price right away) | new system (engineering). */
+.in-hero-paths .container{display:block}
+.in-hero-top{max-width:760px;margin-bottom:clamp(20px,3vw,32px)}
+.in-hero-top h1{margin-bottom:0}
+.in-paths{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2vw,24px);align-items:stretch}
+.in-path{display:flex;flex-direction:column;gap:12px;background:#fff;border:1px solid var(--line);border-radius:var(--in-r);padding:clamp(18px,2.4vw,28px);box-shadow:0 14px 36px rgba(16,29,36,.08)}
+.in-path-tag{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--green-dark)}
+.in-page .in-path h2{font-size:clamp(22px,2.2vw,28px);margin:0}
+.in-path p{margin:0;color:var(--muted)}
+.in-path .in-hero-price{margin:0;padding:0;border:0;box-shadow:none;background:none}
+.in-path-img img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:12px;display:block}
+.in-path-sys{justify-content:flex-start}
+.in-path-act{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.in-path-act .in-btn{flex:1 1 180px}
+.in-path .in-hp-fit{margin-top:auto;font-weight:600}
+@media(max-width:900px){.in-paths{grid-template-columns:1fr}.in-path-img{display:none}}
+.in-hero.in-hero-paths{min-height:0;padding:clamp(24px,3.5vw,48px) 0}
+@media(min-width:901px){.in-hero-top{max-width:none}.in-hero-top h1{font-size:clamp(36px,3.4vw,50px)}.in-hero-top .in-h1-sub{display:inline;margin:0 0 0 .2em}.in-path-img img{aspect-ratio:3/1}}
+.in-path-jump{display:none}
+@media(max-width:900px){.in-path-jump{display:flex;gap:8px;margin:14px 0 0}.in-path-jump a{flex:1;text-align:center;padding:10px 8px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none}.in-path-jump a:first-child{background:var(--green);border-color:var(--green);color:#10200a}.in-path{scroll-margin-top:90px}}

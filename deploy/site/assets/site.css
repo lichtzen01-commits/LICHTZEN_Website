@@ -2159,3 +2159,14 @@ main :is(.card-tags span,.selection-panel .mini-label,.family-item small,.compan
 @media (min-width:1200px){.why-lead,.uvc-lead,.uvc-src{max-width:80ch!important}}
 @media (min-width:1500px){.flow-more,.wz-lead{margin-inline:auto}}
 @media (max-width:760px){.ltz-chat{right:12px;bottom:calc(12px + env(safe-area-inset-bottom,0px));transition:transform .28s var(--ease-out,ease),opacity .28s}.ltz-chat.is-tucked{transform:translateY(140%);opacity:0;pointer-events:none}.ltz-chat-fab{width:50px;height:50px}.ltz-chat-fab svg{width:24px;height:24px}body:has(.in-lamp-frame) .ltz-chat{display:none}}
+/* Design pass (2026-12-17): no one-word last lines; one product layout; India site in the brand green. */
+h1,h2,h3,summary,.product-card h3{text-wrap:balance}
+p,li,dd{text-wrap:pretty}
+.product-summary h2{display:none}
+body:has(.product-overview) .page-top .container>p:not([class]){display:none}
+.product-card{display:flex;flex-direction:column}
+.product-card .card-body{display:flex;flex-direction:column;flex:1}
+.product-card .card-body .inline-link{margin-top:auto}
+html[lang="en"]{--uv:#5f9a2a;--uv-soft:#eef6e4;--l-uv:#5f9a2a;--l-uv-t:#3f6e17;--l-uv-s:#eef6e4}
+html[lang="en"] .ltz-chat-fab{display:none!important}
+.footer-bottom{align-items:center}

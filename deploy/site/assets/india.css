@@ -61,7 +61,7 @@
 .in-card-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
 .in-card-body p{color:var(--muted);font-size:15px;flex:1}
 .in-chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-.in-chips li{font-size:12.5px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
+.in-chips li{font-size:13px;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:3px 10px}
 .in-card-act{display:flex;gap:8px;flex-wrap:wrap}
 .in-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
 .in-table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:640px}
@@ -101,7 +101,7 @@
 .in-proof-fig img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .in-india{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:start}
 .in-india-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.in-india-list li{padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--in-r);font-size:15.5px;color:var(--muted)}
+.in-india-list li{padding:14px 18px;background:#fff;border:1px solid var(--line);border-radius:var(--in-r);font-size:15px;color:var(--muted)}
 .in-page .in-tier-h{margin:36px 0 12px;font-size:20px}
 .in-tiers{background:#fff;min-width:0}
 .in-tiers td:last-child{white-space:nowrap;font-weight:700;color:var(--ink)}
@@ -309,7 +309,7 @@
 .lf-brand-tile:hover,.lf-brand-tile[aria-current=true]{border-color:var(--green);box-shadow:0 6px 18px rgba(16,29,36,.08)}
 .lf-brand-tile:active{transform:scale(.98)}
 .lf-brand-tile strong{font-size:16px}
-.lf-brand-tile small{color:var(--muted);font-size:12.5px;line-height:1.35}
+.lf-brand-tile small{color:var(--muted);font-size:13px;line-height:1.35}
 .lf-brand-n{margin-top:auto;padding-top:6px;font-size:13px;font-weight:700;color:var(--green-dark)}
 .lf-brand-empty .lf-brand-n{color:var(--muted);font-weight:600}
 .lf-brand-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin:6px 0 10px;scroll-margin-top:90px}
@@ -363,7 +363,7 @@
 .lf-twrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
 .lf-table{width:100%;border-collapse:collapse;font-size:14.5px}
 .lf-table th,.lf-table td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:middle}
-.lf-table thead th{background:#f4f6f8;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
+.lf-table thead th{background:#f4f6f8;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);white-space:nowrap}
 .lf-table tbody tr:hover{background:#fafcf7}
 .lf-table input[name=qty]{width:64px;min-height:38px;border:1px solid #cfd6dd;border-radius:8px;padding:6px 8px;font:inherit}
 .lf-code-btn{background:none;border:0;padding:0;font:inherit;font-weight:800;color:var(--ink);text-decoration:underline;text-decoration-color:var(--green);text-underline-offset:3px;cursor:pointer}
@@ -592,3 +592,11 @@
 .lf-machine-group[open] summary::after{content:"−"}
 .lf-machine-group summary span{margin-left:8px;margin-right:auto;font-size:12px;color:var(--muted);font-weight:600}
 .lf-machine-other{border-top:1px solid var(--line);padding-top:12px}
+/* Design pass (2026-12-17): left-aligned card buttons, full-width price line, guides fill the row, uncropped award photo. */
+.in-card .in-card-act{justify-content:start}
+.in-path .in-hero-price .in-calc-out,.in-path .in-hero-price .in-btn{grid-column:1/-1}
+#guides .in-inds{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+#guides .in-note{background:none;border:0;padding:0;margin-top:20px}
+#guides .in-note a{font-weight:700;color:var(--green-dark)}
+.in-india .in-proof-fig img{aspect-ratio:auto;object-fit:contain;background:#0f1a20}
+.in-quote-alt{grid-template-columns:1fr 1fr}.in-quote-alt a:first-child{grid-column:1/-1}.in-quote-alt a{font-size:13px}

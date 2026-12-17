@@ -163,6 +163,10 @@ def main(site):
         new = re.sub(r'<nav aria-label="Mobile menu" class="mobile-nav" id="mobile-nav">.*?</nav>(?=</div></header>|</header>)', lambda m: nav_m, new, count=1, flags=re.S)
         new = re.sub(r'<a class="header-cta" href="[^"]*">[^<]*', f'<a class="header-cta" href="{Q}">Get a quote', new, count=1)
         new = footer(current(new, path))
+        new = re.sub(r'/assets/optimized/(\w+)\.webp', lambda m: m.group(0)[:-5] + "-en.webp" if os.path.exists(os.path.join(site, "assets", "optimized", m.group(1) + "-en.webp")) else m.group(0), new)   # English diagrams (scripts/en_diagrams.py)
+        new = new.replace('<a href="/en/">HOME</a>', '<a href="/en/">Home</a>')
+        new = re.sub(r'<a class="phone" href="tel:\+82314196700">\+82-31-419-6700</a><p>[^<]*</p>',   # India site: WhatsApp and international sales, not the Korean desk
+                     f'<a class="phone" href="{WA_URL}" rel="noopener" target="_blank">WhatsApp +82 10-4271-9995</a><p>Sales and service for India · international sales +82-70-4088-6117</p>', new)
         if "in-search-ic" not in new:   # site search icon (2026-12-17), next to the quote-list cart
             new = new.replace('<details class="language-picker"', SEARCH_IC + '<details class="language-picker"', 1)
         assert new.count('class="desktop-nav"') == 1 and "Domestic inquiries" not in new[new.find("<footer"):], f
@@ -172,6 +176,7 @@ def main(site):
     search_index(site)
 
 
+WA_URL = "https://wa.me/821042719995"
 SEARCH_IC = ('<a aria-label="Search the site" class="in-search-ic" href="/en/search/"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" '
              'stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24" width="22"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></a>')
 

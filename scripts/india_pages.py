@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217e" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217f" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261217c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -561,7 +561,8 @@ def quote_links(site):
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
         i = s.find("<table", start)
         h3 = s.rfind("</h3>", start, i) if i > 0 else -1
-        j = h3 + 5 if h3 > 0 else start
+        h3s = s.rfind("<h3", start, h3) if h3 > 0 else -1
+        j = h3s if h3s > 0 else start   # before the table's heading, so "Detailed specifications" stays right above the table
         extra = pilot_panel(key) if key in PILOT else ""
         s = s[:j] + extra + block + s[j:]
         if key in PILOT:
@@ -641,7 +642,7 @@ def home():
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
-<span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a><a class="in-util-cta" href="#quote">Get a quote<svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></span></div></div>
+<span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a></span></div></div>
 <section class="in-hero in-hero-paths"><div class="container">
 <div class="in-hero-top"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
 <h1>From the lamp to the whole line. <span class="in-h1-sub">One team engineers all of it.</span></h1>

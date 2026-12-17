@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217h" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217e"></script>'
+CSS = '<link href="/assets/india.css?v=20261217i" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217f"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -321,7 +321,7 @@ def quote_form():
 <div class="ltz-captcha" data-captcha=""></div>
 <button class="in-btn in-btn-block" type="submit">Send enquiry</button><p aria-live="polite" class="in-status"></p>
 <div class="in-next"><strong>What happens next</strong><ol><li>Within 1 business day (Korea time), an engineer replies by email with a first answer or questions.</li><li>For your technical review: specification sheet and drawings, without prices.</li><li>For purchasing: a quotation in Indian rupees (₹), with a quote number, delivery terms, lead time and payment terms.</li></ol></div>
-<div class="in-done" hidden=""><strong>Thank you.</strong><p>Your receipt number is <b data-ref=""></b>. An engineer will reply to your email within 1 business day (Korea time).</p></div>
+<div class="in-done" hidden=""><svg aria-hidden="true" class="in-done-ic" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" viewBox="0 0 48 48"><circle cx="24" cy="24" pathLength="1" r="21" stroke="#7cc242"/><path d="M14 25l7 7 13-15" pathLength="1" stroke="#3f6e17"/></svg><strong>Thank you.</strong><p>Your receipt number is <b data-ref=""></b>. An engineer will reply to your email within 1 business day (Korea time).</p></div>
 </form><div class="in-quote-alt"><a href="{WA}">WhatsApp · sales &amp; service in India {WA_TXT}</a><a href="mailto:{MAIL}">Email {MAIL}</a><a href="tel:{TEL}">Call {TEL_TXT}</a><a href="{PROFILE}">Company profile (PDF)</a></div></aside>'''
 
 
@@ -666,12 +666,21 @@ def home():
 <label><span>Curing or drying</span><select name="method">{opts(["UV lamp (mercury / metal halide)", "UV LED", "IR / MIR drying", "Not sure yet"])}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Get an engineering review {ARROW}</button>
+<a class="in-wa-line" data-finder-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Or send it on WhatsApp</a>
 <small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div>
 <svg aria-hidden="true" class="in-h12-uv" preserveAspectRatio="none" viewBox="0 0 1200 60"><defs><linearGradient id="uvb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9be15d" stop-opacity=".55"/><stop offset="1" stop-color="#9be15d" stop-opacity="0"/></linearGradient></defs>
 <g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
 <p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
+<section class="in-sec in-try" id="try"><div class="container in-try-g"><div class="in-try-txt"><span class="in-eyebrow">TRY IT</span><h2>Cure it yourself.</h2>
+<p>Move your mouse or finger over the wet ink. Move too fast and it stays tacky: on a real line, speed and lamp power decide the cure.</p>
+<div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">Mercury UV lamp</button><button aria-pressed="false" data-try-src="led" type="button">UV LED</button></div>
+<p class="in-try-note" data-try-note="">Broad UV spectrum plus infrared: a wide, fast cure, but the substrate warms up.</p>
+<dl class="in-try-m"><div><dt>Cured</dt><dd data-try-cure="">0%</dd></div><div><dt>Heat on the substrate</dt><dd data-try-heat="">Low</dd></div></dl>
+<div class="in-try-act"><button class="in-btn in-btn-line" data-try-run="" type="button">Run a line pass</button><button class="in-link" data-try-reset="" type="button">Reset</button></div>
+<a class="in-link in-try-cta" href="#quote">Check the cure on your own line with an engineer {ARROW}</a></div>
+<div class="in-try-stage"><canvas aria-label="Interactive demo: wet UV ink on a label cures under a virtual lamp" data-try="" role="img"></canvas><p class="in-try-legend"><span><i style="background:#c8dcb4"></i>Wet, glossy ink</span><span><i style="background:#5f9a2a"></i>Cured</span><span>Illustration, not a measurement.</span></p></div></div></section>
 <section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
 <p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts" data-io="" data-count="">{built}</div></div></section>
 <section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>
@@ -679,7 +688,11 @@ def home():
 <p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-h12-lampsec" id="path-lamp"><div class="container in-h12-lg"><div><span class="in-eyebrow">LAMPS &amp; PARTS</span><h2>Replacement UV lamps, priced online.</h2>
 <p>Made in our own factory to your length and power. Online price, door to door to your factory in India in {DELIVERY}, {WARRANTY}.</p>
-<p class="in-incl">{INCL}</p><p class="in-h12-links"><a class="in-link" href="/en/lamp-finder/">Find your lamp by model {ARROW}</a><a class="in-link" href="/en/lamp-finder/#machine">Find by machine {ARROW}</a></p></div>
+<p class="in-incl">{INCL}</p><p class="in-h12-links"><a class="in-link" href="/en/lamp-finder/">Find your lamp by model {ARROW}</a><a class="in-link" href="/en/lamp-finder/#machine">Find by machine {ARROW}</a><a class="in-link" data-photo-lamp="" href="#quote">No model name? Send a nameplate photo {ARROW}</a></p>
+<form class="in-loss" data-in-loss="" data-spare="{HG_FROM}" novalidate=""><strong>What does a stopped line cost you?</strong>
+<label><span>Loss per hour of downtime (₹)</span><input inputmode="numeric" name="rate" placeholder="e.g. 15000" type="text"/></label>
+<label><span>Hours waiting for a lamp</span><input inputmode="numeric" name="hours" placeholder="e.g. 48" type="text"/></label>
+<output aria-live="polite" data-loss-out="">Enter your numbers to compare with a spare lamp.</output><a class="in-link" data-loss-share="" hidden="" href="https://wa.me/" rel="noopener" target="_blank">Share with your team on WhatsApp {ARROW}</a></form></div>
 <div class="in-path in-path-lamp"><form aria-label="Replacement UV lamp price" class="in-hero-price" data-in-calc="" novalidate="">
 <div class="in-hp-head"><p><b>from {HG_FROM}</b> + GST · door to door · {DELIVERY}</p></div>
 <label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>

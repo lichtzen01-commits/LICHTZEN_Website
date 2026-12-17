@@ -250,6 +250,93 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     document.querySelectorAll('[data-io]').forEach(el => io2.observe(el));
   }
 
+  // Hero: a soft light follows the mouse (desktop only).
+  const hero = $('.in-h12');
+  if (hero && !REDUCED && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    hero.addEventListener('pointermove', e => { const r = hero.getBoundingClientRect(); hero.style.setProperty('--mx', (e.clientX - r.left) + 'px'); hero.style.setProperty('--my', (e.clientY - r.top) + 'px'); hero.classList.add('is-lit'); });
+    hero.addEventListener('pointerleave', () => hero.classList.remove('is-lit'));
+  }
+  // Cure it yourself: the pointer is a UV lamp or a UV LED head. Dose builds up per cell while the light dwells on it,
+  // so moving fast leaves tacky ink. Illustration only (labelled on the page), not a cure model.
+  const cv = $('[data-try]');
+  if (cv) {
+    const SRC = {lamp: {r: .17, k: 1.1, heat: .45, glow: '200,225,255', note: 'Broad UV spectrum plus infrared: a wide, fast cure, but the substrate warms up.'},
+                 led: {r: .10, k: 1.9, heat: .02, glow: '150,110,255', note: 'Narrow band around 365–405 nm and almost no infrared: cool on heat-sensitive film. Needs LED-curable ink.'}};
+    const C = 48, R = 30, dose = new Float32Array(C * R), sec = $('#try');
+    let vis = false, src = 'lamp', ctx, W = 0, H = 0, pos = null, heat = 0, last = 0, raf = 0, run = null;
+    const size = () => { const d = Math.min(2, devicePixelRatio || 1); W = cv.clientWidth; H = cv.clientHeight; cv.width = W * d; cv.height = H * d; ctx = cv.getContext('2d'); ctx.setTransform(d, 0, 0, d, 0, 0); };
+    const lab = () => ({x: W * .1, y: H * .14, w: W * .8, h: H * .72});
+    const cured = () => { let n = 0; for (const v of dose) if (v >= 1) n++; return Math.round(n / dose.length * 100); };
+    const draw = () => {
+      const L = lab(), cw = L.w / C, ch = L.h / R, t = performance.now() / 1000;
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = '#f4f6f2'; ctx.beginPath(); ctx.roundRect(L.x - 10, L.y - 10, L.w + 20, L.h + 20, 14); ctx.fill();
+      for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) {
+        const v = Math.min(1, dose[j * C + i]), x = L.x + i * cw, y = L.y + j * ch;
+        ctx.fillStyle = j < R * .45 ? '#5f9a2a' : j < R * .7 ? '#1f2a36' : '#c9772b'; ctx.fillRect(x, y, cw + .5, ch + .5);
+        if (v < 1) { const sh = Math.pow(Math.max(0, Math.sin(t * 1.6 - (i + j) * .22)), 8); ctx.fillStyle = 'rgba(255,255,255,' + ((1 - v) * (.5 + .35 * sh)).toFixed(3) + ')'; ctx.fillRect(x, y, cw + .5, ch + .5); }   // wet: pale and glossy, a highlight runs over it
+      }
+      ctx.fillStyle = 'rgba(255,255,255,.9)'; ctx.font = '800 ' + Math.round(L.h * .16) + 'px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.fillText('UV INK', L.x + L.w / 2, L.y + L.h * .32);
+      const p = pos || {x: W / 2, y: H * .18}, S = SRC[src], rr = S.r * W;
+      const g = ctx.createRadialGradient(p.x, p.y + rr * .3, 0, p.x, p.y + rr * .3, rr);
+      g.addColorStop(0, 'rgba(' + S.glow + ',' + (pos ? .55 : .25) + ')'); g.addColorStop(1, 'rgba(' + S.glow + ',0)');
+      ctx.fillStyle = g; ctx.beginPath(); ctx.arc(p.x, p.y + rr * .3, rr, 0, 7); ctx.fill();
+      ctx.fillStyle = '#2a3440';
+      if (src === 'lamp') { ctx.fillRect(p.x - rr * .7, p.y - 9, rr * 1.4, 14); ctx.fillStyle = 'rgba(' + S.glow + ',.95)'; ctx.fillRect(p.x - rr * .55, p.y + 3, rr * 1.1, 3); }
+      else { ctx.fillRect(p.x - rr * .6, p.y - 9, rr * 1.2, 14); ctx.fillStyle = 'rgba(' + S.glow + ',.95)'; for (let k = -2; k <= 2; k++) ctx.fillRect(p.x + k * rr * .22 - 2, p.y + 3, 4, 3); }
+      $('[data-try-cure]').textContent = cured() + '%';
+      $('[data-try-heat]').textContent = heat > .66 ? 'High' : heat > .33 ? 'Medium' : 'Low';
+    };
+    const tick = now => {
+      const dt = Math.min(.05, (now - (last || now)) / 1000); last = now;
+      if (run) {   // a pass at the right speed: lamp 3 rows, LED (narrower) 5 rows, 1.8 s per row
+        const n = src === 'led' ? 5 : 3, L = lab(); run.t += dt; const k = run.t / (1.8 * n), row = Math.floor(k * n);
+        if (row >= n) { run = null; pos = null; } else { const f = k * n - row; pos = {x: W * (row % 2 ? .95 - f * .9 : .05 + f * .9), y: L.y + L.h * (row + .5) / n - SRC[src].r * W * .3}; }
+      }
+      if (pos) {
+        const S = SRC[src], L = lab(), cw = L.w / C, ch = L.h / R, rr = S.r * W, cy = pos.y + rr * .3;
+        for (let j = 0; j < R; j++) for (let i = 0; i < C; i++) {
+          const dx = L.x + (i + .5) * cw - pos.x, dy = L.y + (j + .5) * ch - cy, d2 = (dx * dx + dy * dy) / (rr * rr);
+          if (d2 < 1) dose[j * C + i] += S.k * (1 - d2) * dt * 3;
+        }
+        heat = Math.min(1, heat + S.heat * dt);
+      } else heat = Math.max(0, heat - .25 * dt);
+      draw();
+      const c = cured();
+      if (c >= 98) $('[data-try-note]').textContent = 'Fully cured. On a real line this has to happen in a fraction of a second at your line speed. That is what we engineer.';
+      raf = (pos || run || heat > 0 || (vis && !REDUCED)) ? requestAnimationFrame(tick) : 0;
+    };
+    const go = () => { if (!raf) { last = 0; raf = requestAnimationFrame(tick); } };
+    const at = e => { const r = cv.getBoundingClientRect(); pos = {x: e.clientX - r.left, y: e.clientY - r.top}; go(); };
+    cv.addEventListener('pointermove', at); cv.addEventListener('pointerdown', at);
+    cv.addEventListener('pointerleave', () => { pos = null; }); cv.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') pos = null; });
+    document.querySelectorAll('[data-try-src]').forEach(b => b.addEventListener('click', () => {
+      src = b.dataset.trySrc; document.querySelectorAll('[data-try-src]').forEach(x => x.setAttribute('aria-pressed', x === b));
+      $('[data-try-note]').textContent = SRC[src].note; go();
+    }));
+    $('[data-try-run]').addEventListener('click', () => { run = {t: 0}; go(); });
+    $('[data-try-reset]').addEventListener('click', () => { dose.fill(0); heat = 0; run = null; pos = null; $('[data-try-note]').textContent = SRC[src].note; go(); });
+    const start = () => { size(); draw(); go(); };
+    if ('IntersectionObserver' in window) new IntersectionObserver(es => { vis = es[0].isIntersecting; if (vis) { if (!ctx) start(); else go(); } }).observe(sec || cv); else { vis = true; start(); }
+    addEventListener('resize', () => { if (ctx) { size(); draw(); } });
+    document.addEventListener('visibilitychange', () => { if (document.hidden && raf) { cancelAnimationFrame(raf); raf = 0; } });
+  }
+  // What a stopped line costs vs a spare lamp (the visitor's own numbers only).
+  const loss = $('[data-in-loss]');
+  if (loss) {
+    const out = $('[data-loss-out]', loss), share = $('[data-loss-share]', loss), num = v => parseInt(String(v).replace(/[^\d]/g, ''), 10) || 0;
+    let shown = 0;
+    loss.addEventListener('input', () => {
+      const rate = num(loss.rate.value), hours = num(loss.hours.value), total = rate * hours;
+      if (!total) { out.textContent = 'Enter your numbers to compare with a spare lamp.'; share.hidden = true; return; }
+      const txt = n => '₹' + n.toLocaleString('en-IN'), from = shown, t0 = performance.now();
+      const step = now => { const k = REDUCED ? 1 : Math.min(1, (now - t0) / 500); shown = Math.round(from + (total - from) * k);
+        out.innerHTML = '<b>' + txt(shown) + '</b> lost if the line waits ' + hours + ' h. A spare lamp costs from ' + esc(loss.dataset.spare) + ' + GST.'; if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+      share.hidden = false;
+      share.href = 'https://wa.me/?text=' + encodeURIComponent('If our UV press stops waiting for a lamp: ' + txt(total) + ' lost (' + txt(rate) + '/h × ' + hours + ' h). A spare lamp from LICHTZEN costs from ' + loss.dataset.spare + ' + GST: ' + location.origin + '/en/#path-lamp');
+    });
+  }
   // Instant price strip on the home page: type, arc length, quantity -> price; Request quote puts it in the list and opens the quote form.
   const calc = document.querySelector('[data-in-calc]');
   if (calc) {
@@ -344,6 +431,10 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     btn.classList.add('is-busy');   // short "reviewing" beat so the hand-off to the quote form is visible
     setTimeout(() => { btn.classList.remove('is-busy'); fill12(); }, REDUCED ? 0 : 650);
   });
+  const pl = $('[data-photo-lamp]');
+  if (pl && form) pl.addEventListener('click', e => { e.preventDefault(); setNeed('lamp'); $('#quote').scrollIntoView({behavior: REDUCED ? 'auto' : 'smooth'}); const fi = $('#in-files'); if (fi) setTimeout(() => fi.focus({preventScroll: true}), 450); });
+  const fwa = $('[data-finder-wa]');
+  if (f12 && fwa) { const upd = () => { const sz = f12.size.value.trim(); fwa.href = 'https://wa.me/821042719995?text=' + encodeURIComponent('Hi LICHTZEN, please suggest a system. Process: ' + f12.industry.value + '. Curing or drying: ' + f12.method.value + '.' + (sz ? ' Width and line speed: ' + sz + '.' : '')); }; f12.addEventListener('input', upd); f12.addEventListener('change', upd); upd(); }
   const fill12 = () => {
     setNeed('system');
     const ind = f12.industry.value, how = f12.method.value, size = f12.size.value.trim(), sel = $('#in-industry');

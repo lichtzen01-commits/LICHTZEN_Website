@@ -14,6 +14,7 @@ const perHour = (price, hours) => (price > 0 && hours > 0 ? Math.round(price / h
 if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHour};
 (() => {
   if (typeof document === 'undefined') return;
+  const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const $ = (s, r = document) => r.querySelector(s);
   const form = $('[data-in-quote]');
   const msg = $('#in-message');
@@ -233,6 +234,22 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     io.observe(pbar);
   }
 
+  // Home motion: [data-io] gets .is-in once it is seen (CSS plays the one-off animation); [data-count] counts its headline numbers up.
+  if (!REDUCED && 'IntersectionObserver' in window) {
+    const countUp = el => el.querySelectorAll('strong').forEach(st => {
+      const t = [...st.childNodes].find(n => n.nodeType === 3 && /\d/.test(n.nodeValue)); if (!t) return;
+      const m = t.nodeValue.match(/\d[\d,]*/), end = parseInt(m[0].replace(/,/g, ''), 10), pre = t.nodeValue.slice(0, m.index), post = t.nodeValue.slice(m.index + m[0].length), t0 = performance.now();
+      const step = now => { const k = Math.min(1, (now - t0) / 900); t.nodeValue = pre + Math.round(end * (1 - Math.pow(1 - k, 3))).toLocaleString('en-IN') + post; if (k < 1) requestAnimationFrame(step); else t.nodeValue = pre + m[0] + post; };
+      requestAnimationFrame(step);
+    });
+    const io2 = new IntersectionObserver(es => es.forEach(x => {
+      if (!x.isIntersecting) return;
+      io2.unobserve(x.target); x.target.classList.add('is-in');
+      if (x.target.hasAttribute('data-count')) countUp(x.target);
+    }), {threshold: .35});
+    document.querySelectorAll('[data-io]').forEach(el => io2.observe(el));
+  }
+
   // Instant price strip on the home page: type, arc length, quantity -> price; Request quote puts it in the list and opens the quote form.
   const calc = document.querySelector('[data-in-calc]');
   if (calc) {
@@ -247,7 +264,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
       const wa = document.querySelector('[data-calc-wa]');   // WhatsApp with the same selection already written
       if (wa) wa.href = 'https://wa.me/821042719995?text=' + encodeURIComponent('Hi LICHTZEN, please confirm the price for ' + NAMES[v.key] + ', arc length ' + v.arc + ' mm × ' + v.qty + (u && !bulk(v) ? ' (website price ' + rs(u * v.qty) + ' + GST)' : '') + '. Delivery city: ___');
     };
-    calc.addEventListener('input', show); prices.then(show);
+    calc.addEventListener('input', () => { show(); if (!REDUCED) { out.classList.remove('is-pulse'); void out.offsetWidth; out.classList.add('is-pulse'); } }); prices.then(show);
     calc.addEventListener('submit', e => {
       e.preventDefault(); const v = val();
       if (!v.arc) { calc.arc.focus(); return; }
@@ -321,7 +338,14 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
   // Home "Which system fits your process?" (2026-12-17): fill the quote form and move to it.
   const f12 = $('[data-in-finder]');
   if (f12 && form) f12.addEventListener('submit', e => {
-    e.preventDefault(); setNeed('system');
+    e.preventDefault();
+    const btn = f12.querySelector('button');
+    if (btn.classList.contains('is-busy')) return;
+    btn.classList.add('is-busy');   // short "reviewing" beat so the hand-off to the quote form is visible
+    setTimeout(() => { btn.classList.remove('is-busy'); fill12(); }, REDUCED ? 0 : 650);
+  });
+  const fill12 = () => {
+    setNeed('system');
     const ind = f12.industry.value, how = f12.method.value, size = f12.size.value.trim(), sel = $('#in-industry');
     if (sel) { sel.value = ind; const d = sel.closest('details'); if (d) d.open = true; }
     if (size && $('#in-size')) $('#in-size').value = size;
@@ -329,7 +353,8 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     if (msg && !msg.value) msg.value = 'Process: ' + ind + '. Curing or drying: ' + how + '.' + (size ? ' Width and line speed: ' + size + '.' : '') + ' Please suggest a system.';
     $('#quote').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
     const em = $('#in-email'); if (em) setTimeout(() => em.focus({preventScroll: true}), 400);
-  });
+    if (!form.querySelector('.in-filled')) form.insertAdjacentHTML('afterbegin', '<p class="in-filled" role="status">✓ We added your process details. Add your email and send.</p>');
+  };
 
   if (!form) return;
   const status = $('.in-status', form);

@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217g" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217d"></script>'
+CSS = '<link href="/assets/india.css?v=20261217h" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217e"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -641,7 +641,11 @@ def home():
         ("5,000+ systems delivered", "Exported to 39 countries since 1995"),
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
-    lines = "".join(f'<a class="in-line" href="{h}"><span class="in-line-img">{im}</span><span class="in-line-bd"><span class="in-line-n">0{i}</span><strong>{t}</strong><span>{x}</span><em>{c} {ARROW}</em></span></a>'
+    ico = lambda d: f'<svg aria-hidden="true" class="in-line-ic" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 32 32">{d}</svg>'
+    ICONS = [ico('<path pathLength="1" d="M4 10h24v6H4z"/><path pathLength="1" d="M9 16l-3 7M16 16v7M23 16l3 7"/><path pathLength="1" d="M3 27h26"/>'),   # lamp housing over a line
+             ico('<circle pathLength="1" cx="16" cy="16" r="4"/><path pathLength="1" d="M16 4v4M16 24v4M4 16h4M24 16h4M7.5 7.5l2.8 2.8M21.7 21.7l2.8 2.8M7.5 24.5l2.8-2.8M21.7 10.3l2.8-2.8"/>'),   # engineering gear
+             ico('<rect pathLength="1" x="5" y="13" width="22" height="6" rx="3"/><path pathLength="1" d="M9 13v-3M23 13v-3M9 19v3M23 19v3"/>')]   # tubular lamp
+    lines = "".join(f'<a class="in-line" href="{h}"><span class="in-line-img">{im}</span><span class="in-line-bd">{ICONS[i - 1]}<span class="in-line-n">0{i}</span><strong>{t}</strong><span>{x}</span><em>{c} {ARROW}</em></span></a>'
                     for i, (t, x, im, h, c) in enumerate([
         ("UV curing &amp; IR drying systems", "Roll-to-roll, PCB, display, film and bonding UV systems, UV LED modules, MIR drying and conveyors.",
          img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/en/products/", "Explore systems"),
@@ -662,13 +666,15 @@ def home():
 <label><span>Curing or drying</span><select name="method">{opts(["UV lamp (mercury / metal halide)", "UV LED", "IR / MIR drying", "Not sure yet"])}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Get an engineering review {ARROW}</button>
-<small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div></section>
+<small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div>
+<svg aria-hidden="true" class="in-h12-uv" preserveAspectRatio="none" viewBox="0 0 1200 60"><defs><linearGradient id="uvb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9be15d" stop-opacity=".55"/><stop offset="1" stop-color="#9be15d" stop-opacity="0"/></linearGradient></defs>
+<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg></section>
 <div class="in-proofbar"><div class="container">{proof}</div></div>
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
-<p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines">{lines}</div></div></section>
+<p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
 <section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
-<p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts">{built}</div></div></section>
-<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol>
+<p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts" data-io="" data-count="">{built}</div></div></section>
+<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>
 <div class="in-proof in-proof-tight">{proof_figs()}</div>
 <p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-h12-lampsec" id="path-lamp"><div class="container in-h12-lg"><div><span class="in-eyebrow">LAMPS &amp; PARTS</span><h2>Replacement UV lamps, priced online.</h2>

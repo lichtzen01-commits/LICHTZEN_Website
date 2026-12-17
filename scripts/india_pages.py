@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217j" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217k" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261217f"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -669,8 +669,8 @@ def home():
 <a class="in-wa-line" data-finder-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Or send it on WhatsApp</a>
 <small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div>
 <svg aria-hidden="true" class="in-h12-uv" preserveAspectRatio="none" viewBox="0 0 1200 60"><defs><linearGradient id="uvb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9be15d" stop-opacity=".55"/><stop offset="1" stop-color="#9be15d" stop-opacity="0"/></linearGradient></defs>
-<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg></section>
-<div class="in-proofbar"><div class="container">{proof}</div></div>
+<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg><div aria-hidden="true" class="in-conv"><div class="in-conv-belt"><i class="in-conv-drum"></i><i class="in-conv-drum"></i></div><div class="in-conv-rollers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="in-conv-frame"></div></div></section>
+<div class="in-proofbar"><div class="container">{proof}</div><div aria-hidden="true" class="in-conv"><div class="in-conv-belt"><i class="in-conv-drum"></i><i class="in-conv-drum"></i></div><div class="in-conv-rollers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="in-conv-frame"></div></div></div>
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
 <p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
 <section class="in-sec in-try" id="try"><div class="container in-try-g"><div class="in-try-txt"><span class="in-eyebrow">TRY IT</span><h2>Cure it yourself.</h2>

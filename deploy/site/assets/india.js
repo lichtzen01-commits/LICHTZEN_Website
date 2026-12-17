@@ -318,20 +318,17 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     if (params.get('need') === 'sample' && msg && !msg.value) msg.value = 'Sample test request.\nMaterial / substrate:\nInk or coating:\n';
   }
 
-  // Finder: highlight the matching systems and carry the answers into the quote form.
-  const finder = $('[data-in-finder]');
-  if (finder) finder.addEventListener('submit', e => {
-    e.preventDefault();
-    const ind = finder.ind.value, size = finder.size.value.trim();
-    document.querySelectorAll('.in-card[data-ind]').forEach(c => {
-      const hit = c.dataset.ind.split(' ').includes(ind);
-      c.classList.toggle('is-match', hit); c.classList.toggle('is-dim', !hit);
-    });
-    const names = {label: 'Label & package printing', film: 'Film & coating', pcb: 'PCB & electronics', bonding: 'Bonding & display', drying: 'IR heating & drying'};
-    const sel = $('#in-industry');
-    if (sel && names[ind]) sel.value = names[ind];
+  // Home "Which system fits your process?" (2026-12-17): fill the quote form and move to it.
+  const f12 = $('[data-in-finder]');
+  if (f12 && form) f12.addEventListener('submit', e => {
+    e.preventDefault(); setNeed('system');
+    const ind = f12.industry.value, how = f12.method.value, size = f12.size.value.trim(), sel = $('#in-industry');
+    if (sel) { sel.value = ind; const d = sel.closest('details'); if (d) d.open = true; }
     if (size && $('#in-size')) $('#in-size').value = size;
-    $('#systems').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    const msg = $('#in-message');
+    if (msg && !msg.value) msg.value = 'Process: ' + ind + '. Curing or drying: ' + how + '.' + (size ? ' Width and line speed: ' + size + '.' : '') + ' Please suggest a system.';
+    $('#quote').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    const em = $('#in-email'); if (em) setTimeout(() => em.focus({preventScroll: true}), 400);
   });
 
   if (!form) return;

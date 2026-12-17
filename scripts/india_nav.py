@@ -5,6 +5,7 @@ This swaps in a buyer-first menu (lamps, industries, systems, guides, about), a 
 button and an India footer. Run after india_pages.py and lamp_finder.py. Other languages are untouched.
 Usage: python3 scripts/india_nav.py <site dir>
 """
+import hashlib
 import glob
 import json, html, os, re, sys
 
@@ -173,7 +174,24 @@ def main(site):
         if new != h:
             open(f, "w", encoding="utf-8").write(new); n += 1
     print(f"india menu and footer: {n} /en/ pages")
+    slim_i18n(site)
     search_index(site)
+
+
+def slim_i18n(site):
+    """/en/ pages load the English-only dictionaries (scripts/i18n_en.js), deferred, so they do not block the first paint on slow 4G."""
+    js = os.path.join(site, "assets", "i18n-en.js")
+    ver = hashlib.md5(open(js, "rb").read()).hexdigest()[:8]
+    n = 0
+    for f in glob.glob(os.path.join(site, "en", "**", "*.html"), recursive=True):
+        h = open(f, encoding="utf-8").read()
+        new = re.sub(r'<script>\(function\(\)\{var l=new URLSearchParams\(location\.search\)\.get\("lang"\);if\([^)]*\)document\.write\(.*?\);\}\)\(\);</script>|<script defer="" src="/assets/i18n-en\.js\?v=[^"]*"></script>',
+                     f'<script defer="" src="/assets/i18n-en.js?v={ver}"></script>', h)
+        new = new.replace('aria-label="현재 위치"', 'aria-label="You are here"')
+        new = new.replace("<span data-language-name=\"\">Korean</span>", "<span data-language-name=\"\">English</span>")  # no flash of the wrong label before i18n runs
+        if new != h:
+            open(f, "w", encoding="utf-8").write(new); n += 1
+    print(f"i18n-en: {n} /en/ pages")
 
 
 WA_URL = "https://wa.me/821042719995"

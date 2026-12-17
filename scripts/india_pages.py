@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217f" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217c"></script>'
+CSS = '<link href="/assets/india.css?v=20261217g" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217d"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -641,38 +641,51 @@ def home():
         ("5,000+ systems delivered", "Exported to 39 countries since 1995"),
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
-    main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
-<span class="in-util-links"><a href="mailto:{MAIL}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><rect height="14" rx="2" width="18" x="3" y="5"/><path d="m3 7 9 6 9-6"/></svg>{MAIL}</a><a href="{PROFILE}"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Company profile PDF</a><a href="/en/lamp-finder/"><svg aria-hidden="true" fill="none" height="16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="16"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>Find your lamp</a></span></div></div>
-<section class="in-hero in-hero-paths"><div class="container">
-<div class="in-hero-top"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
-<h1>From the lamp to the whole line. <span class="in-h1-sub">One team engineers all of it.</span></h1>
-<p class="in-path-jump"><a href="#path-lamp">Replacement lamp</a><a href="#path-sys">New system or line</a></p></div>
-<div class="in-paths">
-<div class="in-path in-path-lamp" id="path-lamp"><span class="in-path-tag">01 · REPLACEMENT</span><h2>Need a replacement lamp?</h2>
-<form aria-label="Replacement UV lamp price" class="in-hero-price" data-in-calc="" novalidate="">
+    lines = "".join(f'<a class="in-line" href="{h}"><span class="in-line-img">{im}</span><span class="in-line-bd"><span class="in-line-n">0{i}</span><strong>{t}</strong><span>{x}</span><em>{c} {ARROW}</em></span></a>'
+                    for i, (t, x, im, h, c) in enumerate([
+        ("UV curing &amp; IR drying systems", "Roll-to-roll, PCB, display, film and bonding UV systems, UV LED modules, MIR drying and conveyors.",
+         img("/assets/optimized/b624afd8869d.webp", "Roll-to-roll UV curing system", 750, 386), "/en/products/", "Explore systems"),
+        ("Process engineering", "Optics, cooling and conveyor designed around your material, simulated, built and verified in our own factory.",
+         PHOTO["cfd"], "/en/engineering/", "How we engineer"),
+        ("Lamps, LEDs &amp; parts", f"Replacement UV and IR lamps made to your length, priced online for India, {DELIVERY} door to door.",
+         img("/assets/media/lamps/mercury-uv-lamps.webp", "Mercury UV curing lamps", 1280, 854), "#path-lamp", "Check lamp prices")], 1))
+    built = "".join(f'<a class="in-built" href="/en/industries/{d["slug"]}/"><span class="in-built-img">{d["photo"]}</span><span class="in-built-bd"><span class="in-eyebrow">{d["eyebrow"]}</span>'
+                    f'<strong>{d["rows"][2][1]}</strong><span>{d["built"][0][1]}: {d["built"][0][2]}</span><em>See the systems {ARROW}</em></span></a>' for d in INDUSTRY_PAGES[:3])
+    opts = lambda xs: "".join(f'<option>{x}</option>' for x in xs)
+    main = f'''<section class="in-h12"><div class="container in-h12-g"><div class="in-h12-txt"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
+<h1>UV curing &amp; IR drying systems, <em>engineered for your line.</em></h1>
+<p>We design, simulate, build and verify UV curing and IR drying systems for your process, and keep them running with our own lamps.</p>
+<div class="in-h12-act"><a class="in-btn" href="#quote">Talk to an engineer {ARROW}</a><a class="in-btn in-btn-line" href="/en/products/">Explore systems</a></div>
+<a class="in-h12-lamp" href="#path-lamp">Running a UV press? <b>Replacement lamps from {HG_FROM} + GST</b> {ARROW}</a></div>
+<form class="in-h12-find" data-in-finder="" novalidate=""><strong>Which system fits your process?</strong>
+<label><span>Process</span><select name="industry">{opts([i[0] for i in INDUSTRIES] + ["Other"])}</select></label>
+<label><span>Curing or drying</span><select name="method">{opts(["UV lamp (mercury / metal halide)", "UV LED", "IR / MIR drying", "Not sure yet"])}</select></label>
+<label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
+<button class="in-btn" type="submit">Get an engineering review {ARROW}</button>
+<small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div></section>
+<div class="in-proofbar"><div class="container">{proof}</div></div>
+<section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
+<p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines">{lines}</div></div></section>
+<section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
+<p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts">{built}</div></div></section>
+<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol>
+<div class="in-proof in-proof-tight">{proof_figs()}</div>
+<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
+<section class="in-sec in-h12-lampsec" id="path-lamp"><div class="container in-h12-lg"><div><span class="in-eyebrow">LAMPS &amp; PARTS</span><h2>Replacement UV lamps, priced online.</h2>
+<p>Made in our own factory to your length and power. Online price, door to door to your factory in India in {DELIVERY}, {WARRANTY}.</p>
+<p class="in-incl">{INCL}</p><p class="in-h12-links"><a class="in-link" href="/en/lamp-finder/">Find your lamp by model {ARROW}</a><a class="in-link" href="/en/lamp-finder/#machine">Find by machine {ARROW}</a></p></div>
+<div class="in-path in-path-lamp"><form aria-label="Replacement UV lamp price" class="in-hero-price" data-in-calc="" novalidate="">
 <div class="in-hp-head"><p><b>from {HG_FROM}</b> + GST · door to door · {DELIVERY}</p></div>
 <label><span>Lamp type</span><select name="key"><option value="mercury-uv-lamp">Mercury (Hg)</option>
 <option value="metal-halide-uv-lamp">Metal halide (Fe)</option><option value="gallium-uv-lamp">Gallium (Ga)</option></select></label>
 <label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="100" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Qty</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
 <output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form>
-<p class="in-incl">{INCL}</p>
-<a class="in-wa-line" data-calc-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Ask this price on WhatsApp</a>
-<a class="in-hp-fit" href="/en/lamp-finder/">Know the lamp model or machine? Find your lamp {ARROW}</a></div>
-<div class="in-path in-path-sys" id="path-sys"><div class="in-path-img">{PHOTO["led"]}</div><span class="in-path-tag">02 · NEW SYSTEM</span><h2>Planning a new system or line?</h2>
-<p>Lamp, system and conveyor line engineered around your material by one team, then proven with a free sample test.</p>
-<div class="in-path-act"><a class="in-btn" href="#quote">Tell us your process</a><a class="in-btn in-btn-line" href="/en/engineering/">How we engineer</a></div></div>
-</div></div></section>
-<div class="in-proofbar"><div class="container">{proof}</div></div>
-<div class="container in-layout"><div class="in-col">
-<section class="in-sec" id="systems"><div class="in-head"><span class="in-eyebrow">SYSTEMS AND LAMPS</span><h2>Start from what you need to cure or dry.</h2></div>
-<div class="in-cards">{product_cards(PRODUCTS, "/en/")}</div>
-<p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting. <a href="/en/products/">All products</a> · <a href="/en/industries/">Browse by industry</a></p></section>
-</div>{quote_form()}</div>
+<a class="in-wa-line" data-calc-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Ask this price on WhatsApp</a></div></div></section>
 {india_strip()}
-<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol>
-<div class="in-proof in-proof-tight">{proof_figs()}</div>
-<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
+<section class="in-sec in-h12-q"><div class="container in-layout"><div class="in-col in-h12-qtxt"><span class="in-eyebrow">START A PROJECT</span><h2>Tell us your process. An engineer replies with a proposal.</h2>
+<p>Material, width, line speed and what you need to cure or dry are enough to start. We test your material in our lab free of charge before you decide.</p>
+<ol class="in-h12-qsteps"><li><b>Reply in 1 business day</b> with a first answer or questions</li><li><b>Free sample test</b> on your material</li><li><b>Proposal in ₹</b> with specification, lead time and terms</li></ol></div>{quote_form()}</div></section>
 <section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
 <div class="in-inds">{knowledge_pages.cards(sys.modules[__name__], knowledge_pages.articles(sys.modules[__name__]))}</div>
 <p class="in-note"><a href="/en/knowledge/">All guides →</a></p></div></section>

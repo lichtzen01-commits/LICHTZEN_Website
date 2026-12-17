@@ -35,10 +35,12 @@ let done = 0, before = 0, after = 0;
 for (const p of mine) {
   const html = fs.readFileSync(p, 'utf8');
   if (!/<link[^>]+rel="stylesheet"[^>]+site\.css/.test(html) && !/<link[^>]+site\.css[^>]+rel="stylesheet"/.test(html)) continue;
-  // beasties only handles hrefs ending in .css: drop the ?v= query while processing, then put it back.
-  const m = html.match(/site\.css\?v=([\w.-]+)/);
-  let out = await beasties.process(m ? html.split(m[0]).join('site.css') : html);
-  if (m) out = out.split('site.css"').join(m[0] + '"');
+  // beasties only handles hrefs ending in .css: drop the ?v= query of each stylesheet (site.css, india.css, ...) while processing, then put it back.
+  const qs = [...new Set(html.match(/\/assets\/[\w-]+\.css\?v=[\w.-]+/g) || [])];
+  let src = html;
+  for (const q of qs) src = src.split(q).join(q.split('?')[0]);
+  let out = await beasties.process(src);
+  for (const q of qs) out = out.split(q.split('?')[0] + '"').join(q + '"');
   fs.writeFileSync(p, out); done++; before += html.length; after += out.length;
 }
 console.log(`critical css: ${done} pages, html ${Math.round(before / 1024)}KB -> ${Math.round(after / 1024)}KB`);

@@ -75,11 +75,11 @@ HG_FROM, MH_FROM = inr(HG_BANDS[0][1]), inr(MH_BANDS[0][1])
 PRICE_BANDS = (f"By arc length, mercury lamps: {bands_text(HG_BANDS)}. "
                f"Metal halide and gallium lamps: {bands_text(MH_BANDS)}. Lengths in between are priced in 100 mm steps. "
                "The price does not change with lamp power (kW); we confirm power and tube diameter with you before we make the lamp.")
-PRICE_NOTE = ("India promotional price, per lamp, door to door to your factory in India (DAP). "
+PRICE_NOTE = ("Online price, per lamp, door to door to your factory in India (DAP). "
               "Prices apply to delivery addresses in India; for other countries, please ask for a quote. "
               "Import duty and IGST (GST) are paid on arrival. Payment in USD by bank transfer (T/T), bank charges for the buyer's account (OUR). "
               f"Online prices cover up to {_P.get('online_max_qty', 2)} lamps of one kind; for more, we send a volume quote by email.")
-DOOR = "India promotional price · door to door to your factory"
+DOOR = "Online price · door to door to your factory"
 BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
 PRICES = {
     "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
@@ -860,7 +860,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261216c"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261217a"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

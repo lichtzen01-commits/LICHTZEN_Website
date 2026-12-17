@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217m" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217i"></script>'
+CSS = '<link href="/assets/india.css?v=20261217n" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217j"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -669,10 +669,15 @@ def home():
 <a class="in-wa-line" data-finder-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Or send it on WhatsApp</a>
 <small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div>
 <svg aria-hidden="true" class="in-h12-uv" preserveAspectRatio="none" viewBox="0 0 1200 60"><defs><linearGradient id="uvb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9be15d" stop-opacity=".55"/><stop offset="1" stop-color="#9be15d" stop-opacity="0"/></linearGradient></defs>
-<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg><div aria-hidden="true" class="in-conv"><div class="in-conv-belt"><i class="in-conv-drum"></i><i class="in-conv-drum"></i></div><div class="in-conv-rollers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="in-conv-frame"></div></div></section>
+<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg></section>
 <div class="in-proofbar"><div class="container">{proof}</div><div aria-hidden="true" class="in-conv"><div class="in-conv-belt"><i class="in-conv-drum"></i><i class="in-conv-drum"></i></div><div class="in-conv-rollers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="in-conv-frame"></div></div></div>
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
 <p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
+<section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
+<p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts" data-io="" data-count="">{built}</div></div></section>
+<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>
+<div class="in-proof in-proof-tight">{proof_figs()}</div>
+<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-try" id="try"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">INSIDE A CURING LINE</span><h2>The light stays fixed. The line moves.</h2></div>
 <p>An automated UV curing line, illustrated: a robot loads each wafer, it passes under the light at a set speed and leaves cured. Choose a light source to see the difference.</p></div>
 <div class="in-try-stage"><canvas aria-label="Animation: a robot loads wafers onto a conveyor; they pass under a fixed UV lamp or UV LED, are inspected and stacked. In Cure it yourself mode the pointer is the light." data-try="" role="img"></canvas></div>
@@ -682,11 +687,6 @@ def home():
 <dl class="in-try-m"><div><dt>Parts cured</dt><dd data-try-count="">0</dd></div><div><dt>Heat on the part</dt><dd data-try-heat="">High</dd></div></dl></div>
 <p class="in-try-note" data-try-note="">UV lamp: broad UV spectrum plus infrared. A wide, fast cure, but the wafer warms up.</p>
 <a class="in-link in-try-cta" href="#quote">Talk to an engineer about your line {ARROW}</a></div></section>
-<section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
-<p>Results from systems we designed and built. <a class="in-link" href="/en/industries/">All industries {ARROW}</a></p></div><div class="in-builts" data-io="" data-count="">{built}</div></div></section>
-<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>
-<div class="in-proof in-proof-tight">{proof_figs()}</div>
-<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-h12-lampsec" id="path-lamp"><div class="container in-h12-lg"><div><span class="in-eyebrow">LAMPS &amp; PARTS</span><h2>Replacement UV lamps, priced online.</h2>
 <p>Made in our own factory to your length and power. Online price, door to door to your factory in India in {DELIVERY}, {WARRANTY}.</p>
 <p class="in-incl">{INCL}</p><p class="in-h12-links"><a class="in-link" href="/en/lamp-finder/">Find your lamp by model {ARROW}</a><a class="in-link" href="/en/lamp-finder/#machine">Find by machine {ARROW}</a><a class="in-link" data-photo-lamp="" href="#quote">No model name? Send a nameplate photo {ARROW}</a></p>

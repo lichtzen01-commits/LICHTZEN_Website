@@ -696,8 +696,7 @@
 .in-conv-frame{position:absolute;left:10px;right:10px;top:38px;height:8px;background:linear-gradient(#3e4a56,#3e4a56) 0 0/100% 3px no-repeat,repeating-linear-gradient(90deg,transparent 0 76px,#3e4a56 76px 81px,transparent 81px 160px) 0 3px/100% 5px no-repeat}
 @keyframes in-conv-run{to{background-position:20px 0}}
 @keyframes in-conv-spin{to{transform:rotate(360deg)}}
-.in-h12 .in-conv{position:absolute;left:0;right:0;bottom:0}
-.in-h12-uv{bottom:38px}.in-h12-uv .in-uv-belt{display:none}
+.in-h12-uv{bottom:0}  /* one conveyor only: the one under the proof bar */.in-h12-uv .in-uv-belt{display:none}
 .in-proofbar .in-conv{margin-top:6px}
 @media(max-width:900px){.in-conv-rollers i:nth-child(n+9){display:none}}
 @media(prefers-reduced-motion:reduce){.in-conv *,.in-conv-belt::before,.in-conv-belt::after{animation:none!important}}

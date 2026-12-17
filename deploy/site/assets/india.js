@@ -275,7 +275,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     // ---- line mode ----
     const T = 4, V = .035;   // robot cycle (s), belt speed (canvas widths per s): one wafer every T seconds
     let lt = 0, wafers = null, holding = true;
-    const geo = () => { const belt = H * .7, ch = {x: W * .5, y: H * .3, w: W * .24}; ch.h = belt - ch.y + 22;
+    const geo = () => { const belt = H * .7, ch = {x: W * .39, y: H * .24, w: W * .3}; ch.h = belt - ch.y + 22;   // chamber close to the robot: it is the subject
       return {belt, ch, hx: ch.x + ch.w / 2, hy: belt - H * .12, pick: {x: W * .175, y: belt - 34}, place: {x: W * .31, y: belt - 10}, S: {x: W * .08, y: H * .6}, end: W * .9}; };
     const seed = () => { const g = geo(); wafers = []; for (let x = g.place.x + V * W * T * .64; x < g.end; x += V * W * T) wafers.push({x, cure: x > g.hx + SRC[src].bw * W ? 1 : 0}); };
     const wafer = (px, y, st) => { const rx = W * .045; ctx.fillStyle = '#2b3e54'; ctx.fillRect(px - rx, y, rx * 2, 4);

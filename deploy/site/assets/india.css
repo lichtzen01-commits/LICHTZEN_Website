@@ -684,20 +684,26 @@
 @media(prefers-reduced-motion:reduce){.in-done-ic *{animation:none!important}}
 .in-try-legend{display:flex;gap:16px;margin-top:8px;font-size:12.5px;color:#8b96a3}.in-try-legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
 /* Conveyor (2026-12-17): belt loop (top run moves right, return run left), driven end drums, idler rollers, frame and legs. Used under the hero and the proof bar. */
-.in-conv{position:relative;height:46px;pointer-events:none;--belt:.9s}
-.in-conv-belt{position:absolute;left:10px;right:10px;top:0;height:24px;border-radius:12px;background:#141b23;box-shadow:inset 0 0 0 2px #5b6874,0 2px 0 rgba(0,0,0,.35)}
-.in-conv-belt::before,.in-conv-belt::after{content:"";position:absolute;left:14px;right:14px;height:5px;background:repeating-linear-gradient(90deg,#8796a4 0 4px,transparent 4px 20px);background-size:20px 5px;animation:in-conv-run var(--belt) linear infinite}
-.in-conv-belt::before{top:3px}
-.in-conv-belt::after{bottom:3px;opacity:.45;animation-direction:reverse}
-.in-conv-drum{position:absolute;top:1px;width:22px;height:22px;border-radius:50%;background:radial-gradient(circle,#c4ced8 0 2.5px,transparent 3px),repeating-conic-gradient(#7d8a97 0 14deg,#222b35 14deg 60deg);box-shadow:0 0 0 2px #5b6874;animation:in-conv-spin calc(var(--belt) * 2) linear infinite}
-.in-conv-drum:first-child{left:1px}.in-conv-drum:last-child{right:1px}
-.in-conv-rollers{position:absolute;left:44px;right:44px;top:26px;display:flex;justify-content:space-between}
-.in-conv-rollers i{width:11px;height:11px;border-radius:50%;background:radial-gradient(circle,#c4ced8 0 1.5px,transparent 2px),repeating-conic-gradient(#6f7c89 0 20deg,#1d252e 20deg 90deg);box-shadow:0 0 0 1.5px #4d5965;animation:in-conv-spin var(--belt) linear infinite}
-.in-conv-frame{position:absolute;left:10px;right:10px;top:38px;height:8px;background:linear-gradient(#3e4a56,#3e4a56) 0 0/100% 3px no-repeat,repeating-linear-gradient(90deg,transparent 0 76px,#3e4a56 76px 81px,transparent 81px 160px) 0 3px/100% 5px no-repeat}
-@keyframes in-conv-run{to{background-position:20px 0}}
+/* one conveyor loop around the proof bar: top run moves right, return run moves left, content rides inside */
+.in-proofbar{position:relative;padding:30px 0}
+.in-proofbar .container{position:relative;padding-left:40px;padding-right:40px}
+.in-loop{position:absolute;inset:0;pointer-events:none}
+.in-loop svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.in-loop rect{x:14px;y:14px;width:calc(100% - 28px);height:calc(100% - 28px);rx:30px;fill:none}
+.in-loop-e{stroke:#5b6874;stroke-width:24px}.in-loop-b{stroke:#141b23;stroke-width:20px}
+.in-loop-c{stroke:#8796a4;stroke-width:4px;stroke-dasharray:4 16;animation:in-loop-run .9s linear infinite}
+.in-loop i{position:absolute;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle,#c4ced8 0 3px,transparent 3.5px),repeating-conic-gradient(#7d8a97 0 14deg,#222b35 14deg 60deg);box-shadow:0 0 0 2px #5b6874;animation:in-conv-spin 1.8s linear infinite}
+.in-loop i:nth-child(2){left:26px;top:26px}.in-loop i:nth-child(3){right:26px;top:26px}.in-loop i:nth-child(4){right:26px;bottom:26px}.in-loop i:nth-child(5){left:26px;bottom:26px}
+@keyframes in-loop-run{to{stroke-dashoffset:-20}}
 @keyframes in-conv-spin{to{transform:rotate(360deg)}}
-.in-h12-uv{bottom:0}  /* one conveyor only: the one under the proof bar */.in-h12-uv .in-uv-belt{display:none}
-.in-proofbar .in-conv{margin-top:6px}
-@media(max-width:900px){.in-conv-rollers i:nth-child(n+9){display:none}}
-@media(prefers-reduced-motion:reduce){.in-conv *,.in-conv-belt::before,.in-conv-belt::after{animation:none!important}}
+.in-h12-uv{bottom:0}
+@media(prefers-reduced-motion:reduce){.in-loop *{animation:none!important}}
 .in-try-tg[hidden]{display:none}
+
+/* home quote: one screen on desktop (form two columns, contacts under the steps, no repeated "what happens next") */
+@media(min-width:901px){.in-h12-q .in-layout{grid-template-columns:minmax(0,1fr) 560px}.in-h12-q .in-quote{position:static}
+.in-h12-q .in-quote-form{grid-template-columns:1fr 1fr;grid-auto-flow:row dense;gap:10px 14px;padding:20px 22px}.in-h12-q .in-quote-form>*{grid-column:1/-1}
+.in-h12-q .in-quote-form>label:has(#in-model,#in-email,#in-company,#in-city,#in-files),.in-h12-q .in-quote-form>.in-group,.in-h12-q .in-quote-form>details:not([open]){grid-column:auto}
+.in-h12-q .in-quote-sub,.in-h12-q .in-next,.in-h12-q .in-need-opt small{display:none}.in-h12-q .in-need{grid-template-columns:1fr 1fr;margin:0}
+.in-h12-q .in-quote-form textarea{min-height:0;height:64px}.in-h12-q .in-quote-form>.in-group[data-need-group=lamp]:not([hidden]){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}.in-h12-q .in-hp{position:absolute;width:1px;height:1px;opacity:0}.in-h12-q .in-status:empty,.in-h12-q .ltz-captcha:empty{display:none}.in-h12-q .in-more-fields:not([open]){padding-top:8px;padding-bottom:8px}.in-h12-q .in-sec,.in-h12-q{padding-bottom:40px}}
+.in-h12-qtxt .in-quote-alt{margin-top:26px;max-width:520px}

@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217n" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217s" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261217j"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -656,6 +656,7 @@ def home():
     built = "".join(f'<a class="in-built" href="/en/industries/{d["slug"]}/"><span class="in-built-img">{d["photo"]}</span><span class="in-built-bd"><span class="in-eyebrow">{d["eyebrow"]}</span>'
                     f'<strong>{d["rows"][2][1]}</strong><span>{d["built"][0][1]}: {d["built"][0][2]}</span><em>See the systems {ARROW}</em></span></a>' for d in INDUSTRY_PAGES[:3])
     opts = lambda xs: "".join(f'<option>{x}</option>' for x in xs)
+    _qf = quote_form(); _alt = re.search(r'<div class="in-quote-alt">.*?</div>', _qf).group(0); _qf = _qf.replace(_alt, '')   # home: contacts sit under the steps so the form fits one screen
     main = f'''<section class="in-h12"><div class="container in-h12-g"><div class="in-h12-txt"><span class="in-eyebrow">UV CURING · IR DRYING · ENGINEERING</span>
 <h1>UV curing &amp; IR drying systems, <em>engineered for your line.</em></h1>
 <p>We design, simulate, build and verify UV curing and IR drying systems for your process, and keep them running with our own lamps.</p>
@@ -669,8 +670,8 @@ def home():
 <a class="in-wa-line" data-finder-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Or send it on WhatsApp</a>
 <small>An engineer replies within 1 business day with a first proposal. Free sample test on your material.</small></form></div>
 <svg aria-hidden="true" class="in-h12-uv" preserveAspectRatio="none" viewBox="0 0 1200 60"><defs><linearGradient id="uvb" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#9be15d" stop-opacity=".55"/><stop offset="1" stop-color="#9be15d" stop-opacity="0"/></linearGradient></defs>
-<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g><path class="in-uv-belt" d="M0 54H1200" stroke="#3a4654" stroke-dasharray="26 14" stroke-width="4"/></svg></section>
-<div class="in-proofbar"><div class="container">{proof}</div><div aria-hidden="true" class="in-conv"><div class="in-conv-belt"><i class="in-conv-drum"></i><i class="in-conv-drum"></i></div><div class="in-conv-rollers"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="in-conv-frame"></div></div></div>
+<g class="in-uv-beam"><rect fill="#2a3440" height="8" rx="2" width="56" x="-28" y="4"/><path d="M-22 12h44l26 40h-96z" fill="url(#uvb)"/></g></svg></section>
+<div class="in-proofbar"><div class="container">{proof}</div><div aria-hidden="true" class="in-loop"><svg><rect class="in-loop-e"/><rect class="in-loop-b"/><rect class="in-loop-c"/></svg><i></i><i></i><i></i><i></i></div></div>
 <section class="in-sec" id="systems"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">WHAT WE DO</span><h2>Three businesses, one engineering team.</h2></div>
 <p>From a single replacement lamp to a complete curing line, the same engineers own the result.</p></div><div class="in-lines" data-io="">{lines}</div></div></section>
 <section class="in-sec in-sec-alt" id="built"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">SYSTEMS WE HAVE BUILT</span><h2>Proven on lines like yours.</h2></div>
@@ -705,7 +706,7 @@ def home():
 {india_strip()}
 <section class="in-sec in-h12-q"><div class="container in-layout"><div class="in-col in-h12-qtxt"><span class="in-eyebrow">START A PROJECT</span><h2>Tell us your process. An engineer replies with a proposal.</h2>
 <p>Material, width, line speed and what you need to cure or dry are enough to start. We test your material in our lab free of charge before you decide.</p>
-<ol class="in-h12-qsteps"><li><b>Reply in 1 business day</b> with a first answer or questions</li><li><b>Free sample test</b> on your material</li><li><b>Proposal in ₹</b> with specification, lead time and terms</li></ol></div>{quote_form()}</div></section>
+<ol class="in-h12-qsteps"><li><b>Reply in 1 business day</b> with a first answer or questions</li><li><b>Free sample test</b> on your material</li><li><b>Proposal in ₹</b> with specification, lead time and terms</li></ol>{_alt}</div>{_qf}</div></section>
 <section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
 <div class="in-inds">{knowledge_pages.cards(sys.modules[__name__], knowledge_pages.articles(sys.modules[__name__]))}</div>
 <p class="in-note"><a href="/en/knowledge/">All guides →</a></p></div></section>

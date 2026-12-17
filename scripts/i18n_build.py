@@ -13,7 +13,7 @@ Run: python3 scripts/i18n_build.py deploy/site docs/i18n <cache-version>
 """
 import glob, json, os, re, sys
 
-LANGS = ["en", "zh", "ja", "es", "hi"]
+LANGS = ["en"]
 
 
 def slug_for(rel):

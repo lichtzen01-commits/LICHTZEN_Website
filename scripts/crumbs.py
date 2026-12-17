@@ -3,7 +3,7 @@ Same markup as the product pages. Idempotent: pages that already show a breadcru
 import glob, html, json, os, re, sys
 
 SVG = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg>'
-LABEL = {"ko": "현재 위치", "en": "You are here", "zh": "当前位置", "ja": "現在地", "es": "Usted está aquí"}
+LABEL = {"ko": "현재 위치", "en": "You are here"}
 SKIP = ("/admin/", "/cms/", "/tools/", "/website/")
 
 

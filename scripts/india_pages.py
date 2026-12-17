@@ -21,7 +21,7 @@ from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
 CSS = '<link href="/assets/india.css?v=20261217b" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217a"></script>'
+JS = '<script defer="" src="/assets/india.js?v=20261217b"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -206,7 +206,7 @@ def product_cards(items, link_base):
             f'<article class="in-card" data-ind="{ind}" data-qkey="{key}" data-qname="{html.escape(html.unescape(name))}" data-qneed="{"lamp" if key in LAMP_KEYS else "system"}">'
             f'<div class="in-card-img">{photo}{CARD_SLIDES}<span class="in-card-ribbon">Made in our Korea factory</span></div><div class="in-card-body">'
             f'<h3>{name}</h3>{lamp_type_select() if key == "mercury-uv-lamp" else ""}{card_deal(key)}<ul class="in-chips">{"".join(f"<li>{c}</li>" for c in chips)}</ul><p>{text}</p>'
-            f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Get Best Price</a>'
+            f'<div class="in-card-act"><a class="in-btn in-btn-sm" data-add-quote="" href="{link_base}?product={key}#quote">Check price</a>'
             f'<a class="in-btn in-btn-sm in-btn-wa" href="{WA}?text={quote("Hi LICHTZEN, I am interested in " + html.unescape(name))}" rel="noopener" target="_blank">{WA_ICON}WhatsApp</a>'
             f'{a(link, "Details", "in-btn in-btn-sm in-btn-line")}</div></div></article>')
     return "".join(out)
@@ -228,6 +228,7 @@ def india_strip():
     pic = img("/assets/media/expo/icck-award.webp", "LICHTZEN receiving the ICCK Business Awards 2026 Semiconductor & Advanced Manufacturing award",
               1200, 592, ("/assets/media/expo/icck-award-640.webp", 640))
     items = "".join(f"<li><strong>{t}</strong> {x}</li>" for t, x in [
+        ("Supplied in India.", "Hyundai KEFICO India and SASG India use LICHTZEN products."),
         ("Service team in India.", f'Local engineers support you after delivery. Reach them on <a href="{WA}">WhatsApp</a>.'),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
         ("1-year warranty on lamps.", f"A defective lamp is replaced with your next order. Rated life: mercury {LIFE['hg']:,} h, metal halide and gallium {LIFE['mh']:,} h."),
@@ -475,7 +476,7 @@ def model_cards(page, key, name, need):
             cards.append(f'<li class="in-mcard" data-qmodel="{e(model)}"><div class="in-mcard-head"><strong>{e(model)}</strong><span>{first}</span></div>'
                          f'<details><summary>All specifications</summary><dl>{rows}</dl></details>'
                          f'<div class="in-mcard-add"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                         f'<button class="button dark" data-add-quote="" type="button">Get Best Price</button></div></li>')
+                         f'<button class="button dark" data-add-quote="" type="button">Check price</button></div></li>')
         if not cards:
             return t
         return (t.replace("<table", '<table class="in-cardtable"', 1) +
@@ -487,7 +488,7 @@ def pilot_panel(key):
     return ('<div class="in-pilot"><h3>Replacing a lamp? Three steps.</h3><ol>'
             '<li><strong>Find your lamp</strong> in the table by arc length and lamp power. The model name follows LH-arc length / lamp power-base type.</li>'
             '<li><strong>Have another maker\'s code?</strong> Search it in the <a href="/en/lamp-finder/">Lamp Finder</a>, or send photos. We match the lamp from them.</li>'
-            '<li><strong>Press Get Best Price for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
+            '<li><strong>Press Check price for each item.</strong> Add power supplies or reflectors from their pages too, then open the cart icon at the top and send one request.</li></ol>'
             '<p class="in-pilot-links"><a href="/en/products/uv-power-supplies/">UV power supplies</a><a href="/en/products/uv-reflectors/">UV reflectors</a>'
             '<a href="/en/products/lamp-accessories/">Lamp accessories</a></p>' + photo_guide() + '</div>')
 
@@ -528,7 +529,7 @@ def quote_links(site):
                  f'<input name="name" type="hidden" value="{e(name)}"/>{pick}'
                  + (f'<label>Arc length <input inputmode="numeric" min="100" max="3000" name="arc" placeholder="mm" step="50" type="number"/> mm</label>' if key in BANDS and not models else "")
                  + f'<label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>'
-                 f'<button class="button dark" data-add-quote="" type="submit">Get Best Price</button><p>{hint}</p>{price_line(key)}'
+                 f'<button class="button dark" data-add-quote="" type="submit">Check price</button><p>{hint}</p>{price_line(key)}'
                  f'<p aria-live="polite" class="in-added"></p></form></div>')
         start = s.find(">", s.find('id="details"')) + 1     # inside the details article
         i = s.find("<table", start)
@@ -860,7 +861,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261217a"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261217b"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,

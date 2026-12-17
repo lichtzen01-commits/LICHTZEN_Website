@@ -9,11 +9,7 @@
       "ko": "노광용 LMX·LGX 램프 | 리트젠 LICHTZEN",
       "seo": "title",
       "tr": {
-        "en": "LMX & LGX Exposure Lamps | LICHTZEN",
-        "zh": "曝光用LMX·LGX灯 | LICHTZEN",
-        "ja": "露光用LMX・LGXランプ | LICHTZEN",
-        "hi": "LMX और LGX एक्सपोज़र लैंप | LICHTZEN",
-        "es": "Lámparas de exposición LMX y LGX | LICHTZEN"
+        "en": "LMX & LGX Exposure Lamps | LICHTZEN"
       }
     },
     {
@@ -23,11 +19,7 @@
       "ko": "노광용 LMX(메탈할라이드)·LGX(갈륨) 램프. 265~420nm 연속 방사, 200~600W/cm로 제작하며 표준 사양 외 규격도 공급합니다.",
       "seo": "description",
       "tr": {
-        "en": "LMX (metal halide) and LGX (gallium) exposure lamps: continuous 265–420 nm emission, 200–600 W/cm, with non-standard sizes available.",
-        "zh": "曝光用LMX（金属卤化物）·LGX（镓）灯。265~420nm连续辐射，可制作200~600W/cm，也供应标准规格以外的规格。",
-        "ja": "露光用LMX（メタルハライド）・LGX（ガリウム）ランプ。265〜420nmの連続放射、200〜600W/cmで製作し、標準仕様外の規格も供給します。",
-        "hi": "LMX (मेटल हैलाइड) और LGX (गैलियम) एक्सपोज़र लैंप: 265–420 nm निरंतर उत्सर्जन, 200–600 W/cm, गैर-मानक आकार भी उपलब्ध।",
-        "es": "Lámparas de exposición LMX (halogenuros metálicos) y LGX (galio): emisión continua de 265–420 nm, 200–600 W/cm, también en tamaños no estándar."
+        "en": "LMX (metal halide) and LGX (gallium) exposure lamps: continuous 265–420 nm emission, 200–600 W/cm, with non-standard sizes available."
       }
     },
     {
@@ -36,11 +28,7 @@
       "base": "HOME",
       "ko": "HOME",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -49,11 +37,7 @@
       "base": "제품 / UV·IR 램프",
       "ko": "제품 / UV·IR 램프",
       "tr": {
-        "en": "Products / UV·IR lamps",
-        "zh": "产品 / UV·IR灯管",
-        "ja": "製品 / UV・IRランプ",
-        "hi": "उत्पाद / UV·IR लैंप",
-        "es": "Productos / Lámparas UV·IR"
+        "en": "Products / UV·IR lamps"
       }
     },
     {
@@ -62,11 +46,7 @@
       "base": "PRODUCT",
       "ko": "PRODUCT",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -75,11 +55,7 @@
       "base": "노광용 LMX·LGX 램프",
       "ko": "노광용 LMX·LGX 램프",
       "tr": {
-        "en": "LMX & LGX exposure lamps",
-        "zh": "曝光用LMX·LGX灯",
-        "ja": "露光用LMX・LGXランプ",
-        "hi": "एक्सपोज़र के लिए LMX व LGX लैंप",
-        "es": "Lámparas de exposición LMX y LGX"
+        "en": "LMX & LGX exposure lamps"
       }
     },
     {
@@ -94,11 +70,7 @@
       "base": "UV",
       "ko": "UV",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -107,11 +79,7 @@
       "base": "UV·IR 램프",
       "ko": "UV·IR 램프",
       "tr": {
-        "en": "UV·IR lamps",
-        "zh": "UV·IR灯管",
-        "ja": "UV・IRランプ",
-        "hi": "UV·IR लैंप",
-        "es": "Lámparas UV·IR"
+        "en": "UV·IR lamps"
       }
     },
     {
@@ -120,11 +88,7 @@
       "base": "제품군",
       "ko": "제품군",
       "tr": {
-        "en": "Product family",
-        "zh": "产品类别",
-        "ja": "製品群",
-        "hi": "उत्पाद श्रेणी",
-        "es": "Familia de productos"
+        "en": "Product family"
       }
     },
     {
@@ -133,11 +97,7 @@
       "base": "검토 자료",
       "ko": "검토 자료",
       "tr": {
-        "en": "Review materials",
-        "zh": "评估资料",
-        "ja": "検討資料",
-        "hi": "समीक्षा सामग्री",
-        "es": "Material para la evaluación"
+        "en": "Review materials"
       }
     },
     {
@@ -146,11 +106,7 @@
       "base": "제품 사양 · 적용 조건 · 설치 환경",
       "ko": "제품 사양 · 적용 조건 · 설치 환경",
       "tr": {
-        "en": "Product specifications · application conditions · installation environment",
-        "zh": "产品规格 · 应用条件 · 安装环境",
-        "ja": "製品仕様・適用条件・設置環境",
-        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
-        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+        "en": "Product specifications · application conditions · installation environment"
       }
     },
     {
@@ -159,11 +115,7 @@
       "base": "상담 시 준비",
       "ko": "상담 시 준비",
       "tr": {
-        "en": "What to prepare for a consultation",
-        "zh": "咨询前准备",
-        "ja": "ご相談時の準備",
-        "hi": "परामर्श के लिए क्या तैयार रखें",
-        "es": "Qué preparar para la consulta"
+        "en": "What to prepare for a consultation"
       }
     },
     {
@@ -172,11 +124,7 @@
       "base": "소재·공정 조건 또는 기존 모델명·사진",
       "ko": "소재·공정 조건 또는 기존 모델명·사진",
       "tr": {
-        "en": "Material and process conditions, or existing model name and photos",
-        "zh": "材料·工艺条件或现有型号·照片",
-        "ja": "材料・工程条件、または既存の型番・写真",
-        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
-        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+        "en": "Material and process conditions, or existing model name and photos"
       }
     },
     {
@@ -185,11 +133,7 @@
       "base": "파장",
       "ko": "파장",
       "tr": {
-        "en": "Wavelength",
-        "zh": "波长",
-        "ja": "波長",
-        "hi": "तरंगदैर्ध्य",
-        "es": "Longitud de onda"
+        "en": "Wavelength"
       }
     },
     {
@@ -198,11 +142,7 @@
       "base": "365 nm",
       "ko": "365 nm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -211,11 +151,7 @@
       "base": "이 제품 문의하기",
       "ko": "이 제품 문의하기",
       "tr": {
-        "en": "Ask about this product",
-        "zh": "咨询此产品",
-        "ja": "この製品について相談",
-        "hi": "इस उत्पाद के बारे में पूछें",
-        "es": "Consultar este producto"
+        "en": "Ask about this product"
       }
     },
     {
@@ -224,11 +160,7 @@
       "base": "제품 상세·사양",
       "ko": "제품 상세·사양",
       "tr": {
-        "en": "Details & specifications",
-        "zh": "详情与规格",
-        "ja": "詳細・仕様",
-        "hi": "विवरण और विनिर्देश",
-        "es": "Detalles y especificaciones"
+        "en": "Details & specifications"
       }
     },
     {
@@ -237,11 +169,7 @@
       "base": "기술 상담",
       "ko": "기술 상담",
       "tr": {
-        "en": "Technical consultation",
-        "zh": "技术咨询",
-        "ja": "技術相談",
-        "hi": "तकनीकी परामर्श",
-        "es": "Consulta técnica"
+        "en": "Technical consultation"
       }
     },
     {
@@ -250,11 +178,7 @@
       "base": "전체 제품",
       "ko": "전체 제품",
       "tr": {
-        "en": "All products",
-        "zh": "全部产品",
-        "ja": "全製品",
-        "hi": "सभी उत्पाद",
-        "es": "Todos los productos"
+        "en": "All products"
       }
     },
     {
@@ -263,11 +187,7 @@
       "base": "리트젠의 고압 노광 램프는",
       "ko": "리트젠의 고압 노광 램프는",
       "tr": {
-        "en": "LICHTZEN's high-pressure exposure lamps",
-        "zh": "LICHTZEN的高压曝光灯",
-        "ja": "LICHTZENの高圧露光ランプは",
-        "hi": "LICHTZEN के उच्च-दाब एक्सपोज़र लैंप",
-        "es": "Las lámparas de exposición de alta presión de LICHTZEN"
+        "en": "LICHTZEN's high-pressure exposure lamps"
       }
     },
     {
@@ -276,11 +196,7 @@
       "base": "365nm 파장을 중심으로 265nm~420nm 범위에 해당하는 자외선을 연속적으로 방사하는\n\t\t\t        램프로서, 종류로는 메탈할라이드인 LMX시리즈와 갈륨계열인 LGX시리즈가 있다.",
       "ko": "365nm 파장을 중심으로 265nm~420nm 범위에 해당하는 자외선을 연속적으로 방사하는\n\t\t\t        램프로서, 종류로는 메탈할라이드인 LMX시리즈와 갈륨계열인 LGX시리즈가 있다.",
       "tr": {
-        "en": "continuously emit ultraviolet light from 265 nm to 420 nm centred on 365 nm. Types include the metal halide LMX series and the gallium LGX series.",
-        "zh": "是以365nm为中心连续辐射265nm~420nm紫外线的灯，种类有金属卤化物LMX系列和镓系LGX系列。",
-        "ja": "365nmを中心に265nm〜420nmの紫外線を連続的に放射するランプで、メタルハライドのLMXシリーズとガリウム系のLGXシリーズがあります。",
-        "hi": "365 nm केंद्रित 265–420 nm का UV निरंतर उत्सर्जित करते हैं। इनमें मेटल हैलाइड LMX श्रृंखला और गैलियम LGX श्रृंखला शामिल हैं।",
-        "es": "emiten de forma continua radiación UV de 265 a 420 nm centrada en 365 nm. Hay dos series: LMX de halogenuros metálicos y LGX de galio."
+        "en": "continuously emit ultraviolet light from 265 nm to 420 nm centred on 365 nm. Types include the metal halide LMX series and the gallium LGX series."
       }
     },
     {
@@ -289,11 +205,7 @@
       "base": "200W/cm~600W/cm까지 제작가능하며, 허가 표준사양 외에도 다양한 규격의 공급이 가능하다.",
       "ko": "200W/cm~600W/cm까지 제작가능하며, 허가 표준사양 외에도 다양한 규격의 공급이 가능하다.",
       "tr": {
-        "en": "They can be made from 200 W/cm to 600 W/cm, and many sizes beyond the approved standard specifications can be supplied.",
-        "zh": "可制作200W/cm~600W/cm，除认可的标准规格外，还可供应多种规格。",
-        "ja": "200W/cm〜600W/cmまで製作でき、認可された標準仕様以外にもさまざまな規格を供給できます。",
-        "hi": "ये 200 से 600 W/cm तक बनाए जा सकते हैं, और स्वीकृत मानक विनिर्देशों के अलावा कई अन्य आकार भी उपलब्ध हैं।",
-        "es": "Se fabrican de 200 a 600 W/cm, y además de las especificaciones estándar aprobadas pueden suministrarse muchos otros tamaños."
+        "en": "They can be made from 200 W/cm to 600 W/cm, and many sizes beyond the approved standard specifications can be supplied."
       }
     },
     {
@@ -308,11 +220,7 @@
       "base": "LMX / LGX 시리즈 설명",
       "ko": "LMX / LGX 시리즈 설명",
       "tr": {
-        "en": "LMX / LGX series description",
-        "zh": "LMX / LGX系列说明",
-        "ja": "LMX / LGXシリーズの説明",
-        "hi": "LMX / LGX श्रृंखला विवरण",
-        "es": "Descripción de las series LMX / LGX"
+        "en": "LMX / LGX series description"
       }
     },
     {
@@ -327,11 +235,7 @@
       "base": "리트젠 고압 노광 램프 구조 및 스펙트럼",
       "ko": "리트젠 고압 노광 램프 구조 및 스펙트럼",
       "tr": {
-        "en": "Structure and spectrum of LICHTZEN high-pressure exposure lamps",
-        "zh": "LICHTZEN高压曝光灯结构及光谱",
-        "ja": "LICHTZEN高圧露光ランプの構造とスペクトル",
-        "hi": "LICHTZEN उच्च-दाब एक्सपोज़र लैंप की संरचना और स्पेक्ट्रम",
-        "es": "Estructura y espectro de las lámparas de exposición de alta presión de LICHTZEN"
+        "en": "Structure and spectrum of LICHTZEN high-pressure exposure lamps"
       }
     },
     {
@@ -340,11 +244,7 @@
       "base": "상세사양",
       "ko": "상세사양",
       "tr": {
-        "en": "Detailed specifications",
-        "zh": "详细规格",
-        "ja": "詳細仕様",
-        "hi": "विस्तृत विनिर्देश",
-        "es": "Especificaciones detalladas"
+        "en": "Detailed specifications"
       }
     },
     {
@@ -353,11 +253,7 @@
       "base": "MODEL",
       "ko": "MODEL",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -366,11 +262,7 @@
       "base": "발광장",
       "ko": "발광장",
       "tr": {
-        "en": "Arc length",
-        "zh": "发光长度",
-        "ja": "発光長",
-        "hi": "आर्क लंबाई",
-        "es": "Longitud de arco"
+        "en": "Arc length"
       }
     },
     {
@@ -379,11 +271,7 @@
       "base": "(mm)",
       "ko": "(mm)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -392,11 +280,7 @@
       "base": "전장",
       "ko": "전장",
       "tr": {
-        "en": "Overall length",
-        "zh": "全长",
-        "ja": "全長",
-        "hi": "कुल लंबाई",
-        "es": "Longitud total"
+        "en": "Overall length"
       }
     },
     {
@@ -405,11 +289,7 @@
       "base": "램프용량",
       "ko": "램프용량",
       "tr": {
-        "en": "Lamp power",
-        "zh": "灯管功率",
-        "ja": "ランプ容量",
-        "hi": "लैंप पावर",
-        "es": "Potencia de la lámpara"
+        "en": "Lamp power"
       }
     },
     {
@@ -418,11 +298,7 @@
       "base": "(W)",
       "ko": "(W)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -431,11 +307,7 @@
       "base": "램프전압",
       "ko": "램프전압",
       "tr": {
-        "en": "Lamp voltage",
-        "zh": "灯管电压",
-        "ja": "ランプ電圧",
-        "hi": "लैंप वोल्टेज",
-        "es": "Tensión de la lámpara"
+        "en": "Lamp voltage"
       }
     },
     {
@@ -444,11 +316,7 @@
       "base": "(V)",
       "ko": "(V)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -457,11 +325,7 @@
       "base": "램프전류",
       "ko": "램프전류",
       "tr": {
-        "en": "Lamp current",
-        "zh": "灯管电流",
-        "ja": "ランプ電流",
-        "hi": "लैंप करंट",
-        "es": "Corriente de la lámpara"
+        "en": "Lamp current"
       }
     },
     {
@@ -470,11 +334,7 @@
       "base": "(A)",
       "ko": "(A)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -483,11 +343,7 @@
       "base": "램프부하",
       "ko": "램프부하",
       "tr": {
-        "en": "Lamp load",
-        "zh": "灯管负载",
-        "ja": "ランプ負荷",
-        "hi": "लैंप लोड",
-        "es": "Carga de la lámpara"
+        "en": "Lamp load"
       }
     },
     {
@@ -496,11 +352,7 @@
       "base": "(W/cm)",
       "ko": "(W/cm)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -509,11 +361,7 @@
       "base": "램프형식",
       "ko": "램프형식",
       "tr": {
-        "en": "Lamp type",
-        "zh": "灯管类型",
-        "ja": "ランプ形式",
-        "hi": "लैंप प्रकार",
-        "es": "Tipo de lámpara"
+        "en": "Lamp type"
       }
     },
     {
@@ -522,11 +370,7 @@
       "base": "베이스",
       "ko": "베이스",
       "tr": {
-        "en": "Base",
-        "zh": "灯座",
-        "ja": "ベース",
-        "hi": "बेस",
-        "es": "Casquillo"
+        "en": "Base"
       }
     },
     {
@@ -535,11 +379,7 @@
       "base": "형식",
       "ko": "형식",
       "tr": {
-        "en": "Type",
-        "zh": "形式",
-        "ja": "形式",
-        "hi": "प्रकार",
-        "es": "Tipo"
+        "en": "Type"
       }
     },
     {
@@ -548,11 +388,7 @@
       "base": "LGX-4000K",
       "ko": "LGX-4000K",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -561,11 +397,7 @@
       "base": "135",
       "ko": "135",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -574,11 +406,7 @@
       "base": "250",
       "ko": "250",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -587,11 +415,7 @@
       "base": "4,000",
       "ko": "4,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -600,11 +424,7 @@
       "base": "290",
       "ko": "290",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -613,11 +433,7 @@
       "base": "14.0",
       "ko": "14.0",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -626,11 +442,7 @@
       "base": "300",
       "ko": "300",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -639,11 +451,7 @@
       "base": "노광용램프(SPG)",
       "ko": "노광용램프(SPG)",
       "tr": {
-        "en": "Exposure lamp (SPG)",
-        "zh": "曝光灯（SPG）",
-        "ja": "露光用ランプ（SPG）",
-        "hi": "एक्सपोज़र लैंप (SPG)",
-        "es": "Lámpara de exposición (SPG)"
+        "en": "Exposure lamp (SPG)"
       }
     },
     {
@@ -652,11 +460,7 @@
       "base": "E",
       "ko": "E",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -665,11 +469,7 @@
       "base": "LGX-5000K",
       "ko": "LGX-5000K",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -678,11 +478,7 @@
       "base": "200",
       "ko": "200",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -691,11 +487,7 @@
       "base": "310",
       "ko": "310",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -704,11 +496,7 @@
       "base": "5,000",
       "ko": "5,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -717,11 +505,7 @@
       "base": "360",
       "ko": "360",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -730,11 +514,7 @@
       "base": "15.0",
       "ko": "15.0",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -743,11 +523,7 @@
       "base": "270",
       "ko": "270",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -756,11 +532,7 @@
       "base": "LMX-5000A",
       "ko": "LMX-5000A",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -769,11 +541,7 @@
       "base": "150",
       "ko": "150",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -782,11 +550,7 @@
       "base": "240",
       "ko": "240",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -795,11 +559,7 @@
       "base": "420",
       "ko": "420",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -808,11 +568,7 @@
       "base": "13.2",
       "ko": "13.2",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -821,11 +577,7 @@
       "base": "320",
       "ko": "320",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -834,11 +586,7 @@
       "base": "MHL 5027",
       "ko": "MHL 5027",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -847,11 +595,7 @@
       "base": "LMX-7000K-A",
       "ko": "LMX-7000K-A",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -860,11 +604,7 @@
       "base": "285",
       "ko": "285",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -873,11 +613,7 @@
       "base": "380",
       "ko": "380",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -886,11 +622,7 @@
       "base": "7,000",
       "ko": "7,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -899,11 +631,7 @@
       "base": "620",
       "ko": "620",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -912,11 +640,7 @@
       "base": "12.0",
       "ko": "12.0",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -925,11 +649,7 @@
       "base": "260",
       "ko": "260",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -938,11 +658,7 @@
       "base": "노광용램프",
       "ko": "노광용램프",
       "tr": {
-        "en": "Exposure lamp",
-        "zh": "曝光灯",
-        "ja": "露光用ランプ",
-        "hi": "एक्सपोज़र लैंप",
-        "es": "Lámpara de exposición"
+        "en": "Exposure lamp"
       }
     },
     {
@@ -951,11 +667,7 @@
       "base": "D",
       "ko": "D",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -964,11 +676,7 @@
       "base": "LMX-8000K-C",
       "ko": "LMX-8000K-C",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -977,11 +685,7 @@
       "base": "8,000",
       "ko": "8,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -990,11 +694,7 @@
       "base": "670",
       "ko": "670",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1003,11 +703,7 @@
       "base": "280",
       "ko": "280",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1016,11 +712,7 @@
       "base": "LMX-8000K-A",
       "ko": "LMX-8000K-A",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1029,11 +721,7 @@
       "base": "140",
       "ko": "140",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1042,11 +730,7 @@
       "base": "550",
       "ko": "550",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1055,11 +739,7 @@
       "base": "570",
       "ko": "570",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1068,11 +748,7 @@
       "base": "LMX 5K-G",
       "ko": "LMX 5K-G",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1081,11 +757,7 @@
       "base": "100",
       "ko": "100",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1094,11 +766,7 @@
       "base": "190",
       "ko": "190",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1107,11 +775,7 @@
       "base": "350",
       "ko": "350",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1120,11 +784,7 @@
       "base": "16",
       "ko": "16",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1133,11 +793,7 @@
       "base": "560",
       "ko": "560",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1146,11 +802,7 @@
       "base": "노광용램프 (L1261)",
       "ko": "노광용램프 (L1261)",
       "tr": {
-        "en": "Exposure lamp (L1261)",
-        "zh": "曝光灯（L1261）",
-        "ja": "露光用ランプ（L1261）",
-        "hi": "एक्सपोज़र लैंप (L1261)",
-        "es": "Lámpara de exposición (L1261)"
+        "en": "Exposure lamp (L1261)"
       }
     },
     {
@@ -1159,11 +811,7 @@
       "base": "LMX 8K-G",
       "ko": "LMX 8K-G",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1172,11 +820,7 @@
       "base": "247",
       "ko": "247",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1185,11 +829,7 @@
       "base": "450",
       "ko": "450",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1198,11 +838,7 @@
       "base": "18",
       "ko": "18",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1211,11 +847,7 @@
       "base": "600",
       "ko": "600",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1224,11 +856,7 @@
       "base": "노광용램프 (L1281)",
       "ko": "노광용램프 (L1281)",
       "tr": {
-        "en": "Exposure lamp (L1281)",
-        "zh": "曝光灯（L1281）",
-        "ja": "露光用ランプ（L1281）",
-        "hi": "एक्सपोज़र लैंप (L1281)",
-        "es": "Lámpara de exposición (L1281)"
+        "en": "Exposure lamp (L1281)"
       }
     },
     {
@@ -1237,11 +865,7 @@
       "base": "LMX 8.5K-A",
       "ko": "LMX 8.5K-A",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1250,11 +874,7 @@
       "base": "302",
       "ko": "302",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1263,11 +883,7 @@
       "base": "8,500",
       "ko": "8,500",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1276,11 +892,7 @@
       "base": "650",
       "ko": "650",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1289,11 +901,7 @@
       "base": "10",
       "ko": "10",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1302,11 +910,7 @@
       "base": "430",
       "ko": "430",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1315,11 +919,7 @@
       "base": "LMX9K-CBT",
       "ko": "LMX9K-CBT",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1328,11 +928,7 @@
       "base": "445",
       "ko": "445",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1341,11 +937,7 @@
       "base": "9,000",
       "ko": "9,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1354,11 +946,7 @@
       "base": "15",
       "ko": "15",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1367,11 +955,7 @@
       "base": "LMX9K-DA(ORC)",
       "ko": "LMX9K-DA(ORC)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1380,11 +964,7 @@
       "base": "340",
       "ko": "340",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1393,11 +973,7 @@
       "base": "446",
       "ko": "446",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1406,11 +982,7 @@
       "base": "LMX10FBF (FGQ)",
       "ko": "LMX10FBF (FGQ)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1419,11 +991,7 @@
       "base": "365",
       "ko": "365",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1432,11 +1000,7 @@
       "base": "485",
       "ko": "485",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1445,11 +1009,7 @@
       "base": "10,000",
       "ko": "10,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1458,11 +1018,7 @@
       "base": "700",
       "ko": "700",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1471,11 +1027,7 @@
       "base": "상기 규격 이외 램프 제작도 가능합니다.",
       "ko": "상기 규격 이외 램프 제작도 가능합니다.",
       "tr": {
-        "en": "Lamps outside the above specifications can also be made.",
-        "zh": "也可制作上述规格以外的灯管。",
-        "ja": "上記以外の仕様のランプも製作できます。",
-        "hi": "उपरोक्त विनिर्देशों से अलग लैंप भी बनाए जा सकते हैं।",
-        "es": "También fabricamos lámparas fuera de estas especificaciones."
+        "en": "Lamps outside the above specifications can also be made."
       }
     },
     {
@@ -1490,11 +1042,7 @@
       "base": "리트젠 제품 이미지",
       "ko": "리트젠 제품 이미지",
       "tr": {
-        "en": "LICHTZEN product image",
-        "zh": "LICHTZEN产品图片",
-        "ja": "LICHTZEN製品画像",
-        "hi": "LICHTZEN उत्पाद चित्र",
-        "es": "Imagen de producto LICHTZEN"
+        "en": "LICHTZEN product image"
       }
     },
     {
@@ -1503,11 +1051,7 @@
       "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "tr": {
-        "en": "Please confirm application conditions and final specifications with us during consultation.",
-        "zh": "产品的适用条件与最终规格请在咨询时确认。",
-        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
-        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
-        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+        "en": "Please confirm application conditions and final specifications with us during consultation."
       }
     },
     {
@@ -1516,11 +1060,7 @@
       "base": "공정에 맞는 사양 확인",
       "ko": "공정에 맞는 사양 확인",
       "tr": {
-        "en": "Check specifications for your process",
-        "zh": "确认适合工艺的规格",
-        "ja": "工程に合う仕様を確認",
-        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
-        "es": "Especificaciones para su proceso"
+        "en": "Check specifications for your process"
       }
     },
     {
@@ -1529,11 +1069,7 @@
       "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "tr": {
-        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
-        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
-        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
-        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
-        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review."
       }
     },
     {
@@ -1542,11 +1078,7 @@
       "base": "기술 상담·견적",
       "ko": "기술 상담·견적",
       "tr": {
-        "en": "Consultation & quote",
-        "zh": "技术咨询与报价",
-        "ja": "技術相談・見積",
-        "hi": "परामर्श और कोटेशन",
-        "es": "Consulta y presupuesto"
+        "en": "Consultation & quote"
       }
     },
     {
@@ -1555,11 +1087,7 @@
       "base": "031-419-6700",
       "ko": "031-419-6700",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1568,11 +1096,7 @@
       "base": "국내 영업 · 제품 상담",
       "ko": "국내 영업 · 제품 상담",
       "tr": {
-        "en": "Korea sales & product support",
-        "zh": "韩国销售与产品咨询",
-        "ja": "韓国営業・製品相談",
-        "hi": "कोरिया बिक्री और उत्पाद सहायता",
-        "es": "Ventas y soporte en Corea"
+        "en": "Korea sales & product support"
       }
     },
     {
@@ -1581,11 +1105,7 @@
       "base": "LET’S TALK ABOUT YOUR PROCESS",
       "ko": "LET’S TALK ABOUT YOUR PROCESS",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1594,11 +1114,7 @@
       "base": "다음 공정, 함께 검토하겠습니다.",
       "ko": "다음 공정, 함께 검토하겠습니다.",
       "tr": {
-        "en": "Let's review your next process together.",
-        "zh": "下一道工序，一起来评估。",
-        "ja": "次の工程、一緒に検討しましょう。",
-        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
-        "es": "Revisemos juntos su próximo proceso."
+        "en": "Let's review your next process together."
       }
     },
     {
@@ -1607,11 +1123,7 @@
       "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "tr": {
-        "en": "New systems · light source replacement · technical documents · lamp service",
-        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
-        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
-        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
-        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+        "en": "New systems · light source replacement · technical documents · lamp service"
       }
     },
     {
@@ -1620,11 +1132,7 @@
       "base": "문의하기",
       "ko": "문의하기",
       "tr": {
-        "en": "Contact us",
-        "zh": "咨询",
-        "ja": "お問い合わせ",
-        "hi": "संपर्क करें",
-        "es": "Contacto"
+        "en": "Contact us"
       }
     },
     {
@@ -1633,11 +1141,7 @@
       "base": "고객지원 바로가기",
       "ko": "고객지원 바로가기",
       "tr": {
-        "en": "Go to support",
-        "zh": "前往客户支持",
-        "ja": "サポートへ",
-        "hi": "सहायता पर जाएँ",
-        "es": "Ir a soporte"
+        "en": "Go to support"
       }
     }
   ]

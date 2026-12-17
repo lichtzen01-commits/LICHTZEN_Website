@@ -9,11 +9,7 @@
       "ko": "UV 세정 램프 | 리트젠 LICHTZEN",
       "seo": "title",
       "tr": {
-        "en": "UV Cleaning Lamps | LICHTZEN",
-        "zh": "UV清洗灯 | LICHTZEN",
-        "ja": "UV洗浄ランプ | LICHTZEN",
-        "hi": "UV क्लीनिंग लैंप | LICHTZEN",
-        "es": "Lámparas de limpieza UV | LICHTZEN"
+        "en": "UV Cleaning Lamps | LICHTZEN"
       }
     },
     {
@@ -23,11 +19,7 @@
       "ko": "UV 세정 램프. 반도체·OLED·광학 유리·리드 프레임 표면의 수백 Å 이하 유기 오염막을 제거하고 표면을 개질합니다. 공랭식·수랭식.",
       "seo": "description",
       "tr": {
-        "en": "UV cleaning lamps remove organic films under a few hundred Å from semiconductor, OLED, optical glass and lead frame surfaces. Air or water cooled.",
-        "zh": "UV清洗灯。去除半导体·OLED·光学玻璃·引线框架表面数百Å以下的有机污染膜并改性表面。风冷·水冷。",
-        "ja": "UV洗浄ランプ。半導体・OLED・光学ガラス・リードフレーム表面の数百Å以下の有機汚染膜を除去し、表面を改質します。空冷・水冷。",
-        "hi": "UV क्लीनिंग लैंप सेमीकंडक्टर, OLED, ऑप्टिकल ग्लास और लीड फ़्रेम की सतहों से कुछ सौ Å से पतली कार्बनिक परतें हटाते हैं। एयर या वॉटर कूलिंग।",
-        "es": "Lámparas de limpieza UV: eliminan películas orgánicas de menos de unos cientos de Å en semiconductores, OLED, vidrio óptico y marcos de conexión. Refrigeración por aire o agua."
+        "en": "UV cleaning lamps remove organic films under a few hundred Å from semiconductor, OLED, optical glass and lead frame surfaces. Air or water cooled."
       }
     },
     {
@@ -36,11 +28,7 @@
       "base": "HOME",
       "ko": "HOME",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -49,11 +37,7 @@
       "base": "제품 / UV·IR 램프",
       "ko": "제품 / UV·IR 램프",
       "tr": {
-        "en": "Products / UV·IR lamps",
-        "zh": "产品 / UV·IR灯管",
-        "ja": "製品 / UV・IRランプ",
-        "hi": "उत्पाद / UV·IR लैंप",
-        "es": "Productos / Lámparas UV·IR"
+        "en": "Products / UV·IR lamps"
       }
     },
     {
@@ -62,11 +46,7 @@
       "base": "PRODUCT",
       "ko": "PRODUCT",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -75,11 +55,7 @@
       "base": "UV 세정 램프",
       "ko": "UV 세정 램프",
       "tr": {
-        "en": "UV cleaning lamp",
-        "zh": "UV清洗灯",
-        "ja": "UV洗浄ランプ",
-        "hi": "UV क्लीनिंग लैंप",
-        "es": "Lámpara de limpieza UV"
+        "en": "UV cleaning lamp"
       }
     },
     {
@@ -94,11 +70,7 @@
       "base": "UV-C",
       "ko": "UV-C",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -107,11 +79,7 @@
       "base": "UV·IR 램프",
       "ko": "UV·IR 램프",
       "tr": {
-        "en": "UV·IR lamps",
-        "zh": "UV·IR灯管",
-        "ja": "UV・IRランプ",
-        "hi": "UV·IR लैंप",
-        "es": "Lámparas UV·IR"
+        "en": "UV·IR lamps"
       }
     },
     {
@@ -120,11 +88,7 @@
       "base": "제품군",
       "ko": "제품군",
       "tr": {
-        "en": "Product family",
-        "zh": "产品类别",
-        "ja": "製品群",
-        "hi": "उत्पाद श्रेणी",
-        "es": "Familia de productos"
+        "en": "Product family"
       }
     },
     {
@@ -133,11 +97,7 @@
       "base": "검토 자료",
       "ko": "검토 자료",
       "tr": {
-        "en": "Review materials",
-        "zh": "评估资料",
-        "ja": "検討資料",
-        "hi": "समीक्षा सामग्री",
-        "es": "Material para la evaluación"
+        "en": "Review materials"
       }
     },
     {
@@ -146,11 +106,7 @@
       "base": "제품 사양 · 적용 조건 · 설치 환경",
       "ko": "제품 사양 · 적용 조건 · 설치 환경",
       "tr": {
-        "en": "Product specifications · application conditions · installation environment",
-        "zh": "产品规格 · 应用条件 · 安装环境",
-        "ja": "製品仕様・適用条件・設置環境",
-        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
-        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+        "en": "Product specifications · application conditions · installation environment"
       }
     },
     {
@@ -159,11 +115,7 @@
       "base": "상담 시 준비",
       "ko": "상담 시 준비",
       "tr": {
-        "en": "What to prepare for a consultation",
-        "zh": "咨询前准备",
-        "ja": "ご相談時の準備",
-        "hi": "परामर्श के लिए क्या तैयार रखें",
-        "es": "Qué preparar para la consulta"
+        "en": "What to prepare for a consultation"
       }
     },
     {
@@ -172,11 +124,7 @@
       "base": "소재·공정 조건 또는 기존 모델명·사진",
       "ko": "소재·공정 조건 또는 기존 모델명·사진",
       "tr": {
-        "en": "Material and process conditions, or existing model name and photos",
-        "zh": "材料·工艺条件或现有型号·照片",
-        "ja": "材料・工程条件、または既存の型番・写真",
-        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
-        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+        "en": "Material and process conditions, or existing model name and photos"
       }
     },
     {
@@ -185,11 +133,7 @@
       "base": "냉각 방식",
       "ko": "냉각 방식",
       "tr": {
-        "en": "Cooling",
-        "zh": "冷却方式",
-        "ja": "冷却方式",
-        "hi": "शीतलन",
-        "es": "Refrigeración"
+        "en": "Cooling"
       }
     },
     {
@@ -198,11 +142,7 @@
       "base": "공랭식 · 수랭식",
       "ko": "공랭식 · 수랭식",
       "tr": {
-        "en": "Air-cooled · water-cooled",
-        "zh": "风冷 · 水冷",
-        "ja": "空冷・水冷",
-        "hi": "एयर-कूल्ड · वॉटर-कूल्ड",
-        "es": "Refrigeración por aire · por agua"
+        "en": "Air-cooled · water-cooled"
       }
     },
     {
@@ -211,11 +151,7 @@
       "base": "이 제품 문의하기",
       "ko": "이 제품 문의하기",
       "tr": {
-        "en": "Ask about this product",
-        "zh": "咨询此产品",
-        "ja": "この製品について相談",
-        "hi": "इस उत्पाद के बारे में पूछें",
-        "es": "Consultar este producto"
+        "en": "Ask about this product"
       }
     },
     {
@@ -224,11 +160,7 @@
       "base": "제품 상세·사양",
       "ko": "제품 상세·사양",
       "tr": {
-        "en": "Details & specifications",
-        "zh": "详情与规格",
-        "ja": "詳細・仕様",
-        "hi": "विवरण और विनिर्देश",
-        "es": "Detalles y especificaciones"
+        "en": "Details & specifications"
       }
     },
     {
@@ -237,11 +169,7 @@
       "base": "기술 상담",
       "ko": "기술 상담",
       "tr": {
-        "en": "Technical consultation",
-        "zh": "技术咨询",
-        "ja": "技術相談",
-        "hi": "तकनीकी परामर्श",
-        "es": "Consulta técnica"
+        "en": "Technical consultation"
       }
     },
     {
@@ -250,11 +178,7 @@
       "base": "전체 제품",
       "ko": "전체 제품",
       "tr": {
-        "en": "All products",
-        "zh": "全部产品",
-        "ja": "全製品",
-        "hi": "सभी उत्पाद",
-        "es": "Todos los productos"
+        "en": "All products"
       }
     },
     {
@@ -263,11 +187,7 @@
       "base": "UV 세정 램프는",
       "ko": "UV 세정 램프는",
       "tr": {
-        "en": "UV cleaning lamps",
-        "zh": "UV清洗灯",
-        "ja": "UV洗浄ランプは",
-        "hi": "UV क्लीनिंग लैंप",
-        "es": "Las lámparas de limpieza UV"
+        "en": "UV cleaning lamps"
       }
     },
     {
@@ -276,11 +196,7 @@
       "base": "반도체, LCD, OLED, 광학, 리드 프레임의 표면에는 여러가지 유기 불순물의 얇은 오염막이\n\t\t\t        덮여 있어 제품에 결정적으로 악영향을 줄 수 있으므로 반드시 제거해야 한다.",
       "ko": "반도체, LCD, OLED, 광학, 리드 프레임의 표면에는 여러가지 유기 불순물의 얇은 오염막이\n\t\t\t        덮여 있어 제품에 결정적으로 악영향을 줄 수 있으므로 반드시 제거해야 한다.",
       "tr": {
-        "en": "Surfaces of semiconductors, LCDs, OLEDs, optics and lead frames carry thin films of various organic contaminants that can seriously harm products, so they must be removed.",
-        "zh": "半导体、LCD、OLED、光学元件、引线框架表面附着有各种有机杂质的薄污染膜，可能对产品造成严重不良影响，必须去除。",
-        "ja": "半導体、LCD、OLED、光学部品、リードフレームの表面にはさまざまな有機不純物の薄い汚染膜が付着しており、製品に決定的な悪影響を与えるおそれがあるため、必ず除去する必要があります。",
-        "hi": "सेमीकंडक्टर, LCD, OLED, ऑप्टिक्स और लीड फ़्रेम की सतहों पर विभिन्न कार्बनिक अशुद्धियों की पतली परतें होती हैं जो उत्पादों को गंभीर नुकसान पहुँचा सकती हैं, इसलिए इन्हें हटाना ज़रूरी है।",
-        "es": "Las superficies de semiconductores, LCD, OLED, componentes ópticos y marcos de conexión tienen finas películas de diversos contaminantes orgánicos que pueden dañar seriamente el producto, por lo que deben eliminarse."
+        "en": "Surfaces of semiconductors, LCDs, OLEDs, optics and lead frames carry thin films of various organic contaminants that can seriously harm products, so they must be removed."
       }
     },
     {
@@ -289,11 +205,7 @@
       "base": "막두께가 수백 Å 이하의 유기오염막은 세정용 Lamp를 사용하면 효과적으로 제거할 수 있다.",
       "ko": "막두께가 수백 Å 이하의 유기오염막은 세정용 Lamp를 사용하면 효과적으로 제거할 수 있다.",
       "tr": {
-        "en": "Organic contamination films thinner than a few hundred Å can be removed effectively with cleaning lamps.",
-        "zh": "膜厚数百Å以下的有机污染膜，使用清洗灯可有效去除。",
-        "ja": "膜厚が数百Å以下の有機汚染膜は、洗浄用ランプを使うと効果的に除去できます。",
-        "hi": "कुछ सौ Å से पतली कार्बनिक संदूषण परतें क्लीनिंग लैंप से प्रभावी रूप से हटाई जा सकती हैं।",
-        "es": "Las películas orgánicas de menos de unos cientos de Å se eliminan eficazmente con lámparas de limpieza."
+        "en": "Organic contamination films thinner than a few hundred Å can be removed effectively with cleaning lamps."
       }
     },
     {
@@ -302,11 +214,7 @@
       "base": "세정/개질용 UV Lamp의 용도",
       "ko": "세정/개질용 UV Lamp의 용도",
       "tr": {
-        "en": "Uses of UV lamps for cleaning and surface modification",
-        "zh": "清洗/表面改性用UV灯的用途",
-        "ja": "洗浄・表面改質用UVランプの用途",
-        "hi": "सफ़ाई और सतह संशोधन के लिए UV लैंप के उपयोग",
-        "es": "Usos de las lámparas UV de limpieza y modificación superficial"
+        "en": "Uses of UV lamps for cleaning and surface modification"
       }
     },
     {
@@ -315,11 +223,7 @@
       "base": "LCD, PDP, OLED, Wafer 표면 세정과 표면 개질",
       "ko": "LCD, PDP, OLED, Wafer 표면 세정과 표면 개질",
       "tr": {
-        "en": "Surface cleaning and modification of LCDs, PDPs, OLEDs and wafers",
-        "zh": "LCD、PDP、OLED、晶圆表面清洗与表面改性",
-        "ja": "LCD、PDP、OLED、ウェハー表面の洗浄と表面改質",
-        "hi": "LCD, PDP, OLED और वेफ़र की सतह सफ़ाई और संशोधन",
-        "es": "Limpieza y modificación superficial de LCD, PDP, OLED y obleas"
+        "en": "Surface cleaning and modification of LCDs, PDPs, OLEDs and wafers"
       }
     },
     {
@@ -328,11 +232,7 @@
       "base": "광학 유리, 리드 프레임",
       "ko": "광학 유리, 리드 프레임",
       "tr": {
-        "en": "Optical glass, lead frames",
-        "zh": "光学玻璃、引线框架",
-        "ja": "光学ガラス、リードフレーム",
-        "hi": "ऑप्टिकल ग्लास, लीड फ़्रेम",
-        "es": "Vidrio óptico, marcos de conexión"
+        "en": "Optical glass, lead frames"
       }
     },
     {
@@ -341,11 +241,7 @@
       "base": "아크릴, PP, PE 필름",
       "ko": "아크릴, PP, PE 필름",
       "tr": {
-        "en": "Acrylic, PP and PE films",
-        "zh": "亚克力、PP、PE薄膜",
-        "ja": "アクリル、PP、PEフィルム",
-        "hi": "ऐक्रेलिक, PP और PE फ़िल्में",
-        "es": "Películas de acrílico, PP y PE"
+        "en": "Acrylic, PP and PE films"
       }
     },
     {
@@ -354,11 +250,7 @@
       "base": "기능성 플라스틱, 신소재",
       "ko": "기능성 플라스틱, 신소재",
       "tr": {
-        "en": "Functional plastics and new materials",
-        "zh": "功能性塑料、新材料",
-        "ja": "機能性プラスチック、新素材",
-        "hi": "कार्यात्मक प्लास्टिक और नई सामग्री",
-        "es": "Plásticos funcionales y nuevos materiales"
+        "en": "Functional plastics and new materials"
       }
     },
     {
@@ -367,11 +259,7 @@
       "base": "(D)Shape",
       "ko": "(D)Shape",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -380,11 +268,7 @@
       "base": "Shape",
       "ko": "Shape",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -393,11 +277,7 @@
       "base": "Overall Length",
       "ko": "Overall Length",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -406,11 +286,7 @@
       "base": "Arc Length",
       "ko": "Arc Length",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -419,11 +295,7 @@
       "base": "Wattage",
       "ko": "Wattage",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -432,11 +304,7 @@
       "base": "WUV 20DB",
       "ko": "WUV 20DB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -445,11 +313,7 @@
       "base": "216mm",
       "ko": "216mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -458,11 +322,7 @@
       "base": "140mm",
       "ko": "140mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -471,11 +331,7 @@
       "base": "20",
       "ko": "20",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -484,11 +340,7 @@
       "base": "WUV 40DB",
       "ko": "WUV 40DB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -497,11 +349,7 @@
       "base": "530mm",
       "ko": "530mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -510,11 +358,7 @@
       "base": "330mm",
       "ko": "330mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -523,11 +367,7 @@
       "base": "40",
       "ko": "40",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -536,11 +376,7 @@
       "base": "WUV 90DB",
       "ko": "WUV 90DB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -549,11 +385,7 @@
       "base": "1030mm",
       "ko": "1030mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -562,11 +394,7 @@
       "base": "880mm",
       "ko": "880mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -575,11 +403,7 @@
       "base": "90",
       "ko": "90",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -588,11 +412,7 @@
       "base": "WUV 110DB",
       "ko": "WUV 110DB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -601,11 +421,7 @@
       "base": "1250mm",
       "ko": "1250mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -614,11 +430,7 @@
       "base": "1100mm",
       "ko": "1100mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -627,11 +439,7 @@
       "base": "110",
       "ko": "110",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -640,11 +448,7 @@
       "base": "WUV 200DB",
       "ko": "WUV 200DB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -653,11 +457,7 @@
       "base": "1650mm",
       "ko": "1650mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -666,11 +466,7 @@
       "base": "1600mm",
       "ko": "1600mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -679,11 +475,7 @@
       "base": "200",
       "ko": "200",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -692,11 +484,7 @@
       "base": "(U)Shape",
       "ko": "(U)Shape",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -705,11 +493,7 @@
       "base": "WUV 40UB",
       "ko": "WUV 40UB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -718,11 +502,7 @@
       "base": "270mm",
       "ko": "270mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -731,11 +511,7 @@
       "base": "200mm",
       "ko": "200mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -744,11 +520,7 @@
       "base": "WUV 90UB",
       "ko": "WUV 90UB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -757,11 +529,7 @@
       "base": "630mm",
       "ko": "630mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -770,11 +538,7 @@
       "base": "453mm",
       "ko": "453mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -783,11 +547,7 @@
       "base": "WUV 110UB",
       "ko": "WUV 110UB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -796,11 +556,7 @@
       "base": "840mm",
       "ko": "840mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -809,11 +565,7 @@
       "base": "663mm",
       "ko": "663mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -822,11 +574,7 @@
       "base": "WUV 200UB",
       "ko": "WUV 200UB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -835,11 +583,7 @@
       "base": "820mm",
       "ko": "820mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -848,11 +592,7 @@
       "base": "760mm",
       "ko": "760mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -861,11 +601,7 @@
       "base": "(N)Shape",
       "ko": "(N)Shape",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -874,11 +610,7 @@
       "base": "WUV 90NB",
       "ko": "WUV 90NB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -887,11 +619,7 @@
       "base": "290mm",
       "ko": "290mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -900,11 +628,7 @@
       "base": "255mm",
       "ko": "255mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -913,11 +637,7 @@
       "base": "WUV 110NB",
       "ko": "WUV 110NB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -926,11 +646,7 @@
       "base": "380mm",
       "ko": "380mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -939,11 +655,7 @@
       "base": "300mm",
       "ko": "300mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -952,11 +664,7 @@
       "base": "WUV 200NB",
       "ko": "WUV 200NB",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -965,11 +673,7 @@
       "base": "640mm",
       "ko": "640mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -978,11 +682,7 @@
       "base": "488mm",
       "ko": "488mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -991,11 +691,7 @@
       "base": "(M)Shape",
       "ko": "(M)Shape",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1004,11 +700,7 @@
       "base": "227mm",
       "ko": "227mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1017,11 +709,7 @@
       "base": "390mm",
       "ko": "390mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1030,11 +718,7 @@
       "base": "340mm",
       "ko": "340mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1043,11 +727,7 @@
       "base": "* Cooling system is a forced air - cooled or water cooled",
       "ko": "* Cooling system is a forced air - cooled or water cooled",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1056,11 +736,7 @@
       "base": "Contact Angle Reduction",
       "ko": "Contact Angle Reduction",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1081,11 +757,7 @@
       "base": "Spectral Energy & UV Radiation",
       "ko": "Spectral Energy & UV Radiation",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1094,11 +766,7 @@
       "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "tr": {
-        "en": "Please confirm application conditions and final specifications with us during consultation.",
-        "zh": "产品的适用条件与最终规格请在咨询时确认。",
-        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
-        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
-        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+        "en": "Please confirm application conditions and final specifications with us during consultation."
       }
     },
     {
@@ -1107,11 +775,7 @@
       "base": "공정에 맞는 사양 확인",
       "ko": "공정에 맞는 사양 확인",
       "tr": {
-        "en": "Check specifications for your process",
-        "zh": "确认适合工艺的规格",
-        "ja": "工程に合う仕様を確認",
-        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
-        "es": "Especificaciones para su proceso"
+        "en": "Check specifications for your process"
       }
     },
     {
@@ -1120,11 +784,7 @@
       "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "tr": {
-        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
-        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
-        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
-        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
-        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review."
       }
     },
     {
@@ -1133,11 +793,7 @@
       "base": "기술 상담·견적",
       "ko": "기술 상담·견적",
       "tr": {
-        "en": "Consultation & quote",
-        "zh": "技术咨询与报价",
-        "ja": "技術相談・見積",
-        "hi": "परामर्श और कोटेशन",
-        "es": "Consulta y presupuesto"
+        "en": "Consultation & quote"
       }
     },
     {
@@ -1146,11 +802,7 @@
       "base": "031-419-6700",
       "ko": "031-419-6700",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1159,11 +811,7 @@
       "base": "국내 영업 · 제품 상담",
       "ko": "국내 영업 · 제품 상담",
       "tr": {
-        "en": "Korea sales & product support",
-        "zh": "韩国销售与产品咨询",
-        "ja": "韓国営業・製品相談",
-        "hi": "कोरिया बिक्री और उत्पाद सहायता",
-        "es": "Ventas y soporte en Corea"
+        "en": "Korea sales & product support"
       }
     },
     {
@@ -1172,11 +820,7 @@
       "base": "LET’S TALK ABOUT YOUR PROCESS",
       "ko": "LET’S TALK ABOUT YOUR PROCESS",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1185,11 +829,7 @@
       "base": "다음 공정, 함께 검토하겠습니다.",
       "ko": "다음 공정, 함께 검토하겠습니다.",
       "tr": {
-        "en": "Let's review your next process together.",
-        "zh": "下一道工序，一起来评估。",
-        "ja": "次の工程、一緒に検討しましょう。",
-        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
-        "es": "Revisemos juntos su próximo proceso."
+        "en": "Let's review your next process together."
       }
     },
     {
@@ -1198,11 +838,7 @@
       "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "tr": {
-        "en": "New systems · light source replacement · technical documents · lamp service",
-        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
-        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
-        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
-        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+        "en": "New systems · light source replacement · technical documents · lamp service"
       }
     },
     {
@@ -1211,11 +847,7 @@
       "base": "문의하기",
       "ko": "문의하기",
       "tr": {
-        "en": "Contact us",
-        "zh": "咨询",
-        "ja": "お問い合わせ",
-        "hi": "संपर्क करें",
-        "es": "Contacto"
+        "en": "Contact us"
       }
     },
     {
@@ -1224,11 +856,7 @@
       "base": "고객지원 바로가기",
       "ko": "고객지원 바로가기",
       "tr": {
-        "en": "Go to support",
-        "zh": "前往客户支持",
-        "ja": "サポートへ",
-        "hi": "सहायता पर जाएँ",
-        "es": "Ir a soporte"
+        "en": "Go to support"
       }
     }
   ]

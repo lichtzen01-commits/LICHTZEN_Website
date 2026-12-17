@@ -9,11 +9,7 @@
       "ko": "MIR 램프 | 리트젠 LICHTZEN",
       "seo": "title",
       "tr": {
-        "en": "MIR Lamps | LICHTZEN",
-        "zh": "MIR灯 | LICHTZEN",
-        "ja": "MIRランプ | LICHTZEN",
-        "hi": "MIR लैंप | LICHTZEN",
-        "es": "Lámparas MIR | LICHTZEN"
+        "en": "MIR Lamps | LICHTZEN"
       }
     },
     {
@@ -23,11 +19,7 @@
       "ko": "MIR(중적외선) 램프. 2~6μm 파장으로 자동차 수용성 도료, 플라스틱 가열, 유리 코팅 건조에 쓰며 300~2,000mm 길이로 제작합니다.",
       "seo": "description",
       "tr": {
-        "en": "MIR lamps (2–6 μm) for drying automotive water-based paints, heating plastics and drying glass coatings, made in lengths of 300–2,000 mm.",
-        "zh": "MIR（中红外）灯。2~6μm波长，用于汽车水性涂料干燥、塑料加热、玻璃涂层干燥，长度可制作300~2,000mm。",
-        "ja": "MIR（中赤外線）ランプ。2〜6μmの波長で自動車の水性塗料、プラスチックの加熱、ガラスコーティングの乾燥に使用し、長さ300〜2,000mmで製作します。",
-        "hi": "MIR लैंप (2–6 μm) ऑटोमोटिव जल-आधारित पेंट सुखाने, प्लास्टिक गर्म करने और काँच कोटिंग सुखाने के लिए, 300–2,000 mm लंबाई में।",
-        "es": "Lámparas MIR (2–6 μm) para secar pinturas al agua de automoción, calentar plásticos y secar recubrimientos de vidrio, en longitudes de 300–2.000 mm."
+        "en": "MIR lamps (2–6 μm) for drying automotive water-based paints, heating plastics and drying glass coatings, made in lengths of 300–2,000 mm."
       }
     },
     {
@@ -36,11 +28,7 @@
       "base": "HOME",
       "ko": "HOME",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -49,11 +37,7 @@
       "base": "제품 / UV·IR 램프",
       "ko": "제품 / UV·IR 램프",
       "tr": {
-        "en": "Products / UV·IR lamps",
-        "zh": "产品 / UV·IR灯管",
-        "ja": "製品 / UV・IRランプ",
-        "hi": "उत्पाद / UV·IR लैंप",
-        "es": "Productos / Lámparas UV·IR"
+        "en": "Products / UV·IR lamps"
       }
     },
     {
@@ -62,11 +46,7 @@
       "base": "PRODUCT",
       "ko": "PRODUCT",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -75,11 +55,7 @@
       "base": "MIR 램프",
       "ko": "MIR 램프",
       "tr": {
-        "en": "MIR lamp",
-        "zh": "MIR灯管",
-        "ja": "MIRランプ",
-        "hi": "MIR लैंप",
-        "es": "Lámpara MIR"
+        "en": "MIR lamp"
       }
     },
     {
@@ -94,11 +70,7 @@
       "base": "IR",
       "ko": "IR",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -107,11 +79,7 @@
       "base": "UV·IR 램프",
       "ko": "UV·IR 램프",
       "tr": {
-        "en": "UV·IR lamps",
-        "zh": "UV·IR灯管",
-        "ja": "UV・IRランプ",
-        "hi": "UV·IR लैंप",
-        "es": "Lámparas UV·IR"
+        "en": "UV·IR lamps"
       }
     },
     {
@@ -120,11 +88,7 @@
       "base": "제품군",
       "ko": "제품군",
       "tr": {
-        "en": "Product family",
-        "zh": "产品类别",
-        "ja": "製品群",
-        "hi": "उत्पाद श्रेणी",
-        "es": "Familia de productos"
+        "en": "Product family"
       }
     },
     {
@@ -133,11 +97,7 @@
       "base": "검토 자료",
       "ko": "검토 자료",
       "tr": {
-        "en": "Review materials",
-        "zh": "评估资料",
-        "ja": "検討資料",
-        "hi": "समीक्षा सामग्री",
-        "es": "Material para la evaluación"
+        "en": "Review materials"
       }
     },
     {
@@ -146,11 +106,7 @@
       "base": "제품 사양 · 적용 조건 · 설치 환경",
       "ko": "제품 사양 · 적용 조건 · 설치 환경",
       "tr": {
-        "en": "Product specifications · application conditions · installation environment",
-        "zh": "产品规格 · 应用条件 · 安装环境",
-        "ja": "製品仕様・適用条件・設置環境",
-        "hi": "उत्पाद विनिर्देश · अनुप्रयोग शर्तें · इंस्टॉलेशन वातावरण",
-        "es": "Especificaciones · condiciones de aplicación · entorno de instalación"
+        "en": "Product specifications · application conditions · installation environment"
       }
     },
     {
@@ -159,11 +115,7 @@
       "base": "상담 시 준비",
       "ko": "상담 시 준비",
       "tr": {
-        "en": "What to prepare for a consultation",
-        "zh": "咨询前准备",
-        "ja": "ご相談時の準備",
-        "hi": "परामर्श के लिए क्या तैयार रखें",
-        "es": "Qué preparar para la consulta"
+        "en": "What to prepare for a consultation"
       }
     },
     {
@@ -172,11 +124,7 @@
       "base": "소재·공정 조건 또는 기존 모델명·사진",
       "ko": "소재·공정 조건 또는 기존 모델명·사진",
       "tr": {
-        "en": "Material and process conditions, or existing model name and photos",
-        "zh": "材料·工艺条件或现有型号·照片",
-        "ja": "材料・工程条件、または既存の型番・写真",
-        "hi": "सामग्री व प्रक्रिया शर्तें, या मौजूदा मॉडल नाम व फ़ोटो",
-        "es": "Material y condiciones de proceso, o modelo actual y fotos"
+        "en": "Material and process conditions, or existing model name and photos"
       }
     },
     {
@@ -185,11 +133,7 @@
       "base": "이 제품 문의하기",
       "ko": "이 제품 문의하기",
       "tr": {
-        "en": "Ask about this product",
-        "zh": "咨询此产品",
-        "ja": "この製品について相談",
-        "hi": "इस उत्पाद के बारे में पूछें",
-        "es": "Consultar este producto"
+        "en": "Ask about this product"
       }
     },
     {
@@ -198,11 +142,7 @@
       "base": "제품 상세·사양",
       "ko": "제품 상세·사양",
       "tr": {
-        "en": "Details & specifications",
-        "zh": "详情与规格",
-        "ja": "詳細・仕様",
-        "hi": "विवरण और विनिर्देश",
-        "es": "Detalles y especificaciones"
+        "en": "Details & specifications"
       }
     },
     {
@@ -211,11 +151,7 @@
       "base": "기술 상담",
       "ko": "기술 상담",
       "tr": {
-        "en": "Technical consultation",
-        "zh": "技术咨询",
-        "ja": "技術相談",
-        "hi": "तकनीकी परामर्श",
-        "es": "Consulta técnica"
+        "en": "Technical consultation"
       }
     },
     {
@@ -224,11 +160,7 @@
       "base": "전체 제품",
       "ko": "전체 제품",
       "tr": {
-        "en": "All products",
-        "zh": "全部产品",
-        "ja": "全製品",
-        "hi": "सभी उत्पाद",
-        "es": "Todos los productos"
+        "en": "All products"
       }
     },
     {
@@ -237,11 +169,7 @@
       "base": "적용분야",
       "ko": "적용분야",
       "tr": {
-        "en": "Applications",
-        "zh": "应用领域",
-        "ja": "用途",
-        "hi": "अनुप्रयोग",
-        "es": "Aplicaciones"
+        "en": "Applications"
       }
     },
     {
@@ -250,11 +178,7 @@
       "base": "자동차 산업",
       "ko": "자동차 산업",
       "tr": {
-        "en": "Automotive industry",
-        "zh": "汽车产业",
-        "ja": "自動車産業",
-        "hi": "ऑटोमोटिव उद्योग",
-        "es": "Industria automotriz"
+        "en": "Automotive industry"
       }
     },
     {
@@ -263,11 +187,7 @@
       "base": "자동차 수용성 도료 건조",
       "ko": "자동차 수용성 도료 건조",
       "tr": {
-        "en": "Drying automotive water-based paints",
-        "zh": "汽车水性涂料干燥",
-        "ja": "自動車の水性塗料の乾燥",
-        "hi": "ऑटोमोटिव जल-आधारित पेंट सुखाना",
-        "es": "Secado de pinturas al agua de automoción"
+        "en": "Drying automotive water-based paints"
       }
     },
     {
@@ -276,11 +196,7 @@
       "base": "자동차 부품의 모든 코팅 공정에서 건조 및 가열",
       "ko": "자동차 부품의 모든 코팅 공정에서 건조 및 가열",
       "tr": {
-        "en": "Drying and heating in all coating processes for automotive parts",
-        "zh": "汽车零部件所有涂装工艺的干燥及加热",
-        "ja": "自動車部品のあらゆる塗装工程での乾燥と加熱",
-        "hi": "ऑटोमोटिव पुर्ज़ों की सभी कोटिंग प्रक्रियाओं में सुखाना और गर्म करना",
-        "es": "Secado y calentamiento en todos los procesos de recubrimiento de piezas de automóvil"
+        "en": "Drying and heating in all coating processes for automotive parts"
       }
     },
     {
@@ -289,11 +205,7 @@
       "base": "PVC 실란트의 소성 건조",
       "ko": "PVC 실란트의 소성 건조",
       "tr": {
-        "en": "Baking PVC sealants",
-        "zh": "PVC密封胶的烘烤干燥",
-        "ja": "PVCシーラントの焼成乾燥",
-        "hi": "PVC सीलेंट की बेकिंग",
-        "es": "Horneado de selladores de PVC"
+        "en": "Baking PVC sealants"
       }
     },
     {
@@ -302,11 +214,7 @@
       "base": "분체 도장 건조",
       "ko": "분체 도장 건조",
       "tr": {
-        "en": "Drying powder coatings",
-        "zh": "粉末涂装干燥",
-        "ja": "粉体塗装の乾燥",
-        "hi": "पाउडर कोटिंग सुखाना",
-        "es": "Secado de pintura en polvo"
+        "en": "Drying powder coatings"
       }
     },
     {
@@ -315,11 +223,7 @@
       "base": "페트롤 험의 수용성 건조",
       "ko": "페트롤 험의 수용성 건조",
       "tr": {
-        "en": "Water-based drying of petrol tanks",
-        "zh": "油箱的水性干燥",
-        "ja": "ガソリンタンクの水性乾燥",
-        "hi": "पेट्रोल टैंक की जल-आधारित ड्रायिंग",
-        "es": "Secado al agua de depósitos de combustible"
+        "en": "Water-based drying of petrol tanks"
       }
     },
     {
@@ -328,11 +232,7 @@
       "base": "범퍼의 페인트 건조",
       "ko": "범퍼의 페인트 건조",
       "tr": {
-        "en": "Drying bumper paint",
-        "zh": "保险杠的油漆干燥",
-        "ja": "バンパー塗装の乾燥",
-        "hi": "बम्पर पेंट सुखाना",
-        "es": "Secado de pintura de parachoques"
+        "en": "Drying bumper paint"
       }
     },
     {
@@ -341,11 +241,7 @@
       "base": "라디에이터의 보호 코팅 건조 등",
       "ko": "라디에이터의 보호 코팅 건조 등",
       "tr": {
-        "en": "Drying protective coatings on radiators, etc.",
-        "zh": "散热器保护涂层干燥等",
-        "ja": "ラジエーター保護コーティングの乾燥など",
-        "hi": "रेडिएटर की सुरक्षात्मक कोटिंग सुखाना आदि",
-        "es": "Secado de recubrimientos protectores de radiadores, etc."
+        "en": "Drying protective coatings on radiators, etc."
       }
     },
     {
@@ -354,11 +250,7 @@
       "base": "플라스틱 산업",
       "ko": "플라스틱 산업",
       "tr": {
-        "en": "Plastics industry",
-        "zh": "塑料产业",
-        "ja": "プラスチック産業",
-        "hi": "प्लास्टिक उद्योग",
-        "es": "Industria del plástico"
+        "en": "Plastics industry"
       }
     },
     {
@@ -367,11 +259,7 @@
       "base": "PVC 라미네이팅 전 표면 가열",
       "ko": "PVC 라미네이팅 전 표면 가열",
       "tr": {
-        "en": "Surface heating before PVC laminating",
-        "zh": "PVC层压前的表面加热",
-        "ja": "PVCラミネート前の表面加熱",
-        "hi": "PVC लैमिनेटिंग से पहले सतह गर्म करना",
-        "es": "Calentamiento superficial antes del laminado de PVC"
+        "en": "Surface heating before PVC laminating"
       }
     },
     {
@@ -380,11 +268,7 @@
       "base": "비닐 열성 공정 전 가열",
       "ko": "비닐 열성 공정 전 가열",
       "tr": {
-        "en": "Heating before vinyl thermal processes",
-        "zh": "塑料热加工前的加热",
-        "ja": "ビニールの熱加工前の加熱",
-        "hi": "विनाइल ताप प्रक्रियाओं से पहले गर्म करना",
-        "es": "Calentamiento previo a procesos térmicos de vinilo"
+        "en": "Heating before vinyl thermal processes"
       }
     },
     {
@@ -393,11 +277,7 @@
       "base": "플라스틱 튜브의 가열",
       "ko": "플라스틱 튜브의 가열",
       "tr": {
-        "en": "Heating plastic tubes",
-        "zh": "塑料管加热",
-        "ja": "プラスチックチューブの加熱",
-        "hi": "प्लास्टिक ट्यूब गर्म करना",
-        "es": "Calentamiento de tubos de plástico"
+        "en": "Heating plastic tubes"
       }
     },
     {
@@ -406,11 +286,7 @@
       "base": "PET 병 성형 가열",
       "ko": "PET 병 성형 가열",
       "tr": {
-        "en": "Heating for PET bottle forming",
-        "zh": "PET瓶成型加热",
-        "ja": "PETボトル成形の加熱",
-        "hi": "PET बोतल बनाने के लिए गर्म करना",
-        "es": "Calentamiento para el moldeo de botellas PET"
+        "en": "Heating for PET bottle forming"
       }
     },
     {
@@ -419,11 +295,7 @@
       "base": "잉크 및 페인트 건조",
       "ko": "잉크 및 페인트 건조",
       "tr": {
-        "en": "Drying inks and paints",
-        "zh": "油墨及油漆干燥",
-        "ja": "インクと塗料の乾燥",
-        "hi": "स्याही और पेंट सुखाना",
-        "es": "Secado de tintas y pinturas"
+        "en": "Drying inks and paints"
       }
     },
     {
@@ -432,11 +304,7 @@
       "base": "GLASS(유리) 산업",
       "ko": "GLASS(유리) 산업",
       "tr": {
-        "en": "Glass industry",
-        "zh": "玻璃行业",
-        "ja": "ガラス産業",
-        "hi": "काँच उद्योग",
-        "es": "Industria del vidrio"
+        "en": "Glass industry"
       }
     },
     {
@@ -445,11 +313,7 @@
       "base": "PDP, CRT 유리 표면 코팅 건조",
       "ko": "PDP, CRT 유리 표면 코팅 건조",
       "tr": {
-        "en": "Drying surface coatings on PDP and CRT glass",
-        "zh": "PDP、CRT玻璃表面涂层干燥",
-        "ja": "PDP・CRTガラス表面コーティングの乾燥",
-        "hi": "PDP और CRT काँच पर सतह कोटिंग सुखाना",
-        "es": "Secado de recubrimientos superficiales en vidrio PDP y CRT"
+        "en": "Drying surface coatings on PDP and CRT glass"
       }
     },
     {
@@ -458,11 +322,7 @@
       "base": "LCD용 각종 필름 건조 공정",
       "ko": "LCD용 각종 필름 건조 공정",
       "tr": {
-        "en": "Drying processes for various LCD films",
-        "zh": "LCD用各种薄膜干燥工艺",
-        "ja": "LCD用各種フィルムの乾燥工程",
-        "hi": "विभिन्न LCD फ़िल्मों की ड्रायिंग प्रक्रियाएँ",
-        "es": "Procesos de secado de diversas películas para LCD"
+        "en": "Drying processes for various LCD films"
       }
     },
     {
@@ -471,11 +331,7 @@
       "base": "전구 생산 공정",
       "ko": "전구 생산 공정",
       "tr": {
-        "en": "Light bulb production",
-        "zh": "灯泡生产工艺",
-        "ja": "電球の生産工程",
-        "hi": "बल्ब उत्पादन",
-        "es": "Producción de bombillas"
+        "en": "Light bulb production"
       }
     },
     {
@@ -484,11 +340,7 @@
       "base": "라미네이트된 유리의 절단 공정",
       "ko": "라미네이트된 유리의 절단 공정",
       "tr": {
-        "en": "Cutting laminated glass",
-        "zh": "夹层玻璃的切割工艺",
-        "ja": "合わせガラスの切断工程",
-        "hi": "लैमिनेटेड काँच की कटाई",
-        "es": "Corte de vidrio laminado"
+        "en": "Cutting laminated glass"
       }
     },
     {
@@ -497,11 +349,7 @@
       "base": "섬유 산업",
       "ko": "섬유 산업",
       "tr": {
-        "en": "Textile industry",
-        "zh": "纺织行业",
-        "ja": "繊維産業",
-        "hi": "वस्त्र उद्योग",
-        "es": "Industria textil"
+        "en": "Textile industry"
       }
     },
     {
@@ -510,11 +358,7 @@
       "base": "수용성 염료 건조",
       "ko": "수용성 염료 건조",
       "tr": {
-        "en": "Drying water-based dyes",
-        "zh": "水性染料干燥",
-        "ja": "水性染料の乾燥",
-        "hi": "जल-आधारित रंजक सुखाना",
-        "es": "Secado de tintes al agua"
+        "en": "Drying water-based dyes"
       }
     },
     {
@@ -523,11 +367,7 @@
       "base": "카페트의 라텍스 건조",
       "ko": "카페트의 라텍스 건조",
       "tr": {
-        "en": "Drying latex on carpets",
-        "zh": "地毯乳胶干燥",
-        "ja": "カーペットのラテックス乾燥",
-        "hi": "कालीन पर लेटेक्स सुखाना",
-        "es": "Secado de látex en alfombras"
+        "en": "Drying latex on carpets"
       }
     },
     {
@@ -536,11 +376,7 @@
       "base": "사출 섬유의 주름제거용 가열",
       "ko": "사출 섬유의 주름제거용 가열",
       "tr": {
-        "en": "Heating to remove creases from extruded fibres",
-        "zh": "注塑纤维去皱加热",
-        "ja": "射出繊維のしわ取り用加熱",
-        "hi": "एक्सट्रूडेड रेशों की सिलवटें हटाने के लिए गर्म करना",
-        "es": "Calentamiento para eliminar arrugas en fibras extruidas"
+        "en": "Heating to remove creases from extruded fibres"
       }
     },
     {
@@ -549,11 +385,7 @@
       "base": "기타",
       "ko": "기타",
       "tr": {
-        "en": "Other",
-        "zh": "其他",
-        "ja": "その他",
-        "hi": "अन्य",
-        "es": "Otros"
+        "en": "Other"
       }
     },
     {
@@ -562,11 +394,7 @@
       "base": "금속 코팅 건조",
       "ko": "금속 코팅 건조",
       "tr": {
-        "en": "Drying metal coatings",
-        "zh": "金属涂层干燥",
-        "ja": "金属コーティングの乾燥",
-        "hi": "धातु कोटिंग सुखाना",
-        "es": "Secado de recubrimientos metálicos"
+        "en": "Drying metal coatings"
       }
     },
     {
@@ -575,11 +403,7 @@
       "base": "연료전지 및 2차전지 건조 공정 인쇄 및 건조",
       "ko": "연료전지 및 2차전지 건조 공정 인쇄 및 건조",
       "tr": {
-        "en": "Printing and drying in fuel cell and secondary battery processes",
-        "zh": "燃料电池及二次电池工艺的印刷与干燥",
-        "ja": "燃料電池・二次電池工程の印刷と乾燥",
-        "hi": "फ़्यूल सेल और बैटरी प्रक्रियाओं में प्रिंटिंग और ड्रायिंग",
-        "es": "Impresión y secado en procesos de pilas de combustible y baterías"
+        "en": "Printing and drying in fuel cell and secondary battery processes"
       }
     },
     {
@@ -588,11 +412,7 @@
       "base": "목재 건조 및 식품 건조 등",
       "ko": "목재 건조 및 식품 건조 등",
       "tr": {
-        "en": "Drying wood, food and more",
-        "zh": "木材干燥及食品干燥等",
-        "ja": "木材乾燥、食品乾燥など",
-        "hi": "लकड़ी, भोजन आदि सुखाना",
-        "es": "Secado de madera, alimentos y más"
+        "en": "Drying wood, food and more"
       }
     },
     {
@@ -607,11 +427,7 @@
       "base": "적용 이미지 1",
       "ko": "적용 이미지 1",
       "tr": {
-        "en": "Application image 1",
-        "zh": "应用图片 1",
-        "ja": "適用画像1",
-        "hi": "अनुप्रयोग चित्र 1",
-        "es": "Imagen de aplicación 1"
+        "en": "Application image 1"
       }
     },
     {
@@ -626,11 +442,7 @@
       "base": "Spectrum of Electromagnetic Radiation",
       "ko": "Spectrum of Electromagnetic Radiation",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -639,11 +451,7 @@
       "base": "MIR 램프 메인 이미지",
       "ko": "MIR 램프 메인 이미지",
       "tr": {
-        "en": "MIR lamp main image",
-        "zh": "MIR灯主图",
-        "ja": "MIRランプ メイン画像",
-        "hi": "MIR लैंप मुख्य चित्र",
-        "es": "Imagen principal de la lámpara MIR"
+        "en": "MIR lamp main image"
       }
     },
     {
@@ -652,11 +460,7 @@
       "base": "사양",
       "ko": "사양",
       "tr": {
-        "en": "Specifications",
-        "zh": "规格",
-        "ja": "仕様",
-        "hi": "विनिर्देश",
-        "es": "Especificaciones"
+        "en": "Specifications"
       }
     },
     {
@@ -665,11 +469,7 @@
       "base": "MODEL",
       "ko": "MODEL",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -678,11 +478,7 @@
       "base": "발광장",
       "ko": "발광장",
       "tr": {
-        "en": "Arc length",
-        "zh": "发光长度",
-        "ja": "発光長",
-        "hi": "आर्क लंबाई",
-        "es": "Longitud de arco"
+        "en": "Arc length"
       }
     },
     {
@@ -691,11 +487,7 @@
       "base": "(mm)",
       "ko": "(mm)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -704,11 +496,7 @@
       "base": "전장",
       "ko": "전장",
       "tr": {
-        "en": "Overall length",
-        "zh": "全长",
-        "ja": "全長",
-        "hi": "कुल लंबाई",
-        "es": "Longitud total"
+        "en": "Overall length"
       }
     },
     {
@@ -717,11 +505,7 @@
       "base": "전극부",
       "ko": "전극부",
       "tr": {
-        "en": "Electrode",
-        "zh": "电极部",
-        "ja": "電極部",
-        "hi": "इलेक्ट्रोड",
-        "es": "Electrodo"
+        "en": "Electrode"
       }
     },
     {
@@ -730,11 +514,7 @@
       "base": "램프직경",
       "ko": "램프직경",
       "tr": {
-        "en": "Lamp diameter",
-        "zh": "灯管直径",
-        "ja": "ランプ径",
-        "hi": "लैंप व्यास",
-        "es": "Diámetro de la lámpara"
+        "en": "Lamp diameter"
       }
     },
     {
@@ -743,11 +523,7 @@
       "base": "램프용량",
       "ko": "램프용량",
       "tr": {
-        "en": "Lamp power",
-        "zh": "灯管功率",
-        "ja": "ランプ容量",
-        "hi": "लैंप पावर",
-        "es": "Potencia de la lámpara"
+        "en": "Lamp power"
       }
     },
     {
@@ -756,11 +532,7 @@
       "base": "(W)",
       "ko": "(W)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -769,11 +541,7 @@
       "base": "램프전압",
       "ko": "램프전압",
       "tr": {
-        "en": "Lamp voltage",
-        "zh": "灯管电压",
-        "ja": "ランプ電圧",
-        "hi": "लैंप वोल्टेज",
-        "es": "Tensión de la lámpara"
+        "en": "Lamp voltage"
       }
     },
     {
@@ -782,11 +550,7 @@
       "base": "(V)",
       "ko": "(V)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -795,11 +559,7 @@
       "base": "리플렉터",
       "ko": "리플렉터",
       "tr": {
-        "en": "Reflector",
-        "zh": "反射罩",
-        "ja": "反射板",
-        "hi": "रिफ़्लेक्टर",
-        "es": "Reflector"
+        "en": "Reflector"
       }
     },
     {
@@ -808,11 +568,7 @@
       "base": "비고",
       "ko": "비고",
       "tr": {
-        "en": "Remarks",
-        "zh": "备注",
-        "ja": "備考",
-        "hi": "टिप्पणी",
-        "es": "Observaciones"
+        "en": "Remarks"
       }
     },
     {
@@ -821,11 +577,7 @@
       "base": "LM-350S",
       "ko": "LM-350S",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -834,11 +586,7 @@
       "base": "350",
       "ko": "350",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -847,11 +595,7 @@
       "base": "500",
       "ko": "500",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -860,11 +604,7 @@
       "base": "45/85",
       "ko": "45/85",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -873,11 +613,7 @@
       "base": "19",
       "ko": "19",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -886,11 +622,7 @@
       "base": "1,000",
       "ko": "1,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -899,11 +631,7 @@
       "base": "50",
       "ko": "50",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -912,11 +640,7 @@
       "base": "Standard",
       "ko": "Standard",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -925,11 +649,7 @@
       "base": "LM-350SG",
       "ko": "LM-350SG",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -938,11 +658,7 @@
       "base": "GOLD",
       "ko": "GOLD",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -951,11 +667,7 @@
       "base": "LM-390S",
       "ko": "LM-390S",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -964,11 +676,7 @@
       "base": "390",
       "ko": "390",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -977,11 +685,7 @@
       "base": "540",
       "ko": "540",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -990,11 +694,7 @@
       "base": "1,100",
       "ko": "1,100",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1003,11 +703,7 @@
       "base": "55",
       "ko": "55",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1016,11 +712,7 @@
       "base": "LM-390G",
       "ko": "LM-390G",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1029,11 +721,7 @@
       "base": "LM-700S",
       "ko": "LM-700S",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1042,11 +730,7 @@
       "base": "700",
       "ko": "700",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1055,11 +739,7 @@
       "base": "850",
       "ko": "850",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1068,11 +748,7 @@
       "base": "2,000",
       "ko": "2,000",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1081,11 +757,7 @@
       "base": "100",
       "ko": "100",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1094,11 +766,7 @@
       "base": "LM-700SG",
       "ko": "LM-700SG",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1107,11 +775,7 @@
       "base": "LM-770S",
       "ko": "LM-770S",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1120,11 +784,7 @@
       "base": "770",
       "ko": "770",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1133,11 +793,7 @@
       "base": "920",
       "ko": "920",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1146,11 +802,7 @@
       "base": "2,100",
       "ko": "2,100",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1159,11 +811,7 @@
       "base": "110",
       "ko": "110",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1172,11 +820,7 @@
       "base": "LM-770SG",
       "ko": "LM-770SG",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1185,11 +829,7 @@
       "base": "LM-980S",
       "ko": "LM-980S",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1198,11 +838,7 @@
       "base": "980",
       "ko": "980",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1211,11 +847,7 @@
       "base": "1,130",
       "ko": "1,130",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1224,11 +856,7 @@
       "base": "2,800",
       "ko": "2,800",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1237,11 +865,7 @@
       "base": "140",
       "ko": "140",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1250,11 +874,7 @@
       "base": "LM-980SG",
       "ko": "LM-980SG",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1263,11 +883,7 @@
       "base": "MIR 램프 구조",
       "ko": "MIR 램프 구조",
       "tr": {
-        "en": "MIR lamp structure",
-        "zh": "MIR灯结构",
-        "ja": "MIRランプの構造",
-        "hi": "MIR लैंप संरचना",
-        "es": "Estructura de la lámpara MIR"
+        "en": "MIR lamp structure"
       }
     },
     {
@@ -1282,11 +898,7 @@
       "base": "Item",
       "ko": "Item",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1295,11 +907,7 @@
       "base": "Description",
       "ko": "Description",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1308,11 +916,7 @@
       "base": "에너지 밀도",
       "ko": "에너지 밀도",
       "tr": {
-        "en": "Energy density",
-        "zh": "能量密度",
-        "ja": "エネルギー密度",
-        "hi": "ऊर्जा घनत्व",
-        "es": "Densidad de energía"
+        "en": "Energy density"
       }
     },
     {
@@ -1321,11 +925,7 @@
       "base": "Max. 40W/cm",
       "ko": "Max. 40W/cm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1334,11 +934,7 @@
       "base": "Max. 1,500mm",
       "ko": "Max. 1,500mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1347,11 +943,7 @@
       "base": "필라멘트 온도",
       "ko": "필라멘트 온도",
       "tr": {
-        "en": "Filament temperature",
-        "zh": "灯丝温度",
-        "ja": "フィラメント温度",
-        "hi": "फ़िलामेंट तापमान",
-        "es": "Temperatura del filamento"
+        "en": "Filament temperature"
       }
     },
     {
@@ -1360,11 +952,7 @@
       "base": "1,100~1,300℃",
       "ko": "1,100~1,300℃",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1373,11 +961,7 @@
       "base": "출력 파장",
       "ko": "출력 파장",
       "tr": {
-        "en": "Output wavelength",
-        "zh": "输出波长",
-        "ja": "出力波長",
-        "hi": "आउटपुट तरंगदैर्ध्य",
-        "es": "Longitud de onda de salida"
+        "en": "Output wavelength"
       }
     },
     {
@@ -1386,11 +970,7 @@
       "base": "2~6㎛",
       "ko": "2~6㎛",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1399,11 +979,7 @@
       "base": "반사 코팅",
       "ko": "반사 코팅",
       "tr": {
-        "en": "Reflective coating",
-        "zh": "反射涂层",
-        "ja": "反射コーティング",
-        "hi": "परावर्तक कोटिंग",
-        "es": "Recubrimiento reflectante"
+        "en": "Reflective coating"
       }
     },
     {
@@ -1412,11 +988,7 @@
       "base": "Gold Reflector (Optional)",
       "ko": "Gold Reflector (Optional)",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1425,11 +997,7 @@
       "base": "응답 시간",
       "ko": "응답 시간",
       "tr": {
-        "en": "Response time",
-        "zh": "响应时间",
-        "ja": "応答時間",
-        "hi": "प्रतिक्रिया समय",
-        "es": "Tiempo de respuesta"
+        "en": "Response time"
       }
     },
     {
@@ -1438,11 +1006,7 @@
       "base": "3~5sec",
       "ko": "3~5sec",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1451,11 +1015,7 @@
       "base": "최대 표면 출력",
       "ko": "최대 표면 출력",
       "tr": {
-        "en": "Maximum surface output",
-        "zh": "最大表面输出",
-        "ja": "最大表面出力",
-        "hi": "अधिकतम सतह आउटपुट",
-        "es": "Potencia superficial máxima"
+        "en": "Maximum surface output"
       }
     },
     {
@@ -1464,11 +1024,7 @@
       "base": "100KW/㎡",
       "ko": "100KW/㎡",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1477,11 +1033,7 @@
       "base": "램프 직경",
       "ko": "램프 직경",
       "tr": {
-        "en": "Lamp diameter",
-        "zh": "灯管直径",
-        "ja": "ランプ径",
-        "hi": "लैंप व्यास",
-        "es": "Diámetro de la lámpara"
+        "en": "Lamp diameter"
       }
     },
     {
@@ -1490,11 +1042,7 @@
       "base": "19mm",
       "ko": "19mm",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1503,11 +1051,7 @@
       "base": "점등 방향",
       "ko": "점등 방향",
       "tr": {
-        "en": "Burning position",
-        "zh": "点灯方向",
-        "ja": "点灯方向",
-        "hi": "जलने की स्थिति",
-        "es": "Posición de funcionamiento"
+        "en": "Burning position"
       }
     },
     {
@@ -1516,11 +1060,7 @@
       "base": "수평/수직",
       "ko": "수평/수직",
       "tr": {
-        "en": "Horizontal / vertical",
-        "zh": "水平/垂直",
-        "ja": "水平/垂直",
-        "hi": "क्षैतिज / ऊर्ध्वाधर",
-        "es": "Horizontal / vertical"
+        "en": "Horizontal / vertical"
       }
     },
     {
@@ -1529,11 +1069,7 @@
       "base": "1. 상기 사양은 제품의 성능향상이나 품질개선을 위하여 예고없이 변경될 수 있습니다.",
       "ko": "1. 상기 사양은 제품의 성능향상이나 품질개선을 위하여 예고없이 변경될 수 있습니다.",
       "tr": {
-        "en": "1. Specifications are subject to change without notice for performance or quality improvement.",
-        "zh": "1. 为提升产品性能或改进品质，上述规格可能不经预告而变更。",
-        "ja": "1. 上記仕様は性能向上や品質改善のため、予告なく変更される場合があります。",
-        "hi": "1. प्रदर्शन या गुणवत्ता सुधार के लिए विनिर्देश बिना सूचना बदल सकते हैं।",
-        "es": "1. Las especificaciones pueden cambiar sin previo aviso para mejorar el rendimiento o la calidad."
+        "en": "1. Specifications are subject to change without notice for performance or quality improvement."
       }
     },
     {
@@ -1542,11 +1078,7 @@
       "base": "2. 상기 사양 이외의 제품도 제작 가능합니다.",
       "ko": "2. 상기 사양 이외의 제품도 제작 가능합니다.",
       "tr": {
-        "en": "2. Products other than the above specifications can also be made.",
-        "zh": "2. 也可制作上述规格以外的产品。",
-        "ja": "2. 上記以外の仕様の製品も製作できます。",
-        "hi": "2. उपरोक्त विनिर्देशों से अलग उत्पाद भी बनाए जा सकते हैं।",
-        "es": "2. También fabricamos productos fuera de estas especificaciones."
+        "en": "2. Products other than the above specifications can also be made."
       }
     },
     {
@@ -1555,11 +1087,7 @@
       "base": "세라믹 베이스",
       "ko": "세라믹 베이스",
       "tr": {
-        "en": "Ceramic base",
-        "zh": "陶瓷灯座",
-        "ja": "セラミックベース",
-        "hi": "सिरेमिक बेस",
-        "es": "Casquillo cerámico"
+        "en": "Ceramic base"
       }
     },
     {
@@ -1574,11 +1102,7 @@
       "base": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "ko": "제품의 적용 조건과 최종 사양은 상담 시 확인해 주세요.",
       "tr": {
-        "en": "Please confirm application conditions and final specifications with us during consultation.",
-        "zh": "产品的适用条件与最终规格请在咨询时确认。",
-        "ja": "製品の適用条件と最終仕様はご相談の際にご確認ください。",
-        "hi": "अनुप्रयोग शर्तें और अंतिम विनिर्देश परामर्श के दौरान पुष्टि करें।",
-        "es": "Confirme con nosotros las condiciones de aplicación y las especificaciones finales durante la consulta."
+        "en": "Please confirm application conditions and final specifications with us during consultation."
       }
     },
     {
@@ -1587,11 +1111,7 @@
       "base": "공정에 맞는 사양 확인",
       "ko": "공정에 맞는 사양 확인",
       "tr": {
-        "en": "Check specifications for your process",
-        "zh": "确认适合工艺的规格",
-        "ja": "工程に合う仕様を確認",
-        "hi": "अपनी प्रक्रिया के लिए विनिर्देश देखें",
-        "es": "Especificaciones para su proceso"
+        "en": "Check specifications for your process"
       }
     },
     {
@@ -1600,11 +1120,7 @@
       "base": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "ko": "적용 소재와 조사 영역, 설치 조건을 알려주세요. 교체품은 기존 모델명이나 장비 사진을 함께 보내주시면 검토에 도움이 됩니다.",
       "tr": {
-        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review.",
-        "zh": "请告诉我们适用材料、照射区域和安装条件。如需替换品，请一并发送现有型号或设备照片，便于评估。",
-        "ja": "適用材料と照射範囲、設置条件をお知らせください。交換品の場合は、既存の型番や装置の写真もお送りいただくと検討に役立ちます。",
-        "hi": "सामग्री, विकिरण क्षेत्र और इंस्टॉलेशन शर्तें बताइए। बदलने के लिए मौजूदा मॉडल नाम या उपकरण की फ़ोटो भेजने से समीक्षा में मदद मिलती है।",
-        "es": "Indíquenos el material, el área de irradiación y las condiciones de instalación. Para reemplazos, el modelo actual o fotos del equipo nos ayudan en la evaluación."
+        "en": "Tell us the material, irradiation area and installation conditions. For replacements, sending the current model name or photos of the equipment helps our review."
       }
     },
     {
@@ -1613,11 +1129,7 @@
       "base": "기술 상담·견적",
       "ko": "기술 상담·견적",
       "tr": {
-        "en": "Consultation & quote",
-        "zh": "技术咨询与报价",
-        "ja": "技術相談・見積",
-        "hi": "परामर्श और कोटेशन",
-        "es": "Consulta y presupuesto"
+        "en": "Consultation & quote"
       }
     },
     {
@@ -1626,11 +1138,7 @@
       "base": "031-419-6700",
       "ko": "031-419-6700",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1639,11 +1147,7 @@
       "base": "국내 영업 · 제품 상담",
       "ko": "국내 영업 · 제품 상담",
       "tr": {
-        "en": "Korea sales & product support",
-        "zh": "韩国销售与产品咨询",
-        "ja": "韓国営業・製品相談",
-        "hi": "कोरिया बिक्री और उत्पाद सहायता",
-        "es": "Ventas y soporte en Corea"
+        "en": "Korea sales & product support"
       }
     },
     {
@@ -1652,11 +1156,7 @@
       "base": "영상으로 보기",
       "ko": "영상으로 보기",
       "tr": {
-        "en": "Watch the video",
-        "zh": "观看视频",
-        "ja": "動画で見る",
-        "hi": "वीडियो देखें",
-        "es": "Ver el vídeo"
+        "en": "Watch the video"
       }
     },
     {
@@ -1665,11 +1165,7 @@
       "base": "유튜브 채널 보기 ↗",
       "ko": "유튜브 채널 보기 ↗",
       "tr": {
-        "en": "YouTube channel ↗",
-        "zh": "YouTube频道 ↗",
-        "ja": "YouTubeチャンネル ↗",
-        "hi": "YouTube चैनल ↗",
-        "es": "Canal de YouTube ↗"
+        "en": "YouTube channel ↗"
       }
     },
     {
@@ -1684,11 +1180,7 @@
       "base": "IR 적외선 모듈 장치",
       "ko": "IR 적외선 모듈 장치",
       "tr": {
-        "en": "IR module unit",
-        "zh": "IR红外模块装置",
-        "ja": "IR赤外線モジュール装置",
-        "hi": "IR मॉड्यूल यूनिट",
-        "es": "Módulo IR"
+        "en": "IR module unit"
       }
     },
     {
@@ -1703,11 +1195,7 @@
       "base": "IR 적외선 건조 시스템",
       "ko": "IR 적외선 건조 시스템",
       "tr": {
-        "en": "IR drying system",
-        "zh": "IR红外干燥系统",
-        "ja": "IR赤外線乾燥システム",
-        "hi": "IR ड्रायिंग सिस्टम",
-        "es": "Sistema de secado IR"
+        "en": "IR drying system"
       }
     },
     {
@@ -1716,11 +1204,7 @@
       "base": "LET’S TALK ABOUT YOUR PROCESS",
       "ko": "LET’S TALK ABOUT YOUR PROCESS",
       "tr": {
-        "en": "",
-        "zh": "",
-        "ja": "",
-        "hi": "",
-        "es": ""
+        "en": ""
       }
     },
     {
@@ -1729,11 +1213,7 @@
       "base": "다음 공정, 함께 검토하겠습니다.",
       "ko": "다음 공정, 함께 검토하겠습니다.",
       "tr": {
-        "en": "Let's review your next process together.",
-        "zh": "下一道工序，一起来评估。",
-        "ja": "次の工程、一緒に検討しましょう。",
-        "hi": "आइए आपकी अगली प्रक्रिया मिलकर देखें।",
-        "es": "Revisemos juntos su próximo proceso."
+        "en": "Let's review your next process together."
       }
     },
     {
@@ -1742,11 +1222,7 @@
       "base": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "ko": "신규 설비 · 광원 교체 · 기술자료 · 램프 A/S",
       "tr": {
-        "en": "New systems · light source replacement · technical documents · lamp service",
-        "zh": "新设备 · 光源更换 · 技术资料 · 灯管售后",
-        "ja": "新規設備 · 光源交換 · 技術資料 · ランプのアフターサービス",
-        "hi": "नए उपकरण · प्रकाश स्रोत प्रतिस्थापन · तकनीकी दस्तावेज़ · लैंप सर्विस",
-        "es": "Equipos nuevos · reemplazo de fuentes de luz · documentación técnica · servicio de lámparas"
+        "en": "New systems · light source replacement · technical documents · lamp service"
       }
     },
     {
@@ -1755,11 +1231,7 @@
       "base": "문의하기",
       "ko": "문의하기",
       "tr": {
-        "en": "Contact us",
-        "zh": "咨询",
-        "ja": "お問い合わせ",
-        "hi": "संपर्क करें",
-        "es": "Contacto"
+        "en": "Contact us"
       }
     },
     {
@@ -1768,11 +1240,7 @@
       "base": "고객지원 바로가기",
       "ko": "고객지원 바로가기",
       "tr": {
-        "en": "Go to support",
-        "zh": "前往客户支持",
-        "ja": "サポートへ",
-        "hi": "सहायता पर जाएँ",
-        "es": "Ir a soporte"
+        "en": "Go to support"
       }
     }
   ]

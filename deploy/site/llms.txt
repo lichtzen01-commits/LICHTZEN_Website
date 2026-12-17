@@ -16,7 +16,7 @@
 
 ## English pages
 
-LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/.
+LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India.
 
 - [About LICHTZEN | LICHTZEN](https://www.lichtzen.com/en/company/): LICHTZEN, founded 1995 in Gunpo, Korea, makes UV/IR light sources and curing equipment, with head office, factory and R&D center on one site.
 - [Careers | LICHTZEN](https://www.lichtzen.com/en/company/careers/): Careers at LICHTZEN: design, manufacturing and R&D roles in UV/IR light sources and curing and drying equipment. Contact Management Support to apply.

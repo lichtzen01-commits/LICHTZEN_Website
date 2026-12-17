@@ -1,4 +1,4 @@
-"""Build static foreign-language pages (/en/ /zh/ /ja/ /es/) from the Korean pages in deploy/site.
+"""Build static foreign-language pages (/en/) from the Korean pages in deploy/site.
 
 Search engines and AI assistants read the HTML a server sends, not text that a
 script swaps in later, so each language is written out as real pages:
@@ -33,9 +33,6 @@ DOMAIN = "https://www.lichtzen.com"
 HANGUL = re.compile("[가-힣]")
 LANG = {  # code: (html lang / hreflang, og:locale, JSON-LD inLanguage)
     "en": ("en", "en_US", "en"),
-    "zh": ("zh-Hans", "zh_CN", "zh-Hans"),
-    "ja": ("ja", "ja_JP", "ja"),
-    "es": ("es", "es_ES", "es"),
 }
 SRC = {}  # code -> language whose dictionary, catalog PDFs and runtime text a site borrows (none at the moment)
 SKIP_TOP = ("assets/", "tools/", "website/", "in/") + tuple(l + "/" for l in LANG)
@@ -250,7 +247,7 @@ def llms(site, pages):
     path = os.path.join(site, "llms.txt")
     text = open(path, encoding="utf-8").read()
     text = text.split("\n## English pages")[0].rstrip() + "\n"
-    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India. Chinese, Japanese and Spanish versions are at /zh/, /ja/ and /es/.", ""]
+    lines = ["", "## English pages", "", "LICHTZEN Co., Ltd. (Gunpo, Korea, founded 1995) designs and manufactures UV and IR light sources, UV curing and IR/MIR drying systems, and UV LED modules. Every page below is the English version of the Korean page at the same path without /en. The English home page and /en/label-printing/ are written for buyers in India.", ""]
     for p, title, desc in sorted(pages):
         lines.append(f"- [{title}]({DOMAIN}/en{p})" + (f": {desc}" if desc else ""))
     open(path, "w", encoding="utf-8").write(text + "\n".join(lines) + "\n")

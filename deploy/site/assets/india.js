@@ -84,7 +84,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
         + '</ul>' + totalBox(l) + '<a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
         + '<p>An engineer replies within 1 business day.</p>'
         + '<p class="in-cart-perk"><b>Orders over ₹1 lakh:</b> certificate of origin included, 0% import duty (India–Korea CEPA). <b>Larger and repeat orders:</b> ask for project pricing.</p>'
-      : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Get Best Price</b> on any product to add it.</p>';
+      : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Check price</b> on any product to add it.</p>';
   }
   function fly(from, label) {
     if (!bar || !from.getBoundingClientRect || matchMedia('(prefers-reduced-motion: reduce)').matches) { if (bar) { bar.classList.add('in-qbar-bump'); openCart(true, true); } return; }
@@ -133,7 +133,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     if (add) { e.preventDefault(); addFrom(add); return; }
   });
   const arcOf = m => { const x = /^[A-Z]{1,4}-(\d{2,4})\b/.exec(m || ''); return x ? +x[1] : ''; };   // LH-1000 = arc 1000 mm
-  function showPrice(it, el) {   // after Get Best Price on a lamp: the price right away, and the button becomes Request quote
+  function showPrice(it, el) {   // after Check price on a lamp: the price right away, and the button becomes Request quote
     const host = el.closest('form') || el.closest('.in-mcard') || el.closest('.in-card-body') || el.closest('[data-id]') || el.parentElement;
     let m = host.querySelector('.in-added');
     if (!m) { m = document.createElement('p'); m.className = 'in-added'; m.setAttribute('aria-live', 'polite'); const at = el.parentElement; if (at.tagName === 'TD') at.appendChild(m); else at.after(m); }
@@ -168,8 +168,8 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
     const from = card.querySelector('[data-card-from]'); if (from) from.textContent = o.dataset.from;
     const life = card.querySelector('[data-card-life]'); if (life) life.textContent = o.dataset.life;
     card.querySelectorAll('a[href*="/en/products/"]').forEach(l => { l.href = o.dataset.link; });
-    const b = card.querySelector('[data-send]');   // the price shown was for the old type: back to Get Best Price
-    if (b) { b.removeAttribute('data-send'); b.setAttribute('data-add-quote', ''); b.textContent = 'Get Best Price'; }
+    const b = card.querySelector('[data-send]');   // the price shown was for the old type: back to Check price
+    if (b) { b.removeAttribute('data-send'); b.setAttribute('data-add-quote', ''); b.textContent = 'Check price'; }
     const m = card.querySelector('.in-added'); if (m) m.remove();
   });
   function addFrom(add) {

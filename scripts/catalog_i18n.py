@@ -21,7 +21,7 @@ import fitz  # PyMuPDF
 from PIL import Image
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LANGS = ["en", "zh", "ja", "hi", "es"]
+LANGS = ["en"]
 e = html.escape
 V = 2.4  # crop boxes below are in 900x1300 "view" coordinates of a 2160x3120 page image
 

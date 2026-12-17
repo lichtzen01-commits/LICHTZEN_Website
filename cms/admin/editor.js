@@ -13,7 +13,7 @@
   var EMAIL_LOGIN = 'https://ltz-cms-login.lichtzen01.workers.dev';  // the same Worker behind Cloudflare Access (e-mail code)
   var API = 'https://api.github.com';
   var DEPLOY_WORKFLOW = 'deploy-pages.yml';
-  var LANGS = [['en', 'English'], ['zh', '中文'], ['ja', '日本語'], ['hi', 'हिन्दी'], ['es', 'Español']];
+  var LANGS = [['en', 'English']];
   var BASE = location.pathname.replace(/\/admin(\/.*)?$/, '');   // "/LICHTZEN_Website" on GitHub Pages
   var COMMON = '_common';
   var TOKEN_KEY = 'ltz-editor-token';
@@ -184,7 +184,7 @@
       notice('홈페이지 밖의 화면입니다. 위쪽에서 페이지를 골라 주세요.');
       return;
     }
-    var lang = /^\/(en|zh|ja|hi|es)\//.exec(path);
+    var lang = /^\/(en)\//.exec(path);
     var page = pages.filter(function (p) { return p.url === path; })[0];
     cur = { name: page ? page.name : null, doc: doc };
     reg = null;

@@ -650,7 +650,7 @@
 .in-calc-out b{display:inline-block}
 /* Interactive v1 (2026-12-17): hero light follows the pointer; cure-it-yourself demo; downtime cost; success check */
 .in-h12>.container{position:relative;z-index:2}
-@media(min-width:901px){.in-h12::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(11,15,20,.92) 12%,rgba(11,15,20,.6) 34%,transparent 52%)}}  /* keeps the headline readable over bright frames */
+@media(min-width:901px){.in-h12::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(11,15,20,.92) 14%,rgba(11,15,20,.72) 38%,transparent 56%)}}  /* keeps the headline readable over bright frames */
 @media(hover:hover) and (pointer:fine){.in-h12::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(155,225,93,.14),transparent 70%)}.in-h12.is-lit::after{opacity:1}}
 .in-h12-find .in-wa-line{color:#cfe8b8;margin-top:2px}
 /* lamp making steps (illustration): the highlight walks 1 to 8 once the list is on screen */
@@ -687,8 +687,8 @@
 .in-h12{min-height:calc(100svh - 94px);display:flex;align-items:center}.in-h12>.container{width:100%}  /* hero fills the first screen; the proof bar starts below the fold */
 @media(prefers-reduced-motion:reduce){.in-lines .in-line-ic *,.in-steps::before,.in-steps li,.in-calc-out b,.in-filled{animation:none!important}}
 /* hero background video (AI-generated process clips): desktop only, faded out on the left so the headline stays readable */
-.in-h12-vid{position:absolute;top:0;left:-14%;width:114%;height:100%;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 14%,#000 46%);mask-image:linear-gradient(90deg,transparent 14%,#000 46%)}  /* shifted left so the subject sits between the headline and the form card */
+.in-h12-vid{position:absolute;top:0;left:-24%;width:124%;height:100%;object-fit:cover;pointer-events:none;-webkit-mask-image:linear-gradient(90deg,transparent 14%,#000 46%);mask-image:linear-gradient(90deg,transparent 14%,#000 46%)}  /* shifted left so the subject sits between the headline and the form card */
 .in-h12>.container{position:relative;z-index:2}
-@media(min-width:901px){.in-h12::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(11,15,20,.92) 12%,rgba(11,15,20,.6) 34%,transparent 52%)}}  /* keeps the headline readable over bright frames */
+@media(min-width:901px){.in-h12::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(11,15,20,.92) 14%,rgba(11,15,20,.72) 38%,transparent 56%)}}  /* keeps the headline readable over bright frames */
 .in-h12-pause{position:absolute;z-index:3;left:16px;bottom:16px;width:36px;height:36px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(11,15,20,.6);color:#fff;font-size:11px;cursor:pointer}
 @media(max-width:900px){.in-h12-vid,.in-h12-pause{display:none}}

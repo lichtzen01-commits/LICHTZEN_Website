@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217d" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217e" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261217c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -416,7 +416,15 @@ def price_line(key):
     return (f'<p class="in-price"><span class="in-price-tag">From {inr(BANDS[key][0][1])} + GST</span> '
             f'<small>By arc length: {bands_text(BANDS[key])}. Door to door, India only.</small></p><p class="in-incl">{INCL}</p>')
 
-PRESSES = ["Mark Andy", "Nilpeter", "Gallus", "Omet", "MPS", "Lombardi", "Bobst", "Heidelberg", "Komori", "Koenig & Bauer"]
+PRESSES = [  # machines with UV lamps seen in India (installations, Indian makers and trade-show reports, checked 2026-12-17); not a complete list
+    ("Label and narrow-web presses", ["Mark Andy", "Gallus", "Nilpeter", "Omet", "MPS", "Lombardi", "Bobst", "Weigang", "Zonten", "Lintec",
+                                      "UV Graphic Technologies (Ultraflex)", "Multitec", "Webtech", "Alliance Printech", "Brothers Machinery", "R.K. Label"]),
+    ("Sheetfed offset with UV", ["Heidelberg", "Komori", "Koenig & Bauer (KBA)", "Manroland", "RMGT (Ryobi / Mitsubishi)"]),
+    ("Flexible packaging and CI flexo", ["Bobst", "Uteco", "Comexi"]),
+    ("UV curing systems and dryers", ["IST METZ", "GEW", "Baldwin (AMS)", "Hönle", "Eltosch", "Technigraf", "Prime UV",
+                                      "Graphtech", "Unique UV", "Dizario", "Amar Supena", "Pramod Graphics"]),
+    ("Screen and digital printing", ["Sakurai", "Durst", "EFI"]),
+]
 
 
 def machine_box():
@@ -425,11 +433,12 @@ def machine_box():
         msg = (f"Hi LICHTZEN, I need a replacement UV lamp for my {name} machine. Model: ___ . I will send photos of the lamp label and the machine nameplate."
                if name else "Hi LICHTZEN, I need a replacement UV lamp. Machine brand and model: ___ . I will send photos of the lamp label and the machine nameplate.")
         return f'<li><a href="{WA}?text={quote(msg)}" rel="noopener" target="_blank">{html.escape(label or name)}</a></li>'
-    chips = "".join(chip(n) for n in PRESSES) + chip("", "Other machine")
+    groups = "".join(f'<details class="lf-machine-group"{" open" if k == 0 else ""}><summary>{html.escape(g)} <span>{len(ns)}</span></summary>'
+                     f'<ul class="lf-machine-list">{"".join(chip(n) for n in ns)}</ul></details>' for k, (g, ns) in enumerate(PRESSES))
     return (f'<section class="lf-machine" id="machine"><h2>Find by machine</h2>'
             f'<p>Know your press but not the lamp code? Tap your machine brand: WhatsApp opens with the message ready. '
             f'Add the model and photos of the lamp label and the machine nameplate; an engineer replies within 1 business day with the matching LICHTZEN lamp and its price.</p>'
-            f'<ul class="lf-machine-list">{chips}</ul>'
+            f'{groups}<ul class="lf-machine-list lf-machine-other">{chip("", "Other machine")}</ul>'
             f'<p class="lf-note">Machine names are trademarks of their owners and are listed only so you can tell us your machine. We match each lamp from your photos and dimensions.</p></section>')
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps

@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217v" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217k"></script>'
+CSS = '<link href="/assets/india.css?v=20261217x" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217l"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -679,13 +679,47 @@ def home():
 <section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps" data-io="">{steps}</ol>
 <div class="in-proof in-proof-tight">{proof_figs()}</div>
 <p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
-<section class="in-sec in-try" id="try"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">INSIDE A CURING LINE</span><h2>The light stays fixed. The line moves.</h2></div>
-<p>An automated UV curing line, illustrated: a robot loads each wafer, it passes under the light at a set speed and leaves cured. Choose a light source to see the difference.</p></div>
-<div class="in-try-stage"><canvas aria-label="Animation: a robot loads wafers onto a conveyor; they pass under a fixed UV lamp or UV LED, are inspected and stacked." data-try="" role="img"></canvas></div>
-<div class="in-try-bar"><div class="in-try-tg" role="group" aria-label="Light source"><button aria-pressed="true" data-try-src="lamp" type="button">UV lamp</button><button aria-pressed="false" data-try-src="spot" type="button">LED spot</button><button aria-pressed="false" data-try-src="line" type="button">LED line</button><button aria-pressed="false" data-try-src="area" type="button">LED area</button></div>
-<dl class="in-try-m"><div><dt>Parts cured</dt><dd data-try-count="">0</dd></div><div><dt>Heat on the part</dt><dd data-try-heat="">High</dd></div></dl></div>
-<p class="in-try-note" data-try-note="">UV lamp: broad UV spectrum plus infrared. A wide, fast cure, but the wafer warms up.</p>
-<a class="in-link in-try-cta" href="#quote">Talk to an engineer about your line {ARROW}</a></div></section>
+<section class="in-sec in-make" id="lamp-made"><div class="container"><div class="in-head in-head-row"><div><span class="in-eyebrow">MADE IN OUR FACTORY</span><h2>How we make your replacement lamp.</h2></div>
+<p>Every lamp is built to your arc length and power in our factory in Gunpo, Korea, then tested and packed for export.</p></div>
+<ol class="in-make-steps" data-io=""><li style="--i:0"><svg viewBox="0 0 220 90" aria-hidden="true"><rect x="10" y="36" width="200" height="18" rx="9" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<line x1="170" y1="26" x2="170" y2="64" stroke="#e8eef3" stroke-dasharray="4 3"/><circle cx="170" cy="18" r="11" fill="none" stroke="#8b96a3" stroke-width="3" stroke-dasharray="3 2"/>
+<path d="M20 74H170" stroke="#7cc242" stroke-width="1.5"/><path d="M20 70v8M170 70v8" stroke="#7cc242" stroke-width="1.5"/><text x="95" y="86" fill="#7cc242" font-size="10" text-anchor="middle" font-family="system-ui">your length</text></svg>
+<b>Cut the quartz tube</b><span>High-purity quartz, cut to the length and diameter you need.</span></li><li style="--i:1"><svg viewBox="0 0 220 90" aria-hidden="true"><rect x="50" y="36" width="120" height="18" rx="9" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<g id="mk-el"><path d="M4 45h14" stroke="#c9a46a" stroke-width="2"/><rect x="18" y="41" width="16" height="8" fill="#c9a46a" opacity=".85"/><path d="M34 45h6" stroke="#b7c0c8" stroke-width="2"/><path d="M40 45l3-4 3 8 3-8 3 8 3-8 3 4" fill="none" stroke="#e8eef3" stroke-width="1.6"/></g>
+<use href="#mk-el" transform="translate(220 0) scale(-1 1)"/><path d="M62 30l8 0M150 30l8 0" stroke="#7cc242" stroke-width="1.5"/><path d="M66 26l4 4-4 4M154 26l-4 4 4 4" fill="none" stroke="#7cc242" stroke-width="1.5"/>
+<text x="26" y="66" fill="#8b96a3" font-size="9" text-anchor="middle" font-family="system-ui">Mo foil</text><text x="52" y="30" fill="#8b96a3" font-size="9" text-anchor="middle" font-family="system-ui">W</text></svg>
+<b>Fit the electrodes</b><span>Tungsten electrodes welded to molybdenum foil and the outer leads.</span></li><li style="--i:2"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M40 36h140a9 9 0 0 1 0 18H40a9 9 0 0 1 0-18z" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<path d="M12 40h28v10H12z" fill="rgba(200,225,255,.22)" stroke="#9fb8c9" stroke-width="2"/><path d="M180 40h28v10h-28z" fill="rgba(200,225,255,.22)" stroke="#9fb8c9" stroke-width="2"/>
+<rect x="18" y="43" width="16" height="4" fill="#c9a46a"/><rect x="186" y="43" width="16" height="4" fill="#c9a46a"/>
+<rect x="14" y="22" width="24" height="12" rx="2" fill="#5b6874"/><rect x="14" y="56" width="24" height="12" rx="2" fill="#5b6874"/>
+<path d="M190 34c-4-8 2-12 4-18 2 6 8 10 4 18z" fill="#4da3ff" opacity=".85"/><path d="M193 34c-2-5 1-7 2-11 1 4 4 6 2 11z" fill="#ffb24d"/></svg>
+<b>Pinch seal the ends</b><span>The quartz is heated and pressed onto the foil for a gas-tight seal.</span></li><li style="--i:3"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M40 40h140a7 7 0 0 1 0 14H40a7 7 0 0 1 0-14z" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<path d="M12 42h28v10H12zM180 42h28v10h-28z" fill="rgba(200,225,255,.22)" stroke="#9fb8c9" stroke-width="2"/>
+<path d="M106 40V14h8v26" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<path d="M92 20l0-12M88 12l4-4 4 4" fill="none" stroke="#8b96a3" stroke-width="1.6"/><path d="M128 8l0 12M124 16l4 4 4-4" fill="none" stroke="#7cc242" stroke-width="1.6"/>
+<text x="84" y="32" fill="#8b96a3" font-size="9" text-anchor="end" font-family="system-ui">vacuum</text><text x="136" y="32" fill="#7cc242" font-size="9" font-family="system-ui">Ar + Hg</text>
+<circle cx="100" cy="48" r="2.6" fill="#d6dde3"/></svg>
+<b>Evacuate, fill, tip off</b><span>Air is pumped out, argon and a measured dose of mercury go in, then the exhaust tube is sealed off.</span></li><li style="--i:4"><svg viewBox="0 0 220 90" aria-hidden="true"><defs><radialGradient id="mk-gl"><stop offset="0" stop-color="#cfe2ff" stop-opacity=".55"/><stop offset="1" stop-color="#a98bff" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="110" cy="47" rx="100" ry="30" fill="url(#mk-gl)"/><path d="M40 40h140a7 7 0 0 1 0 14H40a7 7 0 0 1 0-14z" fill="#e9f1ff" stroke="#cfe2ff" stroke-width="2"/>
+<path d="M12 42h28v10H12zM180 42h28v10h-28z" fill="rgba(200,225,255,.22)" stroke="#9fb8c9" stroke-width="2"/><circle cx="110" cy="40" r="2" fill="#9fb8c9"/>
+<circle cx="196" cy="16" r="10" fill="none" stroke="#8b96a3" stroke-width="2"/><path d="M196 10v6l4 3" fill="none" stroke="#8b96a3" stroke-width="2"/></svg>
+<b>Age the lamp</b><span>The lamp runs for a set time so its arc and output settle before testing.</span></li><li style="--i:5"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M20 58h120a6 6 0 0 1 0 12H20a6 6 0 0 1 0-12z" fill="#e9f1ff" opacity=".85"/>
+<rect x="150" y="10" width="62" height="44" rx="6" fill="#121a22" stroke="#5b6874" stroke-width="2"/><text x="181" y="27" fill="#7cc242" font-size="11" font-weight="700" text-anchor="middle" font-family="system-ui">V · A · W</text>
+<path d="M158 46v-6M166 46v-10M174 46v-14M182 46v-8M190 46v-12M198 46v-5M204 46v-3" stroke="#a98bff" stroke-width="4"/>
+<path d="M140 64c10 0 14-6 22-12" fill="none" stroke="#8b96a3" stroke-width="1.5" stroke-dasharray="3 2"/>
+<path d="M30 28l6 6 12-12" fill="none" stroke="#7cc242" stroke-width="3"/></svg>
+<b>Test every lamp</b><span>Voltage, current, power and UV output checked against your specification.</span></li><li style="--i:6"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M40 40h140a7 7 0 0 1 0 14H40a7 7 0 0 1 0-14z" fill="rgba(200,225,255,.12)" stroke="#9fb8c9" stroke-width="2"/>
+<rect x="10" y="36" width="34" height="22" rx="5" fill="#eef1f3" stroke="#b7c0c8" stroke-width="2"/><rect x="176" y="36" width="34" height="22" rx="5" fill="#eef1f3" stroke="#b7c0c8" stroke-width="2"/>
+<path d="M14 47C4 47 4 70 20 74" fill="none" stroke="#e05a4f" stroke-width="2.2"/><path d="M206 47c10 0 10 23-6 27" fill="none" stroke="#e05a4f" stroke-width="2.2"/>
+<text x="27" y="30" fill="#8b96a3" font-size="9" text-anchor="middle" font-family="system-ui">ceramic cap</text></svg>
+<b>Fit end caps and leads</b><span>Ceramic end caps and lead wires to match your lamp holder.</span></li><li style="--i:7"><svg viewBox="0 0 220 90" aria-hidden="true"><path d="M20 30l20-14h140l20 14" fill="#b88a56" stroke="#8a6438" stroke-width="2"/><rect x="20" y="30" width="180" height="48" rx="3" fill="#c99a63" stroke="#8a6438" stroke-width="2"/>
+<rect x="30" y="38" width="160" height="22" rx="4" fill="#efe9df"/><path d="M48 46h124a3 3 0 0 1 0 6H48a3 3 0 0 1 0-6z" fill="rgba(200,225,255,.35)" stroke="#9fb8c9" stroke-width="1.5"/>
+<rect x="38" y="44" width="12" height="10" rx="2" fill="#fff" stroke="#b7c0c8"/><rect x="170" y="44" width="12" height="10" rx="2" fill="#fff" stroke="#b7c0c8"/>
+<path d="M150 66l6 6 10-10" fill="none" stroke="#3f6e17" stroke-width="2.5"/><text x="34" y="72" fill="#5a3f1e" font-size="9" font-weight="700" font-family="system-ui">FRAGILE · QUARTZ</text></svg>
+<b>Pack for export</b><span>Cushioned in a rigid box and sent door to door to your factory.</span></li>
+</ol>
+<p class="in-make-note">Illustration of the main steps, not a measurement.</p>
+<a class="in-link in-make-cta" href="#path-lamp">See lamp prices {ARROW}</a></div></section>
 <section class="in-sec in-h12-lampsec" id="path-lamp"><div class="container in-h12-lg"><div><span class="in-eyebrow">LAMPS &amp; PARTS</span><h2>Replacement UV lamps, priced online.</h2>
 <p>Made in our own factory to your length and power. Online price, door to door to your factory in India in {DELIVERY}, {WARRANTY}.</p>
 <p class="in-incl">{INCL}</p><p class="in-h12-links"><a class="in-link" href="/en/lamp-finder/">Find your lamp by model {ARROW}</a><a class="in-link" href="/en/lamp-finder/#machine">Find by machine {ARROW}</a><a class="in-link" data-photo-lamp="" href="#quote">No model name? Send a nameplate photo {ARROW}</a></p>

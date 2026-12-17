@@ -40,7 +40,7 @@
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/": {
-"hash": "aefce3404b4b9b78",
+"hash": "ed59f03157c3041f",
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/company/": {
@@ -128,7 +128,7 @@
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/lamp-finder/": {
-"hash": "6b109ce58605ca39",
+"hash": "1ad711a1f04e5014",
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/lamp/": {
@@ -212,7 +212,7 @@
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/products/gallium-uv-lamp/": {
-"hash": "69a5b313aed867a1",
+"hash": "343beae9502fffa0",
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/products/handheld-uv-curing/": {
@@ -236,11 +236,11 @@
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/products/mercury-uv-lamp/": {
-"hash": "3a3266437b0d6397",
+"hash": "1560bbdb97b78945",
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/products/metal-halide-uv-lamp/": {
-"hash": "d9cf68abd34e1f8d",
+"hash": "4343dccb06d0b5ea",
 "date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/products/mir-drying-systems/": {
@@ -338,6 +338,10 @@
 "https://www.lichtzen.com/en/resources/": {
 "hash": "4ef8f0ab74d73445",
 "date": "2026-12-15"
+},
+"https://www.lichtzen.com/en/search/": {
+"hash": "3bcdf7b7a427eb58",
+"date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/selection-guide/": {
 "hash": "ca413abf6565852e",

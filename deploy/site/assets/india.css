@@ -567,3 +567,21 @@
 @media(min-width:901px){.in-hero-top{max-width:none}.in-hero-top h1{font-size:clamp(36px,3.4vw,50px)}.in-hero-top .in-h1-sub{display:inline;margin:0 0 0 .2em}.in-path-img img{aspect-ratio:3/1}}
 .in-path-jump{display:none}
 @media(max-width:900px){.in-path-jump{display:flex;gap:8px;margin:14px 0 0}.in-path-jump a{flex:1;text-align:center;padding:10px 8px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:14px;color:var(--ink);text-decoration:none}.in-path-jump a:first-child{background:var(--green);border-color:var(--green);color:#10200a}.in-path{scroll-margin-top:90px}}
+/* Findability (2026-12-17): price inclusions, WhatsApp with the message ready, find by machine, site search. */
+.in-incl{margin:8px 0 0;font-size:13px;line-height:1.5;color:var(--muted)}
+.in-incl b{color:var(--ink)}
+.in-wa-line{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:#128c4a}
+.in-cart-wa{margin-top:8px;background:#25d366;border-color:#25d366;color:#08331a}
+.lf-act{flex-wrap:wrap}.lf-wa{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid #25d366;color:#128c4a;font-weight:700;text-decoration:none}
+.lf-machine{margin:28px 0;padding:22px;border:1px solid var(--line);border-radius:var(--in-r);background:#fff;scroll-margin-top:100px}
+.in-page .lf-machine h2{margin:0 0 6px;font-size:clamp(20px,2vw,24px)}
+.lf-machine p{margin:0 0 12px;color:var(--muted)}
+.lf-machine-list{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.lf-machine-list a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:var(--paper);font-weight:700;color:var(--ink);text-decoration:none}
+.lf-machine-list a:hover{border-color:#25d366;background:#effcf4}
+.in-search-ic{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;color:var(--ink,#132028)}
+.in-search-ic:hover{background:rgba(0,0,0,.05)}
+.ss-quick{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.ss-list{list-style:none;margin:16px 0;padding:0;display:grid;gap:10px}
+.ss-list li{padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.ss-list a strong{font-size:17px}.ss-list p{margin:4px 0;color:var(--muted);font-size:14px}.ss-list small{color:var(--muted);font-size:12px}

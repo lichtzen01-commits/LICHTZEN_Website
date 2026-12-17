@@ -103,7 +103,7 @@
 ${eqs.length ? `<p><strong>Listed for:</strong> ${eqs.map(e => esc((e.maker ? e.maker + ' ' : '') + e.code)).join(', ')}</p>` : ''}
 ${l.ltz ? `<p class="lf-ltz">${esc(LTZ[l.ltz] || l.ltz)}${l.url ? ` · <a href="${esc(href(l.url))}">Product page</a>` : ''}</p>` : '<p class="lf-ltz">LICHTZEN equivalent: not registered. We can still review your lamp from photos.</p>'}
 </details><div class="lf-act"><label>Qty <input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
-<button class="button dark" data-lf-add="" type="button">Check price</button></div></li>`;
+<button class="button dark" data-lf-add="" type="button">Check price</button><a class="lf-wa" href="https://wa.me/821042719995?text=${encodeURIComponent('Hi LICHTZEN, I need a price for lamp ' + (l.code || '') + ' (' + famLabel(l) + '). Qty: ___ . Delivery city: ___')}" rel="noopener" target="_blank">WhatsApp</a></div></li>`;
   }
 
   // Indicative price (DAP India, per lamp) from the build; another maker's lamp shows what we would quote instead.

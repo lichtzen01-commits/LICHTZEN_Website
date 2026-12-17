@@ -5,7 +5,8 @@ This swaps in a buyer-first menu (lamps, industries, systems, guides, about), a 
 button and an India footer. Run after india_pages.py and lamp_finder.py. Other languages are untouched.
 Usage: python3 scripts/india_nav.py <site dir>
 """
-import glob, html, os, re, sys
+import glob
+import json, html, os, re, sys
 
 Q = "/en/#quote"
 MENU = [  # (group, landing page, [(title, blurb, link)])
@@ -30,8 +31,9 @@ MENU = [  # (group, landing page, [(title, blurb, link)])
         ("Product selection guide", "Choose a light source for your process", "/en/selection-guide/"),
     ]),
     ("Replacement lamps", "/en/lamp-finder/", [
-        ("UV lamp prices (₹)", "Door-to-door prices by arc length", "/en/#in-calc-h"),
+        ("UV lamp prices (₹)", "Door-to-door prices by arc length", "/en/#path-lamp"),
         ("Find your lamp", "Search by part number, machine or size", "/en/lamp-finder/"),
+        ("Find by machine", "Tap your press brand, send photos on WhatsApp", "/en/lamp-finder/#machine"),
         ("Mercury UV lamps", "Made to your length in our factory", "/en/products/mercury-uv-lamp/"),
         ("Metal halide UV lamps", "Iron- and gallium-doped lamps", "/en/products/metal-halide-uv-lamp/"),
         ("Gallium UV lamps", "For thick and pigmented layers", "/en/products/gallium-uv-lamp/"),
@@ -50,7 +52,7 @@ MENU = [  # (group, landing page, [(title, blurb, link)])
         ("Contact us", "Email, phone and WhatsApp", "/en/contact/"),
     ]),
 ]
-FOOT_LINKS = [("Engineering", "/en/engineering/"), ("Projects", "/en/projects/"), ("UV lamp prices", "/en/#in-calc-h"), ("Find your lamp", "/en/lamp-finder/"), ("Industries", "/en/industries/"),
+FOOT_LINKS = [("Engineering", "/en/engineering/"), ("Projects", "/en/projects/"), ("UV lamp prices", "/en/#path-lamp"), ("Find your lamp", "/en/lamp-finder/"), ("Industries", "/en/industries/"),
               ("Guides", "/en/knowledge/"), ("Become a partner", "/en/partner/"), ("Specs & catalogs", "/en/resources/"),
               ("Careers", "/en/company/careers/")]
 WA = "https://wa.me/821042719995"
@@ -75,7 +77,7 @@ def fill(site):
 
 
 PIC = {  # photos without Korean text for the lamp cards
-    "/en/#in-calc-h": "/assets/media/lamps/mercury-uv-lamps-640.webp",
+    "/en/#path-lamp": "/assets/media/lamps/mercury-uv-lamps-640.webp",
     "/en/products/gallium-uv-lamp/": "/assets/media/lamps/metal-halide-uv-lamps-640.webp",
     "/en/products/?category=components": "/assets/media/uv-reflectors.webp",
     "/en/lamp-finder/": "/assets/media/lamps/gl-lamps-640.webp",
@@ -161,10 +163,38 @@ def main(site):
         new = re.sub(r'<nav aria-label="Mobile menu" class="mobile-nav" id="mobile-nav">.*?</nav>(?=</div></header>|</header>)', lambda m: nav_m, new, count=1, flags=re.S)
         new = re.sub(r'<a class="header-cta" href="[^"]*">[^<]*', f'<a class="header-cta" href="{Q}">Get a quote', new, count=1)
         new = footer(current(new, path))
+        if "in-search-ic" not in new:   # site search icon (2026-12-17), next to the quote-list cart
+            new = new.replace('<details class="language-picker"', SEARCH_IC + '<details class="language-picker"', 1)
         assert new.count('class="desktop-nav"') == 1 and "Domestic inquiries" not in new[new.find("<footer"):], f
         if new != h:
             open(f, "w", encoding="utf-8").write(new); n += 1
     print(f"india menu and footer: {n} /en/ pages")
+    search_index(site)
+
+
+SEARCH_IC = ('<a aria-label="Search the site" class="in-search-ic" href="/en/search/"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" '
+             'stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24" width="22"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></a>')
+
+
+def search_index(site):
+    """assets/search-en.json for /en/search/: every /en/ page (title, h1, description) plus each FAQ question."""
+    from bs4 import BeautifulSoup
+    rows = []
+    for f in sorted(glob.glob(os.path.join(site, "en", "**", "index.html"), recursive=True)):
+        path = "/" + os.path.relpath(os.path.dirname(f), site).replace(os.sep, "/") + "/"
+        if path.startswith(("/en/search/", "/en/lamp/")):
+            continue
+        soup = BeautifulSoup(open(f, encoding="utf-8").read(), "html.parser")
+        t = (soup.title.string or "").split(" | ")[0].strip() if soup.title else ""
+        h1 = soup.h1.get_text(" ", strip=True) if soup.h1 else ""
+        d = soup.find("meta", attrs={"name": "description"})
+        rows.append({"u": path, "t": h1 or t, "d": d.get("content", "").strip() if d else "", "k": t})
+        if path == "/en/faq/":
+            for q in soup.select("main details summary"):
+                ans = q.parent.get_text(" ", strip=True)[len(q.get_text(" ", strip=True)):].strip()
+                rows.append({"u": path, "t": q.get_text(" ", strip=True), "d": ans[:220], "k": ""})
+    json.dump(rows, open(os.path.join(site, "assets", "search-en.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"search index: {len(rows)} entries")
 
 
 if __name__ == "__main__":

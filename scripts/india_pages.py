@@ -20,8 +20,8 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261217c" rel="stylesheet"/>'
-JS = '<script defer="" src="/assets/india.js?v=20261217b"></script>'
+CSS = '<link href="/assets/india.css?v=20261217d" rel="stylesheet"/>'
+JS = '<script defer="" src="/assets/india.js?v=20261217c"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
 PROFILE = "/assets/legacy/f30181a15503.pdf"
@@ -80,6 +80,8 @@ PRICE_NOTE = ("Online price, per lamp, door to door to your factory in India (DA
               "Import duty and IGST (GST) are paid on arrival. Payment in USD by bank transfer (T/T), bank charges for the buyer's account (OUR). "
               f"Online prices cover up to {_P.get('online_max_qty', 2)} lamps of one kind; for more, we send a volume quote by email.")
 DOOR = "Online price · door to door to your factory"
+INCL = ("<b>Price includes:</b> lamp, export packing, door-to-door delivery to your factory. "
+        "<b>Not included:</b> import duty and IGST (GST), paid on arrival; 0% duty on orders over ₹1 lakh with a certificate of origin.")
 BANDS = {"mercury-uv-lamp": HG_BANDS, "metal-halide-uv-lamp": MH_BANDS, "gallium-uv-lamp": MH_BANDS}
 PRICES = {
     "mercury-uv-lamp": f"Mercury (Hg) lamps from {HG_FROM}",
@@ -412,7 +414,23 @@ def price_line(key):
     if key not in PRICES:
         return ""
     return (f'<p class="in-price"><span class="in-price-tag">From {inr(BANDS[key][0][1])} + GST</span> '
-            f'<small>By arc length: {bands_text(BANDS[key])}. Door to door, India only.</small></p>')
+            f'<small>By arc length: {bands_text(BANDS[key])}. Door to door, India only.</small></p><p class="in-incl">{INCL}</p>')
+
+PRESSES = ["Mark Andy", "Nilpeter", "Gallus", "Omet", "MPS", "Lombardi", "Bobst", "Heidelberg", "Komori", "Koenig & Bauer"]
+
+
+def machine_box():
+    """Find by machine: buyers know their press, not the lamp code. Brand names as text only (no logos); no fit is claimed, we match from photos."""
+    def chip(name, label=None):
+        msg = (f"Hi LICHTZEN, I need a replacement UV lamp for my {name} machine. Model: ___ . I will send photos of the lamp label and the machine nameplate."
+               if name else "Hi LICHTZEN, I need a replacement UV lamp. Machine brand and model: ___ . I will send photos of the lamp label and the machine nameplate.")
+        return f'<li><a href="{WA}?text={quote(msg)}" rel="noopener" target="_blank">{html.escape(label or name)}</a></li>'
+    chips = "".join(chip(n) for n in PRESSES) + chip("", "Other machine")
+    return (f'<section class="lf-machine" id="machine"><h2>Find by machine</h2>'
+            f'<p>Know your press but not the lamp code? Tap your machine brand: WhatsApp opens with the message ready. '
+            f'Add the model and photos of the lamp label and the machine nameplate; an engineer replies within 1 business day with the matching LICHTZEN lamp and its price.</p>'
+            f'<ul class="lf-machine-list">{chips}</ul>'
+            f'<p class="lf-note">Machine names are trademarks of their owners and are listed only so you can tell us your machine. We match each lamp from your photos and dimensions.</p></section>')
 
 PILOT = {"mercury-uv-lamp"}   # replacement-lamp pilot (2026-12-09): model cards on phones, photo guide, buying steps
 
@@ -628,6 +646,8 @@ def home():
 <label><span>Arc length (mm)</span><input inputmode="numeric" max="3000" min="100" name="arc" step="50" type="number" value="500"/></label>
 <label><span>Qty</span><input inputmode="numeric" min="1" name="qty" type="number" value="1"/></label>
 <output aria-live="polite" class="in-calc-out"></output><button class="in-btn" type="submit">Request quote</button></form>
+<p class="in-incl">{INCL}</p>
+<a class="in-wa-line" data-calc-wa="" href="{WA}" rel="noopener" target="_blank">{WA_ICON}Ask this price on WhatsApp</a>
 <a class="in-hp-fit" href="/en/lamp-finder/">Know the lamp model or machine? Find your lamp {ARROW}</a></div>
 <div class="in-path in-path-sys" id="path-sys"><div class="in-path-img">{PHOTO["led"]}</div><span class="in-path-tag">02 · NEW SYSTEM</span><h2>Planning a new system or line?</h2>
 <p>Lamp, system and conveyor line engineered around your material by one team, then proven with a free sample test.</p>
@@ -842,6 +862,7 @@ def finder():
 <div class="lf-row"><input autocomplete="off" data-lf-q="" id="lf-q" placeholder="e.g. LH-250, H04-L41, ECS-4011GX" type="search"/><button class="button dark" type="submit">Search</button></div>
 <p class="lf-status" data-lf-status="">Loading the lamp list…</p></form>
 {brand_grid()}
+{machine_box()}
 <details class="lf-specbox" data-lf-specbox=""><summary>Search by size and power</summary>
 <form class="lf-specform" data-lf-specform="">
 <label>Lamp type <select name="family">{fam}</select></label>
@@ -858,7 +879,7 @@ def finder():
 <p class="in-price"><strong>Indicative prices:</strong> {PRICE_BANDS} <small>{PRICE_NOTE}</small></p></aside>
 </div></section>
 <section class="in-sec in-sec-alt"><div class="container in-narrow"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Lamp Finder questions</h2></div>{faq_html(FAQ_FINDER)}</div></section>
-<script defer="" src="/assets/lamp-finder.js?v=20261217b"></script>'''
+<script defer="" src="/assets/lamp-finder.js?v=20261217c"></script>'''
     return dict(path="/en/lamp-finder/", title="UV Lamp Finder: Replacement UV Curing Lamps by Part Number | LICHTZEN",
                 desc="Find a replacement UV curing lamp by the code on the lamp, the machine model or another supplier's part number. Each value shows its source. Mercury, metal halide and gallium lamps.",
                 image="/assets/media/lamps/mercury-uv-lamps.webp", main=main, faq=FAQ_FINDER,
@@ -980,6 +1001,20 @@ def listings(site, extra=()):
     open(lf, "w", encoding="utf-8").write(t)
 
 
+def search_page():
+    main = f'''<section class="in-sec"><div class="container in-narrow">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>Search</span></nav>
+<span class="in-eyebrow">SEARCH</span><h1>Search LICHTZEN</h1>
+<form class="lf-search" data-site-search="" role="search"><label class="lf-label" for="ss-q">Product, lamp code, arc length, industry or question</label>
+<div class="lf-row"><input autocomplete="off" autofocus="" id="ss-q" name="q" placeholder="e.g. mercury lamp, 770 mm, label printing, GST" type="search"/><button class="button dark" type="submit">Search</button></div></form>
+<div aria-live="polite" class="ss-results" data-ss-results=""></div>
+<p class="in-note">Can't find it? <a href="{WA}?text={quote("Hi LICHTZEN, I am looking for: ")}" rel="noopener" target="_blank">Ask us on WhatsApp</a> or <a href="/en/#quote">send a quote request</a>.</p>
+</div></section>
+<script defer="" src="/assets/site-search.js?v=20261217a"></script>'''
+    return dict(path="/en/search/", title="Search | LICHTZEN", desc="Search LICHTZEN UV curing systems, replacement UV lamps, guides and FAQ.",
+                image="/assets/media/eng/led-system.webp", main=main, faq=[], crumbs=[("Home", "/en/"), ("Search", "/en/search/")])
+
+
 def main(site):
     # /en/ is written by build_langs.py; this replaces its home page and adds label printing.
     shell = open(os.path.join(site, "en", "engineering", "index.html"), encoding="utf-8").read()
@@ -995,13 +1030,14 @@ def main(site):
     build(site, shell, industries_hub(site))
     build(site, shell, faq_page())
     build(site, shell, partner_page())
+    build(site, shell, search_page())
     lp = os.path.join(site, "en", "lamp", "index.html")
     old = re.search(r"<!--seo:start-->.*?<!--seo:end-->", open(lp, encoding="utf-8").read(), flags=re.S)
     build(site, shell, lamp_tool(), re.findall(LINK_RE, old.group(0)) if old else None)
     t = open(lp, encoding="utf-8").read()   # language picker: each language's own designer, not its home page
     open(lp, "w", encoding="utf-8").write(re.sub(r'(<a data-language-code="(\w+)" href=")[^"]*(")', lambda m: m.group(1) + ("/lamp/" if m.group(2) == "ko" else f"/{m.group(2)}/lamp/") + m.group(3), t))
     kpaths, _ = knowledge_pages.main(site, shell, sys.modules[__name__])
-    listings(site, ["/en/industries/", "/en/faq/", "/en/partner/"] + kpaths)
+    listings(site, ["/en/industries/", "/en/faq/", "/en/partner/", "/en/search/"] + kpaths)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
         json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "life": LIFE, "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)

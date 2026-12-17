@@ -82,6 +82,7 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
           '<li><span>' + esc(itemName(i)) + arcField(i, k) + '</span><span class="in-step"><button aria-label="Fewer" data-qd="' + k + '" type="button">−</button><b>' + esc(i.qty) + '</b>'
           + '<button aria-label="More" data-qu="' + k + '" type="button">+</button></span><button aria-label="Remove ' + esc(itemName(i)) + '" class="in-cart-x" data-qx="' + k + '" type="button">×</button></li>').join('')
         + '</ul>' + totalBox(l) + '<a class="in-btn in-btn-block in-cart-go" href="' + sendHref() + '">Request quote (' + l.length + (l.length === 1 ? ' item' : ' items') + ')</a>'
+        + '<a class="in-btn in-btn-block in-btn-wa in-cart-wa" href="https://wa.me/821042719995?text=' + encodeURIComponent('Hi LICHTZEN, please quote this list:\n' + l.map(i => '- ' + itemName(i) + (i.arc ? ', arc ' + i.arc + ' mm' : '') + ' × ' + i.qty).join('\n') + '\nDelivery city: ___') + '" rel="noopener" target="_blank">Send this list on WhatsApp</a>'
         + '<p>An engineer replies within 1 business day.</p>'
         + '<p class="in-cart-perk"><b>Orders over ₹1 lakh:</b> certificate of origin included, 0% import duty (India–Korea CEPA). <b>Larger and repeat orders:</b> ask for project pricing.</p>'
       : '<strong class="in-cart-title">Quote list</strong><p>Your list is empty. Press <b>Check price</b> on any product to add it.</p>';
@@ -243,6 +244,8 @@ if (typeof module !== 'undefined') module.exports = {bandPrice, linePrice, perHo
       const life = PR.life && PR.life[famOf(v)];
       out.innerHTML = bulk(v) ? '<small>' + BULK() + '</small>' : u ? '<b>' + rs(u * v.qty) + '</b><small>+ GST · door to door · ' + esc(PR.delivery) + ' · ' + v.arc + ' mm ' + inch(v.arc) + '</small>'
         + (life ? '<span>≈ ₹' + perHour(u, life) + ' per hour · rated life ' + life.toLocaleString('en-IN') + ' h · 1-year warranty</span>' : '') : '<small>Enter the arc length.</small>';
+      const wa = document.querySelector('[data-calc-wa]');   // WhatsApp with the same selection already written
+      if (wa) wa.href = 'https://wa.me/821042719995?text=' + encodeURIComponent('Hi LICHTZEN, please confirm the price for ' + NAMES[v.key] + ', arc length ' + v.arc + ' mm × ' + v.qty + (u && !bulk(v) ? ' (website price ' + rs(u * v.qty) + ' + GST)' : '') + '. Delivery city: ___');
     };
     calc.addEventListener('input', show); prices.then(show);
     calc.addEventListener('submit', e => {

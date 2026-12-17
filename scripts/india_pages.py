@@ -20,7 +20,7 @@ import sys
 from urllib.parse import quote, urlencode
 
 DOMAIN = "https://www.lichtzen.com"
-CSS = '<link href="/assets/india.css?v=20261216w" rel="stylesheet"/>'
+CSS = '<link href="/assets/india.css?v=20261217b" rel="stylesheet"/>'
 JS = '<script defer="" src="/assets/india.js?v=20261216p"></script>'
 MAIL, TEL, TEL_TXT = "itl@lichtzen.com", "+827040886117", "+82-70-4088-6117"
 WA, WA_TXT = "https://wa.me/821042719995", "+82 10-4271-9995"   # sales WhatsApp, set 2026-12-09
@@ -212,12 +212,15 @@ def product_cards(items, link_base):
     return "".join(out)
 
 
-def proof_strip():
+def proof_figs():
     figs = [("cfd", "Thermal and air-flow simulation of a lamp housing"), ("assembly", "Assembled in our own factory"),
             ("verify", "UV output measured before shipping")]
-    cards = "".join(f'<figure class="in-proof-fig">{PHOTO[k]}<figcaption>{c}</figcaption></figure>' for k, c in figs)
+    return "".join(f'<figure class="in-proof-fig">{PHOTO[k]}<figcaption>{c}</figcaption></figure>' for k, c in figs)
+
+
+def proof_strip():
     return (f'<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">ENGINEERING BEHIND IT</span>'
-            f'<h2>Designed before it is built.</h2></div><div class="in-proof">{cards}</div>'
+            f'<h2>Designed before it is built.</h2></div><div class="in-proof">{proof_figs()}</div>'
             f'<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")}</p></div></section>')
 
 
@@ -226,11 +229,9 @@ def india_strip():
               1200, 592, ("/assets/media/expo/icck-award-640.webp", 640))
     items = "".join(f"<li><strong>{t}</strong> {x}</li>" for t, x in [
         ("Service team in India.", f'Local engineers support you after delivery. Reach them on <a href="{WA}">WhatsApp</a>.'),
-        (f"Lamps in {DELIVERY}.", "Replacement lamps, from our factory in Korea to India: start with one to test it."),
         ("Send a photo.", f'<a href="{WA}">WhatsApp</a> a photo of your lamp or machine nameplate and we confirm the matching lamp, free.'),
-        ("Quotation in ₹.", "With delivery terms and lead time. Payment in USD by bank transfer (T/T)."),
         ("1-year warranty on lamps.", f"A defective lamp is replaced with your next order. Rated life: mercury {LIFE['hg']:,} h, metal halide and gallium {LIFE['mh']:,} h."),
-        ("Regular orders.", "We keep your lamps in stock for faster dispatch, with after-sales service and technical advice for the machines you run. Annual rate contracts: one price for 12 months.")])
+        ])
     tiers = "".join(f'<tr><th scope="row">{t}</th><td>{b}</td><td>{d}</td></tr>' for t, b, d in [
         ("Over ₹1 lakh", "Certificate of origin included: 0% import duty under the India–Korea CEPA (IGST 18% still applies, creditable)", "1% off"),
         ("Over ₹5 lakh", "Also: wooden crate packing free", "2% off"),
@@ -615,7 +616,7 @@ def home():
                            ("bonding", "Bonding &amp; display"), ("drying", "Drying water-based coatings")])
     proof = "".join(f'<div>{PROOF_ICON[i]}<strong>{t}</strong><span>{s}</span></div>' for i, (t, s) in enumerate([
         ("Service team in India", "Local engineers support you after delivery"), (f"Lamps in {DELIVERY}", "Small orders by EMS; larger orders by our forwarder"),
-        ("Door to door", "Delivered to your factory in India (DAP)"),
+        ("5,000+ systems delivered", "Exported to 39 countries since 1995"),
         ("ISO 9001 · 14001", '<a href="/en/company/certifications/">Quality and environmental management</a>')]))
     steps = "".join(f'<li><span>0{i}</span><strong>{t}</strong><p>{x}</p></li>' for i, (t, x) in enumerate(STEPS, 1))
     main = f'''<div class="in-util"><div class="container"><span class="in-util-tag"><b>Made in South Korea</b> UV curing &amp; IR drying manufacturer since 1995</span>
@@ -626,7 +627,6 @@ def home():
 <ol class="in-chain"><li><b>Lamp</b><span>UV and IR lamps made in our own factory</span></li>
 <li><b>System</b><span>Optics, cooling and power built around that lamp</span></li>
 <li><b>Process</b><span>Conveyor and full line engineered for your material</span></li></ol>
-<ul class="in-badges"><li>Made in South Korea</li><li>Certificate of Origin available</li><li>Since 1995</li><li>5,000+ systems delivered</li><li>Exports to 39 countries</li><li>ISO 9001 · 14001</li><li>Free sample test</li><li>Reply within 1 business day</li></ul>
 <form class="in-finder" data-in-finder=""><label><span>Your process</span><select name="ind">{finder_opts}</select></label>
 <label><span>Width and line speed</span><input name="size" placeholder="e.g. 330 mm, 60 m/min" type="text"/></label>
 <button class="in-btn" type="submit">Show matching systems</button></form></div>
@@ -646,19 +646,17 @@ def home():
 <p class="in-note">Power supply for India: give your site supply in the quote form (for example 415 V, 3-phase, 50 Hz). We confirm the electrical specification for each model before quoting. <a href="/en/products/">All products</a> · <a href="/en/industries/">Browse by industry</a></p></section>
 </div>{quote_form()}</div>
 {india_strip()}
-{callback()}
-<section class="in-sec" id="videos"><div class="container"><div class="in-head"><span class="in-eyebrow">SEE IT RUNNING</span><h2>From the lamp to the line, on video.</h2></div>
-<div class="yt-grid">{videos()}</div><p class="in-note"><a href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">More on our YouTube channel ↗</a></p></div></section>
-<section class="in-sec"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol></div></section>
-{proof_strip()}
+<section class="in-sec" id="engineering"><div class="container"><div class="in-head"><span class="in-eyebrow">HOW WE WORK</span><h2>From your process data to a running line.</h2></div><ol class="in-steps">{steps}</ol>
+<div class="in-proof in-proof-tight">{proof_figs()}</div>
+<p class="in-more">{a("/en/engineering/", "How we design, build and verify " + ARROW, "in-link")} · <a class="in-link" href="https://www.youtube.com/@LICHTZEN" rel="noopener" target="_blank">See it running on video ↗</a></p></div></section>
 <section class="in-sec in-sec-alt" id="guides"><div class="container"><div class="in-head"><span class="in-eyebrow">GUIDES FROM OUR ENGINEERS</span><h2>Choose, size and look after your UV lamps.</h2></div>
 <div class="in-inds">{knowledge_pages.cards(sys.modules[__name__], knowledge_pages.articles(sys.modules[__name__]))}</div>
 <p class="in-note"><a href="/en/knowledge/">All guides →</a></p></div></section>
-{partner()}
-<section class="in-sec" id="faq"><div class="container"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div><div class="in-faq-cols">{faq_html(FAQ_HOME)}</div></div></section>'''
+<section class="in-sec" id="faq"><div class="container"><div class="in-head"><span class="in-eyebrow">FAQ</span><h2>Questions from buyers</h2></div><div class="in-faq-cols">{faq_html(FAQ_HOME[:6])}</div>
+<p class="in-more"><a class="in-link" href="/en/faq/">All {len(FAQ_HOME)} questions {ARROW}</a> · <a class="in-link" href="/en/faq/#callback">Prefer to talk? Request a call back {ARROW}</a></p></div></section>'''
     return dict(path="/en/", title="UV Curing &amp; IR Drying Systems for India | LICHTZEN",
                 desc="UV curing systems, UV LED modules, UV lamps and IR drying systems for Indian printing, film, PCB and coating lines. Made in South Korea since 1995. Service team in India, replacement lamps to India in 1–2 weeks, free sample test.",
-                image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/")])
+                image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME[:6], crumbs=[("Home", "/en/")])
 
 
 P_ = "/en/products/"
@@ -926,6 +924,30 @@ def lamp_tool():
                 image="/assets/optimized/80ace7326584-main.webp", main=main, faq=[], crumbs=[("Home", "/en/"), ("Engineering", "/en/engineering/"), ("Lamp spec designer", "/en/lamp/")])
 
 
+def faq_page():
+    """All buyer questions (the home page shows the first 6) and the call-back form, moved off the home page (2026-12-17)."""
+    main = f'''<section class="in-sec"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><span>FAQ</span></nav>
+<span class="in-eyebrow">FAQ</span><h1>Questions from buyers in India</h1>
+<p class="in-lead">Testing, lamps, power supply, customs, warranty and how we work with customers outside Korea. Not answered here? Ask us on <a href="{WA}">WhatsApp</a> or <a href="/en/#quote">send your requirement</a>.</p>
+<div class="in-faq-cols">{faq_html(FAQ_HOME)}</div></div></section>
+{callback()}'''
+    return dict(path="/en/faq/", title="FAQ for Buyers in India: UV Lamps &amp; Systems | LICHTZEN",
+                desc="Answers for Indian buyers of UV curing systems and replacement UV lamps: free sample tests, lamps for existing machines, 415 V supply, customs, Certificate of Origin, warranty and spare parts.",
+                image="/assets/media/eng/led-system.webp", main=main, faq=FAQ_HOME, crumbs=[("Home", "/en/"), ("FAQ", "/en/faq/")])
+
+
+def partner_page():
+    main = f'''<section class="in-sec"><div class="container">
+<nav aria-label="Breadcrumb" class="in-crumb"><a href="/en/">Home</a><a href="/en/company/">About</a><span>Become a partner</span></nav>
+<span class="in-eyebrow">DEALERS AND PARTNERS</span><h1>Become our partner in India</h1>
+<p class="in-lead">Sell and service UV lamps and UV / IR systems made in our factory in Korea since 1995.</p></div></section>
+{partner()}'''
+    return dict(path="/en/partner/", title="Become a LICHTZEN Partner in India | UV Lamps &amp; Systems",
+                desc="LICHTZEN is looking for dealers and service partners in India for UV lamps and UV / IR curing and drying systems made in South Korea.",
+                image="/assets/media/eng/led-system.webp", main=main, faq=[], crumbs=[("Home", "/en/"), ("Become a partner", "/en/partner/")])
+
+
 def industries_hub(site):
     """One door for every industry (2026-12-16): label printing, /en/solutions/* and /en/industries/* were three separate lists."""
     def pic(link):
@@ -977,13 +999,15 @@ def main(site):
         build(site, shell, industry(d))
     import knowledge_pages
     build(site, shell, industries_hub(site))
+    build(site, shell, faq_page())
+    build(site, shell, partner_page())
     lp = os.path.join(site, "en", "lamp", "index.html")
     old = re.search(r"<!--seo:start-->.*?<!--seo:end-->", open(lp, encoding="utf-8").read(), flags=re.S)
     build(site, shell, lamp_tool(), re.findall(LINK_RE, old.group(0)) if old else None)
     t = open(lp, encoding="utf-8").read()   # language picker: each language's own designer, not its home page
     open(lp, "w", encoding="utf-8").write(re.sub(r'(<a data-language-code="(\w+)" href=")[^"]*(")', lambda m: m.group(1) + ("/lamp/" if m.group(2) == "ko" else f"/{m.group(2)}/lamp/") + m.group(3), t))
     kpaths, _ = knowledge_pages.main(site, shell, sys.modules[__name__])
-    listings(site, ["/en/industries/"] + kpaths)
+    listings(site, ["/en/industries/", "/en/faq/", "/en/partner/"] + kpaths)
     n = quote_links(site)
     with open(os.path.join(site, "assets", "india-prices.json"), "w", encoding="utf-8") as f:
         json.dump({"hg": HG_BANDS, "mh": MH_BANDS, "delivery": DELIVERY, "valid_days": _P.get("valid_days", 30), "life": LIFE, "max_qty": _P.get("online_max_qty", 2)}, f, ensure_ascii=False)

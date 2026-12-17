@@ -46,12 +46,12 @@ MENU = [  # (group, landing page, [(title, blurb, link)])
         ("History", "Our history since 1995", "/en/company/history/"),
         ("Exhibitions", "Trade shows we attend", "/en/exhibitions/"),
         ("News", "New products and announcements", "/en/news/"),
-        ("Become a partner", "Dealers and partners in India", "/en/#partner"),
+        ("Become a partner", "Dealers and partners in India", "/en/partner/"),
         ("Contact us", "Email, phone and WhatsApp", "/en/contact/"),
     ]),
 ]
 FOOT_LINKS = [("Engineering", "/en/engineering/"), ("Projects", "/en/projects/"), ("UV lamp prices", "/en/#in-calc-h"), ("Find your lamp", "/en/lamp-finder/"), ("Industries", "/en/industries/"),
-              ("Guides", "/en/knowledge/"), ("Become a partner", "/en/#partner"), ("Specs & catalogs", "/en/resources/"),
+              ("Guides", "/en/knowledge/"), ("Become a partner", "/en/partner/"), ("Specs & catalogs", "/en/resources/"),
               ("Careers", "/en/company/careers/")]
 WA = "https://wa.me/821042719995"
 ARROW = '<svg aria-hidden="true" viewbox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"></path></svg>'
@@ -71,7 +71,7 @@ def fill(site):
                + [(html.unescape(n), html.unescape(u), l) for n, u, l in ip.INDUSTRIES])
     MENU[at["Guides"]] = ("Guides", "/en/knowledge/", [("All guides", "Written by our application engineers", "/en/knowledge/")]
                + [(html.unescape(d["name"]), d["desc"][:60].rsplit(" ", 1)[0] + "…", f"/en/knowledge/{d['slug']}/") for d in kp.articles(ip)]
-               + [("Specs & catalogs", "Catalogue PDFs and specifications", "/en/resources/"), ("FAQ", "Common questions", "/en/support/#faq")])
+               + [("Specs & catalogs", "Catalogue PDFs and specifications", "/en/resources/"), ("FAQ", "Common questions", "/en/faq/")])
 
 
 PIC = {  # photos without Korean text for the lamp cards

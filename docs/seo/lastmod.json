@@ -40,8 +40,8 @@
 "date": "2026-12-16"
 },
 "https://www.lichtzen.com/en/": {
-"hash": "8a0bc9d1d0a5b7f2",
-"date": "2026-12-16"
+"hash": "ec959e04284225d4",
+"date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/company/": {
 "hash": "34ca286ca3b698b6",
@@ -86,6 +86,10 @@
 "https://www.lichtzen.com/en/exhibitions/": {
 "hash": "10a6e80bf14fe989",
 "date": "2026-12-16"
+},
+"https://www.lichtzen.com/en/faq/": {
+"hash": "d1bdea424127cf1e",
+"date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/industries/": {
 "hash": "42580d8a3b5b516a",
@@ -146,6 +150,10 @@
 "https://www.lichtzen.com/en/news/uvc-product-brochures/": {
 "hash": "5c0f2daf4d7b5660",
 "date": "2026-12-15"
+},
+"https://www.lichtzen.com/en/partner/": {
+"hash": "dce5222dff5e8bda",
+"date": "2026-12-17"
 },
 "https://www.lichtzen.com/en/privacy/": {
 "hash": "6a98f42903c290c2",
